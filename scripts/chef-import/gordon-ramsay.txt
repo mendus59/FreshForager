@@ -2122,3 +2122,75 @@ desc: Buttery vanilla shortbread cookies cut into medals and decorated with icin
 - 100 g powdered sugar | 100g icing sugar
 - 1 tsp vanilla extract | 1 vanilla pod, seeds scraped out (see dad's tip)
 - 1 tbsp milk | A little whole milk, if needed
+
+### https://www.gordonramsay.com/gr/recipes/peanut-butter-and-raspberry-jam-pancakes/
+servings: 4
+minutes: 25
+meal: breakfast
+desc: Thin flourless pancakes made from peanut butter, eggs and raspberry chia jam, served with sliced banana.
+- 250 g peanut butter | 250g peanut butter, smooth or crunchy
+- 5 each egg | 5 eggs
+- 4 tbsp yogurt | 4 tbsp natural yoghurt
+- 3 tbsp raspberry jam | 3 tbsp Raspberry Chia Seed Jam, plus extra for serving
+- 1 tbsp canola oil | 1 tbsp rapeseed oil, for frying
+- 4 each banana | 4 bananas, peeled and sliced
+
+### https://www.gordonramsay.com/gr/recipes/spring-green-wraps/
+servings: 4
+minutes: 20
+meal: lunch
+desc: Spring green leaves wrapped around hummus, carrot, red cabbage, avocado and cress, with a tahini dipping sauce.
+- 240 g collard greens | 8 large, outer spring green leaves
+- 200 g hummus | 200g houmous
+- 2 each carrot | 2 carrots, grated
+- 150 g red cabbage | ¼ small red cabbage, very finely shredded
+- 1 each avocado | 1 ripe avocado, peeled, stoned and sliced
+- 15 g watercress | 1 punnet of salad cress, snipped
+- 4 tbsp tahini | 4 tbsp tahini
+- 1 tbsp soy sauce | 1 tbsp soy sauce
+- 2 tsp maple syrup | 2 tsp maple syrup or runny honey
+- 1 each lime | Juice of 1 lime
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/crispy-roast-duck-with-chinese-pancakes/
+servings: 4
+minutes: 255
+meal: dinner
+desc: Five-spice roast duck shredded and served with warm Chinese pancakes, spring onions and a black bean dipping sauce.
+- 900 g duck | 1 duck (meat estimated at 40% of a whole bird)
+- 2 tbsp five-spice | 4 tbsp Chinese five-spice powder (mostly a rub)
+- 1 g star anise | 4 star anise
+- 4 clove garlic | 2 garlic cloves, bashed; 2 garlic cloves, peeled and chopped
+- 20 g ginger | 4cm piece of fresh root ginger, peeled and roughly sliced
+- 4 each scallion | 4 spring onions, trimmed and cut in half
+- 200 g flour | 20 Chinese pancakes
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 1 tbsp vegetable oil | Groundnut oil, for frying
+- 3.5 tbsp black bean sauce | 3–4 tbsp black bean sauce
+- 2 tsp rice vinegar | 2 tsp rice vinegar
+- 1.5 tbsp soy sauce | 1–2 tbsp soy sauce
+- 0.75 tbsp honey | ½ –1 tbsp runny honey
+
+### https://www.gordonramsay.com/gr/recipes/beef-wellington/
+servings: 4
+minutes: 180
+meal: dinner
+desc: Seared beef fillets wrapped in mushroom duxelles, Parma ham and puff pastry, with a red wine sauce.
+- 800 g beef tenderloin | 2 x 400g beef fillets
+- 3 tbsp olive oil | Olive oil, for frying; 2 tbsp olive oil
+- 500 g mushroom | 500g mixture of wild mushrooms, cleaned
+- 1 g thyme | 1 thyme sprig, leaves only; 1 thyme sprig
+- 500 g puff pastry | 500g puff pastry
+- 120 g prosciutto | 8 slices of Parma ham
+- 2 each egg yolk | 2 egg yolks, beaten with 1 tbsp water and a pinch of salt
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 100 g beef chuck | 200g beef trimmings (for the sauce; mostly strained out)
+- 4 each shallot | 4 large shallots, peeled and sliced
+- 0.5 g black pepper | 12 black peppercorns
+- 0.5 g bay leaf | 1 bay leaf
+- 1 tbsp red wine vinegar | Splash of red wine vinegar
+- 375 ml red wine | 1 x 750ml bottle red wine (reduced; counted at half)
+- 750 ml beef stock | 750ml beef stock
