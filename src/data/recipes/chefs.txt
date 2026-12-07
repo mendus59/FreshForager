@@ -1079,6 +1079,85 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/buttermilkb
 - 2 tbsp chives | 2 tablespoons sliced chives
 - 1 cup buttermilk | 1 cup buttermilk, cold
 
+## gordon-ramsay-mojo-marinated-chicken-quinoa-bowl-with-spinach-plantain | Mojo-Marinated Chicken Quinoa Bowl with Spinach, Plantains, Black Beans, and Mojo Crema | 4 | 60 | dinner | | Mojo-marinated chicken thighs with fried plantains, black beans, wilted spinach and a herby crema.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mojochickenquinoabowl/
+- 60 g parsley | 2 bunches parsley, stems discarded
+- 60 g cilantro | 2 bunches cilantro, bottom of stems discarded
+- 1 each chiles | 1 small jalapeño or serrano, stem and seeds discarded
+- 4 clove garlic | 2 cloves garlic; 2 cloves garlic, minced
+- 3 each lime | Zest and juice of 3 limes
+- 2 tbsp honey | 2 tablespoons honey or agave
+- 3 tbsp apple-cider-vinegar | 3 tablespoons apple cider vinegar
+- 3 tbsp olive-oil | 3 tablespoons olive or avocado oil
+- 0.5 tsp salt | Kosher salt
+- 454 g chicken-thigh | 1 pound boneless skinless chicken thighs
+- 142 g spinach | 5 ounces spinach
+- 360 g plantains | 2 ripe plantains, peeled and sliced diagonally into 1-2” pieces
+- 3 tbsp vegetable-oil | Vegetable oil, for frying
+- 0.5 each onions | ½ white onion, finely chopped
+- 240 g black-beans | 1 - 15-ounce can black beans
+- 0.5 cup sour-cream | ½ cup sour cream or Mexican crema
+
+## gordon-ramsay-gingerbread-bundt-cake-with-spiced-glaze | Gingerbread Bundt Cake with Spiced Glaze | 12 | 85 | dessert | | A moist, warmly spiced gingerbread bundt cake finished with an orange and rum glaze.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gingerbreadbundtcake/
+- 468 g flour | 3 ¾ cups (468g) all-purpose flour
+- 1 tbsp ground-ginger | 1 tablespoon ground ginger
+- 3.25 tsp cinnamon | 1 tablespoon ground cinnamon; ¼ teaspoon ground cinnamon
+- 1 tsp nutmeg | 1 teaspoon freshly grated nutmeg
+- 1 tsp cloves | 1 teaspoon ground cloves; Tiny pinch ground cloves
+- 0.5 tsp allspice | ½ teaspoon ground allspice
+- 1 tbsp baking-powder | 1 tablespoon baking powder
+- 1 tsp baking-soda | 1 teaspoon baking soda
+- 0.75 tsp salt | ¾ teaspoon kosher salt
+- 255 g butter | 1 cup + 2 tablespoons (255g) unsalted butter, at room temperature
+- 225 g brown-sugar | 1 cup + 2 tablespoons (225g) brown sugar, packed
+- 150 g sugar | ¾ cup (150g) granulated sugar
+- 1 each orange | Zest of 1 orange
+- 1 tsp ginger | 1 teaspoon freshly grated ginger
+- 180 ml molasses | ¾ cup (180ml) molasses
+- 3 each eggs | 3 large eggs, at room temperature
+- 390 ml milk | 1 ½ cups (360ml) whole milk; 2 tablespoons milk
+- 128 g powdered-sugar | 1 cup (128g) powdered sugar, sifted
+- 1 tbsp sake | 1 tablespoon good quality rum (optional, see Recipe Note)
+- 1 tbsp orange | 1 tablespoon orange juice
+
+## gordon-ramsay-holiday-stuffing-with-crispy-cornbread-dressing | Holiday Stuffing with Crispy Cornbread Dressing | 9 | 60 | side | | Baked sausage stuffing topped with torn cornbread, dried cranberries and chestnuts.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/holidaystuffing/
+- 4 tbsp butter | 1 tablespoon unsalted butter, plus more for greasing; 2-4 tablespoons unsalted butter, divided
+- 1 each onions | 1 small yellow onion, finely chopped
+- 0.25 tsp salt | Kosher salt
+- 28 g panko | 1 ounce (a generous ⅓ cup) breadcrumbs
+- 3 g sage | 1 tablespoon finely chopped sage; Fresh sage, for garnish
+- 0.5 tsp garlic-powder | ½ tsp garlic powder
+- 0.5 tsp paprika | ½ tsp smoked paprika
+- 0.5 tsp thyme | ½ teaspoon dried thyme
+- 0.5 tsp baking-powder | ½ tsp baking powder
+- 1 tsp flour | 1 tsp all purpose flour
+- 0.25 tsp black-pepper | Freshly ground white pepper
+- 680 g italian-sausage | 1 ½ pounds ground sausage
+- 0.25 cup dried-cranberries | ¼ cup dried cranberries
+- 227 g polenta | 8 ounces store bought cornbread, torn into bite-sized chunks
+- 0.5 cup chestnuts | ½ cup cooked chestnuts, chopped
+
+## gordon-ramsay-individual-sticky-toffee-puddings | Individual Sticky Toffee Puddings | 6 | 40 | dessert | | Little date sponges baked in a muffin tin and served with a bourbon toffee sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/stickytoffee-pudding/
+- 142 g dates | 5 ounces dates, pits removed, roughly chopped (about ¾ cup)
+- 0.5 tsp baking-soda | ½ teaspoon baking soda
+- 155 g butter | 3 tablespoons (42g) unsalted butter, room temperature; ½ cup (113g, 1 stick) unsalted butter
+- 309 g brown-sugar | 6 tablespoons (84g) light brown sugar; 1 cup (225g) packed brown sugar
+- 1 each eggs | 1 egg
+- 78 g flour | ½ cup + 2 tablespoons (78g) all purpose flour
+- 0.5 tsp baking-powder | ½ teaspoon baking powder
+- 2 tbsp milk | 2 tablespoons (30ml) milk
+- 2 tbsp heavy-cream | 2 tablespoons (30ml) heavy cream
+- 2 tbsp maple-syrup | 2 tablespoons (35g) corn syrup
+- 0.25 tsp salt | Tiny pinch kosher salt
+- 2 tbsp sake | 2 tablespoons (30ml) bourbon
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
