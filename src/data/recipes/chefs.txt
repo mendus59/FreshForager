@@ -1799,6 +1799,56 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/tray-baked-
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 - 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
 
+## gordon-ramsay-bavette-steak-with-rosemary-chimichurri | Bavette Steak with Rosemary Chimichurri | 4 | 140 | dinner | | Griddled bavette steak with a rosemary and chili chimichurri, portobello mushrooms and vine tomatoes.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/bavette-steak-with-rosemary-chimichurri/
+- 30 g parsley | Large bunch of parsley, finely chopped
+- 10 g oregano | Small bunch of oregano, leaves finely chopped
+- 3 clove garlic | 3 garlic cloves, peeled and crushed
+- 2 g rosemary | 2 rosemary sprigs, leaves finely chopped
+- 1 each chiles | 1 red chilli, deseeded and finely chopped
+- 35 ml red-wine-vinegar | 35ml red wine vinegar
+- 30 ml canola-oil | 30ml rapeseed oil
+- 1000 g flank-steak | 1kg piece of bavette steak
+- 4 each portobello | 4 Portobello mushrooms, brushed clean and cut into thick slices
+- 204.0 g cherry-tomatoes | 12 whole cherry tomatoes on the vine
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-banana-and-apple-crisps | Banana and Apple Crisps | 2 | 135 | snack | | Thin apple and banana slices baked low and slow into crunchy lunchbox chips.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/banana-and-apple-crisps/
+- 2 each apples | 2 apples
+- 2 each banana | 2 bananas, peeled
+
+## gordon-ramsay-prawn-waldorf-salad | Prawn Waldorf Salad | 2 | 15 | lunch | | A light Waldorf salad of king prawns, apple, grapes, celery and walnuts in a yogurt-mustard dressing.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/prawn-waldorf-salad/
+- 75 g walnuts | 75g walnuts
+- 250 g romaine | 1 small romaine lettuce, finely shredded
+- 200 g shrimp | 200g cooked, peeled king prawns, deveined if necessary
+- 100 g celery | 1 celery heart, chopped
+- 1 each apples | 1 eating apple e.g. Granny Smith, cored and cut into 1cm pieces
+- 100 g grapes | 100g seedless green grapes, washed and halved
+- 100 g greek-yogurt | 100g Greek yoghurt
+- 1.5 tsp dijon | 1½ tsp Dijon mustard
+- 1 tsp apple-cider-vinegar | 1 tsp cider vinegar
+- 0.5 each lemon | Juice of ½ lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-apple-pie-spiced-porridge | Apple-Pie Spiced Porridge | 2 | 25 | breakfast | | Warm oat porridge cooked with apple, dates and apple-pie spices.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/apple-pie-spiced-porridge/
+- 150 g oats | 150g jumbo rolled oats
+- 4 each dates | 4 dates, stoned and finely chopped
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.1 tsp nutmeg | Pinch of freshly grated nutmeg
+- 0.1 tsp allspice | Pinch of ground allspice
+- 2 each apples | 2 eating apples, cored and cut into chunks
+- 400 ml milk | 400ml semi-skimmed milk, plus extra for serving
+- 0.1 tsp salt | Sea salt
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
