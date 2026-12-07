@@ -2335,6 +2335,70 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/grilled-sea
 - 1 tbsp red-wine-vinegar | 1–2 tbsp sherry vinegar
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 
+## gordon-ramsay-slow-cooked-fiery-lamb | Slow-Cooked Fiery Lamb | 4 | 210 | dinner | | Lamb shanks rubbed with smoked paprika, chili and cumin, then braised slowly in red wine and stock.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/slow-cooked-fiery-lamb/
+- 800 g lamb | 4 lamb shanks (meat estimated at half the weight)
+- 3 tbsp olive-oil | Olive oil, for frying; Olive oil
+- 2 each carrots | 2 carrots, peeled and sliced
+- 1 each onions | 1 onion, peeled and thickly sliced
+- 0.5 g bay-leaves | 2 bay leaves
+- 375 ml red-wine | 1 x 750ml bottle red wine (reduced; counted at half)
+- 500 ml stock | 500ml chicken stock
+- 5 g mint | Small handful of mint leaves, to garnish
+- 2 each chiles | 1–2 green chillies, deseeded and sliced, to taste; 1–2 red chillies, deseeded and sliced, to taste
+- 2 tsp paprika | 2 tsp smoked paprika
+- 2 tsp oregano | 2 tsp dried oregano
+- 1 tsp cumin | 1 tsp cumin seeds
+- 1 tsp cinnamon | 2 cinnamon sticks, snapped in half
+- 3 clove garlic | 3 garlic cloves, peeled, roughly chopped and crushed
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-coconut-pancakes-with-mango-slices-and-lime-syrup | Coconut Pancakes with Mango Slices and Lime Syrup | 6 | 45 | breakfast | | Coconut pancakes topped with sliced mango and a sharp lime syrup.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/coconut-pancakes-with-mango-slices-and-lime-syrup/
+- 100 g coconut | 100g unsweetened desiccated coconut
+- 100 g flour | 100g plain flour
+- 1.5 tsp baking-powder | 1½ tsp baking powder
+- 1 each eggs | 1 egg, beaten
+- 250 ml coconut-milk | 250ml coconut milk (shake the tin before measuring to distribute the solids evenly)
+- 1 tbsp honey | 1 tbsp runny honey
+- 3 tbsp vegetable-oil | Oil, for frying
+- 1 each mango | 1 ripe mango
+- 150 g sugar | 150g caster sugar
+- 4 each lime | Juice of 4 limes, finely grated zest of 1
+
+## gordon-ramsay-halloumi-courgette-and-herb-cakes | Halloumi, Courgette and Herb Cakes | 4 | 55 | lunch,dinner | | Crisp halloumi, zucchini and carrot patties with fresh herbs and a ginger-chili dressing.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/halloumi-courgette-and-herb-cakes/
+- 2 each carrots | 2 carrots, peeled and grated
+- 1 each zucchini | 1 courgette, grated
+- 500 g feta | 500g halloumi cheese, grated
+- 3 each scallions | 2–4 spring onions, trimmed and finely chopped
+- 2 tbsp cilantro | 2 tbsp chopped coriander leaves
+- 2 tbsp mint | 2 tbsp chopped mint leaves
+- 2 each eggs | 2 free-range eggs, lightly beaten
+- 3 tbsp panko | 2–4 tbsp breadcrumbs
+- 3 tbsp olive-oil | Olive oil, for frying; 2–3 tbsp olive oil
+- 0.25 tsp salt | Sea salt and freshly ground black pepper; Pinch of salt
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 1 each chiles | 1 red chilli, finely sliced on the diagonal
+- 10 g ginger | 2 cm piece of fresh root ginger, peeled and finely diced
+- 2 tsp sugar | 2 tsp caster sugar
+- 2.5 tbsp rice-vinegar | 2–3 tbsp rice wine vinegar
+
+## gordon-ramsay-indulgent-mini-chocolate-tarts-with-peanut-brittle | Indulgent Mini Chocolate Tarts with Peanut Brittle | 10 | 120 | dessert | | Mini shortcrust tarts filled with dark chocolate ganache and topped with salted peanut brittle.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/indulgent-mini-chocolate-tarts-with-peanut-brittle/
+- 270 g sugar | 90g caster sugar; 150g caster sugar; 2 tbsp caster sugar (optional)
+- 185 g butter | 125g butter; 60g butter, cubed
+- 1 each eggs | 1 egg
+- 250 g flour | 250g plain flour, plus extra for dusting
+- 400 g dark-chocolate | 400g plain chocolate, broken up
+- 8 tbsp heavy-cream | 8 tbsp double cream
+- 100 g peanuts | 100g salted peanuts, roughly chopped
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
