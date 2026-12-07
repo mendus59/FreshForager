@@ -579,3 +579,6 @@ popcorn = polenta
 curry paste = curry-powder
 sweet chili sauce = hot-sauce
 pigeon = duck
+coconut rum = sake
+sweetbread = beef-liver
+tomato juice = tomatoes

@@ -3144,6 +3144,70 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/squ
 - 200 ml stock | 200ml fish stock
 - 1 tbsp olive-oil | 1 tbsp olive oil
 
+## michel-roux-jr-passion-fruit-pavlova | Passion Fruit Pavlova | 15 | 60 | dessert | | Crisp little meringue nests filled with a vanilla and passion fruit cream.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/pavlova-with-wine-326495/
+- 4 each egg-whites | 4 egg whites
+- 200 g sugar | 200g caster sugar
+- 3 tbsp powdered-sugar | 3 tbsps icing sugar
+- 1 tbsp cornstarch | 1 tbsp cornflour
+- 200 ml heavy-cream | 200ml whipping cream
+- 6 each passion-fruit | 6 passion fruits
+- 1 tsp vanilla | 1 scraped vanilla pod
+- 1 tbsp sake | 1 tbsp Malibu
+
+## michel-roux-jr-crab-and-vermicelli-salad | Crab and Vermicelli Salad | 2 | 25 | lunch,dinner | | White crab meat over rice vermicelli with mango, red chili and herbs in a lime, soy and fish sauce dressing.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/crab-vermicelli-salad-mango-red-chilli-319549/
+- 200 g rice-noodles | 200g vermicelli rice noodles
+- 200 g crab | 200g picked white crab meat
+- 1 each chiles | 1 red chilli
+- 1 each scallions | 1 spring onion
+- 1 each mango | 1 firm mango
+- 1 tbsp cilantro | 1 tbsp picked coriander leaves
+- 1 tbsp mint | 1 tbsp finely sliced mint leaves
+- 1 tsp sesame-oil | A drizzle of sesame oil
+- 1.25 tbsp olive-oil | 1 tbsp olive oil (+ a drizzle)
+- 1 tbsp hot-sauce | 1 tbsp sweet chilli sauce
+- 1 each lime | 1 whole lime (zest & juice)
+- 1 tsp ginger | 1 tsp of grated ginger
+- 1 tsp fish-sauce | 1 tsp of fish sauce
+- 1 tsp soy-sauce | 1 tsp of soya sauce
+- 0.25 tsp salt | salt (to season the crab meat)
+- 0.25 tsp black-pepper | pepper (to season the crab meat)
+
+## michel-roux-jr-crispy-sweetbreads-asparagus-and-almond-puree | Crispy Sweetbreads, Asparagus and Almond Purée | 4 | 55 | dinner | | Crisp pan-fried veal sweetbreads with roast asparagus, cherry tomatoes, olives, an almond purée and a light tomato jus.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/crispy-sweetbreads-with-wine-asparagus-almond-puree-315389/
+- 800 g beef-liver | 800g raw veal sweetbreads
+- 180 g asparagus | 12 thin green asparagus
+- 200 g cherry-tomatoes | 1 bunch of cherry tomatoes
+- 2 tbsp olive-oil | 2 tbsps olive oil (+ a drizzle for baking)
+- 100 g almonds | 100g Blanched almonds
+- 200 ml milk | 200ml milk
+- 100 ml heavy-cream | 100ml cream
+- 250 ml beef-broth | 500ml veal stock (reduced; counted at half)
+- 200 ml tomatoes | 200ml tomato juice
+- 30 g olives | 30g black olives
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## michel-roux-jr-quinoa-tartelettes | Quinoa Tartelettes | 5 | 20 | lunch | | Mini quinoa-crust tartlets each topped with a baked egg, peas, spinach and feta.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/307429-307429/
+- 100 g quinoa | 300g cooked quinoa (about 100g dry)
+- 6 each eggs | 1 whole egg / 5 whole eggs
+- 160 g peas | 160g fresh garden peas
+- 150 g spinach | 150g baby spinach
+- 80 g feta | 80g feta
+- 100 g cherry-tomatoes | A handful of Tomberry tomatoes
+- 1 each chiles | 1 small red chili (optional)
+- 1 each scallions | 1 spring onion
+- 1 tbsp mint | 1 tablespoon finely chopped mint leaves
+- 1 tbsp butter | 1 tablespooon butter
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
