@@ -580,3 +580,13 @@ yuzu(?: juice| zest)? = lemon
 pickling spices?|pickling spice mix = spice-blend
 chinese (?:leafy )?greens?|asian leafy greens? = bok-choy
 ^grapeseed$ = vegetable-oil
+
+# --- tuning from the first Forager Chef run (2026-12-07) ---
+worche?ste?r?s?c?h?ire|worchestershire|worstershire|worcestor sauce = worcestershire
+tobasco|tabasco = hot-sauce
+cracks? (?:of )?(?:the )?pepper ?mill|grinds? (?:of )?(?:black )?pepper|fresh cracked pepper = black-pepper
+(?:black|white) (?:or|and) (?:black|white) pepper = black-pepper
+ramps?(?: leaves| bulbs| greens| tops)?|wild leeks?(?: leaves| bulbs)? = scallions
+purslane(?: tips| leaves| stems)? = purslane
+(?:flavorful|mild[- ]tasting|mild|neutral[- ]flavored|neutral|flavorless|light[- ]flavored) oil = vegetable-oil
+^cooked beans$|^beans$|^cooked white beans$ = white-beans

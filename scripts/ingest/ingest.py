@@ -36,7 +36,10 @@ import usda_auto  # noqa: E402
 
 CONFIG = os.path.join(HERE, 'config.json')
 SEEN = os.path.join(HERE, 'state', 'seen.tsv')
-UNMAPPED = os.path.join(HERE, 'state', 'unmapped.tsv')  # url <tab> ingredient names it could not match
+UNMAPPED = os.path.join(HERE, 'state', 'unmapped.tsv')
+PENDING_DIR = os.path.join(HERE, 'state', 'pending')        # <site>.txt: pages found but not checked yet
+SITEMAP_CACHE = os.path.join(HERE, 'state', 'sitemaps.json')  # sitemap url -> lastmod / date read
+SITEMAP_REFRESH_DAYS = 7  # sitemaps without <lastmod> are read again after this many days  # url <tab> ingredient names it could not match
 REPORTS = os.path.join(HERE, 'reports')
 NEEDED = os.path.join(REPORTS, 'ingredients-needed.json')  # shown on the Admin page
 OUT_DIR = os.path.join(ROOT, 'src', 'data', 'recipes', 'imported')
@@ -124,6 +127,7 @@ def fmt_qty(q):
 class Fetcher:
     def __init__(self, delay):
         self.delay = delay
+        self.host_delay = {}  # raised by robots.txt Crawl-delay and by 429 responses
         self.last = {}
         self.robots = {}
         self.requests = 0
@@ -139,7 +143,8 @@ class Fetcher:
         self.fails[host] += 1
         if self.fails[host] <= 5:
             log(f'  ! {why} {url}')
-        if self.fails[host] >= 8 and host not in self.blocked:
+        limit = 3 if why == 'http-429' else 8  # a site asking us to slow down: stop for today
+        if self.fails[host] >= limit and host not in self.blocked:
             self.blocked.add(host)
             log(f'  ! {host}: {self.fails[host]} failures in a row ({why}); skipping it for the rest of this run')
 
@@ -153,6 +158,9 @@ class Fetcher:
             try:
                 body = self._get(f'https://{host}/robots.txt', 20)
                 rp.parse(body.splitlines())
+                crawl = rp.crawl_delay(UA) or rp.crawl_delay('*')
+                if crawl:
+                    self.host_delay[host] = max(self.host_delay.get(host, 0), min(float(crawl), 30))
             except Exception:
                 rp = None  # no readable robots.txt: allowed
             self.robots[host] = rp
@@ -161,7 +169,7 @@ class Fetcher:
 
     def _get(self, url, timeout=30):
         host = urllib.parse.urlsplit(url).netloc
-        wait = self.last.get(host, 0) + self.delay - time.time()
+        wait = self.last.get(host, 0) + max(self.delay, self.host_delay.get(host, 0)) - time.time()
         if wait > 0:
             time.sleep(wait)
         self.last[host] = time.time()
@@ -183,15 +191,33 @@ class Fetcher:
                 if e.code in (401, 402, 403, 404, 410, 451) or attempt == 2:
                     raise
                 if e.code == 429:
-                    time.sleep(30 * (attempt + 1))
+                    host = urllib.parse.urlsplit(url).netloc
+                    self.host_delay[host] = min(max(self.delay, self.host_delay.get(host, 0)) * 2, 15)
+                    try:
+                        retry_after = int(e.headers.get('Retry-After', '30'))
+                    except (TypeError, ValueError):
+                        retry_after = 30
+                    if attempt >= 1:
+                        raise
+                    time.sleep(min(max(retry_after, 5), 120))
             except Exception as e:  # network errors: retry with backoff
                 self.errors[type(e).__name__] += 1
                 time.sleep(3 * (attempt + 1))
         raise RuntimeError('fetch failed')
 
 
-def sitemap_urls(fetcher, url, pattern, depth=0, limit=200000):
-    """All page URLs under a sitemap or sitemap index that match pattern."""
+def sitemap_urls(fetcher, url, pattern, depth=0, limit=200000, cache=None, lastmod=None):
+    """Page URLs under a sitemap or sitemap index that match pattern. With a cache, a sitemap
+    read before is skipped while its <lastmod> is unchanged (or, without one, for
+    SITEMAP_REFRESH_DAYS): its pages are already in the pending queue or seen."""
+    today = dt.date.today()
+    if cache is not None:
+        prev = cache.get(url)
+        if prev and prev.get('kind') == 'urlset':
+            if lastmod and prev.get('lastmod') == lastmod:
+                return []
+            if not lastmod and (today - dt.date.fromisoformat(prev['read'])).days < SITEMAP_REFRESH_DAYS:
+                return []
     try:
         body = fetcher.get(url)
     except Exception as e:
@@ -200,13 +226,21 @@ def sitemap_urls(fetcher, url, pattern, depth=0, limit=200000):
     locs = re.findall(r'<loc>\s*(.*?)\s*</loc>', body, re.S)
     locs = [html.unescape(l) for l in locs]
     if '<sitemapindex' in body and depth < 3:
+        mods = {}
+        for block in re.findall(r'<sitemap>(.*?)</sitemap>', body, re.S):
+            loc = re.search(r'<loc>\s*(.*?)\s*</loc>', block, re.S)
+            mod = re.search(r'<lastmod>\s*(.*?)\s*</lastmod>', block, re.S)
+            if loc and mod:
+                mods[html.unescape(loc.group(1))] = mod.group(1)
         out = []
         for child in locs:
             if re.search(r'recipe|sitemap_\d|sitemap-\d|post-sitemap|page-sitemap', child, re.I) or len(locs) < 40:
-                out += sitemap_urls(fetcher, child, pattern, depth + 1, limit)
+                out += sitemap_urls(fetcher, child, pattern, depth + 1, limit, cache, mods.get(child))
             if len(out) >= limit:
                 break
         return out
+    if cache is not None:
+        cache[url] = {'kind': 'urlset', 'lastmod': lastmod, 'read': today.isoformat()}
     rx = re.compile(pattern)
     return [l for l in locs if rx.search(l)]
 
@@ -525,7 +559,7 @@ NOT_POST = re.compile(r'/(?:tag|category|categories|author|page|feed|comments|wp
                       r'^https?://[^/]+/\d{4}/(?:\d{2}/)?(?:\d{2}/)?$', re.I)
 
 
-def link_site_urls(fetcher, site):
+def link_site_urls(fetcher, site, cache=None):
     """Post URLs from a link site's recipe index pages, and its sitemap when `sitemap` is on."""
     urls = []
     hosts = {urllib.parse.urlsplit(u).netloc.removeprefix('www.') for u in site.get('start', [])}
@@ -544,8 +578,8 @@ def link_site_urls(fetcher, site):
     if site.get('sitemap', False):
         for host in hosts:
             for sm in (f'https://{host}/wp-sitemap.xml', f'https://{host}/sitemap_index.xml', f'https://{host}/sitemap.xml'):
-                got = sitemap_urls(fetcher, sm, site.get('urlPattern', '.'))
-                if got:
+                got = sitemap_urls(fetcher, sm, site.get('urlPattern', '.'), cache=cache)
+                if got or any(k.startswith(f'https://{host}/') for k in (cache or {})):
                     urls += [u for u in got if not NOT_POST.search(u) and urllib.parse.urlsplit(u).path.strip('/')]
                     break
     return list(dict.fromkeys(urls))
@@ -610,7 +644,23 @@ def write_needed(unmapped, cfg):
     return out
 
 
-def candidates(cfg, fetcher, seen, only_site, rng, retry=()):
+def load_pending(key):
+    path = os.path.join(PENDING_DIR, f'{key}.txt')
+    if not os.path.exists(path):
+        return []
+    return [l.strip() for l in open(path, encoding='utf-8') if l.strip() and not l.startswith('#')]
+
+
+def save_pending(key, urls):
+    os.makedirs(PENDING_DIR, exist_ok=True)
+    path = os.path.join(PENDING_DIR, f'{key}.txt')
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(f'# Pages found on {key} that the importer has not checked yet; the last line is tried first.\n')
+        for u in urls:
+            f.write(u + '\n')
+
+
+def candidates(cfg, fetcher, seen, only_site, rng, retry=(), cache=None):
     """Yield (site, url) in the order to try them."""
     for site, url in retry:
         if not only_site or site['key'] == only_site:
@@ -630,20 +680,27 @@ def candidates(cfg, fetcher, seen, only_site, rng, retry=()):
     for site in cfg['sites']:
         if not site.get('enabled', True) or (only_site and site['key'] != only_site):
             continue
-        urls = []
+        # Pages found on earlier runs but not checked yet, then anything new in the index
+        # page or in sitemaps that changed since they were last read.
+        fresh = (lambda u: u not in seen and same_page(u) not in seen)
+        pending = [u for u in load_pending(site['key']) if fresh(u)]
+        found = []
         if site.get('mode') == 'link':
-            urls = link_site_urls(fetcher, site)
+            found = link_site_urls(fetcher, site, cache)
         for sm in site.get('sitemaps', []):
-            urls += sitemap_urls(fetcher, sm, site.get('urlPattern', '.'))
-        urls = [u for u in dict.fromkeys(urls) if u not in seen and same_page(u) not in seen]
-        log(f'  {site["key"]}: {len(urls)} unseen pages')
+            found += sitemap_urls(fetcher, sm, site.get('urlPattern', '.'), cache=cache)
+        known = set(pending)
+        new = [u for u in dict.fromkeys(found) if fresh(u) and u not in known]
         if site.get('mode') == 'link':
-            urls.reverse()  # index order (usually newest first), popped from the end
+            new.reverse()  # index order (usually newest first), popped from the end
         else:
-            rng.shuffle(urls)
-        site['_queue'] = urls
+            rng.shuffle(new)
+        log(f'  {site["key"]}: {len(pending)} pages waiting from earlier runs, {len(new)} new')
+        site['_queue'] = pending + new
     # interleave sites so one slow or blocked site does not use up the run
     queues = [s for s in cfg['sites'] if s.get('_queue')]
+    for s in cfg['sites']:
+        s.setdefault('_queue', [])
     while queues:
         for s in list(queues):
             if s['_queue']:
@@ -690,13 +747,17 @@ def main():
         log(f'Retrying {len(retry)} recipes whose missing ingredients now match')
     log(f'Target {want} recipes, at most {max_fetch} pages, rating >= {min_rating} from >= {min_count} ratings')
 
-    for site, url in candidates(cfg, fetcher, seen, args.site, rng, retry):
+    cache = json.load(open(SITEMAP_CACHE, encoding='utf-8')) if os.path.exists(SITEMAP_CACHE) else {}
+    later = {}  # site key -> pages yielded but not checked (host skipped, network error, rate limited)
+    for site, url in candidates(cfg, fetcher, seen, args.site, rng, retry, cache):
         if len(accepted) >= want or fetcher.requests >= max_fetch or (time.time() - started) / 60 > args.max_minutes:
+            later.setdefault(site['key'], []).append(url)  # taken from the queue but not checked
             break
         st = per_site.setdefault(site['key'], Counter())
         if fetcher.is_blocked(url):
             outcome['host-skipped'] += 1
             st['host-skipped'] += 1
+            later.setdefault(site['key'], []).append(url)
             continue
         st['tried'] += 1
         link = site.get('mode') == 'link'
@@ -717,6 +778,8 @@ def main():
             st[status] += 1
             if status not in ('error', 'http-429'):
                 seen_rows.append((url, status))
+            else:
+                later.setdefault(site['key'], []).append(url)
             continue
         r = extract(page) or (inline_recipe(page) if link and site.get('inline', True) else None)
         if not r:
@@ -798,6 +861,12 @@ def main():
         if conv.new_rows:
             usda_auto.append_rows(conv.new_rows)
         record_seen(seen_rows)
+        checked = {u for u, _ in seen_rows}
+        for site in cfg['sites']:
+            if '_queue' in site:  # sites read this run: what is left, plus pages to try again
+                left = [u for u in site['_queue'] if u not in checked]
+                save_pending(site['key'], list(dict.fromkeys(later.get(site['key'], [])[::-1] + left)))
+        json.dump(cache, open(SITEMAP_CACHE, 'w', encoding='utf-8'), indent=0, sort_keys=True)
         save_unmapped(unmapped)
         needed = write_needed(unmapped, cfg)
         log(f'Ingredients needing review: {len(needed["unmatched"])} unmatched, {len(needed["noSeason"])} without a season')

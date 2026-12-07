@@ -38,7 +38,7 @@ def num(s):
 UNITS = [
     (r'cups?|c\.', 'cup', 1), (r'tablespoons?|tbsps?|tbs|T', 'tbsp', 1), (r'teaspoons?|tsps?|t', 'tsp', 1),
     (r'pounds?|lbs?\.?', 'g', 453.6), (r'ounces?|oz\.?', 'g', 28.35), (r'fluid ounces?|fl\.? ?oz\.?', 'ml', 29.57),
-    (r'quarts?|qts?\.?', 'ml', 946), (r'pints?|pts?\.?', 'ml', 473), (r'gallons?', 'ml', 3785),
+    (r'quarts?|qts?\.?', 'ml', 946), (r'pints?|pts?\.?', 'ml', 473), (r'gallons?|gal\.?', 'ml', 3785),
     (r'liters?|litres?', 'ml', 1000), (r'milliliters?|millilitres?|ml', 'ml', 1), (r'kilograms?|kg', 'g', 1000),
     (r'grams?|g', 'g', 1), (r'pinch(?:es)?|dash(?:es)?|sprinkles?', 'pinch', 1), (r'drops?', 'pinch', 0.25),
     (r'cloves?', 'clove', 1), (r'slices?', 'slice', 1), (r'fillets?|filets?', 'fillet', 1),
@@ -74,9 +74,21 @@ PREP_ONLY = re.compile(r'^(?:(?:peeled|cored|seeded|pitted|chopped|diced|sliced|
                        r'rinsed|drained|packed|loosely|lightly|firmly|cut|into|bite-size|bite-sized|pieces|fresh|frozen|thawed)[ ,]*)+', re.I)
 
 
+NO_NUMBER_UNIT = re.compile(r'^(?:a\s+)?(?:pinch(?:es)?|dash(?:es)?|splash|handful|knob|sprinkle|drizzle)\s+(?:of\s+)?', re.I)
+ONLY_DESCRIPTORS = re.compile(r'^(?:(?:young|fresh|dried|strong|mild|tender|small|large|medium|a few|few|good|ripe|wild|chopped|'
+                              r'whole|raw|cooked|frozen|firm|soft|baby|tiny|older|new|very)\s*)+$', re.I)
+
+
 def parse_item(text):
     """'2 (15 ounce) cans black beans, rinsed' -> (qty, unit, name, prep)."""
+    m = NO_NUMBER_UNIT.match(text)
+    if m and not STARTS_QTY.match(text):
+        text = '1 ' + re.sub(r'^a\s+', '', text, flags=re.I)  # "pinch of salt" -> "1 pinch salt"
     q, u, name, prep = _parse_item(text)
+    if prep and ONLY_DESCRIPTORS.fullmatch(name.strip()):
+        # "2 cups young, tender nettle tops": the food is after the comma
+        first, _, rest = prep.partition(', ')
+        return q, u, name.strip() + ' ' + first, rest
     if prep and PREP_ONLY.fullmatch(name.strip() + ' '):
         # "8 cups peeled, cored and chopped pears": the food comes after the preparation words
         tail = PREP_ONLY.sub('', prep).strip()
@@ -145,6 +157,8 @@ def _normalize(n, brands):
     n = re.sub(r'\b(?:to taste|as needed|or (?:more|less|to taste|as needed).*|for (?:frying|garnish|serving|dusting|brushing|greasing|decoration|topping|drizzling).*|optional|divided|plus more.*|if desired|or desired.*)\b', ' ', n)
     n = re.sub(rf'^\s*(?:{SIZE_WORDS}\s+)+', '', n)
     n = re.sub(r'[^a-z0-9&\' -]', ' ', n)
+    n = re.sub(r'(?:\s+(?:finely|thinly|roughly|coarsely|chopped|diced|minced|sliced|peeled|grated|shredded|crushed|'
+               r'halved|quartered|cubed|torn|trimmed|cleaned|rinsed|drained|julienned|separated))+\s*$', '', n)
     n = re.sub(r'\s+', ' ', n).strip(" -'")
     return n
 
