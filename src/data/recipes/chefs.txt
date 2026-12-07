@@ -216,7 +216,6 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/sheetpanfoc
 - 250 g flour | 1 cup (250g) all-purpose flour
 - 1 tbsp flour | 1 tablespoon coarse semolina (optional)
 - 4.25 tsp salt | 3½ teaspoons kosher salt; ¾ teaspoon kosher sea salt; flaky maldon sea salt
-- 14 g yeast | 1 tablespoon (14g or 2 packages) active dry yeast
 - 2 tsp honey | 2 teaspoons honey
 - 80 ml olive-oil | 3 tablespoons (50ml) extra-virgin olive oil; 2 tablespoons extra-virgin olive oil
 - 3 g rosemary | Fresh chopped rosemary or thyme, optional
@@ -782,7 +781,6 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/easterhotcr
 - 60 g brown-sugar | ¼ cup (60g) brown sugar
 - 1 g allspice | ¼ teaspoon ground allspice
 - 1 g nutmeg | ¼ teaspoon freshly ground nutmeg
-- 10 g yeast | 1 tablespoon (10g) instant yeast
 - 7 g salt | 1 ½ teaspoons (7g) salt
 - 10 g orange | 5 strips of orange peel
 
@@ -925,7 +923,6 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/tortillasou
 ## gordon-ramsay-mini-king-cake-stack-with-maple-pecan-glaze | Mini King Cake Stack with Maple Pecan Glaze | 4 | 170 | dessert | | Cinnamon-swirled king cake rolls with cream cheese filling, stacked under a warm maple pecan glaze.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/kingcakestackwithmapleglaze/
-- 7 g yeast | 1 (¼ oz) package active dry yeast
 - 79 g sugar | ¼ cup (50g) + 1 teaspoon granulated sugar, divided; 2 tablespoons granulated sugar
 - 0.75 cup milk | ½ cup (4 oz) whole milk, room temperature; ¼ cup milk
 - 75 g brown-sugar | 3 tablespoons (45g) brown sugar; 2 tablespoons (30g) brown sugar
@@ -2024,6 +2021,73 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/christmas-b
 - 30 g chestnuts | 30g marron glacé (optional), chopped
 - 30 g pistachios | 30g shelled pistachio nuts, toasted and roughly chopped
 
+## gordon-ramsay-roast-beef-carpaccio-with-truffle-dressing | Roast Beef Carpaccio with Truffle Dressing | 4 | 155 | dinner | | Chilled, thinly sliced seared rib eye over a mushroom and truffle crème fraîche, with frisée and chives.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/roast-beef-carpaccio-with-truffle-dressing/
+- 600 g steak | 600g beef rib eye
+- 1 tbsp vegetable-oil | Drizzle of vegetable oil
+- 50 g endive | 50g frisee lettuce
+- 2 tbsp chives | 2 tbsp snipped fresh chives
+- 100 g beets | 2 small cooked beetroot, thinly sliced, to serve (optional)
+- 10 g butter | 10g butter
+- 20 g mushrooms-cremini | 20g trompette mushrooms (or use chestnut mushrooms), roughly chopped
+- 100 g sour-cream | 100g crème fraîche
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 1 tsp olive-oil | 1 tsp truffle oil
+- 1 tsp red-wine-vinegar | 1 tsp sherry vinegar
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-magic-chocolate-wands | Magic Chocolate Wands | 8 | 95 | dessert,snack | | Orange-scented bread dough twisted into wands, then dipped in milk and white chocolate.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/magic-chocolate-wands/
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 1 each orange | 1 large orange
+- 250 g flour | 250g plain flour, plus extra for dusting
+- 1 tsp vegetable-oil | Vegetable or sunflower oil, for greasing the bowl
+- 2 tbsp milk | 2 tbsp milk
+- 0.5 tsp salt | 1 tsp sea salt flakes (optional)
+- 200 g chocolate-chips | 200g milk chocolate
+- 70 g chocolate-chips | 70g white chocolate
+
+## gordon-ramsay-macaroni-and-cauliflower-bake-with-three-cheeses | Macaroni and Cauliflower Bake with Three Cheeses | 4 | 45 | dinner | | Baked macaroni and cauliflower in a three-cheese mustard sauce with a crisp thyme breadcrumb top.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/macaroni-and-cauliflower-bake-with-three-cheeses/
+- 300 g cauliflower | 300g cauliflower florets
+- 300 g pasta | 300g dried macaroni
+- 70 g butter | 60g butter, plus a few extra knobs
+- 4 tbsp flour | 4 tbsp plain flour
+- 2 tsp mustard-seed | 2 tsp English mustard powder
+- 600 ml milk | 600ml whole milk
+- 0.1 tsp cayenne | Pinch of cayenne pepper
+- 0.25 tsp salt | Sea salt, to taste
+- 100 g cheddar | 100g mature Cheddar cheese, grated
+- 100 g cheddar | 100g Lancashire cheese, crumbled
+- 100 g cheddar | 100g Cheshire cheese, crumbled
+- 3 tbsp panko | 3 tbsp fresh white breadcrumbs
+- 1 tbsp thyme | 1 tbsp thyme leaves
+
+## gordon-ramsay-beef-empanadas | Beef Empanadas | 18 | 60 | snack,dinner | | Puff pastry empanadas filled with spiced beef, green olives and egg, served with a herby chimichurri.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/beef-empanadas/
+- 750 g flour | 2 x 375g packets all-butter puff pastry
+- 3 tbsp olive-oil | Olive oil, for frying; 5 tbsp olive oil
+- 1 each onions | 1 onion, peeled and finely diced
+- 5 clove garlic | 2 garlic cloves, peeled and finely chopped; 3 garlic cloves, peeled
+- 0.1 tsp cumin | Pinch of ground cumin
+- 0.1 tsp cinnamon | Pinch of ground cinnamon
+- 0.5 tsp paprika | ½ tsp paprika
+- 300 g ground-beef | 300g minced beef
+- 4 tbsp olives | 4 tbsp pitted green olives, chopped
+- 2 tsp oregano | 1 tsp dried oregano; 1 tbsp chopped fresh oregano leaves, or 1 tsp dried oregano
+- 1.5 tsp chili-flakes | ½ tsp dried chilli flakes; 1 tsp dried chilli flakes, to taste
+- 0.1 tsp sugar | Pinch of sugar
+- 3 each eggs | 2 hardboiled eggs, finely chopped; 1 large egg, beaten
+- 30 g parsley | Bunch of flat leaf parsley
+- 1 tbsp red-wine-vinegar | 1 tbsp red wine vinegar
+- 1 tbsp lemon | 1 tbsp lemon juice
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
@@ -2684,7 +2748,6 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/blowtorched-macker
 - 150 g flour | 150g plain white flour
 - 75 g buckwheat | 75g buckwheat flour
 - 2 tsp sugar | 2 tsp sugar
-- 10 g yeast | 10g fresh yeast, crumbled
 - 300 ml milk | 300ml milk
 - 1 each eggs | 1 egg yolk
 - 2 each egg-whites | 2 egg whites
