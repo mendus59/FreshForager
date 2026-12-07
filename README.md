@@ -1,8 +1,24 @@
 # FreshForager
 
-What's in season and what to forage in the Pacific Northwest, what goes with it, and what to cook.
+<!-- site-summary:start -->
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
+     Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
+     See CLAUDE.md ("Site summary"). -->
+What's in season and what to forage in the Pacific Northwest each month, what goes with it, and what to cook.
 
-**Live site:** https://mendus59.github.io/FreshForager/
+- Browse produce, seafood and wild foods in season by month, with a separate forage and harvest view and safety notes.
+- Pick ingredients to get ranked pairings and recipe ideas that use your basket.
+- Hundreds of diet-tagged recipes, plus an index of recipes from Michelin-starred chefs.
+- See calories, macros and vitamins per serving from USDA data, and compare substitutions side by side.
+- Plan a week of meals with daily nutrition totals and an aisle-sorted grocery list.
+- Works without an account; sign in with Google to sync recipes and plans and share them with friends.
+<!-- site-summary:end -->
+
+<!-- site-icon: public/favicon.svg -->
+<!-- site-screenshot: docs/screenshot.jpg -->
+![Screenshot of FreshForager](docs/screenshot.jpg)
+
+**Live site:** https://patmendus.com/FreshForager/
 
 ## Features
 
@@ -41,9 +57,15 @@ npm run build    # production build in dist/
 1. Create a project at https://console.firebase.google.com and add a **Web app**.
 2. Web config values live in `src/firebaseConfig.js` (project `freshforager-96dbc`) (or set them as repository variables named `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`). These values are public by design.
 3. **Authentication > Sign-in method**: enable Google.
-4. **Authentication > Settings > Authorized domains**: add `mendus59.github.io`.
+4. **Authentication > Settings > Authorized domains**: add `patmendus.com` (the site's custom domain).
 5. **Firestore Database**: create a database, then paste `firestore.rules` into the Rules tab (or `firebase deploy --only firestore:rules`).
 
 ## Deployment
 
 `.github/workflows/deploy.yml` lints, tests, builds and deploys to GitHub Pages on every push to `main`. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.
+
+The `Screenshot` workflow retakes `docs/screenshot.jpg` from the live site after each deploy, and the `Site summary` workflow checks the README section that is copied onto this project's card on https://patmendus.com (see `CLAUDE.md`).
+
+## License
+
+[MIT](LICENSE)
