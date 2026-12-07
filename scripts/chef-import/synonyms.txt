@@ -578,3 +578,4 @@ vermouth = white-wine
 popcorn = polenta
 curry paste = curry-powder
 sweet chili sauce = hot-sauce
+pigeon = duck

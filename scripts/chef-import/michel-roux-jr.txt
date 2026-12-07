@@ -239,3 +239,79 @@ desc: Flaky pastry rolls filled with syrupy vanilla cherries, served with a rum-
 - 150 ml heavy cream | 150ml whipping cream
 - 2 each egg yolk | 2 egg yolk
 - 1 tbsp milk | 1 tbsp. milk
+
+### https://www.decanter.com/learn/food/tarte-a-la-tomate-tomato-tart-recipe-276367/
+servings: 4
+minutes: 55
+meal: lunch,dinner
+desc: A crisp puff pastry tart spread with mustard crème fraîche and topped with cherry tomatoes, shallots, basil and pine nuts.
+- 250 g puff pastry | 250g puff pastry
+- 350 g cherry tomato | 350g cherry tomatoes
+- 6 each shallot | 6 small shallots
+- 100 g creme fraiche | 100grcrème fraîche
+- 2 tbsp mustard | 2 tbsp of mustard
+- 3 tbsp olive oil | 3 tbsp of olive oil
+- 1 g basil | 5 basil leaves
+- 15 g pine nut | 15g pine nuts
+- 30 g parmesan | 30g Parmesan
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/whole-grilled-squid-red-rice-and-fresh-herbs-recipe-by-michel-roux-jr-288916/
+servings: 4
+minutes: 75
+meal: dinner
+desc: Whole squid marinated in chili, lemongrass and lemon, chargrilled and served over red rice with fresh herbs.
+- 600 g squid | 4 (small to medium size) clean whole squid
+- 300 g rice | 300g red rice
+- 5 g tarragon | 20g mixed herbs (tarragon, dill, coriander, parsley)
+- 5 g dill | 20g mixed herbs (tarragon, dill, coriander, parsley)
+- 5 g cilantro | 20g mixed herbs (tarragon, dill, coriander, parsley)
+- 5 g parsley | 20g mixed herbs (tarragon, dill, coriander, parsley)
+- 6 tbsp olive oil | 2 tbsp. olive oil; 4 tbsp. olive oil
+- 2 each jalapeno | 2 de-seeded red chillies
+- 1 each lemon | 1 lemon (zest and juice)
+- 0.5 each lemongrass | ½ stick of lemongrass
+- 1 tbsp soy sauce | 1 tbsp. soya sauce
+- 5 g mint | handful of sliced mint leaves
+- 1 clove garlic | 1 garlic clove
+- 0.25 tsp salt | Salt and pepper to taste
+- 0.25 tsp black pepper | Salt and pepper to taste
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/whole-roast-pigeon-peaches-turnips-sage-317611/
+servings: 2
+minutes: 40
+meal: dinner
+desc: Roast wood pigeon with caramelized peaches, glazed turnips, charred gem lettuce and sage.
+- 250 g pigeon | 2 whole wood pigeon (meat estimated at half)
+- 2 tbsp butter | 2 tbsp butter
+- 1 g thyme | 1 sprig of thyme
+- 2 each peach | 2 juicy peaches (or nectarines)
+- 4 each turnip | 4 medium sized turnips
+- 200 g lettuce | 2 baby gem lettuce
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 1 clove garlic | 1 garlic clove
+- 1 g sage | 4 finely chopped sage leaves
+- 250 ml chicken stock | 250ml of chicken stock (or water)
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/squid-ink-linguine-wines-match-michel-roux-jr-327648/
+servings: 4
+minutes: 165
+meal: dinner
+desc: Fresh squid-ink linguine with squid, sugar snaps and a tomato and fish stock sauce.
+- 250 g squid | 250g squid
+- 75 g sugar snap pea | A handful of sliced sugar snaps
+- 1 tbsp parsley | 1 tbsp chopped flat parsley
+- 0.25 tsp black pepper | Salt, pepper and chilli flakes
+- 0.25 tsp red pepper flakes | Salt, pepper and chilli flakes
+- 1 tsp salt | 1 tsp fine salt
+- 300 g flour | 300g flour (00)
+- 3 each egg | 3 large egg
+- 4 each tomato | 4 chopped tomatoes
+- 1 each red onion | 1 red onion
+- 1 clove garlic | 1 garlic clove
+- 2 tbsp white wine | 2 tbsps white wine
+- 200 ml fish stock | 200ml fish stock
+- 1 tbsp olive oil | 1 tbsp olive oil
