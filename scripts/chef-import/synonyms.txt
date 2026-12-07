@@ -582,3 +582,5 @@ pigeon = duck
 coconut rum = sake
 sweetbread = beef-liver
 tomato juice = tomatoes
+malt vinegar = apple-cider-vinegar
+red mullet = cod

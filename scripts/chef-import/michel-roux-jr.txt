@@ -591,3 +591,67 @@ desc: Meringue nests piled with vanilla cream and peaches caramelized in butter,
 - 300 ml heavy cream | 300ml whipping cream
 - 3 tbsp powdered sugar | 3 tbsp icing sugar
 - 1 tsp vanilla extract | 1 vanilla pod, seeds scraped
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-pan-fried-red-mullet-with-parma-ham-piquillo-peppers-and-basil
+servings: 4
+minutes: 45
+meal: dinner
+desc: Butterflied red mullet wrapped in Parma ham and basil, with a sweet-sharp tomato and piquillo pepper relish.
+- 480 g red mullet | 4 small red mullet, cleaned and butterflied (ask your fishmonger to do this) (fillet weight estimated)
+- 3 g basil | 12 large basil leaves
+- 60 g prosciutto | 4 thin slices Parma ham
+- 8 each tomato | 8 large tomatoes
+- 2 tbsp malt vinegar | 2 tbsp malt vinegar
+- 1 tbsp tomato paste | 1 tbsp of tomato paste
+- 2 tbsp brown sugar | 2 tbsp muscovado sugar
+- 0.1 tsp chili powder | 1 pinch of chilli powder
+- 3 each shallot | 3 shallots, peeled and chopped
+- 100 g red bell pepper | 100g jarred piquillo peppers, drained and chopped
+- 1 tbsp mint | 1 tbsp each of mint and coriander, roughly chopped
+- 1 tbsp cilantro | 1 tbsp each of mint and coriander, roughly chopped
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-gnocchi-with-salted-pork-and-parsley-sauce
+servings: 4
+minutes: 230
+meal: dinner
+desc: Potato gnocchi with tender ham from a slow-simmered knuckle and a parsley cream sauce.
+- 400 g ham | Small salted ham knuckle (meat estimated)
+- 0.5 g bay leaf | 2 bay leaves
+- 6 clove garlic | 6 unpeeled garlic cloves
+- 1 g rosemary | 6 sprigs each of rosemary & thyme
+- 1 g thyme | 6 sprigs each of rosemary & thyme
+- 0.25 tsp black pepper | 20 whole black peppercorns
+- 750 g potato | 750g floury potatoes
+- 195 g flour | 150-200g 00 flour, plus extra for dusting; 20g plain flour
+- 20 g semolina | 20g Semolina
+- 1 each egg | 1 large egg, beaten
+- 60 g butter | 40g butter; 20g butter
+- 200 ml chicken stock | 200ml ham stock (from above)
+- 100 ml heavy cream | 100ml double cream
+- 30 g parsley | 30g bunch parsley, leaves chopped
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-sandwich-bread-loaf
+servings: 12
+minutes: 160
+meal: side
+desc: A soft, golden sandwich loaf enriched with milk, butter and golden syrup.
+- 20 g golden syrup | 20g golden syrup
+- 25 g butter | 25g melted butter
+- 350 ml milk | 350ml warm milk
+- 10 g yeast | 10g fresh yeast
+- 250 g flour | 250g plain flour, plus extra for dusting
+- 250 g bread flour | 250g strong bread flour
+- 2 tsp salt | 10g salt
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-salted-caramel-and-chocolate-mousse
+servings: 4
+minutes: 105
+meal: dessert
+desc: Airy dark chocolate mousse layered over a buttery salted caramel, served chilled in glasses.
+- 112 g sugar | 100g granulated sugar; 1 tbsp caster sugar
+- 2 tbsp golden syrup | 2 tbsp golden syrup
+- 60 g butter | 30g unsalted butter; 30g unsalted butter
+- 80 ml heavy cream | 80ml double cream
+- 0.5 tsp salt | ½ tsp sea salt
+- 330 g dark chocolate | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
+- 8 each egg | 8 free-range eggs, separated
