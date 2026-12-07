@@ -3208,6 +3208,69 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/307
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
 
+## michel-roux-jr-brownie-raspberry-sorbet-and-creme-anglaise | Brownie, Raspberry Sorbet and Crème Anglaise | 8 | 60 | dessert | | A rich nutty chocolate brownie served with a sharp raspberry sorbet and vanilla crème anglaise.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/brownie-raspberry-sorbet-creme-anglaise-recipe-michel-roux-jr-306288/
+- 65 g chocolate-chips | 65g milk chocolate
+- 135 g dark-chocolate | 135g dark chocolate
+- 150 g butter | 150g diced butter
+- 180 g sugar | 100g sugar; 50g caster sugar; 30g caster sugar
+- 50 g flour | 50g flour
+- 3 each eggs | 3 eggs
+- 0.5 tsp baking-powder | ½ Tsp. of baking powder
+- 15 g pecans | 15g of toasted pecan nuts
+- 15 g pistachios | 15g pistachio nuts
+- 0.1 tsp salt | A pinch of salt
+- 1 tsp vanilla | 1 Scraped vanilla pod
+- 3 each eggs | 3 egg yolks
+- 250 ml milk | 250ml whole milk
+- 300 g raspberries | 300g frozen raspberries
+- 10 ml sake | 10ml gin
+
+## michel-roux-jr-white-chocolate-and-mascarpone-mousse | White Chocolate and Mascarpone Mousse | 4 | 45 | dessert | | White chocolate and mascarpone mousse on an almond financier base, with strawberries and a basil coulis.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/white-chocolate-mascarpone-mousse-recipe-michel-roux-jr-305776/
+- 155 g powdered-sugar | 130g of icing sugar / 25g icing sugar
+- 2 each egg-whites | 70g egg whites
+- 70 g butter | 70g butter
+- 45 g almond-flour | 45g almond powder
+- 45 g flour | 45g flour
+- 100 ml heavy-cream | 100ml whipped cream
+- 100 g cream-cheese | 100g mascarpone
+- 80 g chocolate-chips | 80g white chocolate
+- 370 g strawberries | 300g strawberries / 70g rinsed and chopped strawberries
+- 3 g basil | 8 large basil leaves
+- 1 tbsp lemon | 1 tbsp lemon juice
+
+## michel-roux-jr-roasted-rabbit-with-cherry-tomatoes-and-artichokes | Roasted Rabbit with Cherry Tomatoes and Artichokes | 2 | 70 | dinner | | Roast saddle of rabbit with baby artichokes, cherry tomatoes, olives and a sweet roasted red pepper sauce.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/roasted-rabbit-with-wine-michel-roux-jr-300866/
+- 300 g rabbit | 1 long saddle and rack of rabbit preferably with kidneys and liver (optional) (meat estimated)
+- 200 g artichokes | 4 baby artichokes
+- 1 tbsp olives | 1 tbsp pitted Kalamata olives
+- 170.0 g cherry-tomatoes | 10 Cherry tomatoes
+- 1 tbsp butter | 1 tbsp butter
+- 20 g arugula | A handful of Rocket cress
+- 1 each bell-pepper | 1 Large Red pepper
+- 4.0 g anchovies | 1 Salted anchovy
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 0.1 tsp chili-powder | A pinch of piment d'espelette (chilli powder)
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## michel-roux-jr-chocolate-and-salted-caramel-tart-with-pecans | Chocolate and Salted Caramel Tart with Pecans | 8 | 105 | dessert | | A cocoa pastry tart with a soft salted caramel layer, dark chocolate ganache and sugared pecans.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/chocolate-salted-caramel-tart-pecans-300860/
+- 170 g flour | 170g plain flour
+- 15 g cocoa-powder | 15g cocoa powder
+- 221 g sugar | 25g caster sugar; 160g white sugar; 3 tbsps white sugar
+- 140 g butter | 100g cubed butter; 40g unsalted butter
+- 2 each eggs | 2 egg yolks
+- 310 ml heavy-cream | 150ml double cream; 160ml double cream
+- 0.5 tsp salt | ½ teaspoon of sea salt
+- 140 g dark-chocolate | 140g roughly chopped dark chocolate
+- 150 g pecans | 150g pecan nuts halves
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
