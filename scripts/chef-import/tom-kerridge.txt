@@ -2843,3 +2843,91 @@ desc: Brined barbecued wings finished in Korean, honey-soy and maple-mustard gla
 - 1 tbsp cider vinegar | 1 tbsp cider vinegar
 - 2 tbsp wholegrain mustard | 2 tbsp whole grain mustard
 - 80 ml maple syrup | 80ml maple syrup
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-beer-can-chicken
+servings: 4
+minutes: 40
+meal: dinner
+desc: Brined, jerk-spiced beer can chicken with a honey-soy glaze, chipotle butter corn and a crisp salad.
+- 900 g whole chicken | 1.5kg free range chicken (meat estimated at 60%)
+- 1 tsp salt | 200g table salt; 2 litres of water (brine; discarded); 1 tsp table salt
+- 100 ml beer | 1 x can of hoppy lager (mostly not eaten)
+- 2 tsp smoked paprika | 1tsp smoked paprika; 1 tsp smoked paprika
+- 1 tsp garlic powder | 1tsp garlic powder
+- 2 tsp chili powder | 2 tsp medium hot chilli powder
+- 0.5 tsp ground ginger | ½ tsp ground ginger
+- 0.5 tsp allspice | ½ tsp ground all spice
+- 0.25 tsp black pepper | ¼ tsp ground white pepper
+- 1 tsp dried thyme | 1 tsp dried thyme
+- 3 tbsp hot sauce | 2 tbsp hot sauce; 1 tbsp hot sauce
+- 4 tbsp honey | 4 tbsp runny honey
+- 2 tbsp soy sauce | 2 tbsp soy sauce
+- 4 each sweet corn | 4 x large sweetcorn in the husk
+- 150 g butter | 150g salted butter room temperature
+- 1 tbsp chiles | 1 tbsp chipotle paste
+- 1 tsp cumin | 1 tsp cumin powder
+- 3 each little gem lettuce | 3 little gem lettuce, leaves separated
+- 100 g radish | 100g radishes, thinly sliced
+- 60 g watercress | 2 handfuls watercress
+- 15 g cilantro | 1 handful coriander, roughly torn
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 1 tbsp dijon mustard | 1 heaped tbsp Dijon mustard
+- 2 tbsp red wine vinegar | 2 Tablespoons red wine vinegar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-honey-cake
+servings: 12
+minutes: 70
+meal: dessert
+desc: An orange and cardamom honey sponge baked in the barbecue, with vanilla cream and raspberries.
+- 150 g butter | 150g butter room temperature
+- 225 g sugar | 225g golden caster sugar
+- 1 each orange | Zest of 1 orange
+- 0.5 tsp cardamom | ½ teaspoon ground cardamom
+- 3 each egg | 3 eggs
+- 1 each egg yolk | 1 yolks
+- 300 g self-rising flour | 300g self-raising flour
+- 75 g honey | 75g runny honey
+- 200 ml heavy cream | 200ml double cream
+- 50 g powdered sugar | 50g icing sugar; Icing sugar to dust
+- 1 each vanilla bean | 1 vanilla pod split and seeds scraped out.
+- 150 g raspberry | 1 punnet of raspberries
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-smoked-aubergine-dip-flame-grilled-flatbreads
+servings: 6
+minutes: 30
+meal: snack,side
+desc: Smoky charred aubergine dip with toasted spices and lemon, with quick yoghurt flatbreads.
+- 3 each eggplant | 3 x large aubergines
+- 4 tbsp olive oil | 2-3 tbsp olive oil; 2 Tablespoons Extra Virgin Olive Oil
+- 7 tsp cumin seed | 2 tbsp toasted cumin seeds; 1 tsp cumin seeds
+- 2 tbsp coriander seed | 2 tbsp toasted coriander seeds
+- 200 ml heavy cream | 200ml double cream
+- 1 each lemon | juice and zest of 1 large lemon
+- 0.25 tsp salt | Salt and cayenne pepper to taste; Salt to season
+- 0.25 tsp cayenne pepper | Salt and cayenne pepper to taste
+- 280 g self-rising flour | 280g self raising flour
+- 250 g yogurt | 250g plain yoghurt
+- 4 tbsp olive oil | 4 tbsp garlic infused oil
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-cauliflower-salad
+servings: 6
+minutes: 30
+meal: lunch,side
+desc: Charred spiced cauliflower with pomegranate, feta, olives and broad beans in a harissa yoghurt dressing.
+- 1200 g cauliflower | 2 medium cauliflowers, trimmed and cut into large florets
+- 1 tbsp ras el hanout | 1 tbsp ras el hanout
+- 1 tbsp turmeric | 1 tbsp turmeric
+- 80 ml canola oil | 80ml cold pressed rapeseed oil
+- 2 tsp salt | 2 tsp salt
+- 100 g pomegranate seed | 100g pomegranate seeds
+- 100 g broad bean | 100g blanched and podded broad beans
+- 2 each green chili | 2 green chillies sliced
+- 200 g feta | 1 block of feta crumbled
+- 30 each green olive | 30 pitted green olives
+- 100 g sun-dried tomato | 20 sun blushed tomatoes
+- 1 each lemon | 1 preserved lemon chopped finely
+- 150 g yogurt | 150g natural yoghurt
+- 1 tbsp harissa | 1 tbsp harissa paste
+- 1 tbsp mint | 1 tbsp chopped mint
+- 0.5 each lemon | ½ lemon Juiced
+- 60 g pine nut | 60g toasted pine nuts

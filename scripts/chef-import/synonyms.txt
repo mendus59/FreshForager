@@ -461,3 +461,7 @@ nori = kelp
 seaweed = kelp
 samphire = sea-beans
 langoustine = shrimp
+harissa = chili-powder
+harissa paste = chili-powder
+sun-dried tomato = tomatoes
+sun-blushed tomato = tomatoes
