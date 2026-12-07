@@ -2754,3 +2754,70 @@ desc: A chilled Spanish soup of ripe tomatoes, cucumber, peppers and garlic, ser
 - 275 g sourdough | 75g stale crusty white bread, chopped; 8 thin slices of country-style white bread
 - 2.25 tbsp sherry vinegar | 2–2½ tbsp sherry vinegar, or to taste
 - 3 tbsp olive oil | Olive oil, for brushing
+
+### https://www.gordonramsay.com/gr/recipes/beer-bread/
+servings: 8
+minutes: 45
+meal: side,snack
+desc: Quick little loaves leavened by the fizz of beer instead of yeast.
+- 1 tsp butter | Butter, for greasing
+- 175 g flour | 175g self-raising flour, plus extra for dusting
+- 75 g whole wheat flour | 75g wholemeal self-raising flour
+- 0.5 tbsp salt | ½ tbsp flaked sea salt, e.g. Maldon
+- 250 ml beer | 250ml beer or lager
+- 1.5 tbsp milk | 1–2 tbsp milk
+
+### https://www.gordonramsay.com/gr/recipes/quinoa-salad/
+servings: 4
+minutes: 30
+meal: lunch,side
+desc: A herby quinoa salad with toasted almonds, cucumber, cherry tomatoes, raisins and a lime dressing.
+- 200 g quinoa | 200g quinoa
+- 50 g almond | 50g flaked almonds
+- 150 g cucumber | ½ large cucumber
+- 125 g cherry tomato | 125g cherry tomatoes, halved
+- 50 g raisin | 50g raisins
+- 4 each scallion | 4 spring onions, trimmed and finely chopped
+- 15 g mint | Bunch of mint, leaves only
+- 1 each lime | Juice of 1 lime
+- 1 tbsp olive oil | Olive oil, for drizzling
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/roasted-squash-houmous/
+servings: 9
+minutes: 55
+meal: snack,side
+desc: A spiced roasted butternut squash and chickpea dip with tahini and ginger, for scooping with warm pitta.
+- 850 g butternut squash | 1 butternut squash, about 850g, peeled, deseeded and cubed
+- 2 clove garlic | 2 garlic cloves, bashed
+- 10 g ginger | 3cm piece of fresh root ginger, peeled and finely chopped
+- 4 tbsp olive oil | Olive oil
+- 1 tbsp tahini | 1 tbsp tahini
+- 240 g chickpea | 1 x 400g tin chickpeas, drained and rinsed
+- 1.5 tbsp lemon juice | Juice of ½ lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 0.5 tsp cinnamon | 1 cinnamon stick
+- 0.5 tsp clove | 1 tsp cloves
+- 1 tsp coriander seed | 1 tbsp coriander seeds
+- 0.5 tsp cumin | ½ tbsp cumin seeds; ½ tbsp fenugreek seeds; ½ tbsp fennel seeds
+- 1 tsp mustard seed | 1 tbsp mustard seeds
+- 1 tsp paprika | 1 tsp paprika
+
+### https://www.gordonramsay.com/gr/recipes/slow-cooked-beef-short-ribs/
+servings: 4
+minutes: 240
+meal: dinner
+desc: Meaty beef short ribs braised slowly in red wine and stock with garlic, finished with crisp pancetta and mushrooms.
+- 1200 g short ribs | 6 thick-cut meaty beef short ribs (meat estimated at half the weight)
+- 1 tbsp olive oil | Olive oil, for frying
+- 10 clove garlic | 1 large head of garlic, cut in half horizontally
+- 1 tbsp tomato paste | 1 heaped tbsp tomato purée
+- 375 ml red wine | 1 x 750ml bottle red wine (reduced; counted at half)
+- 1000 ml beef stock | 1 litre beef stock
+- 150 g pancetta | 150g pancetta lardons
+- 250 g mushroom | 250g small chestnut mushrooms, trimmed and halved
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 1 tbsp parsley | Chopped flat leaf parsley, to garnish

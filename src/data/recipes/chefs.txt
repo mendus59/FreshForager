@@ -2456,6 +2456,65 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gazpacho/
 - 2.25 tbsp red-wine-vinegar | 2–2½ tbsp sherry vinegar, or to taste
 - 3 tbsp olive-oil | Olive oil, for brushing
 
+## gordon-ramsay-beer-bread | Beer Bread | 8 | 45 | side,snack | | Quick little loaves leavened by the fizz of beer instead of yeast.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/beer-bread/
+- 1 tsp butter | Butter, for greasing
+- 175 g flour | 175g self-raising flour, plus extra for dusting
+- 75 g whole-wheat-flour | 75g wholemeal self-raising flour
+- 0.5 tbsp salt | ½ tbsp flaked sea salt, e.g. Maldon
+- 250 ml beer | 250ml beer or lager
+- 1.5 tbsp milk | 1–2 tbsp milk
+
+## gordon-ramsay-quinoa-salad | Quinoa Salad | 4 | 30 | lunch,side | | A herby quinoa salad with toasted almonds, cucumber, cherry tomatoes, raisins and a lime dressing.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/quinoa-salad/
+- 200 g quinoa | 200g quinoa
+- 50 g almonds | 50g flaked almonds
+- 150 g cucumber | ½ large cucumber
+- 125 g cherry-tomatoes | 125g cherry tomatoes, halved
+- 50 g raisins | 50g raisins
+- 4 each scallions | 4 spring onions, trimmed and finely chopped
+- 15 g mint | Bunch of mint, leaves only
+- 1 each lime | Juice of 1 lime
+- 1 tbsp olive-oil | Olive oil, for drizzling
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-roasted-squash-houmous | Roasted Squash Houmous | 9 | 55 | snack,side | | A spiced roasted butternut squash and chickpea dip with tahini and ginger, for scooping with warm pitta.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/roasted-squash-houmous/
+- 850 g winter-squash | 1 butternut squash, about 850g, peeled, deseeded and cubed
+- 2 clove garlic | 2 garlic cloves, bashed
+- 10 g ginger | 3cm piece of fresh root ginger, peeled and finely chopped
+- 4 tbsp olive-oil | Olive oil
+- 1 tbsp tahini | 1 tbsp tahini
+- 240 g chickpeas | 1 x 400g tin chickpeas, drained and rinsed
+- 1.5 tbsp lemon | Juice of ½ lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 0.5 tsp cinnamon | 1 cinnamon stick
+- 0.5 tsp cloves | 1 tsp cloves
+- 1 tsp coriander-seed | 1 tbsp coriander seeds
+- 0.5 tsp cumin | ½ tbsp cumin seeds; ½ tbsp fenugreek seeds; ½ tbsp fennel seeds
+- 1 tsp mustard-seed | 1 tbsp mustard seeds
+- 1 tsp paprika | 1 tsp paprika
+
+## gordon-ramsay-slow-cooked-beef-short-ribs | Slow-Cooked Beef Short Ribs | 4 | 240 | dinner | | Meaty beef short ribs braised slowly in red wine and stock with garlic, finished with crisp pancetta and mushrooms.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/slow-cooked-beef-short-ribs/
+- 1200 g short-ribs | 6 thick-cut meaty beef short ribs (meat estimated at half the weight)
+- 3 tbsp olive-oil | Olive oil, for frying
+- 10 clove garlic | 1 large head of garlic, cut in half horizontally
+- 1 tbsp tomato-paste | 1 heaped tbsp tomato purée
+- 375 ml red-wine | 1 x 750ml bottle red wine (reduced; counted at half)
+- 1000 ml beef-broth | 1 litre beef stock
+- 150 g bacon | 150g pancetta lardons
+- 250 g mushrooms-cremini | 250g small chestnut mushrooms, trimmed and halved
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 1 tbsp parsley | Chopped flat leaf parsley, to garnish
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
