@@ -2288,3 +2288,73 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-barb
 - 1 each eggs | 1 x egg yolk
 - 0.5 tsp cayenne | ½ tsp cayenne pepper
 - 0.25 tsp salt | pinch salt
+
+## tom-kerridge-smoked-pastrami-burger | Smoked Pastrami Burger | 4 | 50 | lunch,dinner | | Spiced beef burgers with pastrami, Russian dressing, sauerkraut, Emmental and dill pickles.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-smoked-pastrami-burger
+- 2 each onions | 2 large onions, diced
+- 2 tbsp olive-oil | Olive oil for cooking
+- 400 g ground-beef | 400g beef mince
+- 50 g ghee | 50g beef suet
+- 100 g ham | 100g sliced pastrami so that it looks like pulled meat
+- 2 clove garlic | 2 cloves of garlic, grated
+- 0.25 tsp salt | Salt and pepper to season
+- 1 tbsp fennel-seed | 1 tbsp fennel seeds, toasted
+- 1 tbsp coriander-seed | 1 tbsp coriander seeds
+- 1 tbsp black-pepper | 1 tbsp coarse ground peppercorns
+- 100 g mayonnaise | 100g mayonnaise
+- 3 tbsp ketchup | 50g tomato ketchup
+- 1 tbsp horseradish | 1 tbsp creamed horseradish
+- 0.25 tsp worcestershire | Worcestershire sauce, a couple of dashes
+- 0.25 tsp hot-sauce | 3 drops of tabasco
+- 0.5 each lemon | ½ lemon juiced
+- 80 g swiss-cheese | 4 x slices of emmental cheese
+- 4 tbsp sauerkraut | 4 heaped tbsp of sauerkraut
+- 4 each pickles | 4 x chunky dill pickles, halved
+- 4 each english-muffins | 4 x dark rye burger buns or brioche buns, toasted
+
+## tom-kerridge-charred-pineapple-with-salted-rum-caramel | Charred Pineapple with Salted Rum Caramel | 4 | 40 | dessert | | Grilled pineapple glazed in brown butter with salted rum caramel and coconut ice cream.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-charred-pineapple-with-salted-rum-caramel
+- 900 g pineapple | 1 x super sweet pineapple, peeled & quartered
+- 110 g butter | 80g butter; 30g butter
+- 1 each lime | 1 lime, zest and juice
+- 130 g brown-sugar | 130g dark muscovado sugar
+- 30 ml sake | 30ml dark rum
+- 150 ml heavy-cream | 150ml double cream
+- 0.25 tsp salt | Pinch of flaky salt, to taste
+- 260 g ice-cream | 4 scoops of coconut ice-cream
+
+## tom-kerridge-whole-barbecued-seabass-supper | Whole Barbecued Seabass Supper | 2 | 60 | dinner | | Whole sea bass grilled with herbs and lemon, topped with a tomato, olive and anchovy dressing.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-whole-barbecued-seabass-supper
+- 720 g sea-bass | 1.6 – 2kg seabass, scaled and gutted (edible fillet estimated at 40%)
+- 170 ml olive-oil | 40ml olive oil; 100ml extra virgin olive oil; 2 tbsp olive oil
+- 1.25 tsp salt | flaky sea salt; 1 tsp flaky salt
+- 1.5 each lemon | 1 lemon, cut into wedges; ½ lemon zest and juice
+- 6 g rosemary | 6 sprigs of rosemary
+- 1 g bay-leaves | 6 bay leaves
+- 6 each tomatoes | 6 x plum tomatoes skin and seeds removed, cut into a ½ cm dice
+- 1 tsp coriander-seed | 1 tsp coriander seeds, toasted and lightly crushed
+- 2 clove garlic | 2 garlic cloves, grated
+- 2 tbsp parsley | 2 tbsp chervil, finely chopped
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 8 each olives | 8 pitted black olives, finely chopped
+- 250 g broccoli | 250g purple sprouting broccoli
+- 16.0 g anchovies | 4 chopped anchovies
+
+## tom-kerridge-barbecued-courgette-salad | Barbecued Courgette Salad | 4 | 30 | lunch,side | | Charred courgettes with little gem, feta, olives, herbs and chilli in a sherry vinegar dressing.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-courgette-salad
+- 100 g feta | 100g feta cheese, crumbled
+- 2 each romaine | 2 baby gem lettuces, leaves separated from the core
+- 150 g green-bell-pepper | 1 green pepper, cored and diced
+- 10 g mint | ½ a bunch of mint, stalks removed and discarded
+- 10 g cilantro | ½ a bunch of coriander, leaves removed and stalks chopped
+- 0.5 each chiles | ½ green chilli, finely sliced (or 1 whole)
+- 0.5 each chiles | ½ red chilli, finely sliced (or 1 whole)
+- 100 ml canola-oil | 100g cold pressed rape seed oil or extra virgin olive oil
+- 600 g zucchini | 3 medium-sized courgettes, cut on the diagonal into 4-5mm thick slices
+- 100 g olives | 100g pitted black olives, roughly chopped
+- 25 ml red-wine-vinegar | 25ml sherry vinegar
+- 0.25 tsp salt | salt and freshly ground black pepper

@@ -438,3 +438,6 @@ yellow bell pepper = bell-pepper
 red pepper = bell-pepper
 serrano ham = prosciutto
 jamon = prosciutto
+pastrami = ham
+corned beef = ham
+salt beef = ham
