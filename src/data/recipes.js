@@ -13,6 +13,7 @@ import vegetarian from './recipes/vegetarian.txt?raw'
 import soupsSalads from './recipes/soups-salads.txt?raw'
 import sidesSnacks from './recipes/sides-snacks.txt?raw'
 import desserts from './recipes/desserts.txt?raw'
+import chefs from './recipes/chefs.txt?raw'
 
 const R = (id, title, description, servings, minutes, meal, styles, ingredients, steps) => ({
   id,
@@ -333,6 +334,6 @@ const CORE_RECIPES = [
 // Further recipes kept in the compact text format (see recipes/parse.js). They are
 // FreshForager house write-ups of widely known dishes; any recipe adapted from a
 // published source carries a `citation: name | url` line, shown on the recipe page.
-export const RECIPE_FILES = { breakfast, seafood, meat, vegetarian, soupsSalads, sidesSnacks, desserts }
+export const RECIPE_FILES = { breakfast, seafood, meat, vegetarian, soupsSalads, sidesSnacks, desserts, chefs }
 
 export const SEED_RECIPES = [...CORE_RECIPES, ...Object.values(RECIPE_FILES).flatMap(parseRecipes)]

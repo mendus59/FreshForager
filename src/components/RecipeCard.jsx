@@ -26,6 +26,7 @@ export default function RecipeCard({ recipe, month, required = [], matched = [],
         <span>serves {recipe.servings}</span>
         {pnwIngredients(recipe).length > 0 && <span className="badge badge-pnw" title={`PNW: ${pnwIngredients(recipe).map((i) => i.name).join(', ')}`}>PNW</span>}
         {usesForaged(recipe) && <span className="badge badge-forage">foraged</span>}
+        {recipe.chef && <span className="badge badge-chef" title="Recipe by a Michelin-starred chef">{recipe.chef}</span>}
         {recipe.source === 'user' && <span className="badge">mine</span>}
         {recipe.source === 'friend' && <span className="badge">from {recipe.ownerName || 'a friend'}</span>}
       </div>

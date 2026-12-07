@@ -148,7 +148,14 @@ function RecipeInner() {
           </section>
           <section className="card">
             <h2>Method</h2>
-            <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
+            {recipe.steps.length > 0
+              ? <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
+              : recipe.citation?.url && (
+                <p>
+                  {recipe.chef ? `${recipe.chef}'s` : 'The'} full method is on{' '}
+                  <a href={recipe.citation.url} target="_blank" rel="noopener noreferrer">{recipe.citation.name || 'the source site'}</a>.
+                </p>
+              )}
           </section>
         </div>
         <NutritionPanel nutrition={result.perServing} title="Nutrition per serving" />
@@ -190,6 +197,15 @@ function SubTable({ original, options, servings, current, onPick }) {
 
 function Citation({ recipe }) {
   const c = recipe.citation
+  if (recipe.chef && c?.url) {
+    return (
+      <p className="small citation">
+        Recipe by <strong>{recipe.chef}</strong>, published by{' '}
+        <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name || c.url}</a>.
+        Ingredients are listed as published; nutrition is estimated from the closest catalog matches.
+      </p>
+    )
+  }
   if (c?.name || c?.url) {
     const label = c.name || c.url
     return (

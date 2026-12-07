@@ -1,6 +1,7 @@
 // Parser for the compact recipe text format used by the files in this folder.
 //
 //   ## id | Title | servings | minutes | meal,meal | style,style | Description
+//   chef: Chef name                                       (optional)
 //   citation: Source name | https://example.com/recipe   (optional)
 //   - qty unit ingredient-id | preparation
 //   > Step text
@@ -24,6 +25,8 @@ export function parseRecipes(text) {
       continue
     } else if (!cur) {
       throw new Error(`Recipe line before any header: ${line}`)
+    } else if (line.startsWith('chef:')) {
+      cur.chef = line.slice(5).trim()
     } else if (line.startsWith('citation:')) {
       const [name, url] = line.slice(9).split('|').map((x) => x.trim())
       cur.citation = { name, url: url || '' }

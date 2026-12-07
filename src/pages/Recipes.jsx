@@ -20,6 +20,8 @@ export default function Recipes() {
   const [forageOnly, setForageOnly] = useState(false)
   const [pnwOnly, setPnwOnly] = useState(false)
   const [sort, setSort] = useState('season')
+  const [chef, setChef] = useState('')
+  const chefs = useMemo(() => [...new Set(allRecipes.map((r) => r.chef).filter(Boolean))].sort(), [allRecipes])
   const month = currentMonth()
 
   const list = useMemo(() => {
@@ -30,11 +32,12 @@ export default function Recipes() {
         if (source === 'mine' && r.source !== 'user') return false
         if (source === 'friends' && r.source !== 'friend') return false
         if (meal && !(r.meal || []).includes(meal)) return false
+        if (chef === 'any' ? !r.chef : chef && r.chef !== chef) return false
         if (forageOnly && !usesForaged(r)) return false
         if (pnwOnly && !pnwIngredients(r).length) return false
         if (seasonalOnly && seasonality(r, month).score < 0.75) return false
         if (term) {
-          const hay = [r.title, r.description, ...r.ingredients.map((i) => INGREDIENT_BY_ID[i.ingredientId]?.name || '')].join(' ').toLowerCase()
+          const hay = [r.title, r.description, r.chef || '', ...r.ingredients.map((i) => INGREDIENT_BY_ID[i.ingredientId]?.name || '')].join(' ').toLowerCase()
           if (!hay.includes(term)) return false
         }
         return matchesDiets(analyze(r).tags, dietFilter.required)
@@ -45,7 +48,7 @@ export default function Recipes() {
         if (sort === 'time') return a.minutes - b.minutes
         return seasonality(b, month).score - seasonality(a, month).score
       })
-  }, [allRecipes, saved, q, meal, source, seasonalOnly, forageOnly, pnwOnly, sort, month, dietFilter.required])
+  }, [allRecipes, saved, q, meal, chef, source, seasonalOnly, forageOnly, pnwOnly, sort, month, dietFilter.required])
 
   return (
     <div>
@@ -65,6 +68,13 @@ export default function Recipes() {
           <option value="mine">My recipes</option>
           <option value="friends">Friends' recipes</option>
         </select>
+        {chefs.length > 0 && (
+          <select value={chef} onChange={(e) => setChef(e.target.value)} aria-label="Chef">
+            <option value="">Any chef</option>
+            <option value="any">Michelin chefs only</option>
+            {chefs.map((c) => <option key={c} value={c}>{c}</option>)}
+          </select>
+        )}
         <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort">
           <option value="season">Most in season</option>
           <option value="time">Quickest</option>

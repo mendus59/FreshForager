@@ -102,6 +102,7 @@ main { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 1rem 1.
 .badge-forage { background: var(--berry-soft); color: var(--berry); }
 .badge-season { background: var(--green-soft); color: var(--green); }
 .badge-pnw { background: #e1ecf2; color: #2c5a73; }
+.badge-chef { background: #f3e9d2; color: #7a5410; }
 .pnw-tag { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.04em; color: #2c5a73; background: #e1ecf2; border-radius: 4px; padding: 0.05rem 0.3rem; margin-left: 0.35rem; vertical-align: middle; }
 .ing-chip.on .pnw-tag { background: rgba(255, 255, 255, 0.85); }
 .forage-dot { display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--berry); margin-right: 0.35rem; vertical-align: middle; }
