@@ -1281,3 +1281,75 @@ desc: Little date sponges baked in a muffin tin and served with a bourbon toffee
 - 2 tbsp corn syrup | 2 tablespoons (35g) corn syrup
 - 0.25 tsp salt | Tiny pinch kosher salt
 - 2 tbsp bourbon | 2 tablespoons (30ml) bourbon
+
+### https://www.gordonramsay.com/gr/recipes/cacioepepepotatoes/
+servings: 4
+minutes: 65
+meal: side
+desc: Smashed crispy fingerling potatoes tossed with pecorino and black pepper, topped with pancetta breadcrumbs.
+- 57 g pancetta | 2 ounces pancetta, diced
+- 0.33 cup breadcrumb | ⅓ cup panko breadcrumbs
+- 454 g potato | 1 pound fingerling potatoes, washed
+- 0.25 tsp salt | Kosher salt
+- 1 each vegetable oil | Canola or avocado oil
+- 0.5 tsp black pepper | Freshly ground black pepper
+- 43 g parmesan | 1 ½ ounces Parmesan or Pecorino cheese, finely shredded
+
+### https://www.gordonramsay.com/gr/recipes/turkey-wellington/
+servings: 8
+minutes: 420
+meal: dinner
+desc: Boneless turkey breast wrapped in herb crepes and apricot sausage stuffing, then baked in puff pastry.
+- 1134 g turkey breast | 1, 2-3 pound turkey breast, deboned and skin removed
+- 3 tbsp vegetable oil | Avocado or vegetable oil; Vegetable oil
+- 1.5 tsp salt | Kosher salt; ½ teaspoon kosher salt; ½ teaspoon kosher salt
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 1 each shallot | 1 large shallot, finely chopped
+- 71 g dried apricot | 2 ½ ounces diced dried apricot (about ½ cup)
+- 2 tbsp brandy | 2 tablespoons brandy
+- 2 tbsp thyme | 1 tablespoon chopped thyme leaves; 1 tablespoon thyme leaves
+- 1 tbsp sage | 1 tablespoon chopped sage leaves
+- 340 g sausage | ¾ pound ground sausage meat
+- 0.25 tsp black pepper | A few very generous cracks freshly ground black pepper; Freshly ground black pepper
+- 37 g suet | 37g suet or tallow (about 3 tablespoons)
+- 71 g breadcrumb | 2 ½ ounces panko breadcrumbs (about ¾ cup)
+- 3 each egg | 2 eggs; 1 egg yolk, beaten with a splash of water and small pinch of salt
+- 60 g flour | ½ cup all purpose flour (60g)
+- 125 ml milk | ½ cup whole milk (125ml)
+- 490 g puff pastry | 2, 9 x 9-inch sheets frozen puff pastry
+
+### https://www.gordonramsay.com/gr/recipes/turkey-breast-and-gravy/
+servings: 6
+minutes: 90
+meal: dinner
+desc: Boneless turkey breast roasted under a sage, rosemary and thyme butter, with a quick pan gravy.
+- 0.75 cup butter | ¾ cup unsalted butter, room temperature
+- 2 tbsp sage | 2 tablespoons chopped sage
+- 2 tbsp rosemary | 2 tablespoons chopped rosemary
+- 2 tbsp thyme | 2 tablespoons chopped thyme
+- 2 clove garlic | 2 cloves garlic, finely grated
+- 1 each lemon | Zest of 1 lemon
+- 0.5 tsp salt | ½ teaspoon kosher salt; Kosher salt
+- 1134 g turkey breast | 1, 2-3-pound boneless, skin-on turkey breast
+- 1.5 cup chicken stock | ½ cup chicken or turkey stock; 1 cup chicken or turkey stock
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 1 tbsp flour | 1 tablespoon AP flour
+
+### https://www.gordonramsay.com/gr/recipes/potato-and-butternut-squash-gratin-with-crispy-shallots/
+servings: 6
+minutes: 75
+meal: side
+desc: Creamy layered potato and butternut squash gratin under gruyere and crisp fried shallots.
+- 3 each shallot | 3 shallots, peeled
+- 1 each vegetable oil | 2 cups neutral oil such as canola (for frying)
+- 1 tsp salt | 1 tablespoon kosher salt
+- 680 g butternut squash | 1 ½ pounds butternut squash, neck only, ideally less than 3" diameter
+- 680 g potato | 1 ½ pounds large waxy potatoes, such as red, about 3 medium potatoes
+- 2 cup milk | 16 oz (2 cups) whole milk
+- 2 cup heavy cream | 16 oz (2 cups) heavy cream
+- 4 clove garlic | 4 large garlic cloves, smashed
+- 1 g thyme | 2 sprigs thyme
+- 0.5 g bay leaf | 2 bay leaves
+- 113 g gruyere | 4 ounces gruyere cheese, finely grated
+- 0.25 tsp black pepper | A few cracks of freshly ground black pepper
+- 1 tbsp butter | Butter, for greasing
