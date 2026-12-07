@@ -42,7 +42,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <footer className="site-footer tiny muted">
-        Seasonality is for Washington, Oregon and coastal BC. Nutrition values are estimates. Forage responsibly: only eat what you can positively identify.
+        PNW ingredients use Washington, Oregon and coastal BC seasons; others use typical US seasons. Nutrition values are estimates. Forage responsibly: only eat what you can positively identify.
       </footer>
     </div>
   )

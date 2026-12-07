@@ -101,6 +101,9 @@ main { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 1rem 1.
 .badge { font-size: 0.7rem; padding: 0.08rem 0.45rem; border-radius: 6px; background: #eee; color: var(--muted); margin-left: 0.35rem; white-space: nowrap; }
 .badge-forage { background: var(--berry-soft); color: var(--berry); }
 .badge-season { background: var(--green-soft); color: var(--green); }
+.badge-pnw { background: #e1ecf2; color: #2c5a73; }
+.pnw-tag { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.04em; color: #2c5a73; background: #e1ecf2; border-radius: 4px; padding: 0.05rem 0.3rem; margin-left: 0.35rem; vertical-align: middle; }
+.ing-chip.on .pnw-tag { background: rgba(255, 255, 255, 0.85); }
 .forage-dot { display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--berry); margin-right: 0.35rem; vertical-align: middle; }
 
 /* Explore */
@@ -250,3 +253,4 @@ legend { font-size: 0.9rem; margin-bottom: 0.25rem; }
   main { padding: 0.75rem; }
   h1 { font-size: 1.5rem; }
 }
+.legend { margin: 0 0 0.5rem; } .legend .pnw-tag { margin-left: 0; }

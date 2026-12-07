@@ -1,4 +1,6 @@
-// Pacific Northwest (Washington, Oregon, coastal BC) ingredient catalog.
+// Ingredient catalog. Rows below are Pacific Northwest (Washington, Oregon, coastal BC)
+// ingredients with PNW seasons; ingredientsGeneral.js adds widely available ones.
+// `pnw` marks ingredients characteristic of the PNW (see PNW_IDS; all foraged items).
 //
 // Each entry:
 //   id, name, cat (category), months (1-12, when local/in season),
@@ -11,6 +13,7 @@
 //   u: grams per unit for this ingredient (overrides the generic defaults)
 //   note: tips, and safety notes for wild foods
 import { nutritionFromArray } from './nutrients.js'
+import { RAW_GENERAL, PNW_IDS } from './ingredientsGeneral.js'
 
 function months(spec) {
   if (spec === 'all') return [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
@@ -199,12 +202,15 @@ export const CATEGORIES = {
   pantry: 'Pantry',
 }
 
-export const INGREDIENTS = RAW.map(([id, name, cat, m, forage, f, n, p, u, note, staple]) => ({
+const PNW = new Set(PNW_IDS)
+
+export const INGREDIENTS = [...RAW, ...RAW_GENERAL].map(([id, name, cat, m, forage, f, n, p, u, note, staple]) => ({
   id,
   name,
   cat,
   months: months(m),
   forage: !!forage,
+  pnw: !!forage || PNW.has(id),
   staple: !!staple,
   flags: f,
   nutrition: nutritionFromArray(n),

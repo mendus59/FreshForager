@@ -1,4 +1,4 @@
-// Seed recipes built around PNW seasonal and foraged ingredients.
+// Seed recipes: mostly PNW seasonal and foraged dishes, plus everyday recipes from further afield.
 // Diet tags (vegan, keto, gluten-free, ...) are derived from ingredients at runtime,
 // so they stay correct when substitutions are applied. `styles` holds tags that cannot
 // be derived from ingredients alone, such as Mediterranean.
@@ -238,4 +238,85 @@ export const SEED_RECIPES = [
   R('spot-prawn-pea-quinoa', 'Spot Prawn & Pea Quinoa Bowl', 'A gluten-free spring bowl.', 4, 25, ['lunch', 'dinner'], ['mediterranean'], [
     ['quinoa', 200, 'g'], ['spot-prawns', 400, 'g'], ['peas', 200, 'g'], ['mint', 10, 'g'], ['lemon', 1, 'each'], ['olive-oil', 3, 'tbsp'], ['salt', 0.5, 'tsp'],
   ], ['Cook quinoa.', 'Sear prawns in a little oil.', 'Toss quinoa with peas, mint, lemon and remaining oil; top with prawns.']),
+
+  // ---------- Beyond the PNW ----------
+  R('shrimp-mango-tacos', 'Shrimp & Mango Tacos', 'Chile-lime shrimp with juicy mango salsa.', 4, 25, ['dinner'], [], [
+    ['shrimp', 500, 'g', 'peeled'], ['mango', 1, 'each', 'diced'], ['corn-tortillas', 8, 'each'], ['cabbage', 150, 'g', 'shredded'], ['lime', 2, 'each'], ['cilantro', 15, 'g'], ['chiles', 1, 'each', 'minced'], ['avocado', 1, 'each'], ['olive-oil', 1, 'tbsp'], ['salt', 0.5, 'tsp'],
+  ], ['Mix mango, chile, half the cilantro and the juice of 1 lime.', 'Sear shrimp in oil with salt 2 minutes per side; squeeze over remaining lime.', 'Fill warm tortillas with cabbage, shrimp, salsa, avocado and cilantro.']),
+
+  R('sweet-potato-black-bean-chili', 'Sweet Potato & Black Bean Chili', 'Smoky, hearty vegan chili.', 6, 50, ['dinner', 'lunch'], [], [
+    ['sweet-potato', 600, 'g', 'cubed'], ['black-beans', 2, 'can', 'drained'], ['canned-tomatoes', 1, 'can'], ['onions', 1, 'each'], ['garlic', 3, 'clove'], ['chiles', 1, 'each'], ['cumin', 1, 'tbsp'], ['paprika', 2, 'tsp'], ['veg-stock', 500, 'ml'], ['olive-oil', 2, 'tbsp'], ['salt', 1, 'tsp'], ['cilantro', 10, 'g', 'to serve'],
+  ], ['Soften onion, garlic and chile in oil; add spices.', 'Add sweet potato, tomatoes, stock and beans; simmer 30 minutes.', 'Season and top with cilantro.']),
+
+  R('peanut-noodles-tofu', 'Peanut Rice Noodles with Tofu & Bok Choy', 'Creamy, tangy noodles in 25 minutes.', 4, 25, ['dinner', 'lunch'], [], [
+    ['rice-noodles', 250, 'g'], ['tofu', 400, 'g', 'cubed'], ['bok-choy', 300, 'g'], ['peanut-butter', 4, 'tbsp'], ['soy-sauce', 3, 'tbsp'], ['lime', 1, 'each'], ['ginger', 1, 'tbsp'], ['garlic', 2, 'clove'], ['sesame-oil', 1, 'tbsp'], ['scallions', 3, 'each'], ['maple-syrup', 1, 'tbsp'],
+  ], ['Soak or boil noodles per the package.', 'Whisk peanut butter, soy, lime, ginger, garlic, maple and hot water into a sauce.', 'Crisp tofu in sesame oil, wilt bok choy, then toss everything with the sauce and scallions.']),
+
+  R('shakshuka', 'Shakshuka with Feta', 'Eggs poached in spiced tomato and pepper sauce.', 4, 30, ['breakfast', 'dinner'], ['mediterranean'], [
+    ['eggs', 6, 'each'], ['canned-tomatoes', 1, 'can'], ['bell-pepper', 1, 'each'], ['onions', 1, 'each'], ['garlic', 3, 'clove'], ['cumin', 1, 'tsp'], ['paprika', 1, 'tsp'], ['olive-oil', 2, 'tbsp'], ['feta', 60, 'g'], ['cilantro', 10, 'g'], ['salt', 0.5, 'tsp'],
+  ], ['Soften onion and pepper in oil; add garlic and spices.', 'Add tomatoes and simmer 10 minutes.', 'Make wells, crack in eggs, cover and cook 6–8 minutes. Top with feta and cilantro.']),
+
+  R('pomegranate-couscous-salad', 'Pomegranate, Chickpea & Herb Couscous', 'Jewel-toned salad that keeps well for lunches.', 6, 20, ['lunch', 'side'], ['mediterranean'], [
+    ['couscous', 200, 'g'], ['chickpeas', 1, 'can'], ['pomegranate', 150, 'g', 'arils'], ['mint', 15, 'g'], ['parsley', 20, 'g'], ['feta', 80, 'g'], ['pistachios', 40, 'g'], ['lemon', 1, 'each'], ['olive-oil', 3, 'tbsp'], ['salt', 0.5, 'tsp'],
+  ], ['Pour boiling water over couscous, cover 5 minutes, fluff.', 'Toss with everything else and dress with lemon, oil and salt.']),
+
+  R('miso-black-cod', 'Miso-Glazed Black Cod', 'Silky PNW sablefish under a sweet miso glaze.', 4, 25, ['dinner'], [], [
+    ['sablefish', 600, 'g'], ['miso', 3, 'tbsp'], ['honey', 1, 'tbsp'], ['white-wine', 2, 'tbsp'], ['bok-choy', 300, 'g'], ['scallions', 2, 'each'], ['sesame-oil', 1, 'tsp'],
+  ], ['Whisk miso, honey and wine; coat fish and rest 15 minutes (or overnight).', 'Broil 8–10 minutes until caramelized.', 'Sauté bok choy in sesame oil and serve with fish and scallions.']),
+
+  R('pork-carnitas-pineapple', 'Pork Carnitas with Pineapple Salsa', 'Slow-cooked, crisp-edged pork tacos.', 8, 180, ['dinner'], [], [
+    ['pork-shoulder', 1200, 'g', 'in large chunks'], ['orange', 1, 'each', 'juiced'], ['lime', 2, 'each'], ['cumin', 2, 'tsp'], ['oregano', 1, 'tsp'], ['garlic', 4, 'clove'], ['onions', 1, 'each'], ['pineapple', 300, 'g', 'diced'], ['cilantro', 15, 'g'], ['corn-tortillas', 16, 'each'], ['salt', 1.5, 'tsp'],
+  ], ['Rub pork with salt, cumin and oregano; braise with orange, half the lime, garlic and half the onion, covered, at 160°C / 325°F for 2½ hours.', 'Shred and broil until crisp.', 'Mix pineapple, remaining onion, cilantro and lime. Serve in tortillas.']),
+
+  R('steak-chimichurri', 'Steak with Chimichurri', 'Seared sirloin with a bright herb sauce.', 4, 25, ['dinner'], [], [
+    ['steak', 700, 'g'], ['parsley', 30, 'g'], ['oregano', 1, 'tsp'], ['garlic', 2, 'clove'], ['red-wine-vinegar', 2, 'tbsp'], ['chili-flakes', 0.5, 'tsp'], ['olive-oil', 5, 'tbsp'], ['salt', 1, 'tsp'],
+  ], ['Chop parsley, oregano and garlic; stir in vinegar, chili, 4 tbsp oil and a pinch of salt.', 'Salt steak and sear in remaining oil 4 minutes per side for medium-rare; rest 5 minutes.', 'Slice and spoon chimichurri over.']),
+
+  R('scallops-sage-brown-butter', 'Seared Scallops with Sage Brown Butter', 'Restaurant-style scallops at home.', 2, 15, ['dinner'], [], [
+    ['scallops', 10, 'each', 'patted very dry'], ['butter', 3, 'tbsp'], ['sage', 8, 'each', 'leaves'], ['lemon', 0.5, 'each'], ['olive-oil', 1, 'tbsp'], ['salt', 0.25, 'tsp'],
+  ], ['Sear salted scallops in hot oil 2 minutes per side; remove.', 'Brown butter with sage until nutty.', 'Spoon over scallops with lemon.']),
+
+  R('peach-caprese', 'Peach & Tomato Caprese', 'Summer on a plate.', 4, 10, ['side', 'lunch'], ['mediterranean'], [
+    ['tomatoes', 400, 'g'], ['peaches', 2, 'each'], ['mozzarella', 1, 'each'], ['basil', 10, 'g'], ['olive-oil', 2, 'tbsp'], ['balsamic', 1, 'tbsp'], ['salt', 0.25, 'tsp'],
+  ], ['Slice tomatoes, peaches and mozzarella.', 'Layer with basil; drizzle with oil and balsamic and sprinkle with salt.']),
+
+  R('coconut-chicken-curry', 'Coconut Chicken Curry', 'Weeknight curry with warm spices.', 4, 40, ['dinner'], [], [
+    ['chicken-thigh', 700, 'g', 'bite-size'], ['coconut-milk', 1, 'can'], ['canned-tomatoes', 200, 'g'], ['onions', 1, 'each'], ['garlic', 3, 'clove'], ['ginger', 1, 'tbsp'], ['curry-powder', 2, 'tbsp'], ['spinach', 100, 'g'], ['coconut-oil', 1, 'tbsp'], ['cilantro', 10, 'g'], ['rice', 250, 'g'], ['salt', 1, 'tsp'],
+  ], ['Cook rice.', 'Soften onion, garlic and ginger in oil; add curry powder and chicken and brown.', 'Add tomatoes and coconut milk; simmer 20 minutes. Stir in spinach and top with cilantro.']),
+
+  R('turkey-sweet-potato-skillet', 'Turkey, Sweet Potato & Kale Skillet', 'One-pan, paleo-friendly dinner.', 4, 35, ['dinner'], [], [
+    ['turkey', 500, 'g'], ['sweet-potato', 400, 'g', 'small dice'], ['kale', 120, 'g'], ['onions', 1, 'each'], ['garlic', 2, 'clove'], ['paprika', 1, 'tsp'], ['cumin', 1, 'tsp'], ['olive-oil', 2, 'tbsp'], ['salt', 1, 'tsp'],
+  ], ['Brown sweet potato in oil, covered, 10 minutes.', 'Add onion, turkey, garlic and spices; cook until browned.', 'Fold in kale until wilted.']),
+
+  R('banana-pb-oats', 'Banana Peanut Butter Oatmeal', 'Cozy, filling and vegan.', 2, 10, ['breakfast'], [], [
+    ['oats', 80, 'g'], ['almond-milk', 360, 'ml'], ['banana', 1, 'each'], ['peanut-butter', 2, 'tbsp'], ['cinnamon', 0.5, 'tsp'], ['chia-seeds', 1, 'tbsp'],
+  ], ['Simmer oats, chia, cinnamon and almond milk 5 minutes.', 'Top with sliced banana and peanut butter.']),
+
+  R('cauliflower-tahini-pomegranate', 'Roasted Cauliflower with Tahini & Pomegranate', 'Charred cauliflower with a lemony tahini drizzle.', 4, 35, ['side', 'dinner'], ['mediterranean'], [
+    ['cauliflower', 900, 'g', 'florets'], ['olive-oil', 3, 'tbsp'], ['cumin', 1, 'tsp'], ['tahini', 3, 'tbsp'], ['lemon', 1, 'each'], ['garlic', 1, 'clove'], ['pomegranate', 80, 'g'], ['parsley', 10, 'g'], ['salt', 0.75, 'tsp'],
+  ], ['Roast cauliflower with oil, cumin and salt at 220°C / 425°F for 25 minutes.', 'Whisk tahini, lemon, garlic and water to a drizzle.', 'Top cauliflower with sauce, pomegranate and parsley.']),
+
+  R('spaghetti-squash-marinara', 'Spaghetti Squash Marinara with Ricotta', 'A low-carb take on baked pasta.', 4, 60, ['dinner'], ['mediterranean'], [
+    ['spaghetti-squash', 1, 'each'], ['canned-tomatoes', 1, 'can'], ['garlic', 3, 'clove'], ['basil', 10, 'g'], ['olive-oil', 2, 'tbsp'], ['ricotta', 150, 'g'], ['parmesan', 30, 'g'], ['salt', 0.75, 'tsp'],
+  ], ['Halve and roast squash cut-side down at 200°C / 400°F for 40 minutes.', 'Simmer tomatoes with garlic, oil and salt 15 minutes; add basil.', 'Scrape squash into strands, top with sauce, ricotta and Parmesan.']),
+
+  R('shrimp-okra-stew', 'Shrimp, Okra & Tomato Stew', 'A Gulf-style stew over rice.', 4, 40, ['dinner'], [], [
+    ['shrimp', 450, 'g'], ['okra', 300, 'g', 'sliced'], ['canned-tomatoes', 1, 'can'], ['onions', 1, 'each'], ['bell-pepper', 1, 'each'], ['celery', 2, 'each'], ['garlic', 3, 'clove'], ['paprika', 2, 'tsp'], ['olive-oil', 2, 'tbsp'], ['rice', 250, 'g'], ['salt', 1, 'tsp'],
+  ], ['Cook rice.', 'Soften onion, pepper and celery in oil; add garlic, paprika and okra.', 'Add tomatoes and simmer 15 minutes; add shrimp for the last 4 minutes.']),
+
+  R('watermelon-feta-salad', 'Watermelon, Feta & Mint Salad', 'The ultimate hot-day salad.', 4, 10, ['side'], ['mediterranean'], [
+    ['watermelon', 600, 'g', 'cubed'], ['cucumber', 150, 'g'], ['feta', 80, 'g'], ['mint', 10, 'g'], ['lime', 1, 'each'], ['olive-oil', 1, 'tbsp'],
+  ], ['Toss watermelon and cucumber with lime and oil.', 'Top with feta and mint.']),
+
+  R('fig-ricotta-toast', 'Fig, Ricotta & Honey Toast', 'A five-minute late-summer breakfast.', 2, 5, ['breakfast'], [], [
+    ['sourdough', 2, 'slice'], ['ricotta', 120, 'g'], ['figs', 3, 'each'], ['honey', 1, 'tbsp'], ['pistachios', 15, 'g'],
+  ], ['Toast bread and spread with ricotta.', 'Top with sliced figs, honey and chopped pistachios.']),
+
+  R('chocolate-hazelnut-bark', 'Dark Chocolate Hazelnut Bark', 'Oregon hazelnuts and orange zest in dark chocolate.', 8, 20, ['dessert'], [], [
+    ['dark-chocolate', 200, 'g'], ['hazelnuts', 60, 'g', 'toasted'], ['orange', 1, 'each', 'zest only'], ['salt', 1, 'pinch'],
+  ], ['Melt chocolate gently.', 'Spread on parchment; scatter hazelnuts, zest and salt.', 'Chill until set and break into pieces.']),
+
+  R('mediterranean-baked-cod', 'Mediterranean Baked Cod', 'Cod baked in tomatoes with oregano and chickpeas.', 4, 30, ['dinner'], ['mediterranean'], [
+    ['cod', 600, 'g'], ['canned-tomatoes', 1, 'can'], ['chickpeas', 1, 'can'], ['garlic', 3, 'clove'], ['oregano', 1, 'tsp'], ['lemon', 1, 'each'], ['olive-oil', 2, 'tbsp'], ['parsley', 10, 'g'], ['salt', 0.75, 'tsp'],
+  ], ['Simmer tomatoes, chickpeas, garlic, oregano and oil 10 minutes in an ovenproof pan.', 'Nestle in salted cod and bake at 200°C / 400°F for 12 minutes.', 'Finish with lemon and parsley.']),
 ]

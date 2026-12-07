@@ -63,3 +63,16 @@ describe('suggestions', () => {
     expect(recs[0].recipe.id).toBe('morel-asparagus-risotto')
   })
 })
+
+describe('regions', () => {
+  it('tags PNW ingredients and keeps general ones untagged', () => {
+    expect(INGREDIENT_BY_ID.salmon.pnw).toBe(true)
+    expect(INGREDIENT_BY_ID.chanterelles.pnw).toBe(true)
+    expect(INGREDIENT_BY_ID.mango.pnw).toBe(false)
+    expect(INGREDIENTS.length).toBeGreaterThan(180)
+  })
+  it('treats peanuts as not nut-free', () => {
+    const tags = analyze(SEED_RECIPES.find((r) => r.id === 'peanut-noodles-tofu')).tags
+    expect(tags).not.toContain('nut-free')
+  })
+})

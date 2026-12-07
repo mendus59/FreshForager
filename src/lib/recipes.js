@@ -26,6 +26,11 @@ export function seasonality(recipe, month) {
   }
 }
 
+// Fresh (non-staple) PNW ingredients the recipe uses.
+export function pnwIngredients(recipe) {
+  return recipe.ingredients.map((r) => INGREDIENT_BY_ID[r.ingredientId]).filter((i) => i && i.pnw && !i.staple)
+}
+
 export function usesForaged(recipe) {
   return recipe.ingredients.some((r) => INGREDIENT_BY_ID[r.ingredientId]?.forage)
 }
