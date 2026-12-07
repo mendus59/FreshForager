@@ -152,3 +152,79 @@ desc: Quince-glazed apple tart on puff pastry, served with a spiced Spanish iced
 - 0.5 tsp cinnamon | ½ tsp cinnamon
 - 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
 - 0.25 tsp salt | 1 pinch salt
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-peppered-sardines-on-toast-with-a-green-olive-sauce
+servings: 4
+minutes: 30
+meal: lunch
+desc: Pepper-crusted grilled sardines on garlicky toast over a smooth green olive sauce.
+- 400 g sardine | 8 fresh sardines, butterflied (meat estimated at 400g)
+- 100 ml olive oil | 50ml extra virgin olive oil; 50ml olive oil
+- 0.5 tsp salt | sea salt; 2 tsp Maldon salt (mostly crust; counted at 1/2 tsp)
+- 2 tbsp black peppercorn | 2 tbsp black peppercorns
+- 1 tbsp pink peppercorn | 1 tbsp pink peppercorns
+- 0.5 tsp white peppercorn | 1/2 tsp white peppercorns
+- 1 tsp coriander seed | 1 tsp coriander seeds
+- 200 g green olive | 200g fresh pitted green olives
+- 8 clove garlic | 4 garlic cloves; 1 garlic bulb, cut in half (rubbed on toast; counted at 4 more)
+- 0.5 each lemon | juice of 1/2 lemon
+- 200 ml chicken stock | 200g warm (not hot) white chicken stock
+- 10 g parsley | Sprigs of parsley, roughly chopped
+- 200 g sourdough | 4 large slices of rustic bread
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-ham-and-clams
+servings: 2
+minutes: 20
+meal: dinner
+desc: Clams and Serrano ham simmered in sherry and herbs, finished with a lemony fish stock sauce.
+- 10 clove garlic | 1 large head of garlic, unpeeled, sliced horizontally in half
+- 1 each shallot | 1 shallot, finely sliced
+- 70 g serrano ham | 1 packet Serrano ham or bacon, finely sliced
+- 3 tbsp olive oil | Extra virgin olive oil
+- 125 g clam | 500g whole clams, washed (meat estimated at 25%)
+- 60 ml sherry | Sherry
+- 2 g parsley | Fresh parsley, finely diced
+- 2 g marjoram | Fresh marjoram, finely diced
+- 1 g thyme | Fresh thyme, finely diced
+- 100 ml fish stock | 100ml fish stock
+- 1 each lemon | 1 lemon, halved
+- 0.25 tsp salt | Sea salt
+- 0.25 tsp black pepper | Freshly cracked black pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-gambas-with-smoked-garlic
+servings: 4
+minutes: 10
+meal: dinner
+desc: Prawns seared hard with smoked garlic and pickled chillies, finished with brandy and lemon.
+- 2 tbsp olive oil | Extra virgin olive oil (enough to coat the bottom of the pan)
+- 330 g king prawn | 600g King Prawns, unpeeled (meat estimated at 55%)
+- 0.25 tsp salt | Sea Salt
+- 10 clove garlic | 1 large head garlic, sliced in half horizontally, skin on
+- 60 g pickled chili | 10-12 pickled chilli peppers
+- 1 tbsp brandy | Glug of Brandy
+- 1 each lemon | Fresh lemon
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-paella
+servings: 8
+minutes: 45
+meal: dinner
+desc: A big Spanish saffron rice pan layered with chorizo, fish and shellfish.
+- 1 each onion | 1 large onion, peeled, chopped and diced
+- 10 clove garlic | 1 bulb of garlic, finely sliced
+- 600 g chorizo | 600g of chorizo chopped
+- 1 each red bell pepper | 1 red pepper, roughly chopped
+- 2 tsp paprika | 2 tsp paprika
+- 1000 g paella rice | 1kg Paella Rice
+- 1000 g tomato | 8 tomatoes
+- 1 tbsp lemon juice | Squeeze of lemon juice
+- 2 tbsp sherry | Glug of dry sherry
+- 0.25 tsp saffron | Large pinch of saffron
+- 3000 ml fish stock | 3 litres of fish stock
+- 150 g mussel | 600g mussels, cleaned (meat estimated at 25%)
+- 600 g white fish | 600g white fish (such as hake), skinned and cut into bite sized pieces
+- 330 g prawn | 600g raw prawns, shell and head on (meat estimated at 55%)
+- 300 g squid | 2 whole squid, cleaned and cut into rings
+- 10 g parsley | Small bunch of flat-leaf parsley, finely chopped
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black pepper | Salt and Pepper
+- 2 tbsp olive oil | Glug of olive oil
