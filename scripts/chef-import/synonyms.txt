@@ -589,3 +589,6 @@ fig jam = jam
 monkfish = cod
 creme de cassis = sake
 hazelnut oil = olive-oil
+mixed greens = lettuce
+dandelion green = arugula
+escarole = endive

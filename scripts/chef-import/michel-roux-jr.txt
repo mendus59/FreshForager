@@ -1295,3 +1295,75 @@ desc: Shop-bought pastry tarts filled with prawns in a creamy mustard and tarrag
 - 2 tbsp parmesan | 2 tbsp grated parmesan
 - 0.25 tsp salt | Salt and pepper to season
 - 0.25 tsp black pepper | Salt and pepper to season
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-rascasse-with-foraged-leaves
+servings: 2
+minutes: 30
+meal: dinner
+desc: Pan-fried rascasse fillets over foraged wild leaves with a summer truffle dressing and brown butter juices.
+- 500 g cod | 1.5kg rascasse (red scorpion) fish, gutted and scaled (fillet weight estimated)
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 40 g butter | 40g butter
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black pepper | Salt and freshly ground pepper
+- 30 g broccoli | 1 handful of foraged wild broccoli, including some of the edible flowers attached
+- 60 g arugula | 1 handful of sarsaparilla; 1 handful of wild rocket leaves
+- 20 g fennel | 1 handful fennel fronds
+- 30 g spinach | 1 handful goosefoot (type of spinach)
+- 5 g mint | 1 small handful of water mint
+- 2.5 tbsp truffle oil | 2-3 tbsp white summer truffles in oil
+- 1 tsp red wine vinegar | 1 tsp good quality red wine vinegar
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-iced-nougat-with-raspberry-sauce
+servings: 8
+minutes: 1440
+meal: dessert
+desc: A frozen nougat parfait of Italian meringue, whipped cream and chopped black nougat with a raspberry sauce.
+- 100 g honey | 200g black nougat (counted as half honey, half almonds)
+- 100 g almond | 200g black nougat (counted as half honey, half almonds)
+- 6 each egg white | 6 egg whites
+- 280 g sugar | 250g caster sugar; 2-3 Tbsp caster sugar, to sweeten
+- 375 ml heavy cream | 375ml whipping cream, whipped until firm peaks
+- 1 tsp vanilla extract | 1 vanilla pod, seeds scraped
+- 500 g raspberry | 500g raspberries
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-chicken-pork-pate-with-pistachios
+servings: 8
+minutes: 120
+meal: lunch,snack
+desc: A country-style chicken and pork pâté with chicken livers and pistachios, wrapped in streaky bacon and chilled.
+- 450 g chicken breast | 3 x free-range chicken supremes, skinned
+- 100 g chicken liver | 100g free-range chicken livers, trimmed
+- 180 g pork belly | 180g pork belly(fatty), minced
+- 1.5 tsp salt | 1½ teaspoons of salt
+- 2 tsp black pepper | 2 teaspoons of ground black pepper
+- 1 each lemon | Grated zest of an unwaxed lemon
+- 2 each shallot | 2 x shallots, peeled and finely chopped
+- 1 g thyme | 2 x sprigs of lemon thyme, chopped
+- 50 g pistachio | 50g shelled pistachios (blanched)
+- 22 each bacon | 20-25 thin rashers of streaky bacon, depending on the size of your mould
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-perfect-vinaigrette-with-salad-composee
+servings: 8
+minutes: 20
+meal: lunch,side
+desc: A big composed salad of mixed leaves, vegetables, chickpeas and garlic croutons in a shallot and Dijon vinaigrette.
+- 75 ml olive oil | 5 parts of olive oil
+- 15 ml red wine vinegar | 1 parts of red wine vinegar
+- 1 each shallot | 1 x finely chopped shallot
+- 2 tsp dijon mustard | 2 teaspoons of dijon mustard
+- 0.25 tsp salt | Salt
+- 0.25 tsp black pepper | Pepper
+- 100 g mixed greens | 1 x mesulin mix
+- 100 g dandelion green | 1 x bunch of wild dandelions
+- 300 g escarole | 1 x curly lettuce (Scarole)
+- 300 g frisee | 1 x whole frisse
+- 200 g spinach | 1 x bag of baby spinach
+- 240 g chickpea | 1 x tin of chickpeas
+- 600 g cauliflower | 1 x whole cauliflower – florets boiled
+- 200 g radish | 1 x bag of radishes
+- 300 g cucumber | 1 x cucumber
+- 60 g sourdough | Portion of croutons – rubbed with garlic
+- 150 g cherry tomato | 1 x handful of cherry tomatoes
+- 5 g basil | 1 x bunch of herbs (basil, tarragon)
+- 5 g tarragon | 1 x bunch of herbs (basil, tarragon)

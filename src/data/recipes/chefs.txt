@@ -4010,6 +4010,70 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-prawn
 - 0.25 tsp salt | Salt and pepper to season
 - 0.25 tsp black-pepper | Salt and pepper to season
 
+## michel-roux-jr-rascasse-with-foraged-leaves | Rascasse with Foraged Leaves | 2 | 30 | dinner | | Pan-fried rascasse fillets over foraged wild leaves with a summer truffle dressing and brown butter juices.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-rascasse-with-foraged-leaves
+- 500 g cod | 1.5kg rascasse (red scorpion) fish, gutted and scaled (fillet weight estimated)
+- 3 tbsp olive-oil | 3 tbsp extra virgin olive oil
+- 40 g butter | 40g butter
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+- 30 g broccoli | 1 handful of foraged wild broccoli, including some of the edible flowers attached
+- 60 g arugula | 1 handful of sarsaparilla; 1 handful of wild rocket leaves
+- 20 g fennel | 1 handful fennel fronds
+- 30 g spinach | 1 handful goosefoot (type of spinach)
+- 5 g mint | 1 small handful of water mint
+- 2.5 tbsp olive-oil | 2-3 tbsp white summer truffles in oil
+- 1 tsp red-wine-vinegar | 1 tsp good quality red wine vinegar
+
+## michel-roux-jr-iced-nougat-with-raspberry-sauce | Iced Nougat with Raspberry Sauce | 8 | 1440 | dessert | | A frozen nougat parfait of Italian meringue, whipped cream and chopped black nougat with a raspberry sauce.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-iced-nougat-with-raspberry-sauce
+- 100 g honey | 200g black nougat (counted as half honey, half almonds)
+- 100 g almonds | 200g black nougat (counted as half honey, half almonds)
+- 6 each egg-whites | 6 egg whites
+- 280 g sugar | 250g caster sugar; 2-3 Tbsp caster sugar, to sweeten
+- 375 ml heavy-cream | 375ml whipping cream, whipped until firm peaks
+- 1 tsp vanilla | 1 vanilla pod, seeds scraped
+- 500 g raspberries | 500g raspberries
+
+## michel-roux-jr-chicken-and-pork-pate-with-pistachios | Chicken & Pork Pâté with Pistachios | 8 | 120 | lunch,snack | | A country-style chicken and pork pâté with chicken livers and pistachios, wrapped in streaky bacon and chilled.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-chicken-pork-pate-with-pistachios
+- 450 g chicken-breast | 3 x free-range chicken supremes, skinned
+- 100 g beef-liver | 100g free-range chicken livers, trimmed
+- 180 g pork-belly | 180g pork belly(fatty), minced
+- 1.5 tsp salt | 1½ teaspoons of salt
+- 2 tsp black-pepper | 2 teaspoons of ground black pepper
+- 1 each lemon | Grated zest of an unwaxed lemon
+- 2 each shallots | 2 x shallots, peeled and finely chopped
+- 1 g thyme | 2 x sprigs of lemon thyme, chopped
+- 50 g pistachios | 50g shelled pistachios (blanched)
+- 22 slice bacon | 20-25 thin rashers of streaky bacon, depending on the size of your mould
+
+## michel-roux-jr-perfect-vinaigrette-with-salade-composee | Perfect Vinaigrette with Salade Composée | 8 | 20 | lunch,side | | A big composed salad of mixed leaves, vegetables, chickpeas and garlic croutons in a shallot and Dijon vinaigrette.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-perfect-vinaigrette-with-salad-composee
+- 75 ml olive-oil | 5 parts of olive oil
+- 15 ml red-wine-vinegar | 1 parts of red wine vinegar
+- 1 each shallots | 1 x finely chopped shallot
+- 2 tsp dijon | 2 teaspoons of dijon mustard
+- 0.25 tsp salt | Salt
+- 0.25 tsp black-pepper | Pepper
+- 100 g lettuce | 1 x mesulin mix
+- 100 g arugula | 1 x bunch of wild dandelions
+- 300 g endive | 1 x curly lettuce (Scarole)
+- 300 g endive | 1 x whole frisse
+- 200 g spinach | 1 x bag of baby spinach
+- 240 g chickpeas | 1 x tin of chickpeas
+- 600 g cauliflower | 1 x whole cauliflower – florets boiled
+- 200 g radishes | 1 x bag of radishes
+- 300 g cucumber | 1 x cucumber
+- 60 g sourdough | Portion of croutons – rubbed with garlic
+- 150 g cherry-tomatoes | 1 x handful of cherry tomatoes
+- 5 g basil | 1 x bunch of herbs (basil, tarragon)
+- 5 g tarragon | 1 x bunch of herbs (basil, tarragon)
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
