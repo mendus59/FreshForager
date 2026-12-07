@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom'
 import { useData } from '../state/DataContext.jsx'
+import { getToken } from '../lib/github.js'
 
 const NAV = [
   ['/', 'Explore'],
@@ -19,6 +20,7 @@ export default function Layout() {
         <NavLink to="/" className="brand"><span className="brand-mark" aria-hidden="true">🌿</span> FreshForager</NavLink>
         <nav>
           {NAV.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'}>{label}</NavLink>)}
+          {getToken() && <NavLink to="/admin">Admin</NavLink>}
         </nav>
         <div className="account">
           {authLoading ? null : user ? (

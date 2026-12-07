@@ -337,3 +337,12 @@ const CORE_RECIPES = [
 export const RECIPE_FILES = { breakfast, seafood, meat, vegetarian, soupsSalads, sidesSnacks, desserts, chefs }
 
 export const SEED_RECIPES = [...CORE_RECIPES, ...Object.values(RECIPE_FILES).flatMap(parseRecipes)]
+
+// Recipes added by the daily importer (scripts/ingest) from recipe sites, each with a
+// source link and the site's rating. There are thousands, so they load after the app starts.
+const IMPORTED_FILES = import.meta.glob('./recipes/imported/*.txt', { query: '?raw', import: 'default' })
+
+export async function loadImportedRecipes() {
+  const texts = await Promise.all(Object.values(IMPORTED_FILES).map((load) => load()))
+  return texts.flatMap(parseRecipes).map((r) => ({ ...r, imported: true }))
+}

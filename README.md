@@ -60,6 +60,14 @@ npm run build    # production build in dist/
 4. **Authentication > Settings > Authorized domains**: add `patmendus.com` (the site's custom domain).
 5. **Firestore Database**: create a database, then paste `firestore.rules` into the Rules tab (or `firebase deploy --only firestore:rules`).
 
+## Recipe importer
+
+`scripts/ingest/ingest.py` adds top-rated recipes from recipe sites to the Recipes tab. The `Import recipes` workflow runs it once a day and can be started from the Actions tab or the app's Admin page (`#/admin`, which needs a GitHub token belonging to the repository owner).
+
+- It reads each page's schema.org Recipe data and keeps recipes with a full ingredient list, written steps and at least `minRating` stars from `minRatingCount` ratings (`scripts/ingest/config.json`). Allrecipes pages are tried in rating order from `seeds/allrecipes.tsv` first, then each enabled site's sitemap.
+- Ingredient lines are mapped to catalog ids with `names.txt` (exact overrides) and `rules.txt` (patterns). A food the catalog lacks is added from USDA SR28 to `auto-ingredients.txt` when there is a confident match; otherwise the recipe is skipped and the name is listed in `reports/latest.json`.
+- Recipes are written to `src/data/recipes/imported/<site>.txt` with a source link and rating, and load after the app starts. The workflow runs lint, tests and a build before it commits to `main` and starts a deploy.
+
 ## Deployment
 
 `.github/workflows/deploy.yml` lints, tests, builds and deploys to GitHub Pages on every push to `main`. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.

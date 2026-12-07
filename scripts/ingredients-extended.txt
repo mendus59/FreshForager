@@ -276,3 +276,63 @@ beer|Beer|pantry|all|0|1|0|alcohol;gluten|brisket,mussels,cheddar|^Alcoholic bev
 sake|Sake|pantry|all|0|1|0|alcohol|salmon,soy-sauce,miso|^Alcoholic beverage, rice \(sake\)|
 coffee|Brewed coffee|pantry|all|0|1|0||dark-chocolate,cinnamon,milk|^Beverages, coffee, brewed, prepared with tap water$|
 green-tea|Brewed green tea|pantry|all|0|1|0||honey,ginger,lemon|^Beverages, tea, green, brewed, regular|
+# --- Pantry and convenience foods used by imported recipes (scripts/ingest) ---
+water|Water|pantry|all|0|1|0|||^Beverages, water, tap, drinking$|
+cooking-spray|Cooking spray|pantry|all|0|1|0|||^Oil, PAM cooking spray, original$|
+flavoring|Extracts, colorings & sweeteners|pantry|all|0|1|0|||^Beverages, water, tap, municipal$|Used in trace amounts; counted as zero calories.
+spice-blend|Spice blends & seasonings|herb|all|0|1|0|||^Spices, poultry seasoning$|Italian, Cajun, taco and other blends; values from poultry seasoning.
+corn-syrup|Corn syrup|pantry|all|0|1|0|sugar;sweetener||^Syrups, corn, light$|
+marshmallows|Marshmallows|pantry|all|0|1|0|sugar;sweetener;meat||^Candies, marshmallows$|Most marshmallows contain gelatin.
+candy|Candy & caramels|pantry|all|0|1|0|sugar;sweetener||^Candies, hard$|
+white-chocolate|White chocolate|pantry|all|0|1|0|dairy;sugar;sweetener||^Candies, white chocolate$|
+milk-chocolate|Milk chocolate|pantry|all|0|1|0|dairy;sugar;sweetener||^Candies, milk chocolate$|
+shortening|Vegetable shortening|pantry|all|0|1|0|||^Shortening, household, soybean \(partially hydrogenated\)-cottonseed \(partially hydrogenated\)$|
+margarine|Margarine|pantry|all|0|1|0|||^Margarine, regular, 80% fat, composite, stick, with salt$|
+lard|Lard & drippings|pantry|all|0|1|0|meat||^Lard$|
+condensed-milk|Sweetened condensed milk|dairy|all|0|1|0|dairy;sugar;sweetener||^Milk, canned, condensed, sweetened$|
+evaporated-milk|Evaporated milk|dairy|all|0|1|0|dairy||^Milk, canned, evaporated, with added vitamin A$|
+powdered-milk|Powdered milk|dairy|all|0|1|0|dairy||^Milk, dry, nonfat, instant, with added vitamin A and vitamin D$|
+whipped-topping|Whipped topping|dairy|all|0|1|0|dairy;sugar;sweetener||^Dessert topping, semi solid, frozen$|
+american-cheese|American & processed cheese|dairy|all|0|1|0|dairy||^Cheese, pasteurized process, American, fortified with vitamin D$|
+cream-of-tartar|Cream of tartar|pantry|all|0|1|0|||^Leavening agents, cream of tartar$|
+cornmeal|Cornmeal|grain|all|0|1|0|grain||^Cornmeal, degermed, enriched, yellow$|
+gelatin-mix|Flavored gelatin mix|pantry|all|0|1|0|sugar;sweetener;meat||^Gelatin desserts, dry mix$|
+pudding-mix|Instant pudding mix|pantry|all|0|1|0|sugar;sweetener||^Puddings, vanilla, dry mix, instant$|
+cake-mix|Cake & brownie mix|grain|all|0|1|0|grain;gluten;sugar;sweetener||^Cake, yellow, enriched, dry mix$|
+frosting|Frosting|pantry|all|0|1|0|sugar;sweetener;dairy||^Frostings, vanilla, creamy, ready-to-eat$|
+cooked-rice|Cooked white rice|grain|all|0|1|0|grain||^Rice, white, long-grain, regular, enriched, cooked$|
+filled-pasta|Filled pasta & gnocchi|grain|all|0|1|0|grain;gluten;dairy;egg||^Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased$|
+graham-crackers|Graham crackers|grain|all|0|1|0|grain;gluten;sugar;sweetener||^Cookies, graham crackers, plain or honey \(includes cinnamon\)$|
+cookies|Cookies & cake|grain|all|0|1|0|grain;gluten;sugar;sweetener;dairy;egg||^Cookies, butter, commercially prepared, enriched$|
+pie-crust|Pie crust & pastry dough|grain|all|0|1|0|grain;gluten||^Pie crust, standard-type, frozen, ready-to-bake, enriched$|
+bread-crumbs|Bread crumbs|grain|all|0|1|0|grain;gluten||^Bread crumbs, dry, grated, plain$|
+cereal|Breakfast cereal|grain|all|0|1|0|grain;sugar||^Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes$|
+popcorn|Popcorn|grain|all|0|1|0|grain||^Snacks, popcorn, air-popped$|
+chips|Chips & crisps|pantry|all|0|1|0|||^Snacks, potato chips, plain, salted$|
+white-bread|Bread & rolls|grain|all|0|1|0|grain;gluten||^Bread, white, commercially prepared \(includes soft bread crumbs\)$|
+wonton-wrappers|Wonton & egg roll wrappers|grain|all|0|1|0|grain;gluten;egg||^Wonton wrappers \(includes egg roll wrappers\)$|
+baked-beans|Baked beans|legume|all|0|1|0|legume;sugar;sweetener||^Beans, baked, canned, plain or vegetarian$|
+almond-paste|Almond paste & marzipan|nut|all|0|1|0|nut;sugar;sweetener||^Nuts, almond paste$|
+bbq-sauce|Barbecue sauce|pantry|all|0|1|0|sugar;sweetener||^Sauce, barbecue$|
+ranch-dressing|Ranch & creamy dressings|pantry|all|0|1|0|dairy;egg||^Salad dressing, ranch dressing, regular$|
+italian-dressing|Italian dressing & vinaigrettes|pantry|all|0|1|0|||^Salad dressing, italian dressing, commercial, regular$|
+marinara|Marinara & pasta sauce|pantry|all|0|1|0|||^Sauce, pasta, spaghetti/marinara, ready-to-serve$|
+alfredo-sauce|Alfredo & cream sauces|dairy|all|0|1|0|dairy||^Sauce, alfredo mix, dry$|Values are for dry mix.
+pesto|Pesto|pantry|all|0|1|0|dairy;nut||^Sauce, pesto, ready-to-serve, refrigerated$|
+sun-dried-tomatoes|Sun-dried tomatoes|vegetable|all|0|1|0|||^Tomatoes, sun-dried, packed in oil, drained$|
+gravy|Gravy|pantry|all|0|1|0|gluten||^Gravy, beef, canned, ready-to-serve$|
+cream-of-mushroom-soup|Condensed cream soup|pantry|all|0|1|0|dairy;gluten||^Soup, cream of mushroom, canned, condensed$|
+cream-of-chicken-soup|Condensed cream of chicken soup|pantry|all|0|1|0|poultry;dairy;gluten||^Soup, cream of chicken, canned, condensed$|
+onion-soup-mix|Dry soup & dressing mix|pantry|all|0|1|0|||^Soup, onion, dry, mix$|
+chicken-bouillon|Bouillon & soup base|pantry|all|0|1|0|poultry||^Soup, chicken broth or bouillon, dry$|
+cranberry-sauce|Cranberry sauce|fruit|all|0|1|0|sugar;sweetener||^Cranberry sauce, canned, sweetened$|
+pie-filling|Fruit pie filling|fruit|all|0|1|0|sugar;sweetener||^Pie fillings, canned, cherry$|
+applesauce|Applesauce|fruit|all|0|1|0|||^Applesauce, canned, unsweetened, without added ascorbic acid \(includes USDA commodity\)$|
+liqueur|Liqueur|pantry|all|0|1|0|alcohol;sugar;sweetener||^Alcoholic beverage, liqueur, coffee, 53 proof$|
+spirits|Spirits (vodka, rum, whiskey, tequila)|pantry|all|0|1|0|alcohol||^Alcoholic beverage, distilled, all \(gin, rum, vodka, whiskey\) 80 proof$|
+soda|Soda & drink mixers|pantry|all|0|1|0|sugar;sweetener||^Beverages, carbonated, cola, regular$|
+mixed-berries|Mixed & candied fruit|fruit|all|0|1|0|||^Fruit cocktail, \(peach and pineapple and pear and grape and cherry\), canned, juice pack, solids and liquids$|
+mixed-vegetables|Mixed vegetables|vegetable|all|0|1|0|||^Vegetables, mixed, frozen, unprepared$|
+cooked-chicken|Cooked chicken|protein|all|0|1|0|poultry||^Chicken, broilers or fryers, meat only, roasted$|
+smoked-sausage|Smoked sausage & hot dogs|protein|all|0|1|0|meat||^Sausage, smoked link sausage, pork and beef$|
+pork-ribs|Pork ribs & hocks|protein|all|0|1|0|meat||^Pork, fresh, spareribs, separable lean and fat, raw$|

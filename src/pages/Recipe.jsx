@@ -27,7 +27,7 @@ export default function Recipe() {
 
 function RecipeInner() {
   const { id } = useParams()
-  const { recipeById, saved, toggleSaved, plans, setPlan, deleteRecipe, user } = useData()
+  const { recipeById, saved, toggleSaved, plans, setPlan, deleteRecipe, user, importedLoading } = useData()
   const navigate = useNavigate()
   const recipe = recipeById[id]
   const [servings, setServings] = useState(null)
@@ -37,6 +37,7 @@ function RecipeInner() {
   const [planned, setPlanned] = useState(null)
 
   const result = useMemo(() => recipe && recipeNutrition(recipe, { servings: servings || recipe.servings, subs }), [recipe, servings, subs])
+  if (!recipe && importedLoading) return <p className="muted">Loading recipe…</p>
   if (!recipe) return <p>Recipe not found. <Link to="/recipes">All recipes</Link></p>
 
   const n = servings || recipe.servings
@@ -96,7 +97,7 @@ function RecipeInner() {
       {planned && <p className="notice small">Added to {DAY_NAMES[planned.day]} {planned.meal}. <Link to={`/planner?week=${planned.week}`}>Open planner</Link></p>}
 
       <div className="meta">
-        <span>{recipe.minutes} min</span>
+        {recipe.minutes > 0 && <span>{recipe.minutes} min</span>}
         <span>{Math.round(season.score * 100)}% of fresh ingredients in season now</span>
       </div>
       <DietTags tags={tags} />
@@ -203,6 +204,16 @@ function Citation({ recipe }) {
         Recipe by <strong>{recipe.chef}</strong>, published by{' '}
         <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name || c.url}</a>.
         Ingredients are listed as published; nutrition is estimated from the closest catalog matches.
+      </p>
+    )
+  }
+  if (recipe.imported && c?.url) {
+    return (
+      <p className="small citation">
+        Recipe from{' '}
+        <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name || c.url}</a>
+        {recipe.rating && <>, rated {recipe.rating.value.toFixed(1)} from {recipe.rating.count.toLocaleString()} ratings</>}.
+        Ingredients and steps are as published; nutrition is estimated from the closest catalog matches.
       </p>
     )
   }

@@ -5,7 +5,7 @@ import {
 } from 'firebase/firestore'
 import { db, onAuth, signIn, signOut } from '../lib/firebase.js'
 import { firebaseEnabled } from '../firebaseConfig.js'
-import { SEED_RECIPES } from '../data/recipes.js'
+import { SEED_RECIPES, loadImportedRecipes } from '../data/recipes.js'
 import { friendCode as makeFriendCode, newId } from '../lib/id.js'
 
 const LOCAL_KEY = 'freshforager:v1'
@@ -37,6 +37,13 @@ export function DataProvider({ children }) {
   const [friendRecipes, setFriendRecipes] = useState([])
   const [activeFriends, setActiveFriends] = useState([])
   const [error, setError] = useState(null)
+  const [importedRecipes, setImportedRecipes] = useState(null)
+
+  useEffect(() => {
+    let live = true
+    loadImportedRecipes().then((list) => live && setImportedRecipes(list)).catch(() => live && setImportedRecipes([]))
+    return () => { live = false }
+  }, [])
 
   useEffect(() => onAuth((u) => setAuthUser(u)), [])
 
@@ -188,8 +195,8 @@ export function DataProvider({ children }) {
   const allRecipes = useMemo(() => {
     const mine = myRecipes.map((r) => ({ ...r, source: 'user' }))
     const theirs = friendRecipes.map((r) => ({ ...r, source: 'friend' }))
-    return [...SEED_RECIPES, ...mine, ...theirs]
-  }, [myRecipes, friendRecipes])
+    return [...SEED_RECIPES, ...(importedRecipes || []), ...mine, ...theirs]
+  }, [myRecipes, friendRecipes, importedRecipes])
 
   const recipeById = useMemo(() => Object.fromEntries(allRecipes.map((r) => [r.id, r])), [allRecipes])
 
@@ -208,6 +215,7 @@ export function DataProvider({ children }) {
     activeFriends: activeFriends.filter((f) => friends.some((x) => x.uid === f)),
     allRecipes,
     recipeById,
+    importedLoading: importedRecipes === null,
     error,
     ...api,
   }

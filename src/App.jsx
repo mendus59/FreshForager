@@ -12,6 +12,7 @@ import Planner from './pages/Planner.jsx'
 import Grocery from './pages/Grocery.jsx'
 import Friends from './pages/Friends.jsx'
 import Settings from './pages/Settings.jsx'
+import Admin from './pages/Admin.jsx'
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
             <Route path="grocery" element={<Grocery />} />
             <Route path="friends" element={<Friends />} />
             <Route path="settings" element={<Settings />} />
+            <Route path="admin" element={<Admin />} />
             <Route path="*" element={<p>Page not found.</p>} />
           </Route>
         </Routes>
