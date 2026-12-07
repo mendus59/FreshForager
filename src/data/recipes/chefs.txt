@@ -2761,6 +2761,62 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/slam-dunk-m
 - 150 g cheddar | 150g Cheddar cheese
 - 6 each english-muffins | 6 sub rolls
 
+## gordon-ramsay-bananas-in-pyjamas | Bananas in Pyjamas | 6 | 15 | dessert,snack | | Whole bananas split and stuffed with peanut butter, chocolate chips and marshmallows, then baked in foil until gooey.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/bananas-in-pyjamas/
+- 6 each banana | 6 bananas
+- 6 tbsp peanut-butter | 6 tbsp crunchy peanut butter
+- 175 g chocolate-chips | 175g chocolate chips
+- 50 g sugar | 50g mini marshmallows
+
+## gordon-ramsay-cornish-seaside-sausage-spaghetti | Cornish Seaside Sausage Spaghetti | 4 | 30 | dinner | | Browned sausage meat simmered with stock, lemon and crème fraîche, tossed through spaghetti.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/cornish-seaside-sausage-spaghetti/
+- 1 each onions | 1 small onion
+- 2 clove garlic | 2 garlic cloves
+- 400 g italian-sausage | 6 pork sausages
+- 2 each lemon | 2 lemons
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley leaves
+- 400 g pasta | 400g dried spaghetti
+- 3 tbsp vegetable-oil | Drizzle of vegetable or sunflower oil, for frying the pork
+- 0.25 tsp chili-flakes | 1/4 tsp chilli flakes (optional)
+- 200 ml stock | 200ml chicken stock
+- 100 ml sour-cream | 100ml crème fraîche
+- 0.25 tsp salt | Salt and pepper (optional)
+- 0.25 tsp black-pepper | Salt and pepper (optional)
+
+## gordon-ramsay-popcorn-chicken-and-prawns | Popcorn Chicken and Prawns | 4 | 60 | snack,dinner | | Chicken and prawns baked in a crunchy popcorn and breadcrumb coating, with a gherkin Thousand Island dip.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/popcorn-chicken-and-prawns/
+- 1 tbsp vegetable-oil | 1 tbsp vegetable oil
+- 100 g polenta | 100g popcorn kernels
+- 100 g panko | 100g dried breadcrumbs
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 2 each eggs | 2 eggs
+- 350 g chicken-breast | 350g diced chicken or 2 chicken breasts chopped up
+- 250 g shrimp | 250g peeled raw prawns
+- 45 g pickles | 3 small gherkins
+- 2 each scallions | 2 spring onions
+- 120 g mayonnaise | 120g mayonnaise
+- 4 tbsp ketchup | 4 tbsp tomato ketchup
+- 1 tbsp worcestershire | 1 tbsp Worcestershire sauce
+- 1 each lemon | 1 lemon
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley leaves
+
+## gordon-ramsay-ice-cream-sandwiches | Ice Cream Sandwiches | 4 | 20 | dessert | | Croissant halves fried in an eggy cinnamon batter, rolled in cinnamon sugar and sandwiched around vanilla ice cream.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/ice-cream-sandwiches/
+- 240 g flour | 4 croissants
+- 4 each eggs | 4 eggs
+- 75 ml milk | 75ml milk
+- 1.5 tsp cinnamon | 1/2 tsp ground cinnamon; 1 tsp ground cinnamon
+- 0.5 tsp vanilla | 1/2 tsp vanilla extract
+- 105 g sugar | 2 tbsp caster sugar; 75g caster sugar
+- 50 g butter | 50g butter
+- 260 g ice-cream | 4 scoops of vanilla ice cream
+- 2.5 tbsp honey | 2–3 tbsp honey or maple syrup (optional)
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

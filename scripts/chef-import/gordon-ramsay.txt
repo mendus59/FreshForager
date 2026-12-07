@@ -3100,3 +3100,67 @@ desc: Baked beef meatballs simmered in a herby tomato sauce, served in sub rolls
 - 1 tbsp basil | 1 tbsp basil leaves
 - 150 g cheddar | 150g Cheddar cheese
 - 6 each sub roll | 6 sub rolls
+
+### https://www.gordonramsay.com/gr/recipes/bananas-in-pyjamas/
+servings: 6
+minutes: 15
+meal: dessert,snack
+desc: Whole bananas split and stuffed with peanut butter, chocolate chips and marshmallows, then baked in foil until gooey.
+- 6 each banana | 6 bananas
+- 6 tbsp peanut butter | 6 tbsp crunchy peanut butter
+- 175 g chocolate chip | 175g chocolate chips
+- 50 g marshmallow | 50g mini marshmallows
+
+### https://www.gordonramsay.com/gr/recipes/cornish-seaside-sausage-spaghetti/
+servings: 4
+minutes: 30
+meal: dinner
+desc: Browned sausage meat simmered with stock, lemon and crème fraîche, tossed through spaghetti.
+- 1 each onion | 1 small onion
+- 2 clove garlic | 2 garlic cloves
+- 400 g sausage | 6 pork sausages
+- 2 each lemon | 2 lemons
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley leaves
+- 400 g spaghetti | 400g dried spaghetti
+- 1 tbsp vegetable oil | Drizzle of vegetable or sunflower oil, for frying the pork
+- 0.25 tsp red pepper flakes | 1/4 tsp chilli flakes (optional)
+- 200 ml chicken stock | 200ml chicken stock
+- 100 ml creme fraiche | 100ml crème fraîche
+- 0.25 tsp salt | Salt and pepper (optional)
+- 0.25 tsp black pepper | Salt and pepper (optional)
+
+### https://www.gordonramsay.com/gr/recipes/popcorn-chicken-and-prawns/
+servings: 4
+minutes: 60
+meal: snack,dinner
+desc: Chicken and prawns baked in a crunchy popcorn and breadcrumb coating, with a gherkin Thousand Island dip.
+- 1 tbsp vegetable oil | 1 tbsp vegetable oil
+- 100 g popcorn | 100g popcorn kernels
+- 100 g breadcrumb | 100g dried breadcrumbs
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 2 each egg | 2 eggs
+- 350 g chicken breast | 350g diced chicken or 2 chicken breasts chopped up
+- 250 g shrimp | 250g peeled raw prawns
+- 45 g pickle | 3 small gherkins
+- 2 each scallion | 2 spring onions
+- 120 g mayonnaise | 120g mayonnaise
+- 4 tbsp ketchup | 4 tbsp tomato ketchup
+- 1 tbsp worcestershire sauce | 1 tbsp Worcestershire sauce
+- 1 each lemon | 1 lemon
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley leaves
+
+### https://www.gordonramsay.com/gr/recipes/ice-cream-sandwiches/
+servings: 4
+minutes: 20
+meal: dessert
+desc: Croissant halves fried in an eggy cinnamon batter, rolled in cinnamon sugar and sandwiched around vanilla ice cream.
+- 240 g croissant | 4 croissants
+- 4 each egg | 4 eggs
+- 75 ml milk | 75ml milk
+- 1.5 tsp cinnamon | 1/2 tsp ground cinnamon; 1 tsp ground cinnamon
+- 0.5 tsp vanilla extract | 1/2 tsp vanilla extract
+- 105 g sugar | 2 tbsp caster sugar; 75g caster sugar
+- 50 g butter | 50g butter
+- 260 g ice cream | 4 scoops of vanilla ice cream
+- 2.5 tbsp honey | 2–3 tbsp honey or maple syrup (optional)
