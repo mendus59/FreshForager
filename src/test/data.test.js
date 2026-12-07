@@ -7,7 +7,6 @@ import { recipeNutrition } from '../lib/nutrition.js'
 import { suggestPairings, suggestRecipes } from '../lib/suggest.js'
 import { unitFits } from '../lib/units.js'
 import { parseRecipes } from '../data/recipes/parse.js'
-import { CHEFS, CHEF_RECIPES } from '../data/chefRecipes.js'
 
 describe('seed data', () => {
   it('has unique ingredient ids and 18 nutrients each', () => {
@@ -124,14 +123,13 @@ citation: Example Kitchen | https://example.com/dish
   })
 })
 
-describe('chef recipe index', () => {
-  it('links every entry to a cited source and a known chef', () => {
-    expect(CHEF_RECIPES.length).toBeGreaterThan(400)
-    expect(new Set(CHEF_RECIPES.map((r) => r.url)).size).toBe(CHEF_RECIPES.length)
-    for (const r of CHEF_RECIPES) {
-      expect(r.url, r.title).toMatch(/^https:\/\//)
-      expect(r.title && r.source, r.url).toBeTruthy()
-      expect(CHEFS[r.chef], r.chef).toBeTruthy()
+describe('chef recipes', () => {
+  it('are full recipes in the Recipes list, each with an ingredient list and a cited source', () => {
+    const chefRecipes = SEED_RECIPES.filter((r) => r.chef)
+    expect(chefRecipes.length).toBeGreaterThan(400)
+    for (const r of chefRecipes) {
+      expect(r.ingredients.length, r.id).toBeGreaterThan(0)
+      expect(r.citation?.url, r.id).toMatch(/^https:\/\//)
     }
   })
 })

@@ -355,3 +355,50 @@ desc: A plated dessert of bergamot parfait with orange jelly, liquorice set crea
 - 80 g condensed milk | 80g of condensed milk
 - 28 g flour | 28g of plain flour
 - 10 g sorrel | red vein sorrel leaves, 1 small punnet
+
+### https://www.saveur.com/gallery/how-to-make-consomme/
+servings: 6
+minutes: 240
+meal: dinner,lunch
+desc: A crystal-clear chicken consommé, clarified with an egg-white raft and finished with sherry, mushrooms and chives.
+- 1700 g whole chicken | one 3½–4-lb. chicken
+- 1 each onion | 1 small white onion
+- 4 each clove | 4 whole cloves
+- 1.5 tsp coriander seed | 1 tsp. toasted coriander seeds; ½ tsp. more for the raft
+- 1.5 tsp black pepper | 1 tsp. cracked whole black peppercorns; ½ tsp. more for the raft
+- 12 each parsley | 6 sprigs parsley; 6 more sprigs for the raft
+- 8 each thyme | 6 sprigs thyme; 2 more sprigs for the raft
+- 2 each bay leaf | 1 bay leaf; 1 more for the raft
+- 6 clove garlic | 4 halved garlic cloves; 2 more for the raft
+- 9 each white mushroom | 4 white button mushrooms; 3 chopped for the raft; 2 for garnish
+- 5 each carrot | 3 peeled carrots; 2 chopped for the raft
+- 2 each celery | 1 halved celery heart; 1 chopped for the raft
+- 2 each leek | 1 halved leek; 1 chopped for the raft
+- 8 cup stock | 8 cups chicken stock
+- 7 each egg white | 4 egg whites; 3 more egg whites
+- 2 tbsp sherry | 2 tbsp. dry sherry
+- 1 tbsp chives | minced chives, chervil to garnish
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://www.four-magazine.com/recipes/20fourteen-your-favourite-daniel-boulud-2014-recipe/
+servings: 6
+minutes: 180
+meal: dinner
+desc: Slow-baked black sea bass with a fennel custard royale, fennel confit, caramelized figs and a syrah and fig butter sauce.
+- 6 each sea bass | 6 (200g) boneless black sea bass fillets, skin on
+- 750 ml red wine | 1 bottle (750 ml) syrah wine
+- 240 ml port | 240ml port wine
+- 3 each shallot | 3 sliced shallots
+- 2 g black pepper | 2g cracked black pepper
+- 1 each bay leaf | 1 small bay leaf
+- 2 each thyme | 2 sprigs thyme
+- 3 each fennel | 2 heads (800g) fennel, with stems; 1 small fennel head
+- 495 ml heavy cream | 480ml heavy cream; 15ml heavy cream
+- 4 each egg | 4 eggs
+- 2 g fennel seed | 1g fennel pollen; 1g fennel pollen
+- 243 g butter | 14g butter; 27g butter, melted; 175g cold butter; 27g butter
+- 220 g olive oil | 220g olive oil (confit)
+- 12 g salt | 12g salt
+- 44 ml balsamic | 30ml fig balsamic vinegar; 14ml fig balsamic vinegar
+- 5 each fig | 2 ripe figs in brunoise; 3 figs, halved
+- 0.25 tsp white pepper | Freshly ground white pepper

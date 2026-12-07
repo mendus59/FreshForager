@@ -1,5 +1,5 @@
-# Published recipes by Michelin-starred chefs: chef | title | source | url
-# Links only. Recipe text stays on the source site.
+# Index of published recipes by Michelin-starred chefs: chef | title | source | url
+# Input to scripts/build_chef_recipes.py; each url needs an ingredient block in this folder.
 Michel Roux Jr | Veal Steak | Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
 Michel Roux Jr | Thai Green Curry | Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/thai-green-curry-recipe-by-michel-roux-jr-285928/
 Michel Roux Jr | Leek Terrine with Goat's Cheese | Decanter | https://www.decanter.com/learn/food/recipes/leek-terrine-with-goats-cheese-recipe-277115/
@@ -120,7 +120,7 @@ Tom Kerridge | Lattice-Topped Fish Pie | Food Network UK | https://foodnetwork.c
 Tom Kerridge | Lemon Verbena Crème Brûlées | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-lemon-verbena-creme-brulees
 Tom Kerridge | Cod with Roasted Chilli Butter | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-cod-with-roasted-chilli-butter
 Tom Kerridge | Hot Honey Chicken Wings with Pickled Cucumbers | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-hot-honey-chicken-wings-with-pickled-cucumbers
-Tom Kerridge | Pork with Calvados, Mustard and Apple Sauce | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pork-with-calvados-mustard-and-apple-sauce
+Tom Kerridge | Pork Medallions with Mustard, Apples and Calvados | ITV This Morning | https://www.itv.com/thismorning/articles/tom-kerridges-pork-medallions-in-an-apple-and-mustard-sauce
 Tom Kerridge | Paneer and Pea Fritters | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-paneer-and-pea-fritters
 Tom Kerridge | Crunchy Pears with Peanut Brittle | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-pears-with-peanut-brittle
 Tom Kerridge | Chocolate and Coffee Mousse | Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-chocolate-and-coffee-mousse
@@ -269,7 +269,6 @@ Marcus Wareing | Asian Inspired Turkey Salad | Food Network UK | https://foodnet
 Marcus Wareing | Christmas Pudding Eton Mess | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-christmas-pudding-eton-mess
 Marcus Wareing | Bubble and Squeak Pie | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-bubble-and-squeak-pie
 Marcus Wareing | Mini Doughnuts with Chocolate & Rosemary Dipping Sauce | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-doughnuts-with-chocolate-sauce
-Marcus Wareing | Spicy Chilli-Glazed Chicken Wings | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-spicy-chilli-glazed-chicken-wings
 Marcus Wareing | Baby Roast Potatoes with 3 Dips | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-baby-roast-potatoes-with-three-dips
 Marcus Wareing | Turkey Crown, Sage, Onion and Sausage Stuffed Turkey Legs and Gravy | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-turkey-crown-stuffed-turkey-legs-and-gravy
 Marcus Wareing | St Clement's Treacle Tart | Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st-clements-treacle-tart
@@ -477,8 +476,8 @@ Daniel Boulud | Cervelle de Canut (Fromage Blanc Cheese Spread) | Saveur | https
 Daniel Boulud | Potato Salad with Herring | Saveur | https://www.saveur.com/potato-salad-herring-recipe/
 Daniel Boulud | Quenelles de Brochet (Pike Quenelles with Crayfish Sauce) | Saveur | https://www.saveur.com/pike-quenelles-sauce-nantua-recipe/
 Daniel Boulud | Lyonnaise Salad with Sausage and Walnuts | Saveur | https://www.saveur.com/lyonnaise-salad-sausage-walnuts-recipe/
-Daniel Boulud | Clear as Day Chicken Consommé | Saveur | https://www.saveur.com/article/recipes/clear-as-day-chicken-consomme/
-Daniel Boulud | Kusshi Oysters in Sea Water Gelée; Slow-Baked Sea Bass, Fennel Royale & Caramelized Figs; Langoustine Croustillant; Honey Poached Pear (four recipes) | FOUR Magazine | https://www.four-magazine.com/recipes/fourusa-four-recipes-by-daniel-boulud/
+Daniel Boulud | Chicken Consommé | Saveur | https://www.saveur.com/gallery/how-to-make-consomme/
+Daniel Boulud | Slow-Baked Sea Bass, Fennel Royale & Caramelized Figs | FOUR Magazine | https://www.four-magazine.com/recipes/20fourteen-your-favourite-daniel-boulud-2014-recipe/
 Thomas Keller | Bouchon Bistro Macaroni au Gratin | Saveur | https://www.saveur.com/article/recipes/bouchon-bistro-macaroni-au-gratin/
 Thomas Keller | Thomas Keller's Coconut Cake | Saveur | https://www.saveur.com/article/recipes/thomas-kellers-coconut-cake/
 Nuno Mendes | Soaked Portuguese Rice Cake | FOUR Magazine | https://www.four-magazine.com/recipes/nuno-mendess-soaked-portuguese-rice-cake/

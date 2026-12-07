@@ -5,7 +5,6 @@ import { getToken } from '../lib/github.js'
 const NAV = [
   ['/', 'Explore'],
   ['/recipes', 'Recipes'],
-  ['/chef-recipes', 'Chef recipes'],
   ['/planner', 'Meal plan'],
   ['/grocery', 'Groceries'],
   ['/my-recipes', 'My recipes'],
