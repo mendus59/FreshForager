@@ -3619,6 +3619,90 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-gelee
 - 180 g flour | 180g flour
 - 0.5 tsp baking-powder | 1/2 tsp baking powder
 
+## michel-roux-jr-salade-de-poissons-fumes | Salade de Poissons Fumes | 6 | 30 | lunch | | Home-smoked mackerel, salmon and red mullet with arugula, radishes, gem lettuce and a soft-herb mayonnaise.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salade-de-poissons-fumes
+- 400 g mackerel | 4 mackerel fillets
+- 600 g salmon | 600g tail end of salmon (skin on)
+- 360 g cod | 6 small fillets of red mullet
+- 3 tbsp dijon | 3 tbsp grain mustard
+- 0.5 tsp black-pepper | 1 tsp black pepper; pinch of black pepper; salt and pepper
+- 0.5 tsp salt | sea salt; sea salt; salt and pepper
+- 2 each lemon | zest from 2 lemons
+- 3 tsp honey | 3 tsp honey
+- 1 tsp paprika | 1 tsp paprika
+- 1 tsp garlic-powder | 1 heaped tsp garlic powder
+- 5 g dill | 1 handful of dill
+- 5 g chives | 1 handful of chives
+- 5 g parsley | 1 handful of parsley
+- 5 g tarragon | 1 handful of tarragon
+- 5 g basil | 1 handful of basil
+- 5 g celery | 1 handful of celery leaves, roughly chopped
+- 1 each eggs | 1 egg yolk
+- 1 tbsp dijon | 1 tbsp of dijon mustard
+- 1 tbsp white-vinegar | 1 tbsp of tarragon vinegar
+- 120 ml vegetable-oil | 300ml vegetable oil (mayonnaise makes extra)
+- 200 g arugula | 200g rocket leaves
+- 12 each radishes | 12 radishes
+- 200 g lettuce | 2 little gem lettuce, leaves separated
+
+## michel-roux-jr-souffle-fromage | Souffle Fromage | 6 | 60 | breakfast,lunch | | Individual cheese soufflés baked around a soft poached egg.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-souffle-fromage
+- 78 g butter | 50g melted butter – to brush ramekins; 2 tbsp butter
+- 180 g gruyere | 180g hard dry goats cheese or Comté, finely grated
+- 6 each eggs | 6 small eggs
+- 2 tbsp flour | 2 tbsp flour
+- 260 ml milk | 260ml milk
+- 2 each eggs | 2 egg yolks
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+- 0.5 tsp nutmeg | ½ nutmeg, finely grated
+- 10 each egg-whites | 10 large egg whites
+
+## michel-roux-jr-choux-buns-3-ways | Choux Buns – 3 ways | 20 | 180 | dessert | | Choux buns filled three ways with pistachio, chocolate-hazelnut and fig pastry creams, each with its own topping.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-choux-buns-3-ways
+- 625 ml milk | 125ml milk; 500ml milk
+- 210 g flour | 150g plain flour; sifted; 60g plain flour
+- 330 g sugar | 130g caster sugar; 200g caster sugar for caramel
+- 0.1 tsp salt | 1 pinch of salt
+- 1 tsp sugar | 1 tsp sugar
+- 100 g butter | 100g butter
+- 5 each eggs | 5 large free-range eggs
+- 2 tsp vanilla | 2 vanilla pods
+- 8 each eggs | 8 egg yolks
+- 50 g hazelnuts | 50g hazelnut praline
+- 200 ml heavy-cream | 200ml double cream, lightly whipped
+- 2 tbsp chocolate-chips | 2 tbsp chocolate and hazelnut spread
+- 2 tbsp pistachios | 2 tbsp pistachio paste
+- 2 tbsp jam | 2 tbsp fig jam
+- 3 each figs | 3 fresh figs, cut into slices
+- 1 tbsp cocoa-powder | Cocoa powder and icing sugar
+- 1 tbsp powdered-sugar | Cocoa powder and icing sugar
+- 50 g pistachios | 50g green pistachios, blitzed into a fine powder
+
+## michel-roux-jr-bourride-setoise | Bourride Setoise | 6 | 50 | dinner | | A Sète-style saffron fish stew of monkfish, langoustines and prawns with vegetables, served with aioli.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-bourride-setoise
+- 1000 g cod | 1kg monkfish tail, cleaned and cut into 1.5-inch thick steaks
+- 2 each carrots | 2 carrots, peeled and diced
+- 2 each leeks | 1 leek, white part, halved and thinly sliced; Green part of 1 leek, washed and roughly chopped
+- 300 g potatoes | 300g smaller potatoes, peeled and diced
+- 1 g bay-leaves | 3 bay leaves; 1 bay leaf
+- 0.1 g saffron | 1 pinch saffron
+- 200 ml white-wine | 200ml dry white wine
+- 500 ml stock | 500ml fish stock
+- 120 g shrimp | 4 langoustines (meat estimated)
+- 80 g shrimp | 4 prawns, peeled and deveined
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley, finely chopped; 1 small handful of parsley stalks
+- 120 g mayonnaise | 120g aioli to serve
+- 1.5 tbsp olive-oil | 1-2 tbsp olive oil
+- 1 each onions | 1 white onion, finely sliced
+- 3 each celery | 3 stalks of celery (including leaves), roughly chopped
+- 0.25 tsp black-pepper | 6 black peppercorns
+- 0.5 g thyme | 1 sprig of thyme
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

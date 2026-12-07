@@ -584,3 +584,6 @@ sweetbread = beef-liver
 tomato juice = tomatoes
 malt vinegar = apple-cider-vinegar
 red mullet = cod
+chocolate hazelnut spread = chocolate-chips
+fig jam = jam
+monkfish = cod
