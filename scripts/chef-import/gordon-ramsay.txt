@@ -1736,3 +1736,79 @@ desc: Seared lamb chops with crisp new potatoes, mushrooms and lemony crushed pe
 - 1 tsp mustard | 1 Tablespoon Mustard
 - 1 tbsp apple cider vinegar | 1/4 Cup Cider Vinegar
 - 1 tsp chili powder | 1 Tablespoon Smoked Chipotle Paste
+
+### https://www.gordonramsay.com/gr/recipes/southwesternomelette/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: A big spicy omelette filled with shredded chicken, chilies, avocado and melted mozzarella.
+- 12 each egg | 6 Eggs Per Omelette-Whisked
+- 283 g chicken breast | 10 oz Pre cooked chicken breast shredded (optional)
+- 2 tbsp creme fraiche | 2 Tablespoons Crème Fraîche
+- 1 each avocado | 1 Avocado sliced
+- 1 each lime | 1 Lime juiced
+- 0.5 cup mozzarella | 1/2 Cup Mozzarella Cheese- shredded
+- 3 each jalapeno | 4-6 each Chilies-Optional poblano, habanero, fresno, jalapeno chopped
+- 2 tsp scallion | 2 Teaspoons Scallions chopped
+- 15 g cilantro | 1/2 bunch Cilantro roughly chopped
+- 1 tsp cumin | 1 Teaspoon Ground cumin
+- 1 tsp coriander seed | 1 Teaspoon Ground coriander
+- 0.25 tsp salt | Pinch Salt and pepper
+- 0.25 tsp black pepper | Pinch Salt and pepper
+- 1 tbsp vegetable oil | To make the chili base, in a medium pan add oil
+
+### https://www.gordonramsay.com/gr/recipes/bellatwinsbreakfastsandwich/
+servings: 2
+minutes: 25
+meal: breakfast
+desc: Toasted sourdough with turkey bacon, a fried egg, wilted spinach, smashed avocado and sriracha mayo.
+- 160 g sourdough | 4 slices Sourdough Bread Loaf
+- 90 g turkey bacon | 6 Turkey Bacon Slices
+- 2 each egg | 2 Eggs
+- 40 g spinach | Handful Baby Spinach
+- 1 tsp shallot | 1 Teaspoon Shallots
+- 2 tsp olive oil | 2 Teaspoon Olive oil
+- 2 tbsp butter | Butter- softened; 1 Tablespoon Butter
+- 0.25 tsp salt | Salt and Pepper to Taste
+- 0.25 tsp black pepper | Salt and Pepper to Taste
+- 1 each avocado | 1 Avocado
+- 2 tsp lime juice | 2 Teaspoons Lime juice
+- 4 tbsp mayonnaise | 4 Tablespoons Mayonnaise
+- 2 tsp sriracha | 2 Teaspoons Sriracha Sauce
+
+### https://www.gordonramsay.com/gr/recipes/simplemarinara/
+servings: 8
+minutes: 125
+meal: dinner
+desc: A slow-simmered San Marzano tomato sauce with onion, garlic, basil and red wine, for pasta or pizza.
+- 1588 g canned tomato | 2 28 Oz Cans of Peeled San Marazano Tomatoes
+- 1 each onion | 1 Large Yellow Onion, Julienned
+- 6 clove garlic | 6 Garlic Gloves, Sliced Thin
+- 3 g basil | 6 Basil Leafs, Torn
+- 2 tbsp tomato paste | 2 Tablespoons Tomato Paste
+- 1 cup red wine | 1 Cup Red Wine
+- 0.125 cup olive oil | 1/8 Cup Olive Oil
+- 0.25 tsp salt | Salt & Pepper to Taste
+- 0.25 tsp black pepper | Salt & Pepper to Taste
+
+### https://www.gordonramsay.com/gr/recipes/ramsay-in-10-shrimp-scampi-with-capellini-pasta/
+servings: 1
+minutes: 10
+meal: dinner
+desc: Angel hair pasta with garlic, chili and lemon-butter shrimp in a white wine and seafood stock sauce.
+- 150 g shrimp | 8-12 shrimp, peeled and de-veined
+- 115 g pasta | 115g angelhair or capellini pasta
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 3 clove garlic | 3 garlic cloves
+- 1 each shallot | 1 large shallot, diced finely
+- 1 tsp red pepper flakes | 2 tsp chili flakes
+- 1 each lemon | 2 lemons
+- 100 ml white wine | 100ml white wine
+- 2 tbsp caper | 2 tbsp capers
+- 60 g cherry tomato | 60g cherry tomatoes, halved
+- 100 ml fish stock | 100ml seafood stock
+- 55 g butter | 55g butter, cubed
+- 10 g parmesan | Parmesan, for grating
+- 2 g basil | 1 sprig of basil, picked
+- 0.25 tsp salt | Salt and fresh cracked black pepper, to taste
+- 0.25 tsp black pepper | Salt and fresh cracked black pepper, to taste
