@@ -2626,6 +2626,70 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/asparagus-w
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 - 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
 
+## gordon-ramsay-chicken-and-autumn-vegetable-pies | Chicken & Autumn Vegetable Pies | 3 | 55 | dinner | | Chicken pies with pancetta, leek, celeriac and squash in a sherry and crème fraîche sauce under puff pastry.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/chicken-and-autumn-vegetable-pies/
+- 50 g bacon | 50g pancetta, chopped
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 1 each leeks | 1 leek, trimmed and sliced
+- 200 g celeriac | 200g celeriac, peeled and cut into small cubes
+- 200 g winter-squash | 200g butternut squash, peeled and cut into small cubes
+- 1 g thyme | Handful of thyme sprigs, leaves only
+- 50 ml white-wine | 50ml dry sherry
+- 200 ml stock | 200ml chicken stock
+- 100 ml sour-cream | 100ml crème fraîche
+- 200 g flour | 200g puff pastry
+- 1 each eggs | 1 egg yolk, beaten with 1 tsp water
+- 250 g chicken-breast | 250g cooked chicken, cut into chunks
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-jerk-chicken | Jerk Chicken | 4 | 95 | dinner | | Chicken legs marinated in Scotch bonnet, thyme and warm jerk spices, then browned and finished in the oven.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/jerk-chicken/
+- 720 g chicken-thigh | 4 large chicken legs, skin on, cut into drumsticks and thighs and scored (meat estimated at 60%)
+- 3 tbsp olive-oil | Olive oil, for frying
+- 2 tbsp worcestershire | 2 tbsp Worcestershire sauce
+- 2 tbsp thyme | 5–7 thyme sprigs, leaves only (you will need about 2 tbsp)
+- 1 each habanero | 1–2 Scotch bonnet chillies, deseeded and finely chopped
+- 2 clove garlic | 2 garlic cloves, peeled and crushed
+- 1 tsp cloves | 1 tsp ground cloves
+- 1 tsp cinnamon | 1 tsp ground cinnamon
+- 1 tsp nutmeg | 1 tsp ground nutmeg
+- 2 tsp allspice | 2 tsp ground allspice
+- 0.25 tsp black-pepper | Freshly ground black pepper
+
+## gordon-ramsay-pimms-jellies | Pimm's Jellies | 6 | 210 | dessert | | Pimm's and lemonade jellies set with strawberries, orange and apple, served with a citrus mascarpone cream.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pimms-jellies/
+- 16 g gelatin | 8 sheets of leaf gelatine
+- 50 g sugar | 500ml lemonade (sugar content)
+- 200 g strawberries | 200g small strawberries, hulled
+- 2 each orange | 2 small oranges
+- 1 each apples | 1 Granny Smith apple, peeled, cored and quartered
+- 1 each lemon | Juice of 1 lemon
+- 200 ml sake | 200ml Pimm's No.1
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 125 g cream-cheese | 125g mascarpone cheese
+- 150 ml heavy-cream | 150ml double cream
+- 3 g mint | A few mint sprigs
+
+## gordon-ramsay-north-african-eggs | North African Eggs | 4 | 40 | breakfast,lunch | | Eggs baked in a cumin-spiced tomato, pepper and chili sauce, finished with cilantro and spring onion.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/north-african-eggs/
+- 3 tbsp olive-oil | Olive oil, for frying
+- 1 each onions | 1 onion, peeled and diced
+- 1 each bell-pepper | 1 red pepper, deseeded and diced
+- 1 each bell-pepper | 1 green pepper, deseeded and diced
+- 2 clove garlic | 2 garlic cloves, peeled and sliced
+- 1 each chiles | 1 red chilli, deseeded and chopped
+- 1 tsp cumin | 1 tsp cumin seeds
+- 5 each tomatoes | 5 ripe tomatoes, roughly chopped (add a pinch of sugar if the tomatoes aren’t quite ripe)
+- 4 each eggs | 4 eggs
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 1 tbsp cilantro | 1 tbsp chopped coriander leaves
+- 1 each scallions | 1 spring onion, trimmed and finely chopped
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
