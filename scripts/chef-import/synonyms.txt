@@ -595,3 +595,5 @@ escarole = endive
 mache = arugula
 honey dijon mustard = dijon
 chicken = chicken-thigh
+mixed herbs = oregano
+tomato passata = tomato-sauce
