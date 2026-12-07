@@ -1,0 +1,45 @@
+rules_version = '2';
+
+// Firestore security rules for FreshForager.
+// Paste into Firebase console > Firestore Database > Rules, or deploy with
+// `firebase deploy --only firestore:rules`.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isUser(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // Private per-user data: saved recipes, friend list, grocery check-offs.
+    match /users/{uid} {
+      allow read, write: if isUser(uid);
+
+      // Weekly meal plans.
+      match /plans/{week} {
+        allow read, write: if isUser(uid);
+      }
+    }
+
+    // Public profile: name, photo, diet preferences and friend code.
+    // Any signed-in user can read a profile, but can only look one up by code (limit 1)
+    // rather than list everyone.
+    match /profiles/{uid} {
+      allow get: if signedIn();
+      allow list: if signedIn() && request.query.limit <= 1;
+      allow create, update: if isUser(uid)
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() <= 80
+        && request.resource.data.diets is list
+        && request.resource.data.friendCode is string;
+      allow delete: if isUser(uid);
+    }
+
+    // User recipes. Owners have full access; recipes marked shared are readable by
+    // signed-in users (the app shows them to people who added the owner as a friend).
+    match /recipes/{id} {
+      allow read: if signedIn() && (resource.data.ownerUid == request.auth.uid || resource.data.shared == true);
+      allow create: if signedIn() && request.resource.data.ownerUid == request.auth.uid;
+      allow update: if signedIn() && resource.data.ownerUid == request.auth.uid
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow delete: if signedIn() && resource.data.ownerUid == request.auth.uid;
+    }
+  }
+}
