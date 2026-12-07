@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import { DIETS } from '../lib/diets.js'
+import { UNIT_SYSTEMS } from '../lib/units.js'
 import { useData } from '../state/DataContext.jsx'
 import SignInPrompt from '../components/SignInPrompt.jsx'
 
 export default function Settings() {
-  const { user, diets, setDiets, displayName, setDisplayName, signOut } = useData()
+  const { user, diets, setDiets, displayName, setDisplayName, signOut, unitSystem, setUnitSystem } = useData()
   const [name, setName] = useState(displayName)
   const [nameSaved, setNameSaved] = useState(false)
   const toggle = (id) => setDiets(diets.includes(id) ? diets.filter((d) => d !== id) : [...diets, id])
@@ -20,6 +21,18 @@ export default function Settings() {
             <label key={d.id} className="check diet-option">
               <input type="checkbox" checked={diets.includes(d.id)} onChange={() => toggle(d.id)} />
               <span><strong>{d.label}</strong><br /><span className="tiny muted">{d.desc}</span></span>
+            </label>
+          ))}
+        </div>
+      </section>
+      <section className="card">
+        <h2>Units</h2>
+        <p className="small muted">How ingredient amounts show in recipes and grocery lists. Weights become cups using each ingredient's own density.</p>
+        <div className="diet-options" role="radiogroup" aria-label="Units">
+          {UNIT_SYSTEMS.map((u) => (
+            <label key={u.id} className="check diet-option">
+              <input type="radio" name="units" value={u.id} checked={unitSystem === u.id} onChange={() => setUnitSystem(u.id)} />
+              <span><strong>{u.label}</strong><br /><span className="tiny muted">{u.desc}</span></span>
             </label>
           ))}
         </div>

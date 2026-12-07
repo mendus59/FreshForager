@@ -47,5 +47,80 @@ export function formatAmount(qty, unit) {
   if (unit === 'each') return q
   if (unit === 'g' && qty >= 1000) return `${formatQty(qty / 1000)} kg`
   if (unit === 'ml' && qty >= 1000) return `${formatQty(qty / 1000)} l`
+  if (unit === 'cup' && qty > 1.06) return `${q} cups`
   return `${q} ${unit}`
+}
+
+// ---- Measurement system (Settings > Units) ----
+// 'recipe' shows amounts as written; 'metric' uses grams and millilitres; 'us' uses
+// cups, tablespoons, teaspoons, ounces and pounds.
+export const UNIT_SYSTEMS = [
+  { id: 'recipe', label: 'As written', desc: 'Show each recipe in the units it was written in.' },
+  { id: 'metric', label: 'Metric', desc: 'Grams and millilitres. Spoon measures stay as they are.' },
+  { id: 'us', label: 'US cups', desc: 'Cups, tablespoons and teaspoons, with ounces and pounds for produce, meat and fish.' },
+]
+
+const ML_PER = { ml: 1, l: 1000, tsp: 5, tbsp: 15, cup: 240 }
+// Produce, meat and fish are bought and weighed, so US mode shows them in oz/lb.
+const WEIGH_CATS = new Set(['vegetable', 'fruit', 'mushroom', 'wild green', 'protein', 'seafood'])
+const LIQUID = /(^|-)(milk|cream|stock|broth|water|oil|vinegar|wine|juice|beer|cider|sake|syrup|molasses|agave|honey|kefir|buttermilk|half-and-half|sauce|liqueur|spirits|soda|coffee|tea|aminos)(-|$)/
+const NOT_LIQUID = /cheese|chocolate|powder|oil-butter|whipped|spray|deep-frying|ice-cream|condensed/
+
+export function isLiquid(ingredientId) {
+  return LIQUID.test(ingredientId) && !NOT_LIQUID.test(ingredientId)
+}
+
+// Grams per millilitre, from the ingredient's own cup/tbsp/tsp weight, or null.
+export function densityOf(ingredientId) {
+  const u = INGREDIENT_BY_ID[ingredientId]?.units || {}
+  if (u.cup) return u.cup / 240
+  if (u.tbsp) return u.tbsp / 15
+  if (u.tsp) return u.tsp / 5
+  return isLiquid(ingredientId) ? 1 : null
+}
+
+function usVolume(ml) {
+  if (ml >= 59) return { qty: ml / 240, unit: 'cup' }
+  if (ml >= 14) return { qty: ml / 15, unit: 'tbsp' }
+  return { qty: ml / 5, unit: 'tsp' }
+}
+
+function usWeight(grams) {
+  const oz = grams / 28.35
+  if (oz >= 15.5) return { qty: grams / 453.6, unit: 'lb' }
+  return { qty: oz >= 2 ? Math.round(oz) : oz, unit: 'oz' }
+}
+
+// Converts an amount into the chosen system. Count units (each, clove, can, ...) and
+// pinches never change; neither does anything already in the target system.
+export function convertAmount(ingredientId, qty, unit, system = 'recipe') {
+  const q = Number(qty) || 0
+  if (system === 'us') {
+    const density = densityOf(ingredientId)
+    const weigh = WEIGH_CATS.has(INGREDIENT_BY_ID[ingredientId]?.cat) && !isLiquid(ingredientId)
+    if (unit === 'g' || unit === 'kg') {
+      const grams = q * DEFAULT_UNIT_GRAMS[unit]
+      return density && !weigh ? usVolume(grams / density) : usWeight(grams)
+    }
+    if (unit === 'ml' || unit === 'l') return usVolume(q * ML_PER[unit])
+    return { qty: q, unit }
+  }
+  if (system === 'metric') {
+    if (unit === 'oz' || unit === 'lb') return { qty: q * DEFAULT_UNIT_GRAMS[unit], unit: 'g' }
+    if (unit === 'cup') {
+      if (isLiquid(ingredientId)) return { qty: q * 240, unit: 'ml' }
+      return { qty: q * gramsPerUnit(ingredientId, 'cup'), unit: 'g' }
+    }
+    return { qty: q, unit }
+  }
+  return { qty: q, unit }
+}
+
+// formatAmount after converting into `system`.
+export function displayAmount(ingredientId, qty, unit, system = 'recipe') {
+  const c = convertAmount(ingredientId, qty, unit, system)
+  if (system === 'metric' && (c.unit === 'g' || c.unit === 'ml') && c.qty >= 10 && c.qty < 1000) {
+    return `${Math.round(c.qty / (c.qty >= 100 ? 5 : 1)) * (c.qty >= 100 ? 5 : 1)} ${c.unit}`
+  }
+  return formatAmount(c.qty, c.unit)
 }

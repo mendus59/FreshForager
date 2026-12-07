@@ -6,7 +6,7 @@ import { nutritionForGrams, recipeNutrition, substituteRow } from '../lib/nutrit
 import { dietTags } from '../lib/diets.js'
 import { seasonality } from '../lib/recipes.js'
 import { currentMonth } from '../lib/season.js'
-import { formatAmount, toGrams } from '../lib/units.js'
+import { UNIT_SYSTEMS, displayAmount, toGrams } from '../lib/units.js'
 import { DAY_NAMES, MEALS, formatWeek, shiftWeek, weekKeyFor } from '../lib/week.js'
 import { newId } from '../lib/id.js'
 import { useData } from '../state/DataContext.jsx'
@@ -27,7 +27,7 @@ export default function Recipe() {
 
 function RecipeInner() {
   const { id } = useParams()
-  const { recipeById, saved, toggleSaved, plans, setPlan, deleteRecipe, user, importedLoading } = useData()
+  const { recipeById, saved, toggleSaved, plans, setPlan, deleteRecipe, user, importedLoading, unitSystem, setUnitSystem } = useData()
   const navigate = useNavigate()
   const recipe = recipeById[id]
   const [servings, setServings] = useState(null)
@@ -108,10 +108,15 @@ function RecipeInner() {
           <section className="card">
             <div className="section-head">
               <h2>Ingredients</h2>
+              <div className="amount-controls">
               <div className="stepper" aria-label="Servings">
                 <button type="button" onClick={() => setServings(Math.max(1, n - 1))} aria-label="Fewer servings">−</button>
                 <span>{n} serving{n === 1 ? '' : 's'}</span>
                 <button type="button" onClick={() => setServings(n + 1)} aria-label="More servings">+</button>
+              </div>
+              <select className="unit-select" value={unitSystem} onChange={(e) => setUnitSystem(e.target.value)} aria-label="Units">
+                {UNIT_SYSTEMS.map((u) => <option key={u.id} value={u.id}>{u.label}</option>)}
+              </select>
               </div>
             </div>
             <ul className="ingredient-list">
@@ -122,7 +127,7 @@ function RecipeInner() {
                 return (
                   <li key={row.index} className={row.substituted ? 'subbed' : ''}>
                     <div className="ing-line">
-                      <span><strong>{formatAmount(row.qty, row.unit)}</strong> <Link to={`/ingredient/${ing.id}`}>{ing.name.toLowerCase()}</Link>{row.prep ? <span className="muted">, {row.prep}</span> : null}
+                      <span><strong>{displayAmount(row.ingredientId, row.qty, row.unit, unitSystem)}</strong> <Link to={`/ingredient/${ing.id}`}>{ing.name.toLowerCase()}</Link>{row.prep ? <span className="muted">, {row.prep}</span> : null}
                         {ing.pnw && <span className="badge badge-pnw">PNW</span>}
                         {ing.months.includes(month) && !ing.staple && <span className="badge badge-season">in season</span>}
                         {row.substituted && <span className="badge">swap for {INGREDIENT_BY_ID[row.originalId].name.toLowerCase()}</span>}
@@ -139,6 +144,7 @@ function RecipeInner() {
                         options={options}
                         servings={n}
                         current={subs[row.index] || null}
+                        system={unitSystem}
                         onPick={(subId) => setSubs((s) => { const next = { ...s }; if (subId) next[row.index] = subId; else delete next[row.index]; return next })}
                       />
                     )}
@@ -166,7 +172,7 @@ function RecipeInner() {
   )
 }
 
-function SubTable({ original, options, servings, current, onPick }) {
+function SubTable({ original, options, servings, current, onPick, system }) {
   const rows = [
     { id: null, label: `${INGREDIENT_BY_ID[original.ingredientId].name} (original)`, row: original },
     ...options.map((o) => ({ id: o.id, label: INGREDIENT_BY_ID[o.id].name, note: o.note, row: substituteRow(original, o, original.qty) })),
@@ -184,7 +190,7 @@ function SubTable({ original, options, servings, current, onPick }) {
             return (
               <tr key={r.id || 'orig'} className={chosen ? 'chosen' : ''}>
                 <td>{r.label}{r.note && <div className="tiny muted">{r.note}</div>}</td>
-                <td>{formatAmount(r.row.qty, r.row.unit)}</td>
+                <td>{displayAmount(r.row.ingredientId, r.row.qty, r.row.unit, system)}</td>
                 {COMPARE.map(([k, label, d]) => <td key={label}>{round(nut[k] / servings, d)}</td>)}
                 <td>{chosen ? <span className="small">✓</span> : <button type="button" className="link-button small" onClick={() => onPick(r.id)}>Use</button>}</td>
               </tr>
