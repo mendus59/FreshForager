@@ -2398,3 +2398,81 @@ desc: A no-bake vanilla cheesecake on a gingernut base topped with peaches and s
 - 2 tsp vanilla extract | 2 tsp vanilla paste
 - 2 each peach | 2 ripe peaches, stoned and cut into wedges
 - 250 g strawberry | 250g strawberries, hulled and cut into quarters
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-spicy-sweet-potato-burgers
+servings: 4
+minutes: 130
+meal: lunch,dinner
+desc: Smoky sweet potato and bean burgers with chipotle lime mayo and avocado.
+- 600 g sweet potato | 2 large sweet potatoes (600g)
+- 800 g kidney bean | 2 x 400g can kidney beans, drained and rinsed
+- 75 g panko breadcrumb | 75g panko breadcrumbs
+- 80 g cashew | 80g roasted cashews, finely chopped
+- 1 tsp garlic powder | 1 tsp garlic powder
+- 2 tsp smoked paprika | 2 tsp hot smoked paprika
+- 1 tbsp cumin | 1 tbsp ground cumin
+- 0.5 tsp chili powder | ½ tsp ground chilli powder
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 1 tbsp vegetable oil | 1 tbsp vegetable oil
+- 140 g mayonnaise | 140g mayonnaise (or vegan mayo)
+- 30 g chiles | 30g chipotle in adobo, finely chopped
+- 0.5 each lime | Juice of ½ lime
+- 4 each burger bun | 4 toasted burger buns
+- 2 each avocado | 2 ripe avocado
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-baked-bananas-fruit-kebabs-and-smores
+servings: 6
+minutes: 50
+meal: dessert
+desc: Barbecue s'mores, chocolate-baked bananas and fruit skewers with honeyed cream.
+- 270 g cookie | 16 of your favourite choc dipped biscuits
+- 120 g marshmallow | 8 giant marshmallows
+- 4 each banana | 4 bananas
+- 220 g dark chocolate | 120g chocolate honeycomb, roughly chopped; 100g dark chocolate, roughly chopped
+- 200 ml heavy cream | 200ml double cream
+- 2 tbsp honey | 2 tbsp honey
+- 600 g strawberry | 600g assorted soft fruit, cut into bite size pieces (we used strawberries, mangoes, grapes and pineapple)
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-seared-tuna-taco
+servings: 2
+minutes: 40
+meal: lunch,dinner
+desc: Seared tuna tacos with chipotle avocado crema, pineapple salsa and pickled radishes.
+- 400 g tuna loin | 400g fresh tuna, cut into 1 inch slices
+- 4 g chili powder | 1 chipotle, ground to a rough powder
+- 1 g dried oregano | ½ tsp dried oregano
+- 2 each lime | Zest of 1 lime; Juice of ½ lime; Juice and zest of 1 lime
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 0.25 tsp salt | Salt to season
+- 12 each radish | 12 radishes, thinly sliced
+- 1 each jalapeno | 1 jalapeno, finely diced
+- 150 g pineapple | 150g fresh pineapple, diced
+- 3 tbsp cilantro | 3 tbsp coriander, finely chopped
+- 2 each avocado | 2 small ripe avocado
+- 100 ml sour cream | 100ml sour cream
+- 5 g chiles | 1 tsp chipotle in adobo
+- 150 g red cabbage | 150g red cabbage, finely shredded
+- 8 each corn tortilla | 8 medium Tortillas
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-meatball-and-mozzarella-sub
+servings: 4
+minutes: 60
+meal: lunch,dinner
+desc: Beef and sausage meatballs in smoky barbecue tomato sauce, in rolls with melted scamorza.
+- 350 g ground beef | 350g minced beef (15% fat)
+- 150 g sausage meat | 150g sausage meat
+- 2 g rosemary | 2 sprigs rosemary, finely chopped
+- 1 tsp onion powder | 1 tsp onion powder
+- 1 tsp garlic powder | 1 tsp garlic powder
+- 30 g parmesan | 30g parmesan cheese, finely grated
+- 20 g breadcrumb | 20g dried breadcrumbs
+- 2 tbsp milk | 2 tbsp milk
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 4 clove garlic | 4 garlic cloves, finely sliced
+- 400 ml passata | 400ml passata
+- 100 ml barbecue sauce | 100ml BBQ sauce
+- 1 tsp chili flake | 1 tsp chilli flakes
+- 4 each sub roll | 4 sub rolls
+- 2 tbsp butter | 2 tbsp butter, softened
+- 200 g scamorza | 200g sliced scarmoza
