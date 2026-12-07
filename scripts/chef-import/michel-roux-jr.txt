@@ -1158,3 +1158,77 @@ desc: Chicken pieces braised in a sharp rosé vinegar and tomato sauce with soft
 - 150 ml chicken stock | 150ml chicken stock
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-grilled-asparagus-with-hazelnuts-and-radishes-with-cevelle-de-canut
+servings: 4
+minutes: 30
+meal: lunch,side
+desc: Charred asparagus with a toasted hazelnut dressing, plus radishes with a herby goat cheese dip.
+- 420 g asparagus | 28 green asparagus
+- 80 g hazelnut | 80g peeled hazelnuts, toasted
+- 4 tbsp hazelnut oil | 4 tbsp hazelnut oil
+- 1 each red onion | 1 red onion
+- 2 each scallion | 2 new season onions, finely chopped
+- 2 tbsp red wine vinegar | 1 tbs red wine vinegar; 1 tbsp red wine vinegar
+- 5 tbsp olive oil | 2 tbsp olive oil; 3 tbsp extra virgin olive
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 300 g radish | 2 bunches radishes, washed well
+- 150 g goat cheese | 150g soft fresh goat cheese (brousse de chevre)
+- 150 g creme fraiche | 150g crème fraiche, finely chopped
+- 1 tbsp chives | 1 tbsp chives, finely chopped
+- 1 tbsp tarragon | 1 tbsp tarragon, finely chopped
+- 1 tbsp parsley | 1 tbsp flat leaf parsley
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-poached-peaches-with-langue-du-chat
+servings: 6
+minutes: 55
+meal: dessert
+desc: Peaches poached in a rosemary and orange syrup, served with crisp vanilla langue de chat cookies.
+- 6 each peach | 6 peaches
+- 185 g sugar | 400g caster sugar (poaching syrup; mostly not eaten, 60g counted); 125g sugar
+- 1 g rosemary | 2 twigs of rosemary
+- 1 each orange | 3 strips of orange peel
+- 125 g butter | 125g butter softened
+- 3 each egg white | 3 egg whites
+- 185 g flour | 185g flour
+- 1 tsp vanilla extract | Scraped out seeds of a vanilla pod
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-tomato-veloute-with-pistou
+servings: 6
+minutes: 60
+meal: lunch,dinner
+desc: A silky tomato and red pepper soup finished with a bright basil and garlic pistou.
+- 205 ml olive oil | 3 tbsp extra virgin olive oil; 160ml extra virgin olive oil
+- 1 each onion | 1 large onion, finely diced
+- 4 clove garlic | 2 cloves garlic, finely chopped; 2 small cloves garlic, peeled
+- 1500 g tomato | 1.5kg ripe tomatoes, roughly chopped
+- 1 each red bell pepper | 1 large red pepper, diced
+- 0.75 tsp chili powder | A generous pinch of piment d'espelette; ½ tsp piment d'espelette
+- 500 ml vegetable stock | 500ml vegetable stock
+- 1.5 tsp salt | 1 tbsp course sea salt; Salt and freshly ground pepper to season
+- 0.25 tsp black pepper | Salt and freshly ground pepper to season
+- 200 g basil | 200g basil leaves
+- 0.5 each lemon | Zest of ½ lemon (optional)
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-poached-chicken-salad-with-sauce-mousquetaire
+servings: 6
+minutes: 120
+meal: lunch
+desc: Poached chicken dressed with sauce mousquetaire, a mustardy mayonnaise sharpened with shallots and reduced red wine.
+- 1100 g chicken breast | 1.8-2kg whole chicken (meat estimated at 60%)
+- 1 each leek | Bouquet garni made with - leek, bay leaf, thyme, parsley stalks (tied together with a string)
+- 0.5 g bay leaf | Bouquet garni made with - leek, bay leaf, thyme, parsley stalks (tied together with a string)
+- 1 each onion | 1 onion, peeled and halved
+- 1 each carrot | 1 carrot, peeled and trimmed
+- 3 each celery | 3 stalks celery, trimmed and cut into 4 inch lengths
+- 0.25 tsp black pepper | 10 white peppercorns; 10 black peppercorns; Salt & Black pepper
+- 0.25 tsp salt | Salt to season; Salt & Black pepper
+- 2 each shallot | 2 banana shallots, peeled and finely chopped
+- 60 ml red wine | 125ml red wine (reduced; counted at half)
+- 60 ml beef stock | 125ml veal stock (reduced; counted at half)
+- 0.1 tsp chili powder | Good pinch of piment d'espelette
+- 2 each egg yolk | 2 free-range egg yolks
+- 1 tbsp dijon mustard | 1 tbsp dijon mustard
+- 1 tbsp white wine vinegar | 1 tbsp white wine vinegar
+- 150 ml vegetable oil | 250ml vegetable oil (sauce makes extra)

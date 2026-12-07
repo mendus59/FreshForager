@@ -588,3 +588,4 @@ chocolate hazelnut spread = chocolate-chips
 fig jam = jam
 monkfish = cod
 creme de cassis = sake
+hazelnut oil = olive-oil
