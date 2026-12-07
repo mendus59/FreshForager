@@ -2395,14 +2395,14 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/indulgent-m
 - 185 g butter | 125g butter; 60g butter, cubed
 - 1 each eggs | 1 egg
 - 250 g flour | 250g plain flour, plus extra for dusting
-- 400 g dark-chocolate | 400g plain chocolate, broken up
+- 400 g chocolate-chips | 400g plain chocolate, broken up
 - 8 tbsp heavy-cream | 8 tbsp double cream
 - 100 g peanuts | 100g salted peanuts, roughly chopped
 
 ## gordon-ramsay-coffee-and-chocolate-cups | Coffee & Chocolate Cups | 4 | 20 | dessert | | No-bake mocha mascarpone pots topped with cream, grated dark chocolate and crushed amaretti.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/coffee-and-chocolate-cups/
-- 100 g dark-chocolate | 100g good-quality dark chocolate (about 60–65% cocoa solids); a little dark grated chocolate
+- 100 g chocolate-chips | 100g good-quality dark chocolate (about 60–65% cocoa solids); a little dark grated chocolate
 - 125 g cream-cheese | 125g mascarpone
 - 2 tbsp powdered-sugar | 2 tbsp icing sugar
 - 4 tbsp coffee | 4 tbsp strong espresso coffee, cooled
@@ -2834,7 +2834,7 @@ chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pop-power-chocolate-brownies/
 - 115 g butter | 115g butter, plus a little extra for greasing
 - 300 g sugar | 300g caster sugar
-- 225 g dark-chocolate | 225g dark chocolate
+- 225 g chocolate-chips | 225g dark chocolate
 - 75 g flour | 75g plain flour
 - 0.1 tsp salt | Pinch of salt
 - 1 tsp vanilla | 1 tsp vanilla extract
@@ -2858,6 +2858,979 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crazy-stick
 - 600 g pork-shoulder | 1kg rack of pork spare ribs (meat estimated at 60%)
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-white-bean-soup-with-mackerel-red-peppers-and-sherry-on | White Bean Soup with Mackerel, Red Peppers and Sherry on Toast | 3 | 40 | lunch | | A velvety white bean soup with grilled bread, roasted red peppers and pan-crisped mackerel.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-white-bean-soup-with-mackerel-red-peppers-and-sherry-on-toast
+- 1 each onions | 1 white onion, diced
+- 2 clove garlic | 2 garlic cloves, finely sliced
+- 6 tbsp olive-oil | 50ml olive oil; 2 tbsp olive oil; 2 tbsp olive oil
+- 800 g white-beans | 2 tins of white beans (400g each), drained
+- 50 ml white-wine | 50ml white wine
+- 1 tsp thyme | 1 tsp thyme
+- 0.25 tsp salt | Sea salt and black pepper
+- 0.25 tsp black-pepper | Sea salt and black pepper
+- 190 ml stock | 190ml chicken stock (or vegetable stock)
+- 50 ml heavy-cream | 50ml cream
+- 100 g butter | 100g unsalted butter, cubed
+- 200 g sourdough | Loaf of crusty white bread (counted at 200g)
+- 200 g mackerel | 1 mackerel, gutted (fillets estimated at 200g)
+- 300 g bell-pepper | Small jar of roasted red peppers (approx. 300g)
+- 1 each lemon | 1 lemon, juiced
+- 50 ml white-wine | 50ml sherry
+- 1 tsp parsley | 1 tsp parsley, roughly chopped
+
+## marcus-wareing-zesty-meatballs-in-citrus-tomato-sauce | Zesty Meatballs in Citrus Tomato Sauce | 4 | 45 | dinner | | Pork meatballs fried golden, then simmered in a tangy orange and lemon tomato sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-zesty-meatballs-in-citrus-tomato-sauce
+- 1 each onions | 1 onion, finely chopped
+- 1 g bay-leaves | 3 bay leaves
+- 1 each orange | 1 orange
+- 2 each lemon | 2 lemons
+- 150 g tomatoes | 1 large ripe tomato, chopped
+- 400 g canned-tomatoes | 1 tin of chopped tomatoes
+- 100 ml tomato-sauce | 100ml tomato passata
+- 1 tbsp tomato-paste | Tomato paste
+- 0.25 tsp salt | Sea salt and black pepper
+- 0.25 tsp black-pepper | Sea salt and black pepper
+- 0.25 tsp red-wine-vinegar | Dash sherry vinegar
+- 0.5 tsp oregano | Pinch mixed green herbs; Pinch mixed herbs
+- 0.25 tsp chili-flakes | Pinch chilli flakes
+- 500 g ground-pork | 500g pork mince
+- 100 g panko | 100g breadcrumbs
+- 1 each eggs | 1 egg
+- 2 g rosemary | Rosemary, finely chopped
+- 2 tbsp butter | Butter
+- 3 tbsp vegetable-oil | Some oil for frying
+- 2 tbsp flour | A good sprinkling of flour
+
+## marcus-wareing-white-asparagus-with-spanish-ham-and-a-warm-hazelnut-dr | White Asparagus with Spanish Ham and a Warm Hazelnut Dressing | 2 | 30 | lunch | | Blanched and charred white asparagus with Serrano ham, croutons and a warm hazelnut dressing.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-white-asparagus-with-spanish-ham-and-a-warm-hazelnut-dressing
+- 220 g asparagus | 10-12 stalks of white asparagus
+- 3 tbsp olive-oil | Extra virgin olive oil; Drizzle of virgin olive oil
+- 1 each lemon | 1 lemon (optional)
+- 0.25 tsp salt | Sea salt
+- 0.25 tsp black-pepper | Black pepper
+- 40 g prosciutto | Serrano ham
+- 100 g sourdough | 1 fresh white baguette (croutons, counted at 100g)
+- 50 g hazelnuts | 50g hazelnuts
+- 1 tsp white-vinegar | 1 tsp white wine vinegar
+- 1 tsp dijon | 1 tsp Wholegrain mustard
+- 1 tsp dijon | 1 tsp Dijon mustard
+- 5 g parsley | Small handful fresh parsley
+- 1 tsp honey | Honey
+
+## marcus-wareing-mediterranean-veg-bbq-with-tomato-salad-and-harissa-yog | Mediterranean Veg BBQ with Tomato Salad and Harissa Yoghurt | 4 | 60 | dinner | | Charred Mediterranean vegetables with a tomato salad and spicy harissa yogurt for dipping.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-mediterranean-veg-bbq-with-tomato-salad-and-harissa-yoghurt
+- 3 tbsp olive-oil | Extra virgin olive oil
+- 0.25 tsp salt | Sea salt and black pepper
+- 0.25 tsp black-pepper | Sea salt and black pepper
+- 1 tbsp balsamic | Balsamic vinegar
+- 300 g carrots | 4 purple carrots, unpeeled, sliced in half lengthways
+- 3 g rosemary | A few sprigs fresh rosemary
+- 2 g thyme | Thyme or oregano (optional)
+- 12 clove garlic | 2 cloves garlic, smashed; 1 whole bulb garlic, halved
+- 5 each artichokes | 5 whole artichokes
+- 6 each scallions | 6 spring onions, outer layer peeled
+- 450 g green-bell-pepper | 3 medium green peppers, whole
+- 1 each lemon | 1 fresh lemon
+- 1 each eggplant | 1 aubergine, sliced in half lengthways and scored diagonally
+- 400 g cherry-tomatoes | 400g cherry vine tomatoes
+- 2 each shallots | 2 shallots, finely sliced
+- 1 tsp capers | 1 tsp capers
+- 500 g greek-yogurt | 500g natural yoghurt
+- 2.5 tbsp chili-powder | 2-3 tbsp harissa paste
+
+## marcus-wareing-padron-peppers | Padrón Peppers | 2 | 5 | side,snack | | Blistered Padrón peppers charred quickly in a hot pan with olive oil and sea salt.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-padron-peppers
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 180 g green-bell-pepper | 180g Padrón peppers
+- 0.25 tsp salt | Coarse sea salt
+
+## marcus-wareing-tomato-toast | Tomato Toast | 4 | 15 | snack,breakfast | | Grated tomato pulp and garlic spooned over crisp oil-fried bread.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-tomato-toast
+- 250 g sourdough | 1 loaf of rustic bread or baguette
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 600 g tomatoes | 3 large heirloom tomatoes, halved
+- 2 clove garlic | 2 garlic cloves
+- 0.25 tsp salt | Salt and black pepper
+- 0.25 tsp black-pepper | Salt and black pepper
+
+## marcus-wareing-baked-eggs-and-creamed-spinach-chorizo-and-parmesan | Baked Eggs and Creamed Spinach, Chorizo and Parmesan | 4 | 40 | breakfast | | Eggs baked in a cheesy spinach béchamel with chorizo, served with garlicky grilled baguette.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-baked-eggs-and-creamed-spinach-chorizo-and-parmesan
+- 200 ml milk | 200ml milk
+- 1 tsp nutmeg | ½ nutmeg, for grating
+- 50 g butter | 50g unsalted butter
+- 2 tbsp flour | 2 tbsp plain flour
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 120 g sour-cream | 120g crème fraîche
+- 30 g parmesan | 30g Parmesan cheese
+- 2 tsp dijon | 2 tsp Dijon mustard
+- 1 tbsp olive-oil | 1 tbsp olive oil, plus extra for drizzling
+- 300 g spinach | 300g baby leaf spinach, washed
+- 4 each eggs | 4 eggs
+- 60 g chorizo | ¼ Chorizo sausage, or to taste
+- 0.5 each shallots | ½ shallot, finely sliced
+- 250 g sourdough | 1 baguette
+- 2 clove garlic | 2 cloves garlic
+- 5 g parsley | Fresh parsley, for garnishing
+
+## marcus-wareing-apple-and-membrillo-tart-and-spanish-iced-coffee | Apple and Membrillo Tart and Spanish Iced Coffee | 2 | 45 | dessert | | Quince-glazed apple tart on puff pastry, served with a spiced Spanish iced coffee.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-apple-and-membrillo-tart-and-spanish-iced-coffee
+- 160 g flour | 1 pack ready-rolled all-butter puff pastry (half used; counted at 160g)
+- 1 each eggs | 1 egg yolk
+- 1 tbsp ghee | 1 tbsp pork fat or butter
+- 50 g jam | 50g membrillo (quince purée)
+- 25 ml sake | 25ml brandy
+- 20 g butter | 20g butter, cubed
+- 2 each apples | 2 Braeburn or Pink lady apples, halved and cored
+- 30 ml coffee | 1 espresso shot
+- 1 tbsp milk | 1 dash semi-skimmed milk
+- 1 tbsp heavy-cream | Condensed milk
+- 0.5 tsp cinnamon | ½ tsp cinnamon
+- 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
+- 0.25 tsp salt | 1 pinch salt
+
+## marcus-wareing-peppered-sardines-on-toast-with-a-green-olive-sauce | Peppered Sardines on Toast with a Green Olive Sauce | 4 | 30 | lunch | | Pepper-crusted grilled sardines on garlicky toast over a smooth green olive sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-peppered-sardines-on-toast-with-a-green-olive-sauce
+- 400 g sardines | 8 fresh sardines, butterflied (meat estimated at 400g)
+- 100 ml olive-oil | 50ml extra virgin olive oil; 50ml olive oil
+- 0.5 tsp salt | sea salt; 2 tsp Maldon salt (mostly crust; counted at 1/2 tsp)
+- 2 tbsp black-pepper | 2 tbsp black peppercorns
+- 1 tbsp black-pepper | 1 tbsp pink peppercorns
+- 0.5 tsp black-pepper | 1/2 tsp white peppercorns
+- 1 tsp coriander-seed | 1 tsp coriander seeds
+- 200 g olives | 200g fresh pitted green olives
+- 8 clove garlic | 4 garlic cloves; 1 garlic bulb, cut in half (rubbed on toast; counted at 4 more)
+- 0.5 each lemon | juice of 1/2 lemon
+- 200 ml stock | 200g warm (not hot) white chicken stock
+- 10 g parsley | Sprigs of parsley, roughly chopped
+- 200 g sourdough | 4 large slices of rustic bread
+
+## marcus-wareing-ham-and-clams | Ham and Clams | 2 | 20 | dinner | | Clams and Serrano ham simmered in sherry and herbs, finished with a lemony fish stock sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ham-and-clams
+- 10 clove garlic | 1 large head of garlic, unpeeled, sliced horizontally in half
+- 1 each shallots | 1 shallot, finely sliced
+- 70 g prosciutto | 1 packet Serrano ham or bacon, finely sliced
+- 3 tbsp olive-oil | Extra virgin olive oil
+- 125 g clams | 500g whole clams, washed (meat estimated at 25%)
+- 60 ml white-wine | Sherry
+- 2 g parsley | Fresh parsley, finely diced
+- 2 g marjoram | Fresh marjoram, finely diced
+- 1 g thyme | Fresh thyme, finely diced
+- 100 ml stock | 100ml fish stock
+- 1 each lemon | 1 lemon, halved
+- 0.25 tsp salt | Sea salt
+- 0.25 tsp black-pepper | Freshly cracked black pepper
+
+## marcus-wareing-gambas-with-smoked-garlic | Gambas with Smoked Garlic | 4 | 10 | dinner | | Prawns seared hard with smoked garlic and pickled chillies, finished with brandy and lemon.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-gambas-with-smoked-garlic
+- 2 tbsp olive-oil | Extra virgin olive oil (enough to coat the bottom of the pan)
+- 330 g shrimp | 600g King Prawns, unpeeled (meat estimated at 55%)
+- 0.25 tsp salt | Sea Salt
+- 10 clove garlic | 1 large head garlic, sliced in half horizontally, skin on
+- 60 g chiles | 10-12 pickled chilli peppers
+- 1 tbsp sake | Glug of Brandy
+- 1 each lemon | Fresh lemon
+
+## marcus-wareing-paella | Paella | 8 | 45 | dinner | | A big Spanish saffron rice pan layered with chorizo, fish and shellfish.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-paella
+- 1 each onions | 1 large onion, peeled, chopped and diced
+- 10 clove garlic | 1 bulb of garlic, finely sliced
+- 600 g chorizo | 600g of chorizo chopped
+- 1 each bell-pepper | 1 red pepper, roughly chopped
+- 2 tsp paprika | 2 tsp paprika
+- 1000 g rice | 1kg Paella Rice
+- 1000 g tomatoes | 8 tomatoes
+- 1 tbsp lemon | Squeeze of lemon juice
+- 2 tbsp white-wine | Glug of dry sherry
+- 0.25 tsp saffron | Large pinch of saffron
+- 3000 ml stock | 3 litres of fish stock
+- 150 g mussels | 600g mussels, cleaned (meat estimated at 25%)
+- 600 g cod | 600g white fish (such as hake), skinned and cut into bite sized pieces
+- 330 g shrimp | 600g raw prawns, shell and head on (meat estimated at 55%)
+- 300 g squid | 2 whole squid, cleaned and cut into rings
+- 10 g parsley | Small bunch of flat-leaf parsley, finely chopped
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black-pepper | Salt and Pepper
+- 2 tbsp olive-oil | Glug of olive oil
+
+## marcus-wareing-almond-olive-oil-and-rosemary-cake | Almond, Olive Oil and Rosemary Cake | 12 | 55 | dessert | | A citrus and rosemary almond cake with polenta and olive oil, topped with an orange glaze and candied fruit.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-almond-olive-oil-and-rosemary-cake
+- 4 each eggs | 4 eggs
+- 350 g sugar | 200g caster sugar (plus sugar for the glaze)
+- 2 each lemon | Grated zest and juice of 2 lemons
+- 100 ml olive-oil | 100ml olive oil
+- 100 g butter | 100g butter, melted, plus extra for greasing
+- 250 g almond-flour | 200g ground almonds (plus almonds for topping)
+- 50 g polenta | 50g polenta
+- 50 g flour | 50g plain flour
+- 1 tsp baking-powder | 1 tsp baking powder
+- 2 tsp rosemary | 2 tsp finely chopped rosemary leaves
+- 100 g cherries | 100g glace cherries, cut in half
+- 100 g raisins | 100g glace fruit such as orange, lemon, mandarin slices
+- 2 each orange | 2 oranges, juice and zest
+- 2 tbsp honey | 2 tbsp honey
+
+## marcus-wareing-sobrasada-sausage-rolls-with-sun-dried-tomato-ketchup | Sobrasada Sausage Rolls with Sun-dried Tomato Ketchup | 4 | 30 | snack | | Flaky pork and sobrasada sausage rolls served with a tangy sun-dried tomato ketchup.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-sobrasada-sausage-rolls-with-sun-dried-tomato-ketchup
+- 400 g ground-pork | 400g pork mince
+- 100 g chorizo | 100g Sobrasada sausage (spicy or mild)
+- 1 tsp fennel-seed | 1 tsp fennel seeds
+- 0.5 tsp paprika | ½ tsp paprika (spicy or mild)
+- 320 g flour | 1 sheet pre-rolled puff pastry
+- 1 tsp dijon | Dijon mustard
+- 2 each eggs | 2 eggs
+- 0.25 tsp salt | Fresh sea salt
+- 0.25 tsp black-pepper | Freshly cracked black pepper
+- 150 g tomatoes | 1 jar sundried tomatoes, keep the oil (ketchup makes extra; counted at 150g)
+- 300 g bell-pepper | 4 roasted red peppers, jarred
+- 1 tbsp balsamic | 1 glug balsamic vinegar
+- 1 tbsp olive-oil | 1 splash olive oil
+
+## marcus-wareing-roasted-red-pepper-rocket-cashew-and-burrata-flatbreads | Roasted Red Pepper, Rocket, Cashew and Burrata Flatbreads | 4 | 60 | lunch,dinner | | Homemade flatbreads topped with roasted peppers, cashews, creamy burrata and rocket.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-roasted-red-pepper-rocket-cashew-and-burrata-flatbreads
+- 160 g bell-pepper | 160g roasted red peppers or piquillo peppers, drained and roughly chopped
+- 50 g cashews | 50g cashew nuts, roasted and roughly chopped
+- 150 g mozzarella | 150g burrata cheese
+- 30 g cilantro | 30g fresh coriander, finely sliced
+- 0.5 tsp paprika | Paprika
+- 0.75 tsp salt | Sea salt and freshly ground black pepper; ½ tsp table salt
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 40 g arugula | 40g rocket
+- 250 g flour | 250g strong white bread flour, plus extra for dusting
+- 1 tsp sugar | 1 tsp caster sugar
+- 2 tbsp olive-oil | 2 tbsp olive oil, plus extra for greasing and drizzling
+
+## marcus-wareing-stuffed-courgette-flowers-with-light-prawn-mousse | Stuffed Courgette Flowers with Light Prawn Mousse | 2 | 25 | lunch,dinner | | Courgette flowers filled with a light prawn mousse, steamed and served on soft cheese with honey.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-stuffed-courgette-flowers-with-light-prawn-mousse
+- 30 g zucchini | 6 courgette flowers
+- 280 g ricotta | 280g cow cheese / 280g fresco soft cheese
+- 150 ml heavy-cream | 75ml cream; 75ml cream
+- 5 g parsley | Herbs
+- 1 tbsp honey | Honey
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 200 g shrimp | 200g raw tiger prawns, peeled and deveined
+- 1 each egg-whites | 1 egg white
+- 1 tsp lemon | Lemon juice
+
+## marcus-wareing-steak-pintxos-with-green-olive-sauce | Steak Pintxos with Green Olive Sauce | 2 | 25 | snack,lunch | | Seared steak on toasted bread with green olive sauce, finished with skewered pickles and chillies.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-steak-pintxos-with-green-olive-sauce
+- 4 tbsp olive-oil | 2 tbsp olive oil; 2 tbsp of olive oil
+- 400 g steak | 2 beef steaks (estimated at 200g each)
+- 20 g butter | 2 knobs of butter
+- 100 g sourdough | 2 slices of rustic bread
+- 75.0 g red-onion | 1/2 red onion, diced
+- 150 g olives | 150g green olives, pitted; Olives, pitted
+- 0.25 tsp chili-flakes | Chilli flakes
+- 1 tsp red-wine-vinegar | Splash of red wine vinegar
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 2 g parsley | Sprig of parsley
+- 2 g mint | Sprig of mint
+- 2 g cilantro | Sprig of coriander
+- 30 g pickles | Pickles
+- 20 g chiles | Chillies
+
+## marcus-wareing-spanish-tortilla-with-alioli | Spanish Tortilla with Alioli | 6 | 70 | lunch,dinner | | A thick Spanish potato and pepper omelette served with a garlicky egg-yolk alioli.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-spanish-tortilla-with-alioli
+- 2 each onions | 2 white onions, peeled and finely sliced
+- 4 tbsp olive-oil | 250ml of olive oil (mostly for confit and alioli; counted at 4 tbsp)
+- 650 g potatoes | 3 potatoes (650g) peeled and finely sliced
+- 300 g green-bell-pepper | 2 green romero peppers
+- 15 g chiles | 1 red chilli
+- 8 each eggs | 8 large eggs
+- 20 g parmesan | Hard cheese, finely grated
+- 1 tsp oregano | Dried herbs
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 2 clove garlic | 2 garlic cloves
+- 2 each eggs | 2 egg yolks
+- 1 tsp dijon | 1 tsp Dijon mustard
+
+## marcus-wareing-chargrilled-squid-with-courgettes-white-beans-and-lemon | Chargrilled Squid with Courgettes, White Beans and Lemon Dressing | 4 | 30 | lunch,dinner | | Chargrilled squid on courgettes and white beans with a bright lemon dressing.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-chargrilled-squid-with-courgettes-white-beans-and-lemon-dressing
+- 2 each lemon | 2 lemons, zested and juiced
+- 5 tbsp olive-oil | 4 tbsp extra virgin olive oil, plus extra for drizzling
+- 1 tsp black-pepper | Mixed peppercorns, crushed
+- 2 clove garlic | 2 garlic cloves, finely grated
+- 0.5 tsp fennel-seed | Pastis or ½ tsp fennel seeds, toasted and finely crushed
+- 500 g squid | 5 squid tubes, cleaned
+- 400 g zucchini | 2 courgettes, cut into 5 mm-thick diagonal slices
+- 400 g white-beans | 400g white beans, drained
+- 2 each shallots | Spring onions, chopped or 2 shallots, finely diced
+- 2 tbsp parsley | 2 tbsp chopped flat-leaf parsley
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## marcus-wareing-whole-roasted-john-dory-with-potato-salad | Whole Roasted John Dory with Potato Salad | 4 | 40 | dinner | | Whole John Dory cooked over fire with fennel and lemon, served with a tangy potato salad.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-whole-roasted-john-dory-with-potato-salad
+- 2 each fennel | 2 fennel, with fronds and roots
+- 4 clove garlic | 4 garlic cloves
+- 2 g rosemary | Sprig of rosemary
+- 1 tbsp ghee | Pork Fat or Olive Oil
+- 500 g cod | 1 John Dory, gutted (fillets estimated at 500g)
+- 2 each lemon | 2 lemons, one sliced into rounds and one cut into wedges
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 800 g potatoes | 800g cooked potatoes, quartered
+- 40 g pickles | Handful of gherkins, chopped
+- 2 tsp capers | 2 tsp capers
+- 3 tbsp mayonnaise | 2-4 tbsp mayonnaise (to taste)
+
+## marcus-wareing-pan-fried-hake-with-capers-chargrilled-artichokes-and-b | Pan-Fried Hake with Capers, Chargrilled Artichokes and Brown Butter Sauce | 1 | 15 | dinner | | Crisp-skinned pan-fried hake with chargrilled artichokes, capers and a nutty brown butter sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pan-fried-hake-with-capers-chargrilled-artichokes-and-brown-butter-sauce
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 170 g cod | 1 boneless hake fillet, skin on
+- 50 g butter | 50g butter, diced
+- 0.5 each lemon | Grated zest and juice of ½ lemon
+- 200 g artichokes | 8 artichoke hearts in oil, drained and quartered
+- 2 tbsp capers | 2 tbsp capers, chopped
+- 1 tbsp parsley | 1 tbsp chopped flat-leaf parsley
+- 0.25 tsp salt | Sea salt
+
+## marcus-wareing-honey-glazed-poussin-with-mallorca-inspired-salad | Honey-Glazed Poussin with Mallorca-Inspired Salad | 2 | 50 | dinner | | Honey-glazed spiced barbecued poussin with a crisp Mallorcan-style salad and mustard vinaigrette.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-honey-glazed-poussin-with-mallorca-inspired-salad
+- 540 g chicken-thigh | 2 poussins (meat estimated at 60%)
+- 75 g honey | 75g honey
+- 1 tbsp black-pepper | Mixed peppercorns
+- 0.5 tsp salt | Orange and chilli salt; Pinch of orange and chilli salt
+- 0.25 tsp chili-flakes | Orange and chilli salt (chilli part)
+- 2 tsp oregano | Dried mixed herbs; Mixed herbs
+- 1 tbsp paprika | Paprika
+- 300 g romaine | 1 Romaine lettuce, shredded
+- 300 g cucumber | 1 Cucumber, roughly chopped
+- 300 g green-bell-pepper | 2 Green Peppers, roughly chopped
+- 0.5 each fennel | ½ fennel, finely sliced
+- 1 each onions | 1 small onion, sliced
+- 150 g tomatoes | 1 large tomato
+- 5 g chives | ½ bunch of chives, finely chopped
+- 2 tsp dijon | 2 tsp wholegrain mustard
+- 1 tbsp white-vinegar | 1 tbsp white wine vinegar
+- 75 ml olive-oil | 75ml extra virgin olive oil
+- 0.25 tsp black-pepper | Salt and Pepper
+
+## marcus-wareing-bbqd-pork-chops-with-spring-onions-and-salsa-verde | BBQ'd Pork Chops with Spring Onions and Salsa Verde | 2 | 30 | dinner | | Barbecued pork chops on a wine broth with charred spring onions, chickpeas, artichokes and salsa verde.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-bbqd-pork-chops-with-spring-onions-and-salsa-verde
+- 400 g pork-chops | 2 large pork chops (meat estimated at 400g)
+- 7 each scallions | 6-8 spring onions, whole
+- 150 g artichokes | Artichokes (cooked), sliced in half
+- 240 g chickpeas | Chickpeas, tinned or bottled
+- 10 g anchovies | Some sliced anchovies to garnish
+- 4 tbsp olive-oil | Olive oil (marinade, stock, salsa verde and garnish)
+- 2 tbsp dijon | 2 tbsp dijon mustard
+- 1.5 each lemon | Juice of 1 lemon; Juice of ½ lemon
+- 0.5 tsp salt | Salt and pepper; Generous pinch of sea salt
+- 0.25 tsp black-pepper | Salt and pepper; a twist of pepper
+- 0.25 tsp fennel-seed | Pinch fennel seeds
+- 1 each onions | 1 small white onion, or 1/2 large white onion, sliced
+- 3 clove garlic | 3 cloves garlic, sliced
+- 2 g rosemary | 2 sprigs fresh rosemary
+- 140 ml white-wine | 125ml white wine; Splash white wine
+- 125 ml stock | 125ml chicken stock
+- 10 g mint | Mint
+- 5 g oregano | Oregano
+- 10 g parsley | Parsley
+- 10 g basil | Basil
+- 1 tbsp capers | 1 tbsp capers in brine
+
+## marcus-wareing-chilled-tomato-soup-with-crab-and-quick-pickled-cucumbe | Chilled Tomato Soup with Crab and Quick Pickled Cucumber | 8 | 30 | lunch | | A chilled tomato and almond soup topped with crab and a quick pickled cucumber salad.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-chilled-tomato-soup-with-crab-and-quick-pickled-cucumber
+- 900 g tomatoes | 2 ripe plum tomatoes, chopped; 4 large heritage tomatoes, chopped
+- 100 ml tomatoes | 100ml tomato juice
+- 1 tbsp tomato-paste | 1 tbsp tomato puree
+- 1 tsp paprika | 1 tsp smoked paprika
+- 30 g almonds | 30g toasted flaked almonds
+- 1 tbsp red-wine-vinegar | 1 tbsp sherry vinegar
+- 160 g sourdough | 4 thick slices white bread, sliced and crusts removed
+- 10 g basil | Small bunch basil, chopped
+- 105 ml olive-oil | 75ml olive oil; 1 tbsp olive oil; Glug of extra virgin olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 300 g cucumber | 1 cucumber, finely sliced
+- 2 each shallots | 2 shallots, peeled and finely sliced (or 1 red onion)
+- 2 clove garlic | 2 garlic cloves, finely sliced
+- 1 tbsp white-vinegar | Glug white wine vinegar
+- 10 g cilantro | Small bunch of coriander, chopped
+- 100 g crab | 100g white crab meat
+- 10 g chiles | Few slices of red chilli
+- 0.25 tsp chili-flakes | Pinch of chilli flakes
+
+## marcus-wareing-cranberry-pear-and-orange-chutney | Cranberry, Pear and Orange Chutney | 8 | 40 | side | | A sweet-tart chutney of cranberries, pears, orange and ginger for cold cuts and cheese.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-cranberry-pear-and-orange-chutney
+- 250 g dried-cranberries | 250g dried cranberries
+- 1 each orange | 1 orange, zested and juiced
+- 150.0 g red-onion | 1 red onion, finely chopped
+- 1 clove garlic | 1 garlic clove, sliced
+- 10 g ginger | ginger, peeled and grated
+- 120 ml red-wine-vinegar | 120ml red wine vinegar
+- 100 g brown-sugar | 100g soft brown sugar
+- 1 tsp ground-ginger | 1 tsp ground ginger
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp allspice | ½ tsp allspice
+- 4 each pears | 4 pears, cored and chopped into cubes
+- 1 tbsp olive-oil | Olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-ultimate-prawn-cocktail-with-tiger-prawns-and-a-crisp-c | Ultimate Prawn Cocktail with Tiger Prawns and a Crisp Chilli Garnish | 4 | 25 | lunch,dinner | | A spiced take on the classic prawn cocktail, topped with a grilled tiger prawn and crisp fried chilli and garlic.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ultimate-prawn-cocktail-with-tiger-prawns-and-a-crisp-chilli-garnish
+- 6 tbsp mayonnaise | 6 tbsp mayonnaise
+- 2 tbsp ketchup | 2 tbsp tomato ketchup
+- 0.25 tsp hot-sauce | Splash of Tabasco sauce
+- 0.25 tsp worcestershire | Splash Worcestershire sauce
+- 0.25 tsp cayenne | Pinch of cayenne pepper
+- 1.25 tsp paprika | Pinch of smoked paprika; 1 tsp paprika
+- 0.5 tsp salt | Salt and pepper; 3 tbsp sea salt (for the crisp garnish; counted at 1/2 tsp)
+- 0.25 tsp black-pepper | Salt and pepper
+- 610 g shrimp | 450g cooked and peeled cold water prawns; 4 raw large tiger prawns, peeled, de-veined
+- 150 g romaine | ½ romaine lettuce, shredded
+- 2 tbsp olive-oil | Olive oil
+- 20 g chiles | 1 red chilli; 1 green chilli, roughly chopped
+- 2 clove garlic | 2 garlic cloves, bashed (skin on) and kept whole
+- 1 tbsp butter | Butter, for cooking
+- 1 each egg-whites | 1 egg white
+- 160 g sourdough | 4 slices of soda bread, spread with butter
+
+## marcus-wareing-tender-fillet-of-beef-and-a-green-peppercorn-sauce | Tender Fillet of Beef and a Green Peppercorn Sauce | 4 | 45 | dinner | | Seared beef fillet roasted with garlic and herbs, with a brandy green peppercorn sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-tender-fillet-of-beef-and-a-green-peppercorn-sauce
+- 1200 g steak | 2 x fillets of beef (approx 600g each), trimmed
+- 2 g thyme | Few sprigs of thyme
+- 8 clove garlic | ½ bulb of garlic, halved; 3 cloves of garlic, finely chopped
+- 2 tsp black-pepper | 2 tsp black peppercorns, crushed; Cracked black pepper
+- 1 g bay-leaves | 1 bay leaf; 2 bay leaves
+- 100 g butter | 100g butter
+- 0.25 tsp salt | Sea salt
+- 2 tbsp vegetable-oil | Vegetable oil, for cooking
+- 1 each shallots | 1 banana shallot, peeled and finely chopped
+- 1.5 tsp black-pepper | 1 tsp green peppercorns (plus extra, to garnish)
+- 2 tbsp dijon | 2 tbsp French mustard
+- 250 ml beef-broth | 1 x beef stock cube (made up)
+- 100 ml sake | 100ml brandy
+- 1 tbsp sour-cream | 1 tbsp crème fraîche
+- 10 g parsley | Small bunch of flat-leaf parsley, chopped
+
+## marcus-wareing-ginger-cheesecake-crowned-with-fresh-figs | Ginger Cheesecake Crowned with Fresh Figs | 10 | 180 | dessert | | A chilled ginger cheesecake on a ginger biscuit base, topped with fresh figs and a spiced berry compote.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ginger-cheesecake-crowned-with-fresh-figs
+- 200 g crackers | 200g ginger biscuits
+- 100 g ginger | 100g stem ginger in syrup, finely diced
+- 100 g butter | 100g butter, melted
+- 6 g gelatin | 3 gelatine leaves
+- 300 g cream-cheese | 300g full-fat cream cheese
+- 200 g sour-cream | 200g crème fraîche
+- 60 g powdered-sugar | 60g icing sugar, sieved
+- 50 ml sake | 50ml ginger wine
+- 6 tbsp honey | 6 tbsp stem ginger syrup
+- 125 ml heavy-cream | 125ml double cream lightly whisked
+- 500 g raspberries | 500g frozen black forest fruits, defrosted
+- 85 g sugar | 85g golden caster sugar
+- 2 g cinnamon | 1 cinnamon stick
+- 1 g anise-seed | 3 star anise
+- 250 g figs | 5 ripe figs
+
+## marcus-wareing-mini-christmas-puddings-with-chantilly-cream | Mini Christmas Puddings with Chantilly Cream | 6 | 140 | dessert | | Six mini steamed Christmas puddings soaked in brandy and amaretto, served with boozy cream.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-mini-christmas-puddings
+- 75 g raisins | 75g sultanas
+- 100 g raisins | 100g raisins
+- 85 g dried-cherries | 85g dried cherries
+- 110 ml sake | 50ml brandy; 4 tbsp brandy
+- 50 ml sake | 50ml amaretto
+- 65 g orange | 65g mixed citrus peel
+- 50 g walnuts | 50g chopped mixed nuts
+- 1 each apples | 1 x small grated apple
+- 0.5 each lemon | Zest of half a lemon
+- 0.5 each orange | Zest of half an orange
+- 45 g almond-flour | 45g ground almonds
+- 80 g ghee | 80g suet
+- 95 g panko | 95g breadcrumbs
+- 70 g brown-sugar | 70g dark brown sugar
+- 30 g flour | 30g plain white flour
+- 0.5 tsp allspice | ½ tsp ground allspice
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp ground-ginger | ½ tsp ground ginger
+- 1 each eggs | 1 x large egg
+- 50 g molasses | 50g black treacle
+- 150 ml beer | 150ml guinness
+- 400 ml heavy-cream | 400ml double cream
+- 40 g powdered-sugar | 40g icing sugar
+
+## marcus-wareing-two-cheese-welsh-rarebit | Two Cheese Welsh Rarebit | 4 | 20 | lunch,snack | | Sourdough toast spread with an ale and cheese mixture, grilled until bubbling and golden.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-welsh-rarebit
+- 80 ml beer | 80ml ale, or your favourite beer
+- 100 g cheddar | 100g Lancashire cheese, grated
+- 100 g cheddar | 100g extra mature Cheddar cheese, grated
+- 1 tsp dijon | 1 tsp English mustard
+- 1 tsp worcestershire | 1 tsp Worcestershire sauce
+- 1 tbsp flour | 1 tbsp plain flour
+- 0.25 tsp salt | Pinch of salt
+- 1 each eggs | 1 egg, beaten
+- 200 g sourdough | 4 thick slices of sourdough bread
+- 10 g chiles | 1 green chilli, thinly sliced (optional)
+
+## marcus-wareing-asian-inspired-turkey-salad | Asian Inspired Turkey Salad | 4 | 25 | lunch | | A leftover-turkey slaw of cabbage, carrot and bean sprouts in a sweet chilli, peanut and sesame dressing.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-turkey-coleslaw
+- 2 each carrots | 2 carrots, peeled and grated
+- 400 g cabbage | 1/2 small white cabbage, cored and shredded
+- 200 g bean-sprouts | 200g bean sprouts
+- 10 g cilantro | Handful of fresh coriander and fresh mint
+- 10 g mint | Handful of fresh coriander and fresh mint
+- 4 tbsp sesame-oil | 1 tbsp sesame oil; 3 tbsp toasted sesame oil
+- 150 g cucumber | 1/2 cucumber, peeled into strips
+- 10 g chiles | 1 green chilli, finely chopped (optional)
+- 100 g peanuts | 100g roasted peanuts, chopped
+- 550 g turkey | 500-600g cooked left-over turkey, cut into chunks
+- 2 g basil | Micro thai basil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 1 each onions | 1 small onion, peeled and thinly sliced
+- 2 clove garlic | 2 garlic cloves, thinly sliced
+- 15 g ginger | 1 large piece fresh ginger, grated
+- 2 tbsp peanut-butter | 2 tbsp peanut butter
+- 6 tbsp hot-sauce | 6 tbsp sweet chilli sauce
+- 3 tbsp rice-vinegar | 3 tbsp rice wine vinegar
+- 2 tsp fish-sauce | 2 tsp Thai fish sauce
+
+## marcus-wareing-christmas-pudding-eton-mess | Christmas Pudding Eton Mess | 4 | 20 | dessert | | Leftover Christmas pudding folded with meringue, cinnamon cream, pistachios and vanilla ice cream.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-christmas-pudding-eton-mess
+- 300 ml heavy-cream | 300ml double cream
+- 0.25 tsp cinnamon | Pinch of ground cinnamon
+- 100 g pistachios | 50g pistachio nuts; 50g pistachio nuts, chopped
+- 200 g raisins | 2 mini Christmas puddings, cooked
+- 75 g sugar | 5 x Meringue nests
+- 240 g ice-cream | 4 x scoops of soft vanilla ice-cream
+
+## marcus-wareing-bubble-and-squeak-pie | Bubble and Squeak Pie | 6 | 60 | lunch,dinner | | A festive leftovers pie of roast vegetables, sprouts and meat in a creamy sauce under crisp filo.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-bubble-and-squeak-pie
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 100 g butter | 100g butter
+- 1 each onions | 1 large onion, peeled and thinly sliced
+- 2 g sage | 6-8 fresh sage leaves, chopped
+- 800 g potatoes | 800g leftover roast vegetables, such as roast potatoes, sweet potato, squash or parsnips
+- 200 g brussels-sprouts | 200g cooked brussels sprouts, halved
+- 100 ml white-wine | A good splash of white wine (approx 100ml)
+- 400 ml stock | 400ml Chicken stock
+- 250 ml heavy-cream | 250ml Double cream
+- 500 g turkey | 500g cooked meat (turkey, ham or beef), diced
+- 160 g flour | 8 sheets of filo pastry
+- 0.25 tsp salt | Sea salt and ground white pepper
+- 0.25 tsp black-pepper | Sea salt and ground white pepper
+
+## marcus-wareing-mini-doughnuts-with-chocolate-and-rosemary-dipping-sauc | Mini Doughnuts with Chocolate & Rosemary Dipping Sauce | 6 | 60 | dessert | | Bite-sized cinnamon-sugar doughnuts with a rosemary-infused dark chocolate dipping sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-doughnuts-with-chocolate-sauce
+- 250 ml heavy-cream | 250ml double cream
+- 2 tbsp honey | 2 tbsp honey
+- 130 g butter | 40g unsalted butter; 90g cold butter, cubed
+- 2 g rosemary | 2 sprigs of rosemary
+- 100 g chocolate-chips | 100g dark chocolate (70% cocoa solid), finely chopped
+- 330 g flour | 330g plain flour, plus extra for dusting
+- 11 g baking-powder | 11g baking powder
+- 165 g sugar | 65g caster sugar; 200g caster sugar (for coating; counted at half)
+- 3 tsp cinnamon | 1 tsp cinnamon; 2 tsp ground cinnamon
+- 0.25 tsp salt | Pinch of table salt (optional)
+- 300 ml sour-cream | 300ml sour cream, at room temperature
+- 3 tbsp vegetable-oil | 500-750ml sunflower or vegetable oil, for deep-frying
+
+## marcus-wareing-baby-roast-potatoes-with-3-dips | Baby Roast Potatoes with 3 Dips | 8 | 40 | side,snack | | Crisp roast baby potatoes with garlic, herbs and parmesan, served with three flavoured mayonnaise dips.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-baby-roast-potatoes-with-three-dips
+- 2000 g potatoes | 2kg baby new potatoes, skin on
+- 3 tbsp olive-oil | Olive oil
+- 11 clove garlic | 9 cloves of garlic, skin on and bashed; 2 cloves of garlic, finely grated
+- 5 g thyme | A bunch of thyme
+- 5 g rosemary | A bunch of rosemary
+- 100 g butter | 100g unsalted butter
+- 5 tbsp parmesan | Freshly grated parmesan cheese; 4 tbsp freshly grated parmesan
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 450 g mayonnaise | 3 x 300g mayonnaise for the dips (dips make extra; counted at half)
+- 50 g ketchup | 100g tomato ketchup (counted at half)
+- 2 tsp sake | 1-2 tsp brandy
+- 1 each lemon | ½ juice of a lemon; Squeeze of lemon
+- 0.25 tsp cayenne | Pinch of cayenne pepper (optional)
+- 3 tbsp hot-sauce | 6 tbsp Siracha (counted at half)
+- 0.25 tsp hot-sauce | Tabasco sauce
+- 8 each scallions | 4 Spring onions, sliced; 4 spring onions, shredded to garnish
+- 5 g chives | Small bunch of chives, chopped
+- 2 tbsp capers | 2 tbsp whole capers
+- 25 g anchovies | ½ tin of anchovies, chopped
+- 3 tbsp sour-cream | 3-4 tbsp sour cream
+
+## marcus-wareing-turkey-crown-sage-onion-and-sausage-stuffed-turkey-legs | Turkey Crown, Sage, Onion and Sausage Stuffed Turkey Legs and Gravy | 8 | 195 | dinner | | A festive roast of turkey crown and sausage-stuffed turkey legs with a rich homemade gravy.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-turkey-crown-stuffed-turkey-legs-and-gravy
+- 3700 g turkey | 4-5kg turkey crown on the bone; 2 turkey legs, deboned (meat estimated at 3.7kg)
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 3 tbsp olive-oil | Olive oil
+- 50 g butter | 50g butter
+- 1 each onions | 1 onion, peeled and finely diced
+- 12 clove garlic | 2 garlic cloves, finely grated; 1 garlic bulb (skin on)
+- 400 g italian-sausage | 400g sausage meat
+- 0.5 tsp oregano | ½ tsp dried oregano
+- 10 g sage | 1 bunch of sage, thyme, rosemary and oregano, finely chopped
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 2 each shallots | 2 banana shallots, cut into chunks (skin on)
+- 1 g bay-leaves | 4 bay leaves
+- 4 g rosemary | 2 rosemary sprigs
+- 2 g thyme | 2 thyme sprigs
+- 1000 ml stock | 1000ml chicken stock
+- 2 tbsp flour | 2 tbsp plain flour
+- 100 ml sake | 100ml brandy
+- 250 ml white-wine | 250ml dry white wine
+- 2 tbsp tomato-paste | 2 tbsp tomato purée
+
+## marcus-wareing-st-clements-treacle-tart | St Clement's Treacle Tart | 10 | 120 | dessert | | A treacle tart in almond pastry with a lemon and orange scented golden syrup filling.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st-clements-treacle-tart
+- 160 g flour | 160g plain flour, plus extra for dusting
+- 60 g powdered-sugar | 60g icing sugar, sifted
+- 30 g almond-flour | 30g ground almonds
+- 150 g butter | 90g cold butter, cubed; 60g butter
+- 4 each eggs | 4 egg yolks
+- 260 g maple-syrup | 260g golden syrup
+- 40 g molasses | 40g black treacle
+- 2 each eggs | 2 large eggs
+- 90 ml heavy-cream | 90ml double cream
+- 1 each lemon | Grated zest and juice of 1 lemon
+- 1 each orange | Grated zest of 1 orange and a squeeze of juice
+- 100 g panko | 100g fine dried breadcrumbs
+
+## marcus-wareing-salmon-pithivier-with-spring-onions-chives-and-dill | Salmon Pithivier with Spring Onions, Chives and Dill | 6 | 130 | dinner | | A puff pastry dome filled with salmon, herbs, boiled egg and a creamy sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-salmon-pithivier-with-spring-onions-chives-and-dill
+- 640 g flour | 2 x 320g ready rolled puff pastry sheets
+- 30 g flour | Little plain flour, for dusting; 20g plain flour
+- 4 each eggs | 2 egg yolks; 2 hard boiled eggs, quartered
+- 1 tsp sesame-seeds | Nigella seeds, to sprinkle
+- 20 g butter | 20g unsalted butter
+- 300 ml stock | 300ml fish stock
+- 800 g salmon | 800g piece of salmon, skinless
+- 4 each scallions | 4 spring onions, finely sliced
+- 15 g chives | A bunch of chives, finely sliced
+- 15 g dill | A bunch of dill, finely chopped
+- 1 tbsp sour-cream | 1 tbsp crème fraiche
+- 150 ml heavy-cream | 150ml double cream
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-ginger-cake-with-salted-caramel-sauce | Ginger Cake with Salted Caramel Sauce | 8 | 55 | dessert | | A moist stem ginger loaf cake served with a buttery salted caramel sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ginger-cake-with-salted-caramel-sauce
+- 75 g butter | 75g unsalted butter
+- 100 g brown-sugar | 100g soft dark brown sugar
+- 100 g maple-syrup | 100g golden syrup
+- 45 g ginger | 45g stem ginger, in syrup
+- 50 ml milk | 50ml milk
+- 1 each eggs | 1 egg, lightly beaten
+- 150 g flour | 150g self-raising flour
+- 125 g sugar | 125g caster sugar
+- 125 ml heavy-cream | 125ml double cream
+- 0.25 tsp salt | Pinch of sea salt
+
+## marcus-wareing-oaty-pancakes-with-berry-compote-and-maple-bacon | Oaty Pancakes with Berry Compote and Maple Bacon | 4 | 50 | breakfast | | Spiced oat pancakes with a warm cherry and berry compote and maple-glazed bacon.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-oaty-pancakes-with-berry-compote-and-maple-bacon
+- 250 ml milk | 250ml milk
+- 2.0 g vanilla | 1 vanilla pod, split
+- 100 g oats | 100g rolled oats
+- 0.25 tsp salt | Generous pinch of salt
+- 0.25 tsp allspice | Generous pinch of allspice
+- 3 each eggs | 3 free range eggs
+- 3 tbsp olive-oil | Olive oil, for frying
+- 100 g cherries | 100g frozen dark cherries, de-frosted
+- 100 g blackberries | 100g blackberries
+- 100 g cranberries | 100g redcurrants
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 0.6 g cardamom | 3 cardamom pods
+- 200 g bacon | 8 slices of streaky bacon
+- 2 tbsp maple-syrup | Maple syrup
+
+## marcus-wareing-pear-and-ginger-trifle-with-a-rum-twist | Pear and Ginger Trifle with a Rum Twist | 10 | 320 | dessert | | A layered trifle of ginger cake and pears set in rum jelly, with rosemary custard, cream, chocolate and almonds.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pear-ginger-trifle
+- 400 g pears | 1 tin of pear halves, drained and juice reserved
+- 275 g flour | 275g Jamaican ginger cake
+- 200 g sugar | 200g caster sugar and 200ml water (stock syrup)
+- 750 ml pears | 750ml pear juice
+- 50 ml sake | 50ml white rum
+- 20 g gelatin | 6 leaves of gelatine; 4 x gelatine leaves
+- 1000 g milk | 2kg custard (counted at half)
+- 3 g rosemary | 9-10 rosemary sprigs (infused)
+- 1 tsp nutmeg | 1 whole nutmeg, finely grated
+- 3 each mandarins | Zest of 2 clementines; Zest of 1 x clementine
+- 600 ml heavy-cream | 600ml double cream whipped to stiff peaks
+- 60 g chocolate-chips | 2 x flaked chocolate bars crumbled
+- 20 g almonds | Toasted flaked almonds
+
+## marcus-wareing-luxury-panettone-bread-and-butter-pudding | Luxury Panettone Bread and Butter Pudding | 8 | 65 | dessert | | A rich panettone bread and butter pudding baked in a water bath, served with marmalade custard.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-panettone-bread-and-butter-pudding
+- 750 g flour | 750g panettone, cut into thick slices
+- 50 g butter | 50g butter, melted
+- 50 g chocolate-chips | 50g dark chocolate, roughly chopped
+- 50 g raisins | 50g sultanas
+- 500 ml heavy-cream | 500ml double cream
+- 5 each eggs | 5 eggs
+- 100 g sugar | 100g caster sugar
+- 50 g brown-sugar | 50g demerara sugar
+- 1 tsp nutmeg | 1 whole nutmeg, grated
+- 500 g milk | 500g custard (optional)
+
+## marcus-wareing-almond-and-ginger-bundt-cake-with-pistachios-and-lemon- | Almond and Ginger Bundt Cake with Pistachios and Lemon Zest | 12 | 60 | dessert | | A moist almond and ginger bundt cake finished with amaretto icing, pistachios and lemon zest.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-almond-and-ginger-bundt-cake
+- 250 g butter | 250g unsalted butter, softened
+- 250 g sugar | 250g golden caster sugar
+- 200 g brown-sugar | 200g light muscovado sugar
+- 4 tsp baking-powder | 4 tsp baking powder
+- 360 g flour | 360g plain flour
+- 140 g almond-flour | 140g ground almonds
+- 2 tsp vanilla | 2tsp almond extract
+- 60 g ginger | 4 knobs of stem ginger, finely chopped; 2tbsp chopped crystallised stem ginger
+- 6 each eggs | 6 eggs
+- 10 tbsp sake | 6tbsp Amaretto / 4tbsp Amaretto
+- 3 tbsp milk | 3tbsp milk
+- 150 g powdered-sugar | 150g sifted icing sugar
+- 1 tbsp honey | 1 tbsp stem ginger syrup
+- 2 tbsp pistachios | 2tbsp chopped pistachios
+- 1 each lemon | Lemon zest
+
+## marcus-wareing-buttery-scallops-on-a-bed-of-crisp-chorizo | Buttery Scallops on a Bed of Crisp Chorizo | 4 | 25 | dinner | | Seared scallops on crispy chorizo and shallots, finished with a bright herb and anchovy green sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pan-fried-scallops-with-chorizo-and-green-sauce
+- 10 g chiles | 1 x green chilli, de-seeded (optional)
+- 2 clove garlic | 2 cloves of garlic, peeled
+- 15 g parsley | Small bunch of flat leaf parsley
+- 15 g cilantro | Small bunch of coriander
+- 4 tbsp shallots | 2 tbsp finely chopped shallot; 2 tbsp finely chopped shallot
+- 10 g mint | Small bunch of mint
+- 20 g anchovies | 6 anchovies
+- 1 tsp white-vinegar | Splash of white wine vinegar (optional)
+- 2 tbsp olive-oil | Good glug of extra virgin olive oil
+- 0.25 tsp salt | Pinch of salt
+- 240 g scallops | 8 hand dived scallops, roe removed
+- 100 g chorizo | ½ chorizo sausage, diced
+- 50 g butter | 50g unsalted butter
+
+## marcus-wareing-griddled-mushrooms-on-toast-with-mustard-vinaigrette | Griddled Mushrooms on Toast with Mustard Vinaigrette | 4 | 20 | lunch,breakfast | | Honey-glazed field mushrooms on garlicky griddled sourdough with a sharp mustard dressing.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-griddled-mushrooms-on-toast
+- 1 tbsp vegetable-oil | Vegetable oil
+- 450 g mushrooms-cremini | 6 large field mushrooms, kept whole
+- 3 clove garlic | 2 cloves of garlic, minced; 1 clove garlic, crushed
+- 3 g tarragon | 2 sprigs of tarragon, leaves chopped
+- 2 g thyme | A few sprigs of thyme and rosemary
+- 2 g rosemary | A few sprigs of thyme and rosemary
+- 1.5 tbsp honey | 1-2 tbsp honey
+- 10 g butter | A knob of butter
+- 60 ml beef-broth | A sprinkling of beef stock cube, to taste
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 90 ml olive-oil | Olive oil; 75ml extra virgin olive oil
+- 320 g sourdough | 8 slices of sourdough
+- 25 ml white-vinegar | 25ml white wine vinegar
+- 0.5 tsp dijon | ½ tsp whole grain mustard
+- 0.5 tsp dijon | ½ tsp Dijon mustard
+
+## marcus-wareing-omelette-arnold-bennett | Omelette Arnold Bennett | 3 | 30 | breakfast | | A fluffy smoked haddock and Gruyère omelette finished under the grill with hollandaise and cream.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-omelette-arnold-bennett
+- 160 g butter | Knob of butter; 150g butter, melted or clarified
+- 6 each eggs | 6 free-range eggs
+- 2 each eggs | 2 free-range egg yolks
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 75 g gruyere | 75g Gruyere cheese, grated
+- 200 ml milk | 200ml milk (for poaching; counted in full)
+- 1 g bay-leaves | 3 bay leaves
+- 2 g thyme | 3 sprigs thyme
+- 300 g cod | 300g undyed smoked haddock fillet
+- 1 tsp white-vinegar | A splash of white wine vinegar
+- 50 ml heavy-cream | 50ml double cream, whipped
+
+## marcus-wareing-pan-fried-pollock-with-mushroom-veloute | Pan Fried Pollock with Mushroom Velouté | 4 | 45 | dinner | | Pan-fried pollock with a creamy mushroom velouté, sautéed wild mushrooms and parsley.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pan-fried-pollock-with-mushroom-and-mushroom-veloute
+- 800 g cod | 4 x 200g Pollock fillets, skinned
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 60 g butter | 25g butter; 25g of butter; Knob of butter
+- 1 tbsp olive-oil | Olive oil
+- 1 each onions | 1 onion, sliced
+- 5 clove garlic | 5 garlic cloves, crushed
+- 3 g tarragon | Few sprigs of fresh tarragon
+- 2 g thyme | ¼ bunch of thyme
+- 1 g bay-leaves | 2 bay leaves
+- 200 g mushrooms-cremini | 200g chestnut mushrooms, sliced
+- 200 g white-mushrooms | 200g button mushrooms, sliced
+- 30 ml white-wine | Splash of white wine
+- 30 ml red-wine | Splash of madeira
+- 300 ml stock | 300ml Fish Stock
+- 50 ml heavy-cream | 50ml double cream
+- 1 each lemon | 1 lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 400 g mushrooms-cremini | 400g wild mushrooms, sliced
+- 2 tbsp parsley | 2 tbsp freshly chopped flat-leaf parsley
+
+## marcus-wareing-root-veg-crumble-with-a-creamy-horseradish-sauce | Root Veg Crumble with a Creamy Horseradish Sauce | 4 | 65 | side,dinner | | Roast parsnips, squash and celeriac under a horseradish white sauce and a cheesy oat crumble.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-parsnip-and-horseradish-crumble
+- 2 tbsp olive-oil | Olive oil
+- 600 g winter-squash | ½ large butternut squash, peeled and cut into chunks
+- 500 g celeriac | 1 small celeriac, peeled and cut into chunks
+- 500 g parsnips | 12 baby parsnips, peeled and topped and tailed
+- 6 clove garlic | 6 cloves of garlic, skin on
+- 10 g thyme | Bunch of Thyme; ½ bunch of thyme; 2 tbsp thyme leaves
+- 4 tbsp honey | 4 Tbsp Honey
+- 5 g sage | Small handful of sage leaves
+- 600 ml milk | 600ml milk
+- 1 g bay-leaves | 2 bay leaves
+- 1 g cloves | 10 cloves (infused)
+- 100 g butter | 50g butter; 50g soft butter, diced
+- 50 g flour | 50g plain flour
+- 3 tbsp horseradish | 3 tbsp horseradish sauce
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 75 g whole-wheat-flour | 75g wholemeal flour
+- 30 g oats | 30g rolled oats
+- 50 g cheddar | 50g grated cheddar cheese
+
+## marcus-wareing-chocolate-mousse | Chocolate Mousse | 4 | 140 | dessert | | A light, airy dark chocolate mousse finished with grated chocolate and gold leaf.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-chocolate-mousse
+- 250 ml heavy-cream | 250ml double cream
+- 1 tbsp honey | 1 tbsp runny honey
+- 1 tsp vanilla | 1 tsp vanilla extract
+- 120 g chocolate-chips | 120g dark chocolate, broken into small pieces
+- 2 each eggs | 2 eggs, separated
+- 20 g sugar | 20g caster sugar
+
+## marcus-wareing-pork-belly-with-caramelised-pears-and-onion-and-pear-sa | Pork Belly with Caramelised Pears and Onion and Pear Sauce | 12 | 235 | dinner | | Slow-roasted pork belly with crisp crackling, caramelised pears and a sweet pear and onion sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pork-belly-with-caramelised-pears-and-onion-and-pear-sauce
+- 3000 g pork-belly | 3kg boneless pork belly, skin on
+- 1 tsp nutmeg | 1 whole nutmeg (grated over the skin)
+- 1 tsp salt | 100g rock salt (for the crackling; mostly brushed off, counted at 1 tsp)
+- 10 g thyme | Bunch of thyme; Thyme sprigs
+- 6 tbsp brown-sugar | 6 tbsp demerara sugar
+- 2 each onions | 2 onions, peeled and sliced
+- 6 each pears | 2 pears, peeled and sliced; 4 pears, quartered
+- 200 ml stock | 200ml chicken stock
+- 6 clove garlic | 6 cloves of garlic, squashed, skin on
+- 1 g cloves | Few whole cloves
+- 5 g rosemary | Rosemary sprigs
+- 1 tbsp olive-oil | Olive oil
+- 0.25 tsp black-pepper | Salt and pepper
+- 6 tbsp maple-syrup | 6 tbsp maple syrup
+
+## marcus-wareing-rye-crisps | Rye Crisps | 4 | 25 | snack | | Thin rye bread triangles rubbed with garlic, brushed with oil and baked with thyme until crisp.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-rye-crisps
+- 250 g whole-wheat-bread | ½ loaf of rye bread (square tin loaf)
+- 4 tbsp olive-oil | 4 tbsp olive oil
+- 1 clove garlic | 1 x garlic clove, peeled
+- 2 g thyme | 4 sprigs of thyme
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-brussels-sprouts-with-pomegranate-and-flaked-almonds | Brussels Sprouts with Pomegranate and Flaked Almonds | 6 | 10 | side | | Brussels sprouts tossed in butter and topped with pomegranate seeds and toasted flaked almonds.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-brussel-sprouts-with-pomegranate-and-flaked-almonds
+- 500 g brussels-sprouts | 500g Brussel sprouts, outer leaves peeled
+- 75 g butter | 75g unsalted butter
+- 0.5 each pomegranate | ½ pomegranate, seeds removed
+- 100 g almonds | 100g toasted flaked almonds
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-roast-carrots-with-honey-and-star-anise | Roast Carrots with Honey and Star Anise | 4 | 25 | side | | Thin carrots roasted with star anise, cinnamon, garlic and thyme, then glazed with honey and butter.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-roast-carrots-with-honey-and-star-anise
+- 2 tbsp olive-oil | Olive oil
+- 800 g carrots | 800g whole thin carrots, peeled and top trimmed
+- 2 g anise-seed | 10 star anise (whole, for roasting)
+- 2 g cinnamon | 2 cinnamon sticks
+- 6 clove garlic | 6 garlic cloves, smashed
+- 3 g thyme | 6 thyme sprigs
+- 50 g butter | 50g unsalted butter
+- 3 tbsp honey | 3 tbsp honey
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-coconut-ice | Coconut Ice | 32 | 40 | dessert,snack | | No-bake coconut ice squares layered with white chocolate and raspberry jam.
+chef: Marcus Wareing
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/coconut-ice-recipe
+- 4 tbsp jam | 4 tbsp of raspberry jam
+- 397 g heavy-cream | 397g of condensed milk
+- 600 g powdered-sugar | 600g of icing sugar
+- 100 ml milk | 100ml of milk
+- 25 g butter | 25g of unsalted butter
+- 200 g coconut-flakes | 200g of desiccated coconut
+- 100 g chocolate-chips | 100g of white chocolate
+- 0.25 tsp salt | salt
+
+## marcus-wareing-manchester-tart | Manchester Tart | 6 | 190 | dessert | | A Manchester tart of jam and custard with rum-caramelised banana between the layers and a coconut top.
+chef: Marcus Wareing
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/manchester-tart-recipe
+- 178 g butter | 150g of unsalted butter; 2 tbsp of unsalted butter
+- 175 g sugar | 100g of caster sugar; 2 tbsp of caster sugar; 4 tbsp of caster sugar
+- 1 each eggs | 1 free-range egg, beaten
+- 4 each eggs | 4 free-range egg yolks
+- 175 g flour | 175g of plain flour
+- 1 tsp baking-powder | 1 tsp baking powder
+- 200 g jam | 200g of raspberry jam
+- 2 tbsp sake | 2 tbsp of rum
+- 4 each banana | 4 bananas, ripened and sliced
+- 750 ml milk | 750ml of semi-skimmed milk
+- 5 tbsp cornstarch | 5 tbsp of custard powder
+- 50 g coconut-flakes | 50g of desiccated coconut
+
+## marcus-wareing-custard-tart | Custard Tart | 8 | 75 | dessert | | A classic custard tart in a lemon-scented pastry shell with a nutmeg-dusted creamy egg filling.
+chef: Marcus Wareing
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/marcus-wareing-custard-tart-recipe
+- 225 g flour | 225g of flour
+- 1 each lemon | 1 lemon
+- 150 g butter | 150g of butter
+- 150 g sugar | 75g of caster sugar; 75g of caster sugar
+- 1 each eggs | 1 egg
+- 10 each eggs | 1 egg yolk; 9 egg yolks
+- 0.25 tsp salt | 1 pinch of salt
+- 500 ml heavy-cream | 500ml of whipping cream
+- 1 tsp nutmeg | 2 nutmeg (grated)
 
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
@@ -3212,7 +4185,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/307
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/brownie-raspberry-sorbet-creme-anglaise-recipe-michel-roux-jr-306288/
 - 65 g chocolate-chips | 65g milk chocolate
-- 135 g dark-chocolate | 135g dark chocolate
+- 135 g chocolate-chips | 135g dark chocolate
 - 150 g butter | 150g diced butter
 - 180 g sugar | 100g sugar; 50g caster sugar; 30g caster sugar
 - 50 g flour | 50g flour
@@ -3268,7 +4241,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/cho
 - 2 each eggs | 2 egg yolks
 - 310 ml heavy-cream | 150ml double cream; 160ml double cream
 - 0.5 tsp salt | ½ teaspoon of sea salt
-- 140 g dark-chocolate | 140g roughly chopped dark chocolate
+- 140 g chocolate-chips | 140g roughly chopped dark chocolate
 - 150 g pecans | 150g pecan nuts halves
 
 ## michel-roux-jr-bucatini-and-watercress-pesto | Bucatini and Watercress Pesto | 2 | 20 | dinner | | Bucatini tossed in a peppery watercress and hazelnut pesto with spiralized zucchini and samphire.
@@ -3439,7 +4412,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salte
 - 60 g butter | 30g unsalted butter; 30g unsalted butter
 - 80 ml heavy-cream | 80ml double cream
 - 0.5 tsp salt | ½ tsp sea salt
-- 330 g dark-chocolate | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
+- 330 g chocolate-chips | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
 - 8 each eggs | 8 free-range eggs, separated
 
 ## michel-roux-jr-truffade | Truffade | 6 | 50 | dinner,side | | A rustic Auvergne potato and melted cheese cake, browned in the pan and flipped like a pancake.
@@ -3709,7 +4682,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-mouss
 - 300 g pineapple | 300g pineapple, diced (leave the rest for garnishing)
 - 2 tbsp honey | 2 tbsp honey
 - 75 ml sake | 75ml dark rum
-- 350 g dark-chocolate | 350g dark chocolate, 65% minimum
+- 350 g chocolate-chips | 350g dark chocolate, 65% minimum
 - 6 each eggs | 6 eggs, separated
 - 2 tbsp sugar | 2 tbsp caster sugar
 - 200 ml heavy-cream | 200ml double cream
@@ -4151,7 +5124,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-tira
 - 50 ml sake | 50ml coffee liqueur, eg Kahlua
 - 200.0 g crackers | 20-24 savoiardi / lady fingers sponge biscuits
 - 2 tbsp cocoa-powder | 2 tbsp cocoa powder
-- 30 g dark-chocolate | 30g dark chocolate, finely grated
+- 30 g chocolate-chips | 30g dark chocolate, finely grated
 - 3 each eggs | 3 large free range eggs, separated
 - 105 g sugar | 75g golden caster sugar, plus 2 tbsp
 - 250 g cream-cheese | 250g mascarpone
@@ -4983,7 +5956,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pane
 ## tom-kerridge-chocolate-and-coffee-mousse | Chocolate and Coffee Mousse | 4 | 150 | dessert | | A make-ahead dark chocolate and espresso mousse lightened with whipped egg whites and cream.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-chocolate-and-coffee-mousse
-- 170 g dark-chocolate | 170g dark chocolate, at least 70% cocoa, broken, plus extra for decorating
+- 170 g chocolate-chips | 170g dark chocolate, at least 70% cocoa, broken, plus extra for decorating
 - 70 ml coffee | 70ml hot espresso
 - 115 g sugar | 115g caster sugar
 - 5 each egg-whites | 5 egg whites
@@ -5323,7 +6296,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pear
 - 2 tsp vanilla | 2 tsp vanilla bean paste
 - 2.0 g vanilla | 1 vanilla pod, halved lengthways and seeds scraped out
 - 150 g almond-flour | 150g ground almonds
-- 100 g dark-chocolate | 100g dark chocolate
+- 100 g chocolate-chips | 100g dark chocolate
 - 3 each pears | 3 ripe pears, peeled, cored and cut into wedges
 - 50 g almonds | 50g flaked almonds
 - 2 tbsp maple-syrup | 2 tbsp maple syrup
@@ -6023,7 +6996,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-butt
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-mocha-cake-with-hazelnut-praline-cream
 - 200 g butter | 200g butter, diced into cubes (plus additional needed for greasing)
-- 200 g dark-chocolate | 200g dark chocolate chips
+- 200 g chocolate-chips | 200g dark chocolate chips
 - 1 tbsp coffee | 1 tbsp instant coffee granules
 - 2 tsp vanilla | 2 tsp vanilla extract
 - 0.25 tsp salt | pinch of salt
@@ -6149,7 +7122,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-chur
 - 370 g sugar | 250g caster sugar; 120g light muscovado sugar
 - 2 tsp cinnamon | 2 tsp ground cinnamon
 - 500 ml heavy-cream | 250ml double cream; 250ml whipped double cream
-- 80 g dark-chocolate | 80g dark chocolate chips
+- 80 g chocolate-chips | 80g dark chocolate chips
 
 ## tom-kerridge-pink-pickled-onions | Pink Pickled Onions | 6 | 45 | side | | Quick lime and cumin pickled red onions that turn bright pink.
 chef: Tom Kerridge
@@ -6277,7 +7250,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-bake
 - 270 g crackers | 16 of your favourite choc dipped biscuits
 - 120 g sugar | 8 giant marshmallows
 - 4 each banana | 4 bananas
-- 220 g dark-chocolate | 120g chocolate honeycomb, roughly chopped; 100g dark chocolate, roughly chopped
+- 220 g chocolate-chips | 120g chocolate honeycomb, roughly chopped; 100g dark chocolate, roughly chopped
 - 200 ml heavy-cream | 200ml double cream
 - 2 tbsp honey | 2 tbsp honey
 - 600 g strawberries | 600g assorted soft fruit, cut into bite size pieces (we used strawberries, mangoes, grapes and pineapple)
