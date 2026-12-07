@@ -1,8 +1,8 @@
 # Recipes from Langdon Cook, added by scripts/ingest/ingest.py. Each links to its source.
 
 ## langdoncook-khao-soi-with-chicken-and-chanterelles | Khao Soi with Chicken & Chanterelles | 4 | 0 | dinner | | From Langdon Cook.
-citation: Langdon Cook | https://langdoncook.com/blog/
-- 425 g spice-blend | 1 can (4-oz) Penang curry paste
+citation: Langdon Cook | https://langdoncook.com/2024/03/01/khao-soi-with-chicken-chanterelles/
+- 113.4 g spice-blend | 1 can (4-oz) Penang curry paste
 - 15 g curry-powder | yellow curry powder (enough to fill 1/2 the empty curry paste can)
 - 3.5 tbsp fish-sauce | 3-4 tbsp fish sauce
 - 3 tbsp canola-oil | 3 tbsp canola oil, plus more if needed
@@ -690,7 +690,7 @@ citation: Langdon Cook | https://langdoncook.com/2013/06/25/saskatoon-berry-sauc
 citation: Langdon Cook | https://langdoncook.com/2012/10/06/elderflower-panna-cotta-with-elderberry-syrup/
 - 473 ml heavy-cream | 1 pint heavy cream
 - 0.25 cup sugar | 1/4 cup sugar*
-- 7.088 g granulated | 1/4 oz granulated, unsweetened gelatine**
+- 7.088 g sugar | 1/4 oz granulated, unsweetened gelatine**
 - 0.5 cup liqueur | 1/2 cup elderflower cordial
 - 120 g elderberries | elderberry syrup (optional)
 
@@ -720,16 +720,6 @@ citation: Langdon Cook | https://langdoncook.com/2010/11/17/rose-hip-jelly/
 - 2.5 cup sugar | 2 1/2 cups sugar
 - 14 g cornstarch | 1/2 packet pectin
 - 0.333 cup lemon | 1/3 cup lemon juice (1 lemon)
-
-## langdoncook-wild-berry-tartlets | Wild Berry Tartlets | 4 | 0 | dinner | | From Langdon Cook.
-citation: Langdon Cook | https://langdoncook.com/2010/07/31/wild-berry-tartlets/
-- 30 g sweet-cheese | Sweet Cheese
-- 225 g cream-cheese | 1 8-oz package cream cheese, cut into 8 pieces.
-- 6 tbsp sugar | 6 tbsp sugar
-- 1 each eggs | 1 large egg yolk
-- 1.5 tbsp flour | 1 1/2 tbsp flour
-- 0.5 tsp vanilla | 1/2 tsp vanilla extract
-- 1 each lemon | lemon zest of half a small lemon
 
 ## langdoncook-huckleberry-buckle | Huckleberry Buckle | 4 | 0 | dinner | | From Langdon Cook.
 citation: Langdon Cook | https://langdoncook.com/2010/02/08/the-great-fotl-huckle-buckle-contest/
@@ -794,7 +784,7 @@ citation: Langdon Cook | https://langdoncook.com/2014/06/02/wild-tempura-udon/
 - 1 cup flour | 1 cup flour, sifted
 - 1 each eggs | 1 egg, beaten
 - 1 cup water | 1 cup water, ice cold
-- 15 g oil-deep-frying | oil for deep-frying
+- 3 tbsp vegetable-oil | oil for deep-frying
 - 120 g mixed-vegetables | spot shrimp and vegetables (e.g., zucchini, sweet potato, onion, mushroom, etc.)
 
 ## langdoncook-razor-clam-ceviche | Razor Clam Ceviche | 4 | 0 | dinner | | From Langdon Cook.
@@ -860,19 +850,6 @@ citation: Langdon Cook | https://langdoncook.com/2011/07/06/horsing-around-clam-
 - 1 cup heavy-cream | 1 cup heavy cream or half and half
 - 1 tsp butter | butter
 - 0.25 tsp salt | salt and white pepper
-
-## langdoncook-hangtown-fry | Hangtown Fry | 1 | 0 | dinner | | From Langdon Cook.
-citation: Langdon Cook | https://langdoncook.com/2010/05/10/hangtown-fry/
-- 4 each eggs | 4 eggs, beaten
-- 3 each oysters | 3 oysters, shucked
-- 54 g morels | 3 morels, halved
-- 2 slice bacon | 2 slices slab bacon, cut into thirds
-- 1 each scallions | 1 scallion, bulb sliced, green tops cut into thirds
-- 1 each chiles | 1 small jalapeño, sliced
-- 30 g flour | flour
-- 30 g bread-crumbs | cracker crumbs
-- 30 g oil-butter | oil/butter
-- 15 g hot-sauce | hot sauce
 
 ## langdoncook-steamed-shellfish-with-wine-tomato-sausage-and-herbs | Steamed Shellfish with Wine, Tomato, Sausage & Herbs | 2 | 0 | dinner | | From Langdon Cook.
 citation: Langdon Cook | https://langdoncook.com/2010/05/04/drunken-midgets-loose-on-the-flats/

@@ -9,6 +9,7 @@ const NUMBER_FIELDS = [
   ['minRating', 'Minimum average rating (out of 5)', 0.1],
   ['minRatingCount', 'Minimum number of ratings', 1],
   ['delaySeconds', 'Seconds between requests to one site', 0.5],
+  ['maxMinutesPerRun', 'Most minutes to spend fetching per run', 5],
 ]
 
 // Owner-only controls for the daily recipe importer (.github/workflows/ingest-recipes.yml).

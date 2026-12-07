@@ -579,3 +579,4 @@ yuzu(?: juice| zest)? = lemon
 ^parm$|^parm reggiano$ = parmesan
 pickling spices?|pickling spice mix = spice-blend
 chinese (?:leafy )?greens?|asian leafy greens? = bok-choy
+^grapeseed$ = vegetable-oil

@@ -6,6 +6,7 @@
   "requireSteps": true,
   "autoAddIngredients": true,
   "delaySeconds": 1.0,
+  "maxMinutesPerRun": 45,
   "sites": [
     {
       "key": "allrecipes",

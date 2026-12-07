@@ -94,6 +94,10 @@ def _parse_item(text):
     qty, rest = parse_qty(head)
     if qty is None:
         return None, None, head, prep
+    # "1 can (4-oz) curry paste" reads like "1 (4-oz) can curry paste"
+    m = re.match(r'^(cans?|packages?|jars?|boxe?s?|bags?|containers?|bottles?|envelopes?|packets?|cartons?)\s+(\(.*?\))\s*', rest, re.I)
+    if m and PACKAGE.match(m.group(2) + ' ' + m.group(1) + ' '):
+        rest = m.group(2) + ' ' + m.group(1) + ' ' + rest[m.end():]
     # "1 (15 ounce) can": package weight times count
     m = PACKAGE.match(rest)
     if m:

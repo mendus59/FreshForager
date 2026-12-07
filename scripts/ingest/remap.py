@@ -6,9 +6,9 @@ Usage: python3 scripts/ingest/remap.py ID [ID ...]
 Removes each ID from auto-ingredients.txt, then maps every imported recipe line that used
 it again from its original text (rules.txt / names.txt should cover it by now). A recipe
 whose line still doesn't map is removed and listed in state/unmapped.tsv, so the importer
-retries it once the name matches. Run python3 scripts/build_usda.py afterwards.
+retries it once the name matches. usda.js is rebuilt first.
 """
-import os, re, sys
+import os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import ingest, usda_auto  # noqa: E402
@@ -21,7 +21,10 @@ def main(drop):
         keep = [l for l in lines if l.startswith('#') or l.split('|')[0] not in drop]
         open(usda_auto.AUTO_FILE, 'w', encoding='utf-8').writelines(keep)
         print(f'removed {len(lines) - len(keep)} rows from auto-ingredients.txt')
+    # rebuild usda.js so the catalog no longer has the dropped ids
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(HERE), 'build_usda.py')], check=True)
     conv = ingest.Converter({'autoAddIngredients': False})
+    assert not drop & conv.mapper.ids, 'dropped ids are still in the catalog'
     unmapped = ingest.load_unmapped()
     for fn in sorted(os.listdir(ingest.OUT_DIR)):
         path = os.path.join(ingest.OUT_DIR, fn)
