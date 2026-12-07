@@ -5092,6 +5092,59 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-steak
 - 1.5 tbsp chives | 1-2 tablespoons of chives, finely chopped
 - 60 g arugula | 2 x large handfuls of mache
 
+## daniel-boulud-ile-flottante | Île Flottante | 6 | 90 | dessert | | Poached meringue islands floating on vanilla custard, topped with spun caramel and pink pralines.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/recipes/ile-flottante/
+- 3 cup milk | 2 cups whole milk; 1 cup whole milk
+- 2.0 g vanilla | 1 vanilla bean, split lengthwise
+- 1.75 cup sugar | ¼ cup sugar; 1½ cups sugar, divided; ½ cup sugar (some for spun caramel; counted at 1¾ cups)
+- 0.5 tsp cornstarch | ½ tsp. cornstarch
+- 6 each eggs | 6 large egg yolks
+- 3 tbsp heavy-cream | 3 Tbsp. heavy cream
+- 10 each egg-whites | 10 large egg whites, at room temperature
+
+## daniel-boulud-pralines-roses | Pralines Roses | 12 | 20 | snack,dessert | | Almonds candied pink with sugar, orange blossom and vanilla, the signature confection of Lyon.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/recipes/pralines-roses/
+- 1 cup sugar | 2 cups sugar (much stays in the pan; counted at 1 cup)
+- 227 g almonds | 2 cups whole almonds (8 oz.)
+- 2.0 g vanilla | 1 vanilla bean, split lengthwise and seeds scraped
+
+## daniel-boulud-lentil-salad-with-pork-belly | Lentil Salad with Pork Belly | 6 | 40 | dinner,lunch | | A warm Lyonnaise lentil salad with pork belly, carrots and celery in a mustard vinegar dressing.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/lentil-salad-pork-recipe/
+- 1 each onions | 1 small yellow onion, peeled
+- 1 g cloves | 6 whole cloves
+- 454 g lentils | 1 lb. puy lentils soaked overnight
+- 454 g pork-belly | 1 lb. skinless pork belly
+- 2 each carrots | 2 carrots, trimmed and peeled
+- 1 each celery | 1 rib celery
+- 3 tbsp dijon | 3 tbsp. Dijon mustard
+- 3 tbsp white-vinegar | 3 tbsp. white wine vinegar
+- 3 tbsp parsley | 3 tbsp. finely chopped parsley
+- 150.0 g red-onion | 1 red onion, thinly sliced
+- 0.25 tsp salt | Kosher salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Kosher salt and freshly ground black pepper
+
+## daniel-boulud-ravigote-sauce | Ravigote Sauce | 8 | 10 | side | | A herb-packed French sauce of chives, parsley, capers and shallots for rich meats or fish.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/ravigote-sauce/
+- 0.25 cup red-wine-vinegar | 1⁄4 cup aged red wine vinegar
+- 1 tbsp dijon | 1 tbsp. Dijon mustard
+- 0.5 cup beef-broth | 1⁄2 cup cooking stock from Tête de Veau or beef stock
+- 0.25 tsp salt | Kosher salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Kosher salt and freshly ground black pepper
+- 0.25 tsp cayenne | Pinch of cayenne
+- 1 cup vegetable-oil | 1 cup sunflower oil
+- 25 g chives | 1 cup minced chives
+- 20 g parsley | 3⁄4 cup finely chopped parsley
+- 10 g parsley | 1⁄2 cup minced chervil
+- 8 g tarragon | 1⁄2 cup minced tarragon
+- 0.25 cup capers | 1⁄4 cup capers, rinsed and minced
+- 2 each shallots | 2 small shallots, minced
+- 1 each eggs | 1 hard boiled egg, finely chopped
+- 1 clove garlic | 1 garlic clove
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
