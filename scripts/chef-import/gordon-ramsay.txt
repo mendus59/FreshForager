@@ -2883,3 +2883,68 @@ desc: Orzo tossed with arugula, basil, toasted pine nuts, lemon zest and Parmesa
 - 0.25 tsp black pepper | Sea salt and freshly ground black pepper
 - 30 g parmesan | 30g Parmesan cheese, finely grated
 - 1 each lemon | Zest of 1 lemon
+
+### https://www.gordonramsay.com/gr/recipes/roasted-red-onion-vinaigrette-with-green-bean-salad/
+servings: 4
+minutes: 40
+meal: side
+desc: Runner beans, French beans and sugar snaps tossed with mint, parsley and a roasted red onion vinaigrette.
+- 250 g green bean | 125g runner beans; 125g French beans
+- 125 g sugar snap pea | 125g sugarsnap peas
+- 5 g mint | Roughly chopped mint and parsley
+- 5 g parsley | Roughly chopped mint and parsley
+- 2 each red onion | 2 red onions, peeled
+- 90 ml olive oil | 150ml extra virgin olive oil, plus extra for roasting (makes extra dressing)
+- 1 g thyme | 2 thyme sprigs
+- 1 clove garlic | 1 garlic clove, peeled and crushed
+- 30 ml sherry vinegar | 50ml sherry vinegar
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/slow-roasted-pork-belly/
+servings: 4
+minutes: 175
+meal: dinner
+desc: Pork belly slow-roasted on fennel with star anise, cardamom, wine and stock, finished with a mustard pan sauce.
+- 1000 g pork belly | 1kg pork belly
+- 0.25 tsp salt | Sea salt and black pepper
+- 0.25 tsp black pepper | Sea salt and black pepper
+- 250 g fennel | 1 fennel bulb, trimmed and roughly sliced
+- 1 g bay leaf | 4 fresh bay leaves
+- 3 clove garlic | 3 garlic cloves, peeled and bashed
+- 0.5 tsp cardamom | 1 tsp cardamom pods, bashed
+- 1 g star anise | 4 star anise
+- 1 tbsp fennel seed | 1 tbsp fennel seeds
+- 1 tbsp olive oil | Olive oil
+- 325 ml white wine | 325ml white wine
+- 625 ml chicken stock | 500–750ml chicken stock (depending on the size of your pan)
+- 1 tbsp mustard | 1 tbsp wholegrain mustard
+
+### https://www.gordonramsay.com/gr/recipes/bread-and-butter-pudding/
+servings: 7
+minutes: 60
+meal: dessert
+desc: Bread and butter pudding made with sliced pains au chocolat, apricot jam, cinnamon and raisins in a vanilla custard.
+- 50 g butter | 50g softened butter, plus extra to grease
+- 2.5 tbsp apricot jam | 2–3 tbsp apricot jam
+- 360 g croissant | 6 pains au chocolat, cut into slices 1cm thick
+- 1 tbsp cinnamon | 1–2 tbsp ground cinnamon
+- 4 tbsp brown sugar | 4 tbsp demerara sugar
+- 35 g raisin | 35g golden raisins
+- 500 ml milk | 500ml whole milk
+- 120 ml heavy cream | 120ml double cream
+- 6 each egg | 6 eggs
+- 2 tsp vanilla extract | 2 vanilla pods, seeds scraped out
+
+### https://www.gordonramsay.com/gr/recipes/asparagus-with-lemon-and-tarragon-hollandaise/
+servings: 4
+minutes: 25
+meal: side
+desc: Blanched asparagus served with a light olive oil hollandaise flavored with lemon and tarragon.
+- 450 g asparagus | 450g asparagus, trimmed
+- 3 each egg yolk | 3 large egg yolks
+- 1 tsp lemon juice | Squeeze of lemon juice, plus extra to taste
+- 200 ml olive oil | 200ml olive oil
+- 2 tbsp tarragon | 2 tbsp chopped tarragon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
