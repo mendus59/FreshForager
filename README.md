@@ -8,7 +8,7 @@ What's in season and what to forage in the Pacific Northwest each month, what go
 
 - Browse produce, seafood and wild foods in season by month, with a separate forage and harvest view and safety notes.
 - Pick ingredients to get ranked pairings and recipe ideas that use your basket.
-- Hundreds of diet-tagged recipes, including Michelin-starred chefs' ingredient lists you can filter by chef.
+- Over 5,000 top-rated, diet-tagged recipes from recipe sites and Michelin-starred chefs, each linked to its source.
 - See calories, macros and vitamins per serving from USDA data, and compare substitutions side by side.
 - Plan a week of meals with daily nutrition totals and an aisle-sorted grocery list.
 - Works without an account; sign in with Google to sync recipes and plans and share them with friends.
@@ -65,6 +65,7 @@ npm run build    # production build in dist/
 `scripts/ingest/ingest.py` adds top-rated recipes from recipe sites to the Recipes tab. The `Import recipes` workflow runs it once a day and can be started from the Actions tab or the app's Admin page (`#/admin`, which needs a GitHub token belonging to the repository owner).
 
 - It reads each page's schema.org Recipe data and keeps recipes with a full ingredient list, written steps and at least `minRating` stars from `minRatingCount` ratings (`scripts/ingest/config.json`). Allrecipes pages are tried in rating order from `seeds/allrecipes.tsv` first, then each enabled site's sitemap.
+- The first 5,022 Allrecipes recipes (4.5+ stars from 25+ ratings) were loaded in one go from the CC0 tastyR data set, which has ingredients and ratings but no steps, so their method links to Allrecipes. Their URLs are in `state/seen.tsv`, so the daily run skips them.
 - Ingredient lines are mapped to catalog ids with `names.txt` (exact overrides) and `rules.txt` (patterns). A food the catalog lacks is added from USDA SR28 to `auto-ingredients.txt` when there is a confident match; otherwise the recipe is skipped and the name is listed in `reports/latest.json`.
 - Recipes are written to `src/data/recipes/imported/<site>.txt` with a source link and rating, and load after the app starts. The workflow runs lint, tests and a build before it commits to `main` and starts a deploy.
 

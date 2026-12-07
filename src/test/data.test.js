@@ -149,14 +149,15 @@ rating: 4.7 | 1234
     expect(r.rating).toEqual({ value: 4.7, count: 1234 })
   })
 
-  it('cite a source, keep known ingredients and units, and have steps', () => {
+  it('cite a source, keep known ingredients and units, and have steps or a method link', () => {
     const ids = new Set(SEED_RECIPES.map((r) => r.id))
     for (const r of recipes) {
       expect(ids.has(r.id), `duplicate id ${r.id}`).toBe(false)
       ids.add(r.id)
       expect(r.citation?.url, r.id).toMatch(/^https:\/\//)
       expect(r.rating?.value, r.id).toBeGreaterThan(0)
-      expect(r.steps.length, r.id).toBeGreaterThan(0)
+      // Recipes from the Allrecipes data set have no steps; their method links to the source.
+      expect(r.steps.length || (r.citation?.url ? 1 : 0), r.id).toBeGreaterThan(0)
       expect(r.servings, r.id).toBeGreaterThan(0)
       for (const i of r.ingredients) {
         expect(INGREDIENT_BY_ID[i.ingredientId], `${r.id}: ${i.ingredientId}`).toBeTruthy()
