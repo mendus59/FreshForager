@@ -37,7 +37,7 @@ npm run build    # production build in dist/
 ## Firebase setup
 
 1. Create a project at https://console.firebase.google.com and add a **Web app**.
-2. Copy the web config values into `src/firebaseConfig.js` (or set them as repository variables named `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`). These values are public by design.
+2. Web config values live in `src/firebaseConfig.js` (project `freshforager-96dbc`) (or set them as repository variables named `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`). These values are public by design.
 3. **Authentication > Sign-in method**: enable Google.
 4. **Authentication > Settings > Authorized domains**: add `mendus59.github.io`.
 5. **Firestore Database**: create a database, then paste `firestore.rules` into the Rules tab (or `firebase deploy --only firestore:rules`).
