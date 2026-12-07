@@ -40,6 +40,9 @@ for line in open(os.path.join(ROOT, 'scripts/chef-import/synonyms.txt'), encodin
     if '=' in line and not line.startswith('#'):
         k, v = line.split('=', 1)
         SYN[k.strip().lower()] = v.strip()
+BAD_SYN = sorted(f'{k} = {v}' for k, v in SYN.items() if v != 'skip' and v not in IDS)
+if BAD_SYN:
+    sys.exit('synonyms point to unknown catalog ids:\n  ' + '\n  '.join(BAD_SYN))
 GENERIC = {'g', 'ml', 'tsp', 'tbsp', 'cup', 'pinch', 'kg', 'oz', 'lb', 'l'}
 
 def to_id(name):
