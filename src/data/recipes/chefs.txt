@@ -3619,6 +3619,506 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-gelee
 - 180 g flour | 180g flour
 - 0.5 tsp baking-powder | 1/2 tsp baking powder
 
+## michel-roux-jr-salade-de-poissons-fumes | Salade de Poissons Fumes | 6 | 30 | lunch | | Home-smoked mackerel, salmon and red mullet with arugula, radishes, gem lettuce and a soft-herb mayonnaise.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salade-de-poissons-fumes
+- 400 g mackerel | 4 mackerel fillets
+- 600 g salmon | 600g tail end of salmon (skin on)
+- 360 g cod | 6 small fillets of red mullet
+- 3 tbsp dijon | 3 tbsp grain mustard
+- 0.5 tsp black-pepper | 1 tsp black pepper; pinch of black pepper; salt and pepper
+- 0.5 tsp salt | sea salt; sea salt; salt and pepper
+- 2 each lemon | zest from 2 lemons
+- 3 tsp honey | 3 tsp honey
+- 1 tsp paprika | 1 tsp paprika
+- 1 tsp garlic-powder | 1 heaped tsp garlic powder
+- 5 g dill | 1 handful of dill
+- 5 g chives | 1 handful of chives
+- 5 g parsley | 1 handful of parsley
+- 5 g tarragon | 1 handful of tarragon
+- 5 g basil | 1 handful of basil
+- 5 g celery | 1 handful of celery leaves, roughly chopped
+- 1 each eggs | 1 egg yolk
+- 1 tbsp dijon | 1 tbsp of dijon mustard
+- 1 tbsp white-vinegar | 1 tbsp of tarragon vinegar
+- 120 ml vegetable-oil | 300ml vegetable oil (mayonnaise makes extra)
+- 200 g arugula | 200g rocket leaves
+- 12 each radishes | 12 radishes
+- 200 g lettuce | 2 little gem lettuce, leaves separated
+
+## michel-roux-jr-souffle-fromage | Souffle Fromage | 6 | 60 | breakfast,lunch | | Individual cheese soufflés baked around a soft poached egg.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-souffle-fromage
+- 78 g butter | 50g melted butter – to brush ramekins; 2 tbsp butter
+- 180 g gruyere | 180g hard dry goats cheese or Comté, finely grated
+- 6 each eggs | 6 small eggs
+- 2 tbsp flour | 2 tbsp flour
+- 260 ml milk | 260ml milk
+- 2 each eggs | 2 egg yolks
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+- 0.5 tsp nutmeg | ½ nutmeg, finely grated
+- 10 each egg-whites | 10 large egg whites
+
+## michel-roux-jr-choux-buns-3-ways | Choux Buns – 3 ways | 20 | 180 | dessert | | Choux buns filled three ways with pistachio, chocolate-hazelnut and fig pastry creams, each with its own topping.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-choux-buns-3-ways
+- 625 ml milk | 125ml milk; 500ml milk
+- 210 g flour | 150g plain flour; sifted; 60g plain flour
+- 330 g sugar | 130g caster sugar; 200g caster sugar for caramel
+- 0.1 tsp salt | 1 pinch of salt
+- 1 tsp sugar | 1 tsp sugar
+- 100 g butter | 100g butter
+- 5 each eggs | 5 large free-range eggs
+- 2 tsp vanilla | 2 vanilla pods
+- 8 each eggs | 8 egg yolks
+- 50 g hazelnuts | 50g hazelnut praline
+- 200 ml heavy-cream | 200ml double cream, lightly whipped
+- 2 tbsp chocolate-chips | 2 tbsp chocolate and hazelnut spread
+- 2 tbsp pistachios | 2 tbsp pistachio paste
+- 2 tbsp jam | 2 tbsp fig jam
+- 3 each figs | 3 fresh figs, cut into slices
+- 1 tbsp cocoa-powder | Cocoa powder and icing sugar
+- 1 tbsp powdered-sugar | Cocoa powder and icing sugar
+- 50 g pistachios | 50g green pistachios, blitzed into a fine powder
+
+## michel-roux-jr-bourride-setoise | Bourride Setoise | 6 | 50 | dinner | | A Sète-style saffron fish stew of monkfish, langoustines and prawns with vegetables, served with aioli.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-bourride-setoise
+- 1000 g cod | 1kg monkfish tail, cleaned and cut into 1.5-inch thick steaks
+- 2 each carrots | 2 carrots, peeled and diced
+- 2 each leeks | 1 leek, white part, halved and thinly sliced; Green part of 1 leek, washed and roughly chopped
+- 300 g potatoes | 300g smaller potatoes, peeled and diced
+- 1 g bay-leaves | 3 bay leaves; 1 bay leaf
+- 0.1 g saffron | 1 pinch saffron
+- 200 ml white-wine | 200ml dry white wine
+- 500 ml stock | 500ml fish stock
+- 120 g shrimp | 4 langoustines (meat estimated)
+- 80 g shrimp | 4 prawns, peeled and deveined
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley, finely chopped; 1 small handful of parsley stalks
+- 120 g mayonnaise | 120g aioli to serve
+- 1.5 tbsp olive-oil | 1-2 tbsp olive oil
+- 1 each onions | 1 white onion, finely sliced
+- 3 each celery | 3 stalks of celery (including leaves), roughly chopped
+- 0.25 tsp black-pepper | 6 black peppercorns
+- 0.5 g thyme | 1 sprig of thyme
+
+## michel-roux-jr-mousse-au-chocolat | Mousse au Chocolat | 6 | 240 | dessert | | Dark chocolate mousse layered over rum and honey caramelized pineapple.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-mousse-au-chocolat
+- 300 g pineapple | 300g pineapple, diced (leave the rest for garnishing)
+- 2 tbsp honey | 2 tbsp honey
+- 75 ml sake | 75ml dark rum
+- 350 g dark-chocolate | 350g dark chocolate, 65% minimum
+- 6 each eggs | 6 eggs, separated
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 200 ml heavy-cream | 200ml double cream
+- 0.1 tsp salt | Pinch of sea salt
+
+## michel-roux-jr-chicken-with-honey-and-rosemary-baked-in-a-salt-crust | Chicken with Honey and Rosemary Baked in a Salt Crust | 6 | 100 | dinner | | Honey and paprika glazed chicken stuffed with liver, mushrooms and sausage, baked in a rosemary salt crust.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-chicken-with-honey-and-rosemary-baked-in-a-salt-crust
+- 1300 g chicken-thigh | 1 good quality chicken, about 2.2kg (meat estimated at 60%)
+- 2 tbsp honey | 2 tbsp clear honey
+- 1 tbsp paprika | 1 tbsp paprika
+- 0.25 tsp black-pepper | Cracked black Pepper
+- 240 g beef-liver | 6 chicken livers, cleaned and trimmed of any sinew
+- 100 g porcini | 100g mixed dry mushrooms, soaked overnight
+- 2 tbsp butter | 2 tbsp butter
+- 400 g italian-sausage | 6 pure meat pork sausages, skins removed
+- 2 tbsp panko | 2 tbsp fresh breadcrumbs
+- 4 tbsp chives | 4 tbsp chives, finely chopped
+- 2 tbsp rosemary | 2 tbsp rosemary, finely chopped; 3 tbsp chopped rosemary (crust)
+- 1 each eggs | 1 egg
+- 0.5 tsp salt | 250g fine table salt; 400g coarse sea salt (crust is discarded with the flour and egg whites)
+
+## michel-roux-jr-pears-in-red-wine | Pears In Red Wine | 6 | 40 | dessert | | Pears poached in spiced red wine with cassis, then glazed with the reduced syrup.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-pears-in-red-wine
+- 6 each pears | 6 pears, still a little firm
+- 250 ml red-wine | 1 bottle red wine (Chateauneuf Du Pape) (poaching liquor reduced; a third counted)
+- 150 g sugar | 200g caster sugar
+- 1 tsp cinnamon | 1 cinnamon stick
+- 1 tsp vanilla | 1 vanilla pod, split
+- 0.25 tsp black-pepper | 6 black peppercorns
+- 1 each orange | 2 strips of orange peel
+- 4 tbsp sake | 4 tablespoons crème de cassis
+
+## michel-roux-jr-salted-caramel-walnut-tart | Salted Caramel Walnut Tart | 8 | 105 | dessert | | A sweet pastry tart filled with salted caramel and walnuts, served with citrus-zested crème fraîche.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salted-caramel-walnut-tart
+- 450 g flour | 450g flour
+- 300 g butter | 150g butter; 150g salted butter
+- 390 g sugar | 90g sugar; 300g caster sugar
+- 4 each eggs | 4 egg yolks
+- 170 ml heavy-cream | 3 tbsp cream; 125ml single cream
+- 150 g maple-syrup | 150g liquid glucose
+- 300 g walnuts | 300g walnuts (shelled weight)
+- 300 g sour-cream | 300g crème fraiche
+- 0.5 each orange | Zest of ½ an orange
+- 0.25 each grapefruit | Zest of ¼ pink grapefruit
+
+## michel-roux-jr-buche-de-noel | Buche de Noel | 8 | 30 | dessert | | A chocolate sponge roll filled with caramel chocolate ganache and decorated with caramelized hazelnut twigs.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-buche-de-noel
+- 6 each eggs | 6 large free range eggs, separated
+- 250 g sugar | 150g caster sugar; sugar for the hazelnut caramel (estimated)
+- 70 g flour | 70g plain flour
+- 30 g cocoa-powder | 30g pure cocoa powder
+- 0.1 tsp salt | Pinch of salt
+- 30 g butter | 30g butter, melted and cooled
+- 250 ml heavy-cream | 250ml cream
+- 250 g chocolate-chips | 250g Valrhona Caramelia chocolate buttons
+- 80 g hazelnuts | 80g whole peeled hazelnuts, toasted
+
+## michel-roux-jr-bouillabaisse-terrine | Bouillabaisse Terrine | 12 | 120 | dinner | | A jellied saffron terrine of red mullet, John Dory, langoustines and vegetables, with a sharp arugula and anchovy condiment.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-bouillabaisse-terrine
+- 2.5 tbsp vegetable-oil | 2-3 Tbsp vegetable oil
+- 1 each onions | 1 white onion, thinly sliced
+- 4 each celery | 2 sticks celery, sliced / 2 celery sticks, peeled and cut into 3 inch lengths
+- 320 g cod | 4 fillets red mullet, bones kept for the stock
+- 300 g cod | 2 filets john dory, skinned and bones kept for the stock
+- 180 g shrimp | 6 medium sized langoustines, peeled and deveined (keep the legs from 2 to add to stock)
+- 1 g thyme | 1 bouquet garni
+- 3 clove garlic | 3 large garlic cloves, peeled, halved and stem removed
+- 2 each carrots | 2 small carrots, peeled and cut in half lengthways
+- 300 g potatoes | 2 medium potatoes, peeled and edges cut off to create and rectangle. Then cut in half lengthways
+- 0.1 g saffron | 1 pinch saffron
+- 1 tsp tomato-paste | 1 tsp tomato paste
+- 1.5 each lemon | 6 slices very thin lemon / 1 lemon zest and juice
+- 0.5 tsp fennel-seed | ½ tsp fennel seeds
+- 150 ml white-wine | 150ml dry white wine
+- 16 g gelatin | 8 leaves platinum grade gelatin, softened in cold water
+- 160 g arugula | 160g roquette
+- 8.0 g anchovies | 2 anchovy fillets (salted)
+- 2 tsp dijon | 2 tsp Dijon mustard
+- 0.25 tsp salt | Salt, pepper
+- 0.25 tsp black-pepper | Salt, pepper
+- 80 ml olive-oil | 80ml olive oil
+- 10 each olives | 10 pitted green olives
+
+## michel-roux-jr-sacristain-with-roasted-apricots | Sacristain With Roasted Apricots | 10 | 20 | dessert | | Crisp flaked-almond puff pastry twists served with honey and lemon roasted apricots.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-sacristain-with-roasted-apricots
+- 200 g flour | 200g Puff Pastry, ready rolled
+- 2 each eggs | 2 egg yolks
+- 100 g almonds | 100g flaked almonds
+- 100 g powdered-sugar | 100g icing sugar
+- 15 each apricots | 15 ripe apricots
+- 100 g butter | 100g butter
+- 0.5 each lemon | Zest from ½ lemon
+- 3.5 tbsp honey | 3-4 Tbsp local floral honey
+
+## michel-roux-jr-bbqd-butterflied-leg-of-lamb | BBQ'd Butterflied Leg Of Lamb | 6 | 30 | dinner | | Herb-marinated butterflied leg of lamb, barbecued and served with roast fennel, turnips, baby carrots and a green herb sauce.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/bbqd-butterflied-leg-of-lamb
+- 1200 g lamb | 1 leg of lamb, butterflied (boned weight estimated)
+- 0.5 g bay-leaves | 2 Bay leaves
+- 1 tbsp thyme | 1 Tbsp Thyme leaves
+- 1 tbsp oregano | 1 Tbsp marjoram leaves
+- 1 g rosemary | 2 sprigs Rosemary, finely chopped
+- 3 clove garlic | 3 cloves new season Garlic
+- 150 ml olive-oil | 150ml Extra virgin olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 500 g fennel | 2 fennel bulb, trimmed, cored and cut into wedges
+- 4 each turnips | 4 new season turnips, peeled and quartered
+- 300 g carrots | 24 baby carrots, peeled and trimmed
+- 3 tbsp chives | 3 Tbsp Chives, finely chopped
+- 3 tbsp mint | 3 Tbsp Mint leaves, finely chopped
+- 15 g parsley | 1 handful parsley leaves, finely chopped
+- 10 g basil | Large handful Basil leaves, finely chopped
+- 2 tbsp tarragon | 2 Tbsp Tarragon, finely chopped
+- 2 tsp red-wine-vinegar | 2 tsp Red wine vinegar
+- 1 tsp dijon | 1 heaped tsp Dijon mustard
+
+## michel-roux-jr-rare-beef-with-blue-cheese-and-wild-asparagus | Rare Beef With Blue Cheese & Wild Asparagus | 4 | 20 | dinner | | Seared rare beef fillet with a tangy blue cheese and crème fraîche sauce, tomatoes, radishes and arugula.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-rare-beef-with-blue-cheese-wild-asparagus
+- 600 g steak | 600g beef fillet, trimmed
+- 1 tbsp olive-oil | 1 Tbsp Olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 100 g blue-cheese | 100g Local soft blue cheese, lightly crumbled
+- 3.5 tbsp sour-cream | 3-4 heaped Tbsp Crème fraiche
+- 1 tsp dijon | 1 tsp Dijon mustard
+- 0.75 each lemon | Zest from ¼ lemon; Juice from ½ lemon
+- 3 tbsp olive-oil | 2 Tbsp extra virgin olive oil; 1 Tbsp extra virgin olive oil
+- 1 tbsp chives | 1 Tbsp Fresh chives, finely sliced
+- 8 each radishes | 8 radishes, quartered
+- 10 each tomatoes | 10 tomatoes, quartered
+- 1 tsp white-vinegar | 1 tsp white wine vinegar
+- 75 g arugula | 3 large handfuls of rocket leaves
+
+## michel-roux-jr-floating-islands-with-berry-compote | Floating Islands with Berry Compote | 4 | 90 | dessert | | Poached meringue islands on vanilla custard with a warm raspberry and blueberry compote and caramel.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-floating-islands-with-berry-compote
+- 400 g raspberries | 400g, washed raspberries and blueberries
+- 6 each egg-whites | 6 free-range egg whites
+- 300 g sugar | 350g caster sugar; 120g caster sugar (caramel drizzle partly used)
+- 500 ml milk | 500ml milk
+- 1 tsp vanilla | 1 vanilla pod, split
+- 6 each eggs | 6 free-range egg yolks
+
+## michel-roux-jr-strawberry-souffle-with-pistachios | Strawberry Soufflé with Pistachios | 8 | 45 | dessert | | A light baked strawberry soufflé made with cooked strawberries, kirsch and whipped egg whites.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-strawberry-souffle-with-pistachios
+- 600 g strawberries | 600g strawberries
+- 4 tbsp brown-sugar | 4tbs demerara sugar
+- 80 g sugar | 80g sugar
+- 0.5 each lemon | Juice of ½ lemon
+- 2 tbsp cornstarch | 2tbs corn flour
+- 2 tbsp sake | 2tbs kirsch
+- 10 each egg-whites | 10 egg whites
+
+## michel-roux-jr-poulet-au-vinaigre | Poulet au Vinaigre | 4 | 60 | dinner | | Chicken pieces braised in a sharp rosé vinegar and tomato sauce with soft vegetables and garlic.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-poulet-au-vinaigre
+- 900 g chicken-thigh | 1 whole chicken, cut into 10 pieces (meat estimated at 60%)
+- 4 tbsp flour | 4 tbsp flour, for dusting
+- 3 tbsp olive-oil | 3 tbsp olive oil
+- 40 g butter | 40g butter
+- 1 each onions | 1 large white onion, finely diced
+- 1 each carrots | 1 carrot, peeled and finely diced
+- 2 each celery | 2 stalks celery, diced
+- 4 clove garlic | 4 cloves new season garlic, peeled & halved
+- 100 ml red-wine-vinegar | 100ml good quality rosè vinegar
+- 4 each tomatoes | 4 large tomatoes peeled, deseeded and diced
+- 150 ml stock | 150ml chicken stock
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## michel-roux-jr-grilled-asparagus-with-hazelnuts-and-radishes-with-cerv | Grilled Asparagus with Hazelnuts, and Radishes with Cervelle de Canut | 4 | 30 | lunch,side | | Charred asparagus with a toasted hazelnut dressing, plus radishes with a herby goat cheese dip.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-grilled-asparagus-with-hazelnuts-and-radishes-with-cevelle-de-canut
+- 420 g asparagus | 28 green asparagus
+- 80 g hazelnuts | 80g peeled hazelnuts, toasted
+- 4 tbsp olive-oil | 4 tbsp hazelnut oil
+- 150.0 g red-onion | 1 red onion
+- 2 each scallions | 2 new season onions, finely chopped
+- 2 tbsp red-wine-vinegar | 1 tbs red wine vinegar; 1 tbsp red wine vinegar
+- 5 tbsp olive-oil | 2 tbsp olive oil; 3 tbsp extra virgin olive
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 300 g radishes | 2 bunches radishes, washed well
+- 150 g goat-cheese | 150g soft fresh goat cheese (brousse de chevre)
+- 150 g sour-cream | 150g crème fraiche, finely chopped
+- 1 tbsp chives | 1 tbsp chives, finely chopped
+- 1 tbsp tarragon | 1 tbsp tarragon, finely chopped
+- 1 tbsp parsley | 1 tbsp flat leaf parsley
+
+## michel-roux-jr-poached-peaches-with-langue-du-chat | Poached Peaches with Langue du Chat | 6 | 55 | dessert | | Peaches poached in a rosemary and orange syrup, served with crisp vanilla langue de chat cookies.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-poached-peaches-with-langue-du-chat
+- 6 each peaches | 6 peaches
+- 185 g sugar | 400g caster sugar (poaching syrup; mostly not eaten, 60g counted); 125g sugar
+- 1 g rosemary | 2 twigs of rosemary
+- 1 each orange | 3 strips of orange peel
+- 125 g butter | 125g butter softened
+- 3 each egg-whites | 3 egg whites
+- 185 g flour | 185g flour
+- 1 tsp vanilla | Scraped out seeds of a vanilla pod
+
+## michel-roux-jr-tomato-veloute-with-pistou | Tomato Velouté with Pistou | 6 | 60 | lunch,dinner | | A silky tomato and red pepper soup finished with a bright basil and garlic pistou.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-tomato-veloute-with-pistou
+- 205 ml olive-oil | 3 tbsp extra virgin olive oil; 160ml extra virgin olive oil
+- 1 each onions | 1 large onion, finely diced
+- 4 clove garlic | 2 cloves garlic, finely chopped; 2 small cloves garlic, peeled
+- 1500 g tomatoes | 1.5kg ripe tomatoes, roughly chopped
+- 1 each bell-pepper | 1 large red pepper, diced
+- 0.75 tsp chili-powder | A generous pinch of piment d'espelette; ½ tsp piment d'espelette
+- 500 ml veg-stock | 500ml vegetable stock
+- 1.5 tsp salt | 1 tbsp course sea salt; Salt and freshly ground pepper to season
+- 0.25 tsp black-pepper | Salt and freshly ground pepper to season
+- 200 g basil | 200g basil leaves
+- 0.5 each lemon | Zest of ½ lemon (optional)
+
+## michel-roux-jr-poached-chicken-salad-with-sauce-mousquetaire | Poached Chicken Salad with Sauce Mousquetaire | 6 | 120 | lunch | | Poached chicken dressed with sauce mousquetaire, a mustardy mayonnaise sharpened with shallots and reduced red wine.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-poached-chicken-salad-with-sauce-mousquetaire
+- 1100 g chicken-breast | 1.8-2kg whole chicken (meat estimated at 60%)
+- 1 each leeks | Bouquet garni made with - leek, bay leaf, thyme, parsley stalks (tied together with a string)
+- 0.5 g bay-leaves | Bouquet garni made with - leek, bay leaf, thyme, parsley stalks (tied together with a string)
+- 1 each onions | 1 onion, peeled and halved
+- 1 each carrots | 1 carrot, peeled and trimmed
+- 3 each celery | 3 stalks celery, trimmed and cut into 4 inch lengths
+- 0.25 tsp black-pepper | 10 white peppercorns; 10 black peppercorns; Salt & Black pepper
+- 0.25 tsp salt | Salt to season; Salt & Black pepper
+- 2 each shallots | 2 banana shallots, peeled and finely chopped
+- 60 ml red-wine | 125ml red wine (reduced; counted at half)
+- 60 ml beef-broth | 125ml veal stock (reduced; counted at half)
+- 0.1 tsp chili-powder | Good pinch of piment d'espelette
+- 2 each eggs | 2 free-range egg yolks
+- 1 tbsp dijon | 1 tbsp dijon mustard
+- 1 tbsp white-vinegar | 1 tbsp white wine vinegar
+- 150 ml vegetable-oil | 250ml vegetable oil (sauce makes extra)
+
+## michel-roux-jr-scallops-with-vermouth | Scallops with Vermouth | 6 | 20 | dinner | | Scallops grilled in their shells under a soft herb butter with lemon and a splash of vermouth.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-scallops-with-vermouth
+- 180 g scallops | 6 scallops, cleaned and left in their shells
+- 120 g butter | 120g butter
+- 1 tbsp chives | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 1 tbsp parsley | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 0.5 tbsp tarragon | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 1 tbsp lemon | A squeeze of lemon juice
+- 2 tbsp white-wine | 2 tbsp vermouth
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+
+## michel-roux-jr-salad-lyonnaise-with-saucisson | Salad Lyonnaise with Saucisson | 2 | 30 | lunch | | A Lyon bistro salad of frisée with garlic croutons, crisp saucisson lardons and a poached egg.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salad-lyonnaise-with-sauccison
+- 90 g endive | 3 large handfuls of frisee leaves, washed and dried
+- 3 tbsp olive-oil | 3 tbsp extra virgin olive oil
+- 2 clove garlic | 2 cloves garlic, skin on lightly smashed with the back of a knife
+- 80 g sourdough | 1/3rd stale baguette, cut into large dice
+- 100 g salami | 100g sauccison, cut into lardons
+- 1 tbsp red-wine-vinegar | 1 tbsp red wine vinegar
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+- 2 each eggs | 2 large free range eggs (fresh as can be)
+
+## michel-roux-jr-bombe-alaska | Bombe Alaska | 8 | 60 | dessert | | A frozen dome of vanilla ice cream and brandy-soaked sponge with strawberries, covered in torched meringue.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-bombe-alaska
+- 1600 g ice-cream | 3L vanilla ice cream
+- 300 g flour | 1 shop bought genoise sponge
+- 3 tbsp sake | 3 tbsp brandy
+- 400 g strawberries | 400g fresh strawberries, hulled and thickly sliced
+- 275 g sugar | 100g caster sugar; 175g caster sugar
+- 1 tsp vanilla | 1 vanilla pod
+- 0.5 each lemon | juice of ½ lemon
+- 3 each eggs | 3 large free range eggs
+
+## michel-roux-jr-prawn-thermidor-tartlets | Prawn Thermidor Tartlets | 2 | 30 | lunch,dinner | | Shop-bought pastry tarts filled with prawns in a creamy mustard and tarragon thermidor sauce, glazed with Parmesan.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-prawn-thermidor-tarlets
+- 120 g flour | 2 X 12cm shop bought shortcrust pastry tarts
+- 120 g shrimp | 120g peeled & deveined prawns, cut into a large dice
+- 1 each shallots | 1 shallot, peeled and finely diced
+- 30 g butter | 30g butter
+- 0.5 tbsp dijon | ½ tbsp dijon mustard
+- 50 ml white-wine | 100ml dry white wine (reduced; counted at half)
+- 100 ml stock | 100ml prawn or fish stock
+- 2 each eggs | 2 egg yolks
+- 1 tbsp tarragon | 1 tbs tarragon leaves, finely chopped
+- 120 ml heavy-cream | 120ml whipping cream
+- 2 tbsp parmesan | 2 tbsp grated parmesan
+- 0.25 tsp salt | Salt and pepper to season
+- 0.25 tsp black-pepper | Salt and pepper to season
+
+## michel-roux-jr-rascasse-with-foraged-leaves | Rascasse with Foraged Leaves | 2 | 30 | dinner | | Pan-fried rascasse fillets over foraged wild leaves with a summer truffle dressing and brown butter juices.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-rascasse-with-foraged-leaves
+- 500 g cod | 1.5kg rascasse (red scorpion) fish, gutted and scaled (fillet weight estimated)
+- 3 tbsp olive-oil | 3 tbsp extra virgin olive oil
+- 40 g butter | 40g butter
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+- 30 g broccoli | 1 handful of foraged wild broccoli, including some of the edible flowers attached
+- 60 g arugula | 1 handful of sarsaparilla; 1 handful of wild rocket leaves
+- 20 g fennel | 1 handful fennel fronds
+- 30 g spinach | 1 handful goosefoot (type of spinach)
+- 5 g mint | 1 small handful of water mint
+- 2.5 tbsp olive-oil | 2-3 tbsp white summer truffles in oil
+- 1 tsp red-wine-vinegar | 1 tsp good quality red wine vinegar
+
+## michel-roux-jr-iced-nougat-with-raspberry-sauce | Iced Nougat with Raspberry Sauce | 8 | 1440 | dessert | | A frozen nougat parfait of Italian meringue, whipped cream and chopped black nougat with a raspberry sauce.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-iced-nougat-with-raspberry-sauce
+- 100 g honey | 200g black nougat (counted as half honey, half almonds)
+- 100 g almonds | 200g black nougat (counted as half honey, half almonds)
+- 6 each egg-whites | 6 egg whites
+- 280 g sugar | 250g caster sugar; 2-3 Tbsp caster sugar, to sweeten
+- 375 ml heavy-cream | 375ml whipping cream, whipped until firm peaks
+- 1 tsp vanilla | 1 vanilla pod, seeds scraped
+- 500 g raspberries | 500g raspberries
+
+## michel-roux-jr-chicken-and-pork-pate-with-pistachios | Chicken & Pork Pâté with Pistachios | 8 | 120 | lunch,snack | | A country-style chicken and pork pâté with chicken livers and pistachios, wrapped in streaky bacon and chilled.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-chicken-pork-pate-with-pistachios
+- 450 g chicken-breast | 3 x free-range chicken supremes, skinned
+- 100 g beef-liver | 100g free-range chicken livers, trimmed
+- 180 g pork-belly | 180g pork belly(fatty), minced
+- 1.5 tsp salt | 1½ teaspoons of salt
+- 2 tsp black-pepper | 2 teaspoons of ground black pepper
+- 1 each lemon | Grated zest of an unwaxed lemon
+- 2 each shallots | 2 x shallots, peeled and finely chopped
+- 1 g thyme | 2 x sprigs of lemon thyme, chopped
+- 50 g pistachios | 50g shelled pistachios (blanched)
+- 22 slice bacon | 20-25 thin rashers of streaky bacon, depending on the size of your mould
+
+## michel-roux-jr-perfect-vinaigrette-with-salade-composee | Perfect Vinaigrette with Salade Composée | 8 | 20 | lunch,side | | A big composed salad of mixed leaves, vegetables, chickpeas and garlic croutons in a shallot and Dijon vinaigrette.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-perfect-vinaigrette-with-salad-composee
+- 75 ml olive-oil | 5 parts of olive oil
+- 15 ml red-wine-vinegar | 1 parts of red wine vinegar
+- 1 each shallots | 1 x finely chopped shallot
+- 2 tsp dijon | 2 teaspoons of dijon mustard
+- 0.25 tsp salt | Salt
+- 0.25 tsp black-pepper | Pepper
+- 100 g lettuce | 1 x mesulin mix
+- 100 g arugula | 1 x bunch of wild dandelions
+- 300 g endive | 1 x curly lettuce (Scarole)
+- 300 g endive | 1 x whole frisse
+- 200 g spinach | 1 x bag of baby spinach
+- 240 g chickpeas | 1 x tin of chickpeas
+- 600 g cauliflower | 1 x whole cauliflower – florets boiled
+- 200 g radishes | 1 x bag of radishes
+- 300 g cucumber | 1 x cucumber
+- 60 g sourdough | Portion of croutons – rubbed with garlic
+- 150 g cherry-tomatoes | 1 x handful of cherry tomatoes
+- 5 g basil | 1 x bunch of herbs (basil, tarragon)
+- 5 g tarragon | 1 x bunch of herbs (basil, tarragon)
+
+## michel-roux-jr-raspberry-frangipane-tart | Raspberry Frangipane Tart | 8 | 140 | dessert | | A buttery almond tart layered with raspberry jam and fresh raspberries.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-raspberry-frangipane-tart
+- 350 g butter | 150g soft butter + 200g soft butter
+- 290 g sugar | 90g sugar + 200g sugar
+- 6 each eggs | 2 x eggs + 4 x eggs
+- 0.25 tsp salt | Salt
+- 256 g flour | 240g flour + 2 tablespoons of flour
+- 275 g almond-flour | 75g ground almonds + 200g ground almonds
+- 15 ml sake | Generous splash of dark rum
+- 3 tbsp jam | 3 tablespoons of raspberry jam
+- 250 g raspberries | 250g raspberries
+
+## michel-roux-jr-roast-chicken-with-herb-butter | Roast Chicken with Herb Butter | 4 | 90 | dinner | | A family roast chicken with herb butter under the skin, cooked over new potatoes.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-roast-chicken-with-herb-butter
+- 750 g potatoes | 750g new potatoes
+- 10 clove garlic | 1 x head of garlic
+- 100 g butter | 100g lemon and herb butter (pre made)
+- 2.5 tbsp panko | 2-3 tablespoons of dried breadcrumbs
+- 1100 g chicken-thigh | 1.8kg whole chicken (meat estimated at 60%)
+- 0.25 tsp salt | Salt
+- 0.25 tsp black-pepper | Pepper
+- 1 tbsp olive-oil | Olive oil
+- 100 ml white-wine | 100ml white wine
+- 120 ml stock | 120ml chicken stock
+
+## michel-roux-jr-steak-hache | Steak Haché | 2 | 15 | dinner | | Seared beef patties with caramelised onion and a fried egg, served with a lamb's lettuce salad.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-steak-hache
+- 2 tbsp vegetable-oil | 2 tablespoons of vegetable oil
+- 1 tbsp butter | 1 tablespoon of butter
+- 1 each onions | 1 x large onion
+- 0.25 tsp salt | Salt
+- 0.25 tsp black-pepper | Pepper
+- 1 tsp sugar | 1 teaspoon of sugar
+- 2.25 tsp red-wine-vinegar | 2 teaspoons of red wine vinegar; Splash of red wine vinegar
+- 320 g ground-beef | 2 x 160g minced beef patties
+- 2 each eggs | 2 x large free range eggs
+- 1 tsp dijon | Teaspoon of Honey Dijon mustard
+- 3 tbsp olive-oil | 3 x tablespoons of extra virgin olive oil
+- 8 each pickles | 8 x cornichons, finely chopped
+- 1.5 tbsp chives | 1-2 tablespoons of chives, finely chopped
+- 60 g arugula | 2 x large handfuls of mache
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
