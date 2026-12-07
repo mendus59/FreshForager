@@ -2398,3 +2398,605 @@ desc: A no-bake vanilla cheesecake on a gingernut base topped with peaches and s
 - 2 tsp vanilla extract | 2 tsp vanilla paste
 - 2 each peach | 2 ripe peaches, stoned and cut into wedges
 - 250 g strawberry | 250g strawberries, hulled and cut into quarters
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-spicy-sweet-potato-burgers
+servings: 4
+minutes: 130
+meal: lunch,dinner
+desc: Smoky sweet potato and bean burgers with chipotle lime mayo and avocado.
+- 600 g sweet potato | 2 large sweet potatoes (600g)
+- 800 g kidney bean | 2 x 400g can kidney beans, drained and rinsed
+- 75 g panko breadcrumb | 75g panko breadcrumbs
+- 80 g cashew | 80g roasted cashews, finely chopped
+- 1 tsp garlic powder | 1 tsp garlic powder
+- 2 tsp smoked paprika | 2 tsp hot smoked paprika
+- 1 tbsp cumin | 1 tbsp ground cumin
+- 0.5 tsp chili powder | ½ tsp ground chilli powder
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 1 tbsp vegetable oil | 1 tbsp vegetable oil
+- 140 g mayonnaise | 140g mayonnaise (or vegan mayo)
+- 30 g chiles | 30g chipotle in adobo, finely chopped
+- 0.5 each lime | Juice of ½ lime
+- 4 each burger bun | 4 toasted burger buns
+- 2 each avocado | 2 ripe avocado
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-baked-bananas-fruit-kebabs-and-smores
+servings: 6
+minutes: 50
+meal: dessert
+desc: Barbecue s'mores, chocolate-baked bananas and fruit skewers with honeyed cream.
+- 270 g cookie | 16 of your favourite choc dipped biscuits
+- 120 g marshmallow | 8 giant marshmallows
+- 4 each banana | 4 bananas
+- 220 g dark chocolate | 120g chocolate honeycomb, roughly chopped; 100g dark chocolate, roughly chopped
+- 200 ml heavy cream | 200ml double cream
+- 2 tbsp honey | 2 tbsp honey
+- 600 g strawberry | 600g assorted soft fruit, cut into bite size pieces (we used strawberries, mangoes, grapes and pineapple)
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-seared-tuna-taco
+servings: 2
+minutes: 40
+meal: lunch,dinner
+desc: Seared tuna tacos with chipotle avocado crema, pineapple salsa and pickled radishes.
+- 400 g tuna loin | 400g fresh tuna, cut into 1 inch slices
+- 4 g chili powder | 1 chipotle, ground to a rough powder
+- 1 g dried oregano | ½ tsp dried oregano
+- 2 each lime | Zest of 1 lime; Juice of ½ lime; Juice and zest of 1 lime
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 0.25 tsp salt | Salt to season
+- 12 each radish | 12 radishes, thinly sliced
+- 1 each jalapeno | 1 jalapeno, finely diced
+- 150 g pineapple | 150g fresh pineapple, diced
+- 3 tbsp cilantro | 3 tbsp coriander, finely chopped
+- 2 each avocado | 2 small ripe avocado
+- 100 ml sour cream | 100ml sour cream
+- 5 g chiles | 1 tsp chipotle in adobo
+- 150 g red cabbage | 150g red cabbage, finely shredded
+- 8 each corn tortilla | 8 medium Tortillas
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-meatball-and-mozzarella-sub
+servings: 4
+minutes: 60
+meal: lunch,dinner
+desc: Beef and sausage meatballs in smoky barbecue tomato sauce, in rolls with melted scamorza.
+- 350 g ground beef | 350g minced beef (15% fat)
+- 150 g sausage meat | 150g sausage meat
+- 2 g rosemary | 2 sprigs rosemary, finely chopped
+- 1 tsp onion powder | 1 tsp onion powder
+- 1 tsp garlic powder | 1 tsp garlic powder
+- 30 g parmesan | 30g parmesan cheese, finely grated
+- 20 g breadcrumb | 20g dried breadcrumbs
+- 2 tbsp milk | 2 tbsp milk
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 4 clove garlic | 4 garlic cloves, finely sliced
+- 400 ml passata | 400ml passata
+- 100 ml barbecue sauce | 100ml BBQ sauce
+- 1 tsp chili flake | 1 tsp chilli flakes
+- 4 each sub roll | 4 sub rolls
+- 2 tbsp butter | 2 tbsp butter, softened
+- 200 g scamorza | 200g sliced scarmoza
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-spring-cabbage-caesar-salad
+servings: 4
+minutes: 50
+meal: lunch,side
+desc: Charred spring cabbage with an anchovy-parmesan Caesar dressing and garlic sourdough croutons.
+- 1000 g cabbage | 2 x Spring cabbage (or pointed cabbage)
+- 200 g mayonnaise | 200g good quality mayonnaise
+- 0.5 tsp salt | pinch of salt; Pinch of salt
+- 20 g dijon mustard | 20g Dijon mustard
+- 11 each anchovy | 3 x salted anchovies, chopped; 8 x Ortiz salted anchovies
+- 4 clove garlic | 3 cloves of garlic, grated; 1 clove garlic, finely grated
+- 80 g parmesan | 60g fine grated parmesan; 20g parmesan for grating
+- 1 each lemon | juice of 1 lemon
+- 1.5 tbsp milk | 1-2 tbsp milk
+- 150 g sourdough | 150g sour dough, torn into bite size pieces
+- 40 g butter | 40g melted butter
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-spanish-style-chorizo-burger
+servings: 4
+minutes: 60
+meal: lunch,dinner
+desc: Pork and chorizo burgers with romesco, pickled red onions, manchego and serrano ham.
+- 400 g ground pork | 400g minced pork shoulder
+- 175 g chorizo | 175g soft cooking chorizo sausages, skin removed
+- 25 g polenta | 25g polenta uncooked
+- 1 tsp thyme | 1 tsp picked thyme
+- 1 each onion | 1 large onion, diced and fried till brown like a hot dog onion
+- 3 clove garlic | 3 cloves of garlic, grated
+- 0.5 tsp cumin | ½ tsp toasted cumin, ground to a powder
+- 0.5 tsp ground coriander | ½ tsp coriander powder
+- 1 tsp smoked paprika | 1 tsp smoked paprika
+- 1 each red chili | 1 red chilli, deseeded and finely diced
+- 0.5 tsp baking soda | ½ tsp bicarbonate of soda
+- 70 g almond | 70g blanched almonds, roasted lightly
+- 3 each red bell pepper | 3 red peppers
+- 30 g breadcrumb | 30g dried bread crumbs, toasted
+- 2 each tomato | 2 tomatoes skinned and deseeded
+- 0.5 tsp chili flake | ½ tsp chilli flakes
+- 1 tbsp parsley | 1 tbsp chopped parsley
+- 1 each lemon | 1 lemon zest
+- 100 ml olive oil | 100ml extra virgin olive oil
+- 2 each red onion | 2 x medium red onions peeled and sliced into ½ cm rings
+- 50 ml cider vinegar | 200ml cider vinegar (pickling liquid; mostly not eaten)
+- 60 g brown sugar | 60g demerara sugar
+- 1 g star anise | 1 star anise
+- 1 tbsp mustard seed | 1 tbsp toasted mustard seeds
+- 1 tbsp dill | 1 tbsp picked dill
+- 4 each brioche bun | 4 brioche buns, lightly toasted
+- 80 g manchego | 4 x slices of manchego cheese
+- 120 g serrano ham | 8 slices of serrano ham
+- 80 g padron pepper | 8 x padron peppers
+- 0.25 tsp salt | pinch on Maldon salt
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-cucumber-salad
+servings: 4
+minutes: 60
+meal: lunch,side
+desc: Charred cucumber and halloumi with crispy spiced chickpeas, herbs and lime.
+- 3 each cucumber | 3 x cucumbers
+- 2 tsp salt | 2 tsp flaky salt
+- 3 tbsp canola oil | 3 tbsp rapeseed oil
+- 3 each lime | juice of 1 lime; 2 limes cut into wedges
+- 1 tsp chili flake | 1 tsp chilli flakes
+- 225 g halloumi | 1 packet of halloumi, sliced into 6
+- 240 g chickpea | 1 tin of chickpeas, drained
+- 3 tbsp olive oil | 3 tbsp olive oil
+- 0.25 tsp cumin | ¼ tsp cumin
+- 0.5 tsp cayenne pepper | ½ tsp cayenne pepper
+- 0.5 tsp dried thyme | ½ tsp herbs de Provence
+- 10 g cilantro | ¼ bunch coriander, roughly chopped
+- 10 g parsley | ¼ bunch flat leaf parsley, roughly chopped
+- 30 g chiles | 3 pickled green chillies, sliced
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-lobster-thermidor
+servings: 2
+minutes: 30
+meal: dinner
+desc: Split lobsters spread with a herby, cheesy mustard butter and cooked over hot coals.
+- 420 g lobster | 2 x native lobsters (weighing around 700g each) split in half (meat estimated at 30%)
+- 150 g butter | 150g soft butter room temperature, slightly soft.
+- 1 each shallot | 1 x large banana shallots, finely diced
+- 1 tbsp chive | 1 tbsp chopped chives
+- 1 tbsp chervil | 1 tbsp chopped chervil
+- 1 tbsp parsley | 1 tbsp chopped parsley
+- 1 tbsp dijon mustard | 1 tbsp Dijon mustard
+- 1 each lemon | zest of 1 lemon
+- 70 g parmesan | 70g grated parmesan
+- 1 each egg yolk | 1 x egg yolk
+- 0.5 tsp cayenne pepper | ½ tsp cayenne pepper
+- 0.25 tsp salt | pinch salt
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-smoked-pastrami-burger
+servings: 4
+minutes: 50
+meal: lunch,dinner
+desc: Spiced beef burgers with pastrami, Russian dressing, sauerkraut, Emmental and dill pickles.
+- 2 each onion | 2 large onions, diced
+- 2 tbsp olive oil | Olive oil for cooking
+- 400 g ground beef | 400g beef mince
+- 50 g suet | 50g beef suet
+- 100 g pastrami | 100g sliced pastrami so that it looks like pulled meat
+- 2 clove garlic | 2 cloves of garlic, grated
+- 0.25 tsp salt | Salt and pepper to season
+- 1 tbsp fennel seed | 1 tbsp fennel seeds, toasted
+- 1 tbsp coriander seed | 1 tbsp coriander seeds
+- 1 tbsp black pepper | 1 tbsp coarse ground peppercorns
+- 100 g mayonnaise | 100g mayonnaise
+- 3 tbsp ketchup | 50g tomato ketchup
+- 1 tbsp horseradish | 1 tbsp creamed horseradish
+- 0.25 tsp worcestershire sauce | Worcestershire sauce, a couple of dashes
+- 0.25 tsp hot sauce | 3 drops of tabasco
+- 0.5 each lemon | ½ lemon juiced
+- 80 g emmental | 4 x slices of emmental cheese
+- 4 tbsp sauerkraut | 4 heaped tbsp of sauerkraut
+- 4 each dill pickle | 4 x chunky dill pickles, halved
+- 4 each burger bun | 4 x dark rye burger buns or brioche buns, toasted
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-charred-pineapple-with-salted-rum-caramel
+servings: 4
+minutes: 40
+meal: dessert
+desc: Grilled pineapple glazed in brown butter with salted rum caramel and coconut ice cream.
+- 900 g pineapple | 1 x super sweet pineapple, peeled & quartered
+- 110 g butter | 80g butter; 30g butter
+- 1 each lime | 1 lime, zest and juice
+- 130 g brown sugar | 130g dark muscovado sugar
+- 30 ml rum | 30ml dark rum
+- 150 ml heavy cream | 150ml double cream
+- 0.25 tsp salt | Pinch of flaky salt, to taste
+- 260 g ice cream | 4 scoops of coconut ice-cream
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-whole-barbecued-seabass-supper
+servings: 2
+minutes: 60
+meal: dinner
+desc: Whole sea bass grilled with herbs and lemon, topped with a tomato, olive and anchovy dressing.
+- 720 g sea bass | 1.6 – 2kg seabass, scaled and gutted (edible fillet estimated at 40%)
+- 170 ml olive oil | 40ml olive oil; 100ml extra virgin olive oil; 2 tbsp olive oil
+- 1.25 tsp salt | flaky sea salt; 1 tsp flaky salt
+- 1.5 each lemon | 1 lemon, cut into wedges; ½ lemon zest and juice
+- 6 g rosemary | 6 sprigs of rosemary
+- 1 g bay leaf | 6 bay leaves
+- 6 each plum tomato | 6 x plum tomatoes skin and seeds removed, cut into a ½ cm dice
+- 1 tsp coriander seed | 1 tsp coriander seeds, toasted and lightly crushed
+- 2 clove garlic | 2 garlic cloves, grated
+- 2 tbsp chervil | 2 tbsp chervil, finely chopped
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 8 each black olive | 8 pitted black olives, finely chopped
+- 250 g broccoli | 250g purple sprouting broccoli
+- 4 each anchovy | 4 chopped anchovies
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-courgette-salad
+servings: 4
+minutes: 30
+meal: lunch,side
+desc: Charred courgettes with little gem, feta, olives, herbs and chilli in a sherry vinegar dressing.
+- 100 g feta | 100g feta cheese, crumbled
+- 2 each little gem lettuce | 2 baby gem lettuces, leaves separated from the core
+- 150 g green bell pepper | 1 green pepper, cored and diced
+- 10 g mint | ½ a bunch of mint, stalks removed and discarded
+- 10 g cilantro | ½ a bunch of coriander, leaves removed and stalks chopped
+- 0.5 each green chili | ½ green chilli, finely sliced (or 1 whole)
+- 0.5 each red chili | ½ red chilli, finely sliced (or 1 whole)
+- 100 ml canola oil | 100g cold pressed rape seed oil or extra virgin olive oil
+- 600 g zucchini | 3 medium-sized courgettes, cut on the diagonal into 4-5mm thick slices
+- 100 g black olive | 100g pitted black olives, roughly chopped
+- 25 ml sherry vinegar | 25ml sherry vinegar
+- 0.25 tsp salt | salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-indian-spiced-lamb-with-coconut-beans
+servings: 6
+minutes: 300
+meal: dinner
+desc: Tandoori-spiced lamb shoulder slow-roasted over onions, with coconut green beans and mint yoghurt.
+- 1500 g lamb shoulder | 1 shoulder of lamb (meat estimated at 1.5kg)
+- 6 tbsp curry powder | 6 tbsp tandoori curry powder
+- 4 tbsp white vinegar | 4 tbsp distilled vinegar
+- 340 g yogurt | 6 tbsp Greek yoghurt; 250ml natural yoghurt
+- 3 tbsp ginger | 3 tbsp ginger, finely chopped
+- 8 clove garlic | 8 cloves of garlic, grated
+- 2.25 tsp salt | 2 tsp table salt; Salt to season
+- 1.5 tbsp chili flake | 1-2 tbsp dried chilli flakes (depending on how hot you like it)
+- 4 each onion | 4 onions, thinly sliced
+- 1 tbsp mint | 1 tbsp mint sauce
+- 1 tbsp pickles | 1 tbsp mixed pickle, finely chopped
+- 0.5 each lemon | ½ juice lemon
+- 2 tbsp ghee | 2 tbsp ghee
+- 1 tbsp mustard seed | 1 tbsp black mustard seeds
+- 2 g curry leaf | 1 handful curry leaves
+- 0.75 tsp turmeric | 1 scant tsp turmeric
+- 400 g green bean | 400g green beans, blanched
+- 100 g coconut flake | 100g desiccated coconut – rehydrated with 100ml hot water
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-sticky-bbq-short-ribs-with-potato-salad
+servings: 4
+minutes: 240
+meal: dinner
+desc: Cured, spiced short ribs barbecued under an ale and treacle glaze, with warm herby new potatoes.
+- 1200 g beef short rib | 4 x 400g portions of Jacobs ladder/short rib (bone weight excluded)
+- 1 tbsp salt | 4 tbsp rock salt; 1 tbsp Maldon salt (cure; mostly rinsed off)
+- 1.5 tsp black pepper | 1 tbsp cracked black pepper; ½ tsp white pepper
+- 1 tbsp garlic powder | 1 tbsp garlic powder
+- 1 tbsp onion powder | 1 tbsp onion powder
+- 1 tbsp celery salt | 1 tbsp celery salt
+- 1 tbsp ground ginger | 1 tbsp ground ginger
+- 1 tbsp nutmeg | 1 tbsp ground mace
+- 0.5 tbsp dried sage | ½ tbsp dried sage
+- 0.5 tbsp dried thyme | ½ tbsp dried thyme
+- 284 ml ale | ½ pint dark ale
+- 4 tbsp english mustard | 3 tbsp English mustard; 1 tbsp English mustard
+- 2 tbsp worcestershire sauce | 2 tbsp Worcestershire sauce
+- 2 tbsp ketchup | 2 tbsp ketchup
+- 142 ml apple juice | ¼ pint apple juice
+- 4 tbsp honey | 3 tbsp runny honey; 1 tbsp runny honey
+- 3 tbsp molasses | 3 tbsp black treacle
+- 3 tbsp golden syrup | 3 tbsp golden syrup
+- 1 tbsp hot sauce | 1 tbsp tabasco
+- 1 tbsp tomato paste | 1 tbsp tomato puree
+- 3 tbsp brown sugar | 3 tbsp soft dark brown sugar
+- 800 g new potato | 800g new potatoes, boiled
+- 4 tbsp olive oil | 4 tbsp good quality olive oil
+- 4 clove garlic | 4 cloves of garlic, skin on and crushed with your hand
+- 6 g rosemary | 3 sprigs of rosemary, torn roughly
+- 2 tbsp chive | 2 tbsp chives, finely chopped
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, roughly chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-thai-style-starter
+servings: 2
+minutes: 50
+meal: dinner
+desc: Thai-marinated grilled chicken skewers with a green papaya salad.
+- 400 g chicken thigh | 400g skinless, boneless chicken thighs
+- 1 tbsp tamarind paste | 1 tbsp tamarind paste
+- 1 tsp lemongrass | 1 tsp lemongrass paste
+- 2 tbsp soy sauce | 2 tbsp thai soy sauce
+- 3 tbsp fish sauce | 1 tbsp fish sauce; 2 tbsp fish sauce
+- 3.5 tbsp lime juice | juice of ½ lime; 3 tbsp lime juice
+- 3 tbsp palm sugar | 2 tbsp palm sugar, crumbled; 1 tbsp palm sugar
+- 10 g ginger | 3cm piece of fresh ginger, peeled and finely grated
+- 1 g kaffir lime leaf | 3 kaffir lime leaves, finely chopped
+- 250 g green papaya | 250g green papaya, peeled and julienned
+- 1 each shallot | 1 small shallot, thinly sliced
+- 2 each red chili | 1 long red chilli, finely chopped; 1 birds eye red chilli, thinly sliced
+- 1 clove garlic | 1 garlic clove, finely chopped
+- 8 each cherry tomato | 8 cherry tomatoes, halved
+- 80 g green bean | 80g green beans, trimmed & halved
+- 10 g cilantro | handful fresh coriander, roughly chopped
+- 5 g mint | handful fresh mint leaves, torn
+- 30 g peanut | 30g salted roasted peanuts
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-sweet-charred-nectarines
+servings: 2
+minutes: 15
+meal: dessert
+desc: Grilled caramelised nectarines with lemon verbena cream, shortbread and raspberries.
+- 4 each nectarine | 4 ripe nectarines cut in half, stones removed
+- 2 tbsp canola oil | 2 tbsp rapeseed oil
+- 4 tbsp sugar | 4 tbsp caster sugar
+- 200 ml heavy cream | 200ml double cream
+- 2.5 tbsp lemon verbena | 1-2 tbsp lemon verbena, finely chopped; 4 sprigs of verbena to garnish
+- 40 g powdered sugar | 40g icing sugar
+- 4 each shortbread | 4 shortbread fingers
+- 80 g raspberry | 80g raspberries
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pulled-beef-brisket-buns
+servings: 4
+minutes: 480
+meal: lunch,dinner
+desc: Spice-rubbed brisket slow-cooked, pulled and tossed in bourbon barbecue sauce, with a crunchy slaw.
+- 1000 g beef brisket | 1kg whole piece of beef brisket, good fat content needed for this
+- 200 ml beef stock | 200ml beef stock
+- 1 tbsp coriander seed | 1 tbsp coriander seeds
+- 1 tbsp cumin seed | 1 tbsp cumin seeds
+- 0.75 tbsp mustard seed | ¾ tbsp yellow mustard seeds
+- 2.5 tsp black pepper | ½ tbsp black peppercorns; 1 tsp cracked black pepper
+- 52 g brown sugar | 1 tbsp dark muscovado sugar; 40g soft dark brown sugar
+- 1 tsp smoked paprika | 1 heaped tsp smoked paprika
+- 0.5 tsp cayenne pepper | ½ tsp cayenne pepper
+- 125 ml red wine vinegar | 125ml cabernet sauvignon vinegar
+- 125 ml ketchup | 125ml tomato ketchup
+- 100 ml beef stock | 100ml ready-made beef gravy
+- 50 ml molasses | 50ml black treacle
+- 40 ml bourbon | 40ml bourbon
+- 40 ml cola | 40ml Coca-Cola
+- 0.5 tsp worcestershire sauce | Good Splash of Worcestershire sauce
+- 2 each red onion | 2 red onions
+- 1 each onion | 1 Spanish onion
+- 10 each radish | 10 radish, thinly sliced
+- 200 g cabbage | ¼ white cabbage, tough core removed
+- 6 each spring onion | 1 bunch spring onions, finely sliced
+- 4 tbsp chive | 4 tbsp chives, finely chopped
+- 80 g mayonnaise | 80g mayonnaise
+- 1 tbsp english mustard | 1 tbsp English mustard
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-seafood-platter
+servings: 4
+minutes: 50
+meal: dinner
+desc: Barbecued langoustines, scallops, squid, prawns, razor clams and oysters with three flavoured butters.
+- 200 g shrimp | 4 langoustines (meat estimated)
+- 4 each scallop | 4 scallops, cleaned but in their shells
+- 600 g squid | 4 x medium squid, cleaned but keep the tentacles
+- 240 g prawn | 8 x large tiger prawns
+- 8 each razor clam | 8 x razor clams
+- 6 each oyster | 6 x oysters
+- 300 g samphire | 300g samphire, blanched
+- 0.25 tsp salt | Salt to season
+- 1 tbsp olive oil | Olive oil
+- 300 g butter | 100g salted butter (nduja butter); 100g salted butter (seaweed butter); 100g salted butter (lemongrass and chilli butter)
+- 0.5 tsp smoked paprika | ½ tsp smoked paprika
+- 2 tbsp nduja | 2 tbsp nduja paste
+- 1 tbsp nori | 1 tbsp dried nori seaweed flakes
+- 1 tsp black pepper | 1 tsp crushed pink peppercorns
+- 1 tsp fennel seed | 1 tsp crushed fennel seeds
+- 1 each red chili | 1 bird's eye chilli, chopped fine
+- 1 clove garlic | 1 garlic clove, grated
+- 1 tsp lemongrass | 1 tsp lemongrass paste
+- 1 tsp fish sauce | 1 tsp fish sauce
+- 2 tbsp cilantro | 2 tbsp chopped coriander
+- 2 each lemon | 2 x lemons cut into wedges
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-john-dory-with-smoked-potato-salad
+servings: 2
+minutes: 40
+meal: dinner
+desc: Herb and spice rubbed John Dory grilled whole, with a smoky creamy potato salad.
+- 400 g john dory | 2 x 500g sea John Dory, cleaned and fins removed (fillet estimated at 40%)
+- 3 g rosemary | 3 rosemary sprigs, leaves finely chopped
+- 4 tbsp olive oil | 4 tbsp olive oil
+- 1 tsp salt | 1 tbsp flaky sea salt
+- 1 tsp smoked paprika | 1 tsp smoked paprika
+- 2 tsp fennel seed | 2 tsp fennel seeds, lightly ground
+- 1.5 tsp garlic powder | 1½ tsp garlic powder
+- 1 each lemon | Juice of 1 lemon
+- 800 g new potato | 800g cooked new potatoes, halved
+- 3 tbsp mayonnaise | 3 tbsp good quality mayonnaise
+- 3 tbsp creme fraiche | 3 tbsp thick crème fraiche
+- 6 each celery | 6 celery sticks, finely chopped
+- 50 g cornichon | 50g Cornichons, sliced
+- 2 tbsp dill | 2 tbsp dill, roughly chopped
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-chicken-wings-in-3-ways
+servings: 4
+minutes: 55
+meal: dinner,snack
+desc: Brined barbecued wings finished in Korean, honey-soy and maple-mustard glazes.
+- 1800 g chicken wing | 20 x jumbo chicken wings, jointed with wing tips removed
+- 1 tsp salt | 200g table salt; 2L water (brine; discarded)
+- 1 g black pepper | 10 black peppercorns
+- 1 g bay leaf | 4 bay leaves
+- 80 ml rice vinegar | 80ml rice vinegar
+- 60 g sugar | 60g caster sugar
+- 50 ml sriracha | 50ml Sriracha
+- 50 ml ketchup | 50ml ketchup
+- 2 tbsp gochujang | 2 tbsp Gochujang
+- 3 tbsp sesame oil | 2 tbsp sesame oil; 1 tbsp sesame oil
+- 95 g butter | 20g butter; 75g melted butter
+- 100 g honey | 100g runny honey
+- 30 ml soy sauce | 30ml soy sauce
+- 2 clove garlic | 2 garlic, finely grated
+- 1 tbsp cider vinegar | 1 tbsp cider vinegar
+- 2 tbsp wholegrain mustard | 2 tbsp whole grain mustard
+- 80 ml maple syrup | 80ml maple syrup
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-beer-can-chicken
+servings: 4
+minutes: 40
+meal: dinner
+desc: Brined, jerk-spiced beer can chicken with a honey-soy glaze, chipotle butter corn and a crisp salad.
+- 900 g whole chicken | 1.5kg free range chicken (meat estimated at 60%)
+- 1 tsp salt | 200g table salt; 2 litres of water (brine; discarded); 1 tsp table salt
+- 100 ml beer | 1 x can of hoppy lager (mostly not eaten)
+- 2 tsp smoked paprika | 1tsp smoked paprika; 1 tsp smoked paprika
+- 1 tsp garlic powder | 1tsp garlic powder
+- 2 tsp chili powder | 2 tsp medium hot chilli powder
+- 0.5 tsp ground ginger | ½ tsp ground ginger
+- 0.5 tsp allspice | ½ tsp ground all spice
+- 0.25 tsp black pepper | ¼ tsp ground white pepper
+- 1 tsp dried thyme | 1 tsp dried thyme
+- 3 tbsp hot sauce | 2 tbsp hot sauce; 1 tbsp hot sauce
+- 4 tbsp honey | 4 tbsp runny honey
+- 2 tbsp soy sauce | 2 tbsp soy sauce
+- 4 each sweet corn | 4 x large sweetcorn in the husk
+- 150 g butter | 150g salted butter room temperature
+- 1 tbsp chiles | 1 tbsp chipotle paste
+- 1 tsp cumin | 1 tsp cumin powder
+- 3 each little gem lettuce | 3 little gem lettuce, leaves separated
+- 100 g radish | 100g radishes, thinly sliced
+- 60 g watercress | 2 handfuls watercress
+- 15 g cilantro | 1 handful coriander, roughly torn
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 1 tbsp dijon mustard | 1 heaped tbsp Dijon mustard
+- 2 tbsp red wine vinegar | 2 Tablespoons red wine vinegar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-honey-cake
+servings: 12
+minutes: 70
+meal: dessert
+desc: An orange and cardamom honey sponge baked in the barbecue, with vanilla cream and raspberries.
+- 150 g butter | 150g butter room temperature
+- 225 g sugar | 225g golden caster sugar
+- 1 each orange | Zest of 1 orange
+- 0.5 tsp cardamom | ½ teaspoon ground cardamom
+- 3 each egg | 3 eggs
+- 1 each egg yolk | 1 yolks
+- 300 g self-rising flour | 300g self-raising flour
+- 75 g honey | 75g runny honey
+- 200 ml heavy cream | 200ml double cream
+- 50 g powdered sugar | 50g icing sugar; Icing sugar to dust
+- 1 each vanilla bean | 1 vanilla pod split and seeds scraped out.
+- 150 g raspberry | 1 punnet of raspberries
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-smoked-aubergine-dip-flame-grilled-flatbreads
+servings: 6
+minutes: 30
+meal: snack,side
+desc: Smoky charred aubergine dip with toasted spices and lemon, with quick yoghurt flatbreads.
+- 3 each eggplant | 3 x large aubergines
+- 4 tbsp olive oil | 2-3 tbsp olive oil; 2 Tablespoons Extra Virgin Olive Oil
+- 7 tsp cumin seed | 2 tbsp toasted cumin seeds; 1 tsp cumin seeds
+- 2 tbsp coriander seed | 2 tbsp toasted coriander seeds
+- 200 ml heavy cream | 200ml double cream
+- 1 each lemon | juice and zest of 1 large lemon
+- 0.25 tsp salt | Salt and cayenne pepper to taste; Salt to season
+- 0.25 tsp cayenne pepper | Salt and cayenne pepper to taste
+- 280 g self-rising flour | 280g self raising flour
+- 250 g yogurt | 250g plain yoghurt
+- 4 tbsp olive oil | 4 tbsp garlic infused oil
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-cauliflower-salad
+servings: 6
+minutes: 30
+meal: lunch,side
+desc: Charred spiced cauliflower with pomegranate, feta, olives and broad beans in a harissa yoghurt dressing.
+- 1200 g cauliflower | 2 medium cauliflowers, trimmed and cut into large florets
+- 1 tbsp ras el hanout | 1 tbsp ras el hanout
+- 1 tbsp turmeric | 1 tbsp turmeric
+- 80 ml canola oil | 80ml cold pressed rapeseed oil
+- 2 tsp salt | 2 tsp salt
+- 100 g pomegranate seed | 100g pomegranate seeds
+- 100 g broad bean | 100g blanched and podded broad beans
+- 2 each green chili | 2 green chillies sliced
+- 200 g feta | 1 block of feta crumbled
+- 30 each green olive | 30 pitted green olives
+- 100 g sun-dried tomato | 20 sun blushed tomatoes
+- 1 each lemon | 1 preserved lemon chopped finely
+- 150 g yogurt | 150g natural yoghurt
+- 1 tbsp harissa | 1 tbsp harissa paste
+- 1 tbsp mint | 1 tbsp chopped mint
+- 0.5 each lemon | ½ lemon Juiced
+- 60 g pine nut | 60g toasted pine nuts
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-baby-back-ribs
+servings: 4
+minutes: 90
+meal: dinner
+desc: Smoky barbecued baby back ribs with a bourbon-mustard glaze and a crunchy slaw.
+- 1100 g pork ribs | 2 racks of baby back ribs, trimmed and cleaned of all sinew (meat estimated)
+- 100 ml beer | 330ml can of beer (mostly not eaten)
+- 2 tsp salt | 2 tsp table salt
+- 2 tbsp smoked paprika | 2 tbsp smoked paprika
+- 2 tsp garlic powder | 2 tsp garlic powder
+- 4 tbsp vegetable oil | 4 tbsp vegetable oil
+- 1 tbsp maple syrup | 1 tbsp maple syrup
+- 230 ml yellow mustard | 200ml American mustard; 2 tbsp American mustard
+- 30 ml bourbon | 30ml bourbon
+- 4 tbsp honey | 4 tbsp runny honey
+- 4 tbsp cider vinegar | 4 tbsp cider vinegar
+- 4 tbsp brown sugar | 4 tbsp soft light brown sugar
+- 200 g red cabbage | ¼ red cabbage, finely shredded
+- 200 g cabbage | ¼ white cabbage, finely shredded
+- 1 each onion | 1 onion, thinly sliced
+- 1 each fennel | 1 head fennel, thinly sliced
+- 1 each carrot | 1 large carrot, peeled and grated
+- 6 tbsp mayonnaise | 6 tbsp thick mayonnaise
+- 2 tbsp white wine vinegar | 2 tbsp white wine vinegar
+- 30 g cilantro | 2 handful of coriander, roughly chopped
+- 40 g chiles | 4 pickled chillies, chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-fire-pit-flatbreads-with-creamy-burrata-salad
+servings: 4
+minutes: 40
+meal: lunch
+desc: Fire-grilled garlic flatbreads with cured heritage tomatoes, burrata and anchovies.
+- 300 g tomato | 300g mixed heritage tomatoes
+- 0.5 each red onion | ½ red onion peeled and thinly sliced
+- 4 clove garlic | 2 cloves of garlic peeled and thinly sliced; 2 cloves of garlic, grated
+- 1.5 tsp salt | 1 tsp flaky salt; ½ table salt
+- 400 g burrata | 2 large burrata
+- 185 ml olive oil | 3 tbsp olive oil; 4 tbsp olive oil; 80ml olive oil
+- 0.1 tsp hot sauce | 3 drops of Tabasco
+- 0.5 each lemon | Zest of ½ lemon
+- 2 g basil | 6 leaves of basil or 1 handful of basil cress
+- 24 each anchovy | 12 smoked anchovies; 12 pickled anchovies
+- 30 g watercress | 1 handful watercress leaves
+- 60 g arugula | 1 bunch of rocket leaves
+- 250 g bread flour | 250g strong bread flour plus a little extra for kneading
+- 1 tbsp parsley | 1 tbsp chopped flat leaf parsley
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-ultimate-bbq-rib-eye-steak
+servings: 2
+minutes: 40
+meal: dinner
+desc: Chargrilled côte de boeuf finished in brown butter, with new potatoes, asparagus and blue cheese sauce.
+- 500 g steak | 1 x 600g cote de boeuf (bone in) at room temperature
+- 3.3 tbsp vegetable oil | 20ml vegetable oil; 2 tbsp vegetable oil
+- 150 g butter | 150g butter
+- 2 clove garlic | 2 cloves of garlic, lightly smashed
+- 2 g rosemary | 2 sprigs of rosemary
+- 2 g thyme | 2 sprigs of thyme
+- 1 tsp salt | Good pinch of salt; 2 tsp salt; Pinch of salt
+- 1 each lemon | 1 lemon for juicing
+- 125 g blue cheese | 125g gorgonzola (or any soft blue cheese)
+- 100 ml creme fraiche | 100ml crème fraiche
+- 50 g mayonnaise | 50g mayonnaise
+- 0.25 tsp cayenne pepper | Pinch of cayenne pepper
+- 1 tbsp chive | 1 tbsp chopped chives
+- 300 g new potato | 300g large new potatoes (approx 8 new potatoes)
+- 8 each asparagus | 8 spears grilled asparagus
+- 60 g watercress | 1 bunch of washed watercress
