@@ -408,3 +408,100 @@ desc: A skillet hash of crisp potatoes, beets and breakfast sausage topped with 
 - 1 tbsp dill | 1 tablespoon finely chopped dill
 - 1 tbsp chive | 1 tablespoon finely chopped chives
 - 2 each egg | 2 eggs
+
+### https://www.gordonramsay.com/gr/recipes/veganblt/
+servings: 4
+minutes: 45
+meal: lunch
+desc: A vegan BLT with smoky rice paper and tofu bacon and a basil aioli.
+- 2 tbsp sriracha | 2 tablespoons Sriracha
+- 3 tbsp nutritional yeast | 3 tablespoons nutritional yeast, divided
+- 1.5 tbsp garlic powder | 1½ tablespoons granulated garlic
+- 0.5 tsp cayenne pepper | ½ teaspoons cayenne
+- 1.5 tbsp smoked paprika | 1½ tablespoons smoked paprika
+- 60 ml maple syrup | ¼ cup (60ml) pure maple syrup
+- 3 tbsp soy sauce | 3 tablespoons (44ml) soy sauce or tamari
+- 56 g vegan butter | 4 tablespoons (56g) vegan butter, melted
+- 0.5 tsp black pepper | ½ teaspoon fresh cracked pepper
+- 85 g tofu | 3 ounces (85g) extra-firm tofu, pressed overnight
+- 90 g rice paper | 9 sheets of square rice paper
+- 1 tsp vegetable oil | Vegetable (or avocado) cooking spray
+- 54 g silken tofu | ¼ cup (54g) of Vegan Egg Yolks
+- 200 ml avocado oil | 1¼ cup (200ml) avocado or grapeseed oil
+- 2 tsp dijon mustard | 2 teaspoons dijon mustard
+- 2 clove garlic | 2 teaspoons garlic paste (about 2 cloves grated)
+- 2 tbsp basil | 2 tablespoons chopped fresh basil
+- 1 each lemon | 1 lemon for zesting and juicing
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper, to taste
+- 8 slice whole-wheat bread | Loaf of pain de mie bread or brioche, for slicing
+- 150 g butter lettuce | 1 head of butter leaf lettuce, cleaned and leaves separated
+- 2 each tomato | 2 vine-ripened heirloom tomatoes
+- 1 each avocado | Avocado, pitted, peeled, and sliced
+
+### https://www.gordonramsay.com/gr/recipes/smokedlaketroutmelt/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: A toasted baguette melt of smoked trout, crème fraîche and cheddar topped with a fried egg.
+- 150 g baguette | ½ baguette, sliced in half
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 340 g smoked trout | 12 ounces lightly smoked trout
+- 1 each lemon | 1 lemon
+- 0.5 each red onion | ½ small red onion, finely diced
+- 1 tbsp caper | 1 tablespoon capers, optional
+- 2 g fennel | Fennel fronds and flowers
+- 0.25 cup creme fraiche | ¼ cup crème fraîche
+- 80 g cheddar | 4 slices cheddar cheese
+- 2 tbsp butter | Unsalted butter
+- 4 clove garlic | 4 cloves confited or roasted garlic
+- 2 each egg | 2 eggs
+
+### https://www.gordonramsay.com/gr/recipes/oaxacanchilaquiles/
+servings: 3
+minutes: 15
+meal: breakfast
+desc: Baked eggs on mole-coated tortilla chips with avocado, queso fresco and crema.
+- 2 tbsp ghee | Rendered pork fat
+- 1 tbsp olive oil | Olive oil
+- 3 each egg | 3 eggs
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 1 each jalapeno | 1 jalapeño, finely diced
+- 30 g cilantro | 1 bunch cilantro, chopped
+- 3 cup tortilla chip | 3 cups tortilla chips
+- 1 cup mole | 1 cup leftover mole sauce
+- 1 each avocado | 1 avocado, diced
+- 60 g queso fresco | Queso fresco
+- 3 tbsp sour cream | Mexican crema
+
+### https://www.gordonramsay.com/gr/recipes/picklebrinedfriedchicken/
+servings: 4
+minutes: 90
+meal: dinner
+desc: Pickle-brined, buttermilk-soaked fried chicken with hot honey butter and a tangy slaw.
+- 1000 g whole chicken | 1 whole 3-4 pound chicken, broken down into 8 - 10 pieces (meat estimated)
+- 3 each shallot | 3 small shallots, ends trimmed and sliced
+- 3 clove garlic | 3 cloves garlic, smashed
+- 8 g dill | 3 sprigs dill; ¼ cup dill fronds, chopped
+- 200 ml buttermilk | 2 cups (490ml) buttermilk; 1 ½ cup (365ml) buttermilk (soak; mostly discarded)
+- 3 tsp smoked paprika | ½ teaspoon smoked paprika; ½ teaspoon smoked paprika; 2 teaspoons smoked paprika
+- 2.5 tsp salt | ½ teaspoon kosher salt; 2 teaspoons kosher salt
+- 113 g butter | ½ cup (113g) unsalted butter, room temperature
+- 2.5 tbsp honey | 2 tablespoons (50ml) honey; 1-2 teaspoons honey
+- 1.5 tsp cayenne pepper | ½ teaspoon cayenne pepper; 1 teaspoon cayenne pepper
+- 0.25 tsp hot sauce | A few dashes vinegar-based hot sauce
+- 2.5 tbsp mayonnaise | 2-3 tablespoons mayonnaise
+- 1 tbsp cider vinegar | 1 tablespoon apple cider vinegar
+- 2 tbsp white vinegar | 2 tablespoons distilled white vinegar
+- 300 g cabbage | ½ head small green cabbage, thinly sliced
+- 300 g red cabbage | ½ head small red cabbage, thinly sliced
+- 0.25 each red onion | ¼ red onion, thinly sliced
+- 1 each carrot | 1 carrot, cut into thin matchsticks or shredded
+- 1 each jalapeno | 1 small jalapeño, seeds removed, finely diced
+- 1 each dill pickle | 1 dill pickle, finely chopped
+- 0.25 cup parsley | ¼ cup parsley leaves, chopped
+- 130 g all-purpose flour | 2 cups (260g) all purpose flour (dredge; about half used)
+- 75 g cornstarch | ½ cup (75g) cornstarch
+- 1 tbsp onion powder | 1 tablespoon onion powder
+- 1 tbsp garlic powder | 1 tablespoon garlic powder
+- 1 each vegetable oil | Neutral frying oil, such as peanut or canola
