@@ -1843,3 +1843,558 @@ desc: A punchy green herb sauce with anchovy, capers and cornichons.
 - 1 tbsp dijon mustard | 1 tbsp Dijon mustard
 - 2 tbsp red wine vinegar | 2 tbsp red wine vinegar
 - 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-roast-pork-belly-with-apple-and-cider-sauce
+servings: 6
+minutes: 225
+meal: dinner
+desc: Slow-roast fennel-salted pork belly with crackling and an apple and cider sauce.
+- 1800 g pork belly | 2.2kg bone-in pork belly, skin scored (bone weight excluded)
+- 1 tsp salt | 2 tbsp sea salt flakes (rubbed on the skin)
+- 1 tbsp fennel seed | 1 tbsp fennel seeds, finely crushed
+- 2 each shallot | 2 banana shallots, peeled and cut in half
+- 6 each apple | 6 Braeburn apples, peeled, cored, and quartered
+- 2 g sage | 6 sage leaves
+- 250 ml cider | 250ml dry cider
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-trio-of-green-veg
+servings: 6
+minutes: 13
+meal: side
+desc: Peas, sugar snaps and baby courgettes cooked quickly in stock and butter.
+- 200 ml chicken stock | 200ml chicken stock
+- 50 g butter | 50g butter
+- 400 g pea | 400g fresh peas
+- 400 g sugar snap pea | 400g sugar snap peas
+- 400 g zucchini | 400g baby courgettes, halved lengthways
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-dill-buerre-blanc
+servings: 6
+minutes: 30
+meal: side
+desc: A reduced white wine butter sauce with fresh dill, made for salmon.
+- 3 each shallot | 3 banana shallots, finely diced
+- 450 ml white wine | 450ml white wine
+- 450 ml fish stock | 450ml fish stock
+- 3 tbsp white wine vinegar | 3 tbsp white wine vinegar
+- 100 ml heavy cream | 100ml double cream
+- 300 g butter | 300g cold unsalted butter, diced
+- 0.5 each lemon | Juice of 1/2 a lemon
+- 2 tbsp dill | 2 tbsp fresh dill, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-baked-side-of-salmon
+servings: 6
+minutes: 25
+meal: dinner
+desc: A whole side of salmon baked under brown butter and lemon.
+- 120 g butter | 120g butter
+- 1 each lemon | Zest of 1 lemon; Juice of 1/2 lemon
+- 1200 g salmon | 1.2kg salmon fillet, trimmed, skin removed, and pin boned
+- 0.25 tsp salt | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-slow-roast-lamb-on-boulangere-potatoes
+servings: 8
+minutes: 290
+meal: dinner
+desc: Lamb shoulder slow-roasted over sliced potatoes and shallots that soak up the juices.
+- 2000 g potato | 2kg desiree potatoes, peeled and thinly sliced using a mandolin
+- 4 each shallot | 4 banana shallots, peeled and finely sliced
+- 2 tbsp thyme | 2 tbsp picked thyme leaves
+- 2300 g lamb shoulder | 2.3kg spring lamb shoulder
+- 600 ml stock | 600ml lamb stock
+- 4 clove garlic | 4 cloves of garlic, thinly sliced
+- 8 g rosemary | 4 sprigs of rosemary
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-rhubarb-and-blood-orange-panna-cottas
+servings: 6
+minutes: 55
+meal: dessert
+desc: Vanilla yoghurt panna cottas with roasted rhubarb and blood orange.
+- 5 each gelatin | 5 fine leaf gelatine sheets (quick dissolving)
+- 300 ml heavy cream | 300ml double cream
+- 250 g sugar | 200g golden caster sugar; 50ml golden caster sugar
+- 5 each orange | Grated zest of 2 small blood oranges; 3 blood oranges
+- 2 each vanilla bean | 2 vanilla pods, seeds scraped
+- 700 g greek yogurt | 700g greek yoghurt
+- 300 g rhubarb | 300g fresh rhubarb, cut in 2.5cm lengths
+- 100 ml orange juice | 100ml blood orange juice
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mint-sauce
+servings: 6
+minutes: 5
+meal: side
+desc: Classic sweet-sharp mint sauce for roast lamb.
+- 15 g mint | 1 large handful mint leaves, finely chopped
+- 0.25 tsp salt | Pinch of salt
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 4 tbsp red wine vinegar | 4 tbsp red wine vinegar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-spring-salad
+servings: 6
+minutes: 16
+meal: lunch,side
+desc: Blanched asparagus, broad beans and peas with little gem, radish and a mustard dressing.
+- 500 g asparagus | 2 bunches asparagus, trimmed and cut in half lengthways
+- 200 g broad bean | 200g fresh broad beans
+- 150 g pea | 150g fresh peas
+- 2 each little gem lettuce | 2 little gem lettuces, leaves separated
+- 80 g pea shoot | 80g pea shoots
+- 12 each radish | 12 radishes, trimmed and finely sliced
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 1.5 tbsp red wine vinegar | 1/12 tbsp red wine vinegar (as published)
+- 1 tsp dijon mustard | 1 tsp dijon mustard
+- 1 tsp wholegrain mustard | 1 tsp wholegrain mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-cheesy-broccoli-gratin
+servings: 6
+minutes: 40
+meal: side
+desc: Long-stem broccoli baked in an anchovy and crème fraîche custard under parmesan crumbs.
+- 600 g broccoli | 600g long-stemmed broccoli, blanched
+- 300 ml creme fraiche | 300ml crème fraiche
+- 200 ml heavy cream | 200ml double cream
+- 2 each egg | 2 large free-range eggs
+- 1 each lemon | Zest of 1 lemon
+- 1 clove garlic | 1 garlic clove, finely grated
+- 3 each anchovy | 3 salted anchovies, finely chopped
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 20 g butter | 20g softened butter, for greasing
+- 100 g breadcrumb | 100g fresh breadcrumbs
+- 60 g parmesan | 60g parmesan, grated
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-ultimate-gravy
+servings: 8
+minutes: 145
+meal: side
+desc: A make-ahead gravy built on roasted chicken wings, bacon and vegetables, finished with sherry.
+- 2 each onion | 2 onions, peeled and cut into large chunks
+- 1 each leek | 1 leek, washed and cut into 2.5cm rounds
+- 3 each carrot | 3 large carrots, washed and cut into 8cm pieces
+- 3 each celery | 3 sticks celery, washed and cut into 5cm pieces
+- 150 g bacon | 6 thick rashers smoked streaky bacon
+- 250 g chicken wing | 12 large chicken wings, jointed and bashed with a rolling pin (strained out; counted at a quarter)
+- 1 g bay leaf | 3 bay leaves
+- 3 g thyme | 6 thyme sprigs
+- 4 g rosemary | 4 rosemary sprigs
+- 3 tbsp all-purpose flour | 3 heaped tbsp plain flour
+- 400 ml white wine | 400ml white wine
+- 2000 ml chicken stock | 2 litres good quality chicken stock
+- 2 tbsp sherry | 2 tbsp dry sherry
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-perfect-roast-turkey
+servings: 8
+minutes: 135
+meal: dinner
+desc: Roast turkey rubbed with garlic butter and rosemary, rested before carving.
+- 3900 g turkey | 6.5kg free range turkey (edible meat estimated at 60%)
+- 100 g butter | 100g butter, softened
+- 2 clove garlic | 2 garlic cloves, finely grated
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 0.25 tsp salt | Sea salt flakes and freshly ground black pepper
+- 1 each onion | 1 large onion, peeled
+- 4 g rosemary | 4 sprigs rosemary
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-blackberry-almond-tart
+servings: 8
+minutes: 80
+meal: dessert
+desc: An almond frangipane tart over blackberry jam, topped with fresh blackberries.
+- 350 g butter | 150g softened butter; 200g softened butter
+- 280 g sugar | 80g golden caster sugar; 200g golden caster sugar
+- 6 each egg | 2 medium free-range eggs; 4 large free-range eggs
+- 280 g ground almond | 80g ground almonds; 200g ground almonds
+- 274 g all-purpose flour | 250g plain flour; Extra flour for dusting; 3 tbsp plain flour
+- 1 each lemon | Zest of 1 small lemon
+- 0.5 tsp almond extract | ½ tsp almond extract
+- 4 tbsp jam | 4 tbsp blackberry jam
+- 180 g blackberry | 180g fresh blackberries
+- 30 g flaked almond | 30g flaked almonds
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-sausage-sage-stuffing-balls
+servings: 8
+minutes: 20
+meal: side
+desc: Sausage and black pudding stuffing balls with sage and lemon, baked until crisp.
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 3 each onion | 3 large onions, finely diced
+- 2 g sage | 12 sage leaves, finely chopped
+- 750 g sausage | 750g good quality sausage meat
+- 250 g black pudding | 250g black pudding
+- 120 g breadcrumb | 120g fresh breadcrumbs
+- 1 tsp dried thyme | 1 tsp dried mixed herbs
+- 1 g nutmeg | ½ nutmeg, finely grated
+- 1 each lemon | Zest of 1 lemon
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-brussels-sprouts
+servings: 6
+minutes: 10
+meal: side
+desc: Butter-glazed sprouts with pancetta and chestnuts, topped with crispy kale.
+- 750 g brussels sprout | 750g Brussels sprouts, trimmed
+- 250 g kale | 250g kale, torn into bite-sized pieces
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 200 g pancetta | 200g diced pancetta
+- 250 g chestnut | 250g ready-to-eat chestnuts, vacuum packed
+- 100 ml chicken stock | 100ml chicken stock
+- 30 g butter | 30g butter
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-honey-roast-carrots-and-parsnips
+servings: 6
+minutes: 45
+meal: side
+desc: Carrots and parsnips roasted on one tray with a honey and wholegrain mustard glaze.
+- 700 g carrot | 700g large carrots
+- 700 g parsnip | 700g large parsnips
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 4 tbsp honey | 4 tbsp runny honey
+- 1 tbsp wholegrain mustard | 1 tbsp wholegrain mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pigs-in-blankets-with-maple-glaze
+servings: 8
+minutes: 40
+meal: snack,side
+desc: Bacon-wrapped chipolatas roasted with a maple syrup glaze.
+- 480 g sausage | 16 chipolata sausages
+- 400 g bacon | 16 rashers smoked streaky bacon
+- 80 ml maple syrup | 80ml maple syrup
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-snowball-truffles
+servings: 21
+minutes: 10
+meal: dessert,snack
+desc: No-cook chocolate biscuit truffles rolled in desiccated coconut.
+- 300 g cookie | 150g gingernut biscuits; 150g digestive biscuits
+- 40 g cocoa powder | 40g cocoa powder
+- 397 g condensed milk | 397g can condensed milk
+- 150 g shredded coconut | 150g desiccated coconut
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-christmas-sticky-toffee-puddings
+servings: 8
+minutes: 60
+meal: dessert
+desc: Mini spiced date and dried fruit sticky toffee puddings with toffee sauce.
+- 200 g medjool date | 200g pitted medjool dates
+- 1 tsp baking soda | 1 tsp bicarbonate of soda
+- 80 g raisin | 40g mixed peel; 40g mixed dried fruit
+- 40 ml rum | 40ml dark rum
+- 265 g butter | 85g softened butter; 180g butter; Extra softened butter for greasing
+- 450 g brown sugar | 100g light muscovado sugar; 350g light muscovado sugar
+- 2 tbsp molasses | 2 tbsp black treacle
+- 2 each egg | 2 large free-range eggs
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 175 g self-rising flour | 175g self-raising flour; Extra flour for dusting
+- 100 ml milk | 100ml whole milk
+- 450 ml heavy cream | 450ml double cream
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-christmas-roasties
+servings: 6
+minutes: 35
+meal: side
+desc: Saffron-boiled potatoes rolled in polenta, roasted crisp and finished with parmesan.
+- 2000 g potato | 2kg King Edward potatoes
+- 0.1 g saffron | Pinch of saffron
+- 4 g rosemary | 4 sprigs rosemary
+- 150 g polenta | 150g polenta
+- 4 tbsp olive oil | 4 tbsp mild olive oil
+- 0.25 tsp salt | Salt to season
+- 50 g parmesan | 50g grated parmesan
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-butter-chicken
+servings: 6
+minutes: 60
+meal: dinner
+desc: Yoghurt-marinated spiced chicken simmered in a mild, creamy tomato and butter sauce.
+- 1400 g chicken thigh | 1.4kg boneless and skinless chicken thighs, cut in half
+- 250 g greek yogurt | 250g Greek style yoghurt
+- 20 g ginger | 4cm piece of ginger, finely grated (twice)
+- 6 clove garlic | 3 cloves garlic, finely grated (twice)
+- 2 tsp garam masala | 1 tsp garam masala (twice)
+- 2 tsp cumin | 1 tsp ground cumin (twice)
+- 2 tsp ground coriander | 1 tsp ground coriander (twice)
+- 2 tsp chili powder | 1 tsp Kashmiri chilli powder (twice)
+- 1 tsp turmeric | 1 tsp turmeric
+- 1 tsp paprika | 1 tsp sweet paprika
+- 2 tsp salt | 1 tsp salt (twice)
+- 2 tbsp ghee | 2 tbsp ghee/butter
+- 1 each onion | 1 large onion, finely chopped
+- 2 g cardamom | 4 green cardamom pods
+- 3 g cinnamon | 1 cinnamon stick
+- 3 tbsp tomato paste | 3 tbsp tomato puree
+- 300 ml passata | 300ml passata
+- 400 ml cream | 400ml single cream
+- 2 tbsp fenugreek leaf | 2 tbsp fenugreek leaves
+- 0.25 tsp sugar | Pinch of sugar (optional)
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mocha-cake-with-hazelnut-praline-cream
+servings: 10
+minutes: 105
+meal: dessert
+desc: A soft flourless chocolate and coffee cake with hazelnut praline cream.
+- 200 g butter | 200g butter, diced into cubes (plus additional needed for greasing)
+- 200 g dark chocolate | 200g dark chocolate chips
+- 1 tbsp instant coffee | 1 tbsp instant coffee granules
+- 2 tsp vanilla extract | 2 tsp vanilla extract
+- 0.25 tsp salt | pinch of salt
+- 40 g cocoa powder | 40g cocoa powder
+- 6 each egg | 6 large free-range eggs, separated
+- 200 g sugar | 125g golden caster sugar; 50g caster sugar; 2 tbsp caster sugar
+- 125 g brown sugar | 125g light brown sugar
+- 150 g hazelnut | 100g blanched hazelnuts, ground; 50g toasted blanched hazelnuts, roughly chopped
+- 350 ml heavy cream | 350ml double cream
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-apple-and-pear-crumble-with-proper-custard
+servings: 8
+minutes: 80
+meal: dessert
+desc: Apple, pear, raisin and prune crumble with a nutty topping and homemade vanilla custard.
+- 1000 g apple | 3 Bramley apples (approx. 500g); 3 Granny Smith apples (approx. 500g)
+- 170 g butter | 20g softened butter; 150g cold butter
+- 3 each pear | 3 ripe pears
+- 50 g raisin | 50g raisins
+- 150 g prune | 150g prunes, halved
+- 1 tsp allspice | 1 tsp mixed spice
+- 1 tsp cinnamon | 1 tsp ground cinnamon
+- 240 g sugar | 50g light brown sugar; 150g golden caster sugar; 40g caster sugar
+- 100 ml apple juice | 100ml fresh apple juice
+- 200 g all-purpose flour | 200g plain flour
+- 150 g walnut | 150g nuts (pecans, walnuts and flaked almonds)
+- 600 ml heavy cream | 600ml double cream
+- 2 each vanilla bean | 2 vanilla pods, seeds scraped
+- 6 each egg yolk | 6 large egg yolks
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-beef-short-rib-stew
+servings: 6
+minutes: 180
+meal: dinner
+desc: Short ribs braised in red wine with pancetta, shallots and mushrooms.
+- 3 tbsp vegetable oil | 3 tbsp vegetable oil
+- 250 g pancetta | 250g smoked pancetta lardons
+- 350 g shallot | 350g shallots, peeled
+- 1600 g beef short rib | 8 meaty beef short ribs (2.75kg; bone weight excluded)
+- 120 g all-purpose flour | 120g plain flour
+- 4 clove garlic | 4 garlic cloves, finely chopped
+- 3 tbsp tomato paste | 3 tbsp tomato puree
+- 500 ml red wine | 500ml red wine
+- 1000 ml beef stock | 1 litre good quality beef stock
+- 1 g bay leaf | 2 bay leaves
+- 3 g thyme | Small bunch thyme
+- 4 g rosemary | 4 sprigs rosemary
+- 250 g chestnut mushroom | 250g baby chestnut mushrooms
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 2.5 tbsp parsley | 2-3 tbsp curly parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-lemon-and-rosemary-polenta-cake
+servings: 12
+minutes: 70
+meal: dessert
+desc: A lemon, almond and polenta cake soaked in rosemary syrup.
+- 250 g butter | 250g butter, softened, plus extra for greasing
+- 350 g sugar | 250g golden caster sugar; 100g golden caster sugar
+- 1 each vanilla bean | 1 vanilla pod, seeds scraped out
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 4 each egg | 4 large eggs
+- 4 g rosemary | 2 tsp fresh rosemary, finely chopped; 3 sprigs fresh rosemary
+- 2 each lemon | Zest of 2 lemons; Juice from 2 lemons
+- 250 g ground almond | 250g ground almonds
+- 150 g polenta | 150g fine polenta
+- 2 tsp baking powder | 2 tsp baking powder
+- 300 ml heavy cream | 300ml double cream
+- 2 tbsp powdered sugar | 2 tbsp icing sugar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-radicchio-and-spinach-salad
+servings: 6
+minutes: 10
+meal: side
+desc: Bitter radicchio and baby spinach with a honey-mustard dressing and toasted pine nuts.
+- 1 each radicchio | ½ red or pink radicchio; ½ castelfranco radicchio
+- 100 g spinach | 100g baby spinach
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 2 tbsp white wine vinegar | 2 tbsp white wine vinegar
+- 1 tsp dijon mustard | 1 heaped tsp Dijon mustard
+- 1 tsp honey | 1 tsp honey
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 40 g pine nut | 40g toasted pine nuts
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mushroom-and-aubergine-cannelloni
+servings: 6
+minutes: 110
+meal: dinner
+desc: Pasta sheets rolled around aubergine and mushroom, baked in tomato and a cheesy white sauce.
+- 5 tbsp olive oil | 3 tbsp olive oil; 2 tbsp olive oil
+- 2 each onion | 2 onions, diced
+- 6 clove garlic | 4 cloves garlic, chopped; 2 cloves garlic, thinly sliced
+- 1100 g mushroom | 600g portobello mushrooms, cut into large dice; 500g chestnut mushrooms, thickly sliced
+- 500 g eggplant | 500g aubergines, cut into large dice
+- 3 tbsp tomato paste | 3 tbsp umami paste
+- 2 tbsp oregano | 2 tbsp fresh oregano leaves, roughly chopped
+- 1 tbsp rosemary | 1 tbsp fresh rosemary leaves, finely chopped
+- 800 g chopped tomato | 2 x 400ml cans chopped tomatoes
+- 200 g ricotta | 200g soft ricotta cheese
+- 70 g breadcrumb | 70g fresh breadcrumbs
+- 250 g pasta | 10-12 fresh pasta sheets
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 110 g butter | 50g butter; 60g butter
+- 1.5 tbsp thyme | 1-2 tbsp thyme leaves
+- 200 ml white wine | 200ml white wine
+- 60 g all-purpose flour | 60g plain flour
+- 750 ml milk | 750ml whole milk
+- 1 tbsp wholegrain mustard | 1 tbsp wholegrain mustard
+- 3 g nutmeg | ½ nutmeg, grated
+- 125 g mozzarella | 125g mozzarella balls, diced
+- 65 g parmesan | 40g parmesan, grated; Extra 25g grated parmesan to sprinkle over the top
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-extra-special-garlic-bread
+servings: 6
+minutes: 65
+meal: side
+desc: Ciabatta spread with roasted garlic, herb and parmesan butter.
+- 10 clove garlic | 1 head of garlic
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 400 g ciabatta | 1 large (400g) ciabatta loaf, cut in half lengthways
+- 150 g butter | 150g softened butter
+- 50 g parmesan | 50g parmesan, finely grated
+- 1 tbsp thyme | 1 tbsp thyme leaves, chopped
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, finely chopped
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-churros-with-salted-caramel-and-chocolate-sauce
+servings: 6
+minutes: 23
+meal: dessert
+desc: Cinnamon-sugar churros with a salted caramel chocolate dipping sauce.
+- 500 g all-purpose flour | 500g plain flour
+- 2 tsp baking powder | 2 tsp baking powder
+- 1 tsp salt | Pinch of salt; Pinch of salt; ½ tsp sea salt flakes
+- 2 tsp vanilla extract | 2 tsp vanilla extract
+- 168 g butter | 120ml melted butter; 60g butter
+- 1 each vegetable oil | Vegetable oil for deep frying
+- 370 g sugar | 250g caster sugar; 120g light muscovado sugar
+- 2 tsp cinnamon | 2 tsp ground cinnamon
+- 500 ml heavy cream | 250ml double cream; 250ml whipped double cream
+- 80 g dark chocolate | 80g dark chocolate chips
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pink-pickled-onions
+servings: 6
+minutes: 45
+meal: side
+desc: Quick lime and cumin pickled red onions that turn bright pink.
+- 3 each red onion | 3 small red onions, finely sliced
+- 0.5 tsp cumin seed | ½ tsp cumin seeds
+- 3 each lime | Juice of 3 limes
+- 0.25 tsp salt | Salt to season
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-slow-cooked-beef-brisket
+servings: 8
+minutes: 255
+meal: dinner
+desc: Brisket slow-cooked in a smoky three-chilli sauce until it pulls apart.
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 2500 g beef brisket | 2.5kg piece of beef brisket, cut into 6 equal size pieces
+- 2 each onion | 2 large onions, peeled and each half cut into quarters
+- 6 clove garlic | 6 garlic cloves, peeled and halved
+- 1 tsp cumin seed | 1 tsp cumin seeds
+- 2 tsp smoked paprika | 2 tsp hot smoked paprika
+- 50 g dried chili | 3 dried guajillo chillies; 2 dried ancho chillies; 6 dried chipotle chillies (stems and seeds removed)
+- 400 g chopped tomato | 400g can chopped tomatoes
+- 1000 ml beef stock | 1 litre beef stock
+- 2 tsp dried oregano | 2 tsp Mexican oregano
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pineapple-salsa
+servings: 6
+minutes: 5
+meal: side
+desc: Pineapple salsa with lime, jalapeño and coriander.
+- 500 g pineapple | 500g ripe pineapple, peeled and diced
+- 1 each jalapeno | 1 large green jalapeno, deseeded and finely diced
+- 1 each lime | Juice of 1 lime
+- 2 tbsp cilantro | 2 tbsp fresh coriander, finely chopped
+- 0.25 tsp salt | Sea salt flakes
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-red-and-white-slaw
+servings: 6
+minutes: 5
+meal: side
+desc: A mayo-free red and white cabbage slaw with coriander, olive oil and lemon.
+- 400 g cabbage | ½ small white cabbage, finely shredded
+- 400 g red cabbage | ½ small red cabbage, finely shredded
+- 3 tbsp cilantro | 3 tbsp fresh coriander, roughly chopped
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 1 each lemon | Juice of 1 lemon
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-middle-eastern-style-chicken-legs
+servings: 6
+minutes: 80
+meal: dinner
+desc: Chicken legs marinated in sumac, baharat and pomegranate molasses, barbecued then roasted.
+- 1200 g chicken thigh | 6 chicken leg portions (bone weight excluded)
+- 30 ml olive oil | 30ml extra virgin olive oil
+- 3 clove garlic | 3 cloves garlic, finely grated
+- 1.5 tbsp sumac | 1½ tbsp sumac
+- 1.5 tbsp baharat | 1½ tbsp Baharat spice blend
+- 1 tsp salt | 1-2 tsp flaky sea salt
+- 1 each lemon | Juice of 1 lemon
+- 2 tbsp pomegranate molasses | 2 tbsp pomegranate molasses
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, roughly chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-herby-lentil-and-feta-salad
+servings: 6
+minutes: 10
+meal: lunch,side
+desc: A no-cook puy lentil salad with cucumber, preserved lemon, feta and lots of herbs.
+- 500 g lentil | 2 x 250g pouches ready-to-eat puy lentils
+- 1 each red onion | 1 red onion, finely diced
+- 400 g cucumber | 8 baby cucumbers, thickly sliced
+- 2 each lemon | 2 preserved lemons, finely diced
+- 150 g cherry tomato | 150g cherry tomatoes, halved
+- 10 g mint | 1 handful fresh mint leaves, roughly chopped
+- 10 g dill | 1 handful fresh dill leaves, roughly chopped
+- 20 g parsley | 2 handfuls fresh flat-leaf parsley leaves, roughly chopped
+- 150 g feta | 150g feta cheese, crumbled
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 2 tbsp pomegranate molasses | 2 tbsp pomegranate molasses
+- 1 each lemon | Juice of 1 lemon
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-chargrilled-aubergines-with-tahini-dressing
+servings: 6
+minutes: 20
+meal: side
+desc: Charred aubergine slices with a tahini yoghurt dressing, pomegranate and za'atar.
+- 4 each eggplant | 4 large aubergines
+- 50 ml olive oil | 50ml extra virgin olive oil
+- 120 g greek yogurt | 120ml Greek yoghurt
+- 2 tbsp tahini | 2 tbsp tahini
+- 1 clove garlic | 1 garlic clove, finely grated
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 3 tbsp pomegranate seed | 3 tbsp pomegranate seeds
+- 1 tsp zaatar | 1 tsp zaatar
+- 0.25 tsp salt | Salt
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-peach-and-strawberry-cheesecake
+servings: 12
+minutes: 290
+meal: dessert
+desc: A no-bake vanilla cheesecake on a gingernut base topped with peaches and strawberries.
+- 250 g cookie | 250g gingernut biscuits
+- 120 g butter | 120g melted butter
+- 3 each gelatin | 3 fine leaf gelatine sheets (quick dissolving)
+- 80 ml lemon juice | Juice of 1 lemon (50-60ml); Juice of ½ lemon
+- 400 ml heavy cream | 400ml double cream
+- 700 g cream cheese | 700g full fat cream cheese
+- 225 g sugar | 200g caster sugar; 2 tbsp caster sugar
+- 2 each lemon | Zest of 2 lemons
+- 2 tsp vanilla extract | 2 tsp vanilla paste
+- 2 each peach | 2 ripe peaches, stoned and cut into wedges
+- 250 g strawberry | 250g strawberries, hulled and cut into quarters
