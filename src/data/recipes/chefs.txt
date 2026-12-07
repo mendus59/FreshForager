@@ -3066,6 +3066,70 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pa
 - 0.25 tsp black-pepper | Salt and Pepper
 - 2 tbsp olive-oil | Glug of olive oil
 
+## marcus-wareing-almond-olive-oil-and-rosemary-cake | Almond, Olive Oil and Rosemary Cake | 12 | 55 | dessert | | A citrus and rosemary almond cake with polenta and olive oil, topped with an orange glaze and candied fruit.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-almond-olive-oil-and-rosemary-cake
+- 4 each eggs | 4 eggs
+- 350 g sugar | 200g caster sugar (plus sugar for the glaze)
+- 2 each lemon | Grated zest and juice of 2 lemons
+- 100 ml olive-oil | 100ml olive oil
+- 100 g butter | 100g butter, melted, plus extra for greasing
+- 250 g almond-flour | 200g ground almonds (plus almonds for topping)
+- 50 g polenta | 50g polenta
+- 50 g flour | 50g plain flour
+- 1 tsp baking-powder | 1 tsp baking powder
+- 2 tsp rosemary | 2 tsp finely chopped rosemary leaves
+- 100 g cherries | 100g glace cherries, cut in half
+- 100 g raisins | 100g glace fruit such as orange, lemon, mandarin slices
+- 2 each orange | 2 oranges, juice and zest
+- 2 tbsp honey | 2 tbsp honey
+
+## marcus-wareing-sobrasada-sausage-rolls-with-sun-dried-tomato-ketchup | Sobrasada Sausage Rolls with Sun-dried Tomato Ketchup | 4 | 30 | snack | | Flaky pork and sobrasada sausage rolls served with a tangy sun-dried tomato ketchup.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-sobrasada-sausage-rolls-with-sun-dried-tomato-ketchup
+- 400 g ground-pork | 400g pork mince
+- 100 g chorizo | 100g Sobrasada sausage (spicy or mild)
+- 1 tsp fennel-seed | 1 tsp fennel seeds
+- 0.5 tsp paprika | ½ tsp paprika (spicy or mild)
+- 320 g flour | 1 sheet pre-rolled puff pastry
+- 1 tsp dijon | Dijon mustard
+- 2 each eggs | 2 eggs
+- 0.25 tsp salt | Fresh sea salt
+- 0.25 tsp black-pepper | Freshly cracked black pepper
+- 150 g tomatoes | 1 jar sundried tomatoes, keep the oil (ketchup makes extra; counted at 150g)
+- 300 g bell-pepper | 4 roasted red peppers, jarred
+- 1 tbsp balsamic | 1 glug balsamic vinegar
+- 1 tbsp olive-oil | 1 splash olive oil
+
+## marcus-wareing-roasted-red-pepper-rocket-cashew-and-burrata-flatbreads | Roasted Red Pepper, Rocket, Cashew and Burrata Flatbreads | 4 | 60 | lunch,dinner | | Homemade flatbreads topped with roasted peppers, cashews, creamy burrata and rocket.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-roasted-red-pepper-rocket-cashew-and-burrata-flatbreads
+- 160 g bell-pepper | 160g roasted red peppers or piquillo peppers, drained and roughly chopped
+- 50 g cashews | 50g cashew nuts, roasted and roughly chopped
+- 150 g mozzarella | 150g burrata cheese
+- 30 g cilantro | 30g fresh coriander, finely sliced
+- 0.5 tsp paprika | Paprika
+- 0.75 tsp salt | Sea salt and freshly ground black pepper; ½ tsp table salt
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 40 g arugula | 40g rocket
+- 250 g flour | 250g strong white bread flour, plus extra for dusting
+- 1 tsp sugar | 1 tsp caster sugar
+- 2 tbsp olive-oil | 2 tbsp olive oil, plus extra for greasing and drizzling
+
+## marcus-wareing-stuffed-courgette-flowers-with-light-prawn-mousse | Stuffed Courgette Flowers with Light Prawn Mousse | 2 | 25 | lunch,dinner | | Courgette flowers filled with a light prawn mousse, steamed and served on soft cheese with honey.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-stuffed-courgette-flowers-with-light-prawn-mousse
+- 30 g zucchini | 6 courgette flowers
+- 280 g ricotta | 280g cow cheese / 280g fresco soft cheese
+- 150 ml heavy-cream | 75ml cream; 75ml cream
+- 5 g parsley | Herbs
+- 1 tbsp honey | Honey
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 200 g shrimp | 200g raw tiger prawns, peeled and deveined
+- 1 each egg-whites | 1 egg white
+- 1 tsp lemon | Lemon juice
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
