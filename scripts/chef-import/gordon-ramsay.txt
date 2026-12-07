@@ -123,3 +123,67 @@ desc: Caramelised leeks braised in a miso, soy and maple broth.
 - 3 tbsp butter | 3 tablespoons butter
 - 0.25 tsp chili flake | Pinch of chili flakes, optional
 - 1 each lemon | Zest of 1 lemon, for garnish
+
+### https://www.gordonramsay.com/gr/recipes/everythingdip/
+servings: 8
+minutes: 120
+meal: snack
+desc: Whipped cream cheese dip with slow-cooked onions and homemade everything-bagel seasoning.
+- 5 tsp sesame seed | 1 tablespoon white sesame seeds; 2 teaspoons black sesame seeds
+- 2 tsp poppy seed | 2 teaspoons poppy seeds
+- 2 tsp garlic powder | 2 teaspoons dried minced garlic
+- 2 tsp onion powder | 2 teaspoons dried minced onion
+- 1 tsp salt | 1 teaspoon flaky sea salt, such as Maldon; Kosher salt
+- 1 tbsp canola oil | Canola oil (or other neutral oil)
+- 2 each onion | 2 medium yellow onions, sliced (about 4 cups), caramelized
+- 227 g cream cheese | 1 cup (8 ounces) cream cheese
+- 65 g creme fraiche | ¼ cup (65g) crème fraîche
+- 1 tbsp buttermilk | 1 tablespoon (17ml) buttermilk
+- 1 tbsp chive | Chives, sliced
+
+### https://www.gordonramsay.com/gr/recipes/crispbutterleafsalad/
+servings: 4
+minutes: 20
+meal: side,lunch
+desc: Butter lettuce and spinach with grated apple, toasted walnuts and blue cheese in a shallot cider vinaigrette.
+- 1 tbsp shallot | 1 tablespoon chopped shallot
+- 2 tbsp cider vinegar | 2 tablespoons apple cider vinegar
+- 3.5 tbsp olive oil | 3-4 tablespoons olive oil
+- 1 each lemon | 1 lemon, for juicing
+- 0.25 tsp salt | Flaky sea salt and fresh cracked pepper, to taste
+- 300 g butter lettuce | 2 heads of butter leaf, cleaned and leaves separated
+- 3 cup spinach | 3 cups baby spinach
+- 1 each apple | 1 chilled honeycrisp apple
+- 30 g walnut | Handful of toasted walnuts
+- 113 g blue cheese | 4 ounces tangy blue cheese, chilled
+
+### https://www.gordonramsay.com/gr/recipes/pannacottawithpomegranateglaze/
+servings: 4
+minutes: 90
+meal: dessert
+desc: Vanilla panna cotta finished with a syrupy pomegranate glaze.
+- 2 cup heavy cream | 2 cups (250 ml) heavy cream
+- 0.5 cup milk | ½ cup (50 ml) whole milk
+- 0.75 cup sugar | ½ cup (50 gr) granulated sugar; ¼ cup sugar
+- 2 each gelatin | 2 sheets of gelatin, soaked in cold water and squeezed dry
+- 1 cup pomegranate juice | 1 cup of pomegranate juice
+
+### https://www.gordonramsay.com/gr/recipes/prsteaksandwich/
+servings: 2
+minutes: 40
+meal: lunch,dinner
+desc: Grilled New York strip in a crusty loaf with mojo rojo, charred peppers and cilantro.
+- 0.5 each onion | ½ yellow onion, chopped
+- 1 clove garlic | 1 garlic clove, smashed
+- 1 cup cherry tomato | 1 cup cherry tomatoes
+- 2 each bell pepper | 1 roasted bell pepper, cleaned, seeded, and chopped; 1 red bell pepper, sliced
+- 1 each chiles | 1 small Scotch bonnet pepper, seeds removed and minced
+- 0.5 cup vegetable stock | ½ cup of Vegetable Stock
+- 0.25 tsp salt | Kosher Salt, to taste
+- 1 each lemon | 1 lemon, juiced
+- 0.25 cup olive oil | ¼ cup Extra-Virgin Olive Oil
+- 340 g steak | 1 New York strip, fat cap removed
+- 1 each onion | 1 white onion, sliced
+- 200 g sourdough | 1 soft sandwich loaf, about 6-8 inches long, sliced in half lengthwise
+- 0.33 cup cilantro | ⅓ cup chopped cilantro
+- 4 each scallion | 4 scallions, green parts sliced

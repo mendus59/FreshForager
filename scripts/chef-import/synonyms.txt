@@ -477,3 +477,4 @@ pork loin = pork
 mirin = sake
 shaoxing wine = sake
 rice wine = sake
+pomegranate juice = pomegranate
