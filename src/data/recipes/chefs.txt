@@ -1284,6 +1284,66 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/reindeerome
 - 2 each tomatoes | 2 Slow Roasted Tomatoes (Optional)
 - 0.1 tsp salt | Salt
 
+## gordon-ramsay-spicy-scrambled-roti | Spicy Scrambled Roti | 2 | 25 | breakfast,lunch | | Spiced scrambled eggs with onion, tomato, green chili and coconut milk, finished with herbs and pickled onions.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/spicyscrambledroti/
+- 5 each eggs | 5 Eggs
+- 0.5 tsp curry-powder | Black Masala
+- 0.5 tsp chili-powder | Chili Powder
+- 0.5 tsp turmeric | Turmeric
+- 0.25 tsp black-pepper | Pepper
+- 1 each onions | 1 Small Onion or Shallot, Sliced
+- 1 each chiles | 1 Green Chili, Sliced with Seeds Kept In
+- 1 each tomatoes | 1 Roma Tomato, Chopped
+- 3 each scallions | 1 Bunch of Green Onion, Chopped
+- 10 g cilantro | 1 Small Bunch of Coriander (Cilantro), Chopped
+- 0.25 cup coconut-milk | 1/4 Cup of Coconut Milk
+- 15 g red-onion | Pickled Onions
+- 1 tbsp ghee | Ghee
+- 0.25 tsp salt | Salt
+
+## gordon-ramsay-rendang-omelette | Rendang Omelette | 2 | 25 | breakfast | | A Malaysian-style duck egg omelette with shallots, ginger, galangal, chili pastes and dried whitebait.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/rendangomelette/
+- 4 each shallots | 4 Shallots, Thinly Sliced
+- 3 clove garlic | 3 Garlic Cloves, Thinly Sliced
+- 20 g ginger | 2 Inches of Ginger Root, Thinly Sliced
+- 2 each chiles | 2 Red Chilis, Chopped
+- 1 tbsp vegetable-oil | Oil (Canola or Grapeseed)
+- 10 g ginger | 1 1 Inch Slice of Galangal (Available at Speciality and Asian Grocery Stores)
+- 15 g anchovies | 4-6 dried whitebait (or your favorite dried fish), chopped
+- 4 each eggs | 4 Duck Eggs (or use regular eggs as a substitute)
+- 2 tsp chili-powder | 1 Teaspoon of Red Chili Paste; 1 Teaspoon of Green Chili Paste
+
+## gordon-ramsay-cajun-style-breakfast-sandwich | Cajun Style Breakfast Sandwich | 1 | 20 | breakfast | | A croissant breakfast sandwich with tasso ham, a fried egg, cheddar and a spicy Old Bay mayo.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/cajun-style-breakfast-sandwich/
+- 60 g flour | 1 Croissant
+- 1 each eggs | 1 Egg
+- 85 g ham | 3 Oz Tasso Ham thinly sliced (Substitute with Canadian Bacon or Black Forest Ham)
+- 1 tbsp butter | Butter
+- 0.5 tsp paprika | Old Bay Seasoning / Old Bay
+- 1 tsp olive-oil | Olive Oil
+- 0.1 tsp salt | Salt
+- 20 g romaine | 2 Pieces of Romaine Lettuce
+- 60 g tomatoes | 3 Slices of Tomato
+- 20 g cheddar | 1 Slice Cheddar Cheese
+- 2 tbsp mayonnaise | 2 Tablespoons of Mayonnaise
+- 2 tsp hot-sauce | 2 Teaspoons of Hot Sauce (Crystal Hot Sauce Preferred)
+- 0.25 each lemon | 2 Lemon Wedges
+
+## gordon-ramsay-ostrich-egg-inspired-scrambled-eggs-from-scrambled-on-th | Ostrich Egg Inspired Scrambled Eggs from Scrambled on the Road | 2 | 20 | breakfast | | Soft scrambled eggs finished with crème fraîche and topped with a fresh chili, tomato and red onion relish.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/ostrich-egg-inspired-scrambled-eggs-from-scrambled-on-the-road/
+- 3 each eggs | 3 Chicken Eggs
+- 2 tbsp butter | 2 Tablespoons of Butter
+- 3 each scallions | 1 Bunch Spring Onions
+- 2 each chiles | 1 Red Chili; 1 Green Chili
+- 1 tbsp sour-cream | 1 Tablespoon Crème Fraiche
+- 2 each tomatoes | 2 Roma Tomatoes
+- 75.0 g red-onion | 1/2 Red Onion
+- 1 each chiles | 1 Serrano Pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
