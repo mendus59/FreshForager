@@ -1653,3 +1653,86 @@ desc: Curry-spiced beer-battered fish with thin fries and a quick homemade tarta
 - 0.75 each shallot | 3/4 Shallot Diced
 - 1 tsp lemon juice | Lemon Juice (about 1 Teaspoon)
 - 0.25 tsp hot sauce | Hot Sauce (Optional)
+
+### https://www.gordonramsay.com/gr/recipes/gordons-burger-in-10-minutes/
+servings: 1
+minutes: 10
+meal: lunch,dinner
+desc: A quick grill-pan cheeseburger with bacon, charred onion and a sriracha mayo.
+- 227 g ground beef | 1/2 LB of Ground Beef
+- 1 each burger bun | 1 Egg Bun Lettuce
+- 20 g lettuce | Lettuce
+- 1 tsp red pepper flakes | Frozen Chili
+- 3 each bacon | 3-4 Strips Bacon
+- 1 each onion | 1 Onion Thickly Sliced
+- 30 g tomato | 1 Tomato Slice
+- 2 tbsp mayonnaise | 1 Cup Mayonnaise (makes extra sauce)
+- 1 tsp sriracha | 2 Tablespoons Sriracha (or more to taste)
+- 20 g cheddar | Slice of Cheddar Cheese
+- 1 tbsp vegetable oil | Grapeseed Oil
+- 1 tbsp butter | Butter
+
+### https://www.gordonramsay.com/gr/recipes/gordons-10-minute-stir-fry/
+servings: 2
+minutes: 10
+meal: dinner
+desc: A fast high-heat stir fry of ground beef, crisp vegetables and leftover rice, with an optional egg.
+- 227 g ground beef | 1/2 LB Ground Beef
+- 0.66 cup rice | Leftover Rice (about 2 cups cooked)
+- 1 each mushroom | 1 Mushroom Sliced
+- 1 tsp ginger | 1/2 inch of Ginger
+- 0.5 each red onion | Red Onion
+- 0.5 each red bell pepper | 1/2 Red.Pepper, Sliced
+- 0.5 each bell pepper | 1/2 Yellow Pepper, Sliced
+- 50 g snow pea | Handfull of Snow Peas (about 12-15) Sliced
+- 2 each scallion | 2 Spring Onion Stalks Sliced
+- 60 g bok choy | 5 Leaves of Bok Choy
+- 1 each jalapeno | 1 Chile
+- 1 clove garlic | 1 Glove of Garlic
+- 1 tbsp soy sauce | 1 Tablespoon Soy Sauce
+- 1 tbsp vegetable oil | Oil
+- 1 tsp fish sauce | 1 Teaspoon Fish Sauce (Optional)
+- 1 each egg | 1 Egg Whisked (Optional)
+
+### https://www.gordonramsay.com/gr/recipes/breakfastburritorecipe/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: Scrambled duck eggs and crumbled beef in a crisp flour tortilla with avocado and fresh pico de gallo.
+- 454 g ground beef | 1 lb Ground Kobe (Can be substituted with ground beef)
+- 0.5 tsp salt | ½ Teaspoon Salt
+- 10 each egg | 5 Duck eggs for each burrito (Can be substituted for chicken eggs)
+- 2 tsp butter | 2 Teaspoons Butter
+- 1 tbsp creme fraiche | 1 Tablespoon Crème Fraîche
+- 0.25 tsp chili powder | Pinch Ground Chili Powder
+- 0.25 tsp cumin | Pinch Ground Cumin
+- 2 each avocado | 1 Avocado for Each Burrito, sliced
+- 2 each lime | 1 Lime Each, juiced
+- 2 each flour tortilla | 1 Large Flour Tortillas Each
+- 4 each tomato | 4 Roma Tomatoes Diced
+- 0.25 each onion | 1/4 Small White Onion Diced
+- 3 tbsp cilantro | 3 Tablespoon Cilantro Roughly Chopped
+- 1 tsp serrano | 1 Teaspoon Serrano Chilies- seeded and minced
+- 2 tbsp olive oil | 2 Tablespoon Olive Oil
+
+### https://www.gordonramsay.com/gr/recipes/gordons-10-minute-lamb-chops/
+servings: 2
+minutes: 10
+meal: dinner
+desc: Seared lamb chops with crisp new potatoes, mushrooms and lemony crushed peas, dressed with a mustard-chipotle vinaigrette.
+- 300 g lamb | Lamb Chops (about 6 chops; bone weight excluded)
+- 1 cup potato | 1 Cup or so of New Potatoes (Leftover Boiled Potatoes)
+- 2 clove garlic | 2 Cloves of Garlic
+- 1 cup pea | Frozen Peas
+- 3 each mushroom | Mushrooms
+- 1 each scallion | Spring Onion
+- 0.5 each red onion | Half a red Onion
+- 2 tbsp vegetable oil | Sunflower Oil
+- 3 tbsp olive oil | 1 Tablespoon Olive Oil; 3/4 Cup Olive Oil (vinaigrette; makes extra)
+- 0.25 tsp salt | Salt and Peper
+- 0.5 tbsp creme fraiche | 1/2 Tablespoon crème fraîche
+- 1 each lemon | Lemon
+- 2 tbsp butter | Butter
+- 1 tsp mustard | 1 Tablespoon Mustard
+- 1 tbsp apple cider vinegar | 1/4 Cup Cider Vinegar
+- 1 tsp chili powder | 1 Tablespoon Smoked Chipotle Paste
