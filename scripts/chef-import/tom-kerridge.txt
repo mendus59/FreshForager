@@ -2331,3 +2331,70 @@ desc: A mayo-free red and white cabbage slaw with coriander, olive oil and lemon
 - 3 tbsp olive oil | 3 tbsp extra virgin olive oil
 - 1 each lemon | Juice of 1 lemon
 - 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-middle-eastern-style-chicken-legs
+servings: 6
+minutes: 80
+meal: dinner
+desc: Chicken legs marinated in sumac, baharat and pomegranate molasses, barbecued then roasted.
+- 1200 g chicken thigh | 6 chicken leg portions (bone weight excluded)
+- 30 ml olive oil | 30ml extra virgin olive oil
+- 3 clove garlic | 3 cloves garlic, finely grated
+- 1.5 tbsp sumac | 1½ tbsp sumac
+- 1.5 tbsp baharat | 1½ tbsp Baharat spice blend
+- 1 tsp salt | 1-2 tsp flaky sea salt
+- 1 each lemon | Juice of 1 lemon
+- 2 tbsp pomegranate molasses | 2 tbsp pomegranate molasses
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, roughly chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-herby-lentil-and-feta-salad
+servings: 6
+minutes: 10
+meal: lunch,side
+desc: A no-cook puy lentil salad with cucumber, preserved lemon, feta and lots of herbs.
+- 500 g lentil | 2 x 250g pouches ready-to-eat puy lentils
+- 1 each red onion | 1 red onion, finely diced
+- 400 g cucumber | 8 baby cucumbers, thickly sliced
+- 2 each lemon | 2 preserved lemons, finely diced
+- 150 g cherry tomato | 150g cherry tomatoes, halved
+- 10 g mint | 1 handful fresh mint leaves, roughly chopped
+- 10 g dill | 1 handful fresh dill leaves, roughly chopped
+- 20 g parsley | 2 handfuls fresh flat-leaf parsley leaves, roughly chopped
+- 150 g feta | 150g feta cheese, crumbled
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 2 tbsp pomegranate molasses | 2 tbsp pomegranate molasses
+- 1 each lemon | Juice of 1 lemon
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-chargrilled-aubergines-with-tahini-dressing
+servings: 6
+minutes: 20
+meal: side
+desc: Charred aubergine slices with a tahini yoghurt dressing, pomegranate and za'atar.
+- 4 each eggplant | 4 large aubergines
+- 50 ml olive oil | 50ml extra virgin olive oil
+- 120 g greek yogurt | 120ml Greek yoghurt
+- 2 tbsp tahini | 2 tbsp tahini
+- 1 clove garlic | 1 garlic clove, finely grated
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 3 tbsp pomegranate seed | 3 tbsp pomegranate seeds
+- 1 tsp zaatar | 1 tsp zaatar
+- 0.25 tsp salt | Salt
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-peach-and-strawberry-cheesecake
+servings: 12
+minutes: 290
+meal: dessert
+desc: A no-bake vanilla cheesecake on a gingernut base topped with peaches and strawberries.
+- 250 g cookie | 250g gingernut biscuits
+- 120 g butter | 120g melted butter
+- 3 each gelatin | 3 fine leaf gelatine sheets (quick dissolving)
+- 80 ml lemon juice | Juice of 1 lemon (50-60ml); Juice of ½ lemon
+- 400 ml heavy cream | 400ml double cream
+- 700 g cream cheese | 700g full fat cream cheese
+- 225 g sugar | 200g caster sugar; 2 tbsp caster sugar
+- 2 each lemon | Zest of 2 lemons
+- 2 tsp vanilla extract | 2 tsp vanilla paste
+- 2 each peach | 2 ripe peaches, stoned and cut into wedges
+- 250 g strawberry | 250g strawberries, hulled and cut into quarters
