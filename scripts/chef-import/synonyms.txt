@@ -569,3 +569,4 @@ yeast = skip
 apricot jam = jam
 mincemeat = raisins
 arborio rice = rice
+corn = sweet-corn

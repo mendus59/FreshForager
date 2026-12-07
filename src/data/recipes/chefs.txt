@@ -2208,6 +2208,67 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/chilli-beef
 - 10 g cilantro | Small bunch of coriander leaves, chopped
 - 200 g lettuce | 2 little gem lettuces, separated into leaves, to serve
 
+## gordon-ramsay-shawarma-spiced-chicken-wraps | Shawarma-Spiced Chicken Wraps | 2 | 40 | dinner | | Shawarma-spiced griddled chicken thighs in warm wraps with shredded cabbage, spring onion and a garlicky herb sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/shawarma-spiced-chicken-wraps/
+- 400 g chicken-thigh | 4 boneless, skinless chicken thighs
+- 3 each flour-tortillas | 2–4 tortilla wraps or paratha breads
+- 3 tbsp olive-oil | Olive oil, for frying; Olive oil
+- 2 each scallions | 2 spring onions, trimmed and finely shredded
+- 200 g cabbage | ¼ head of pointed cabbage, finely shredded
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp ground-ginger | ½ tsp ground ginger
+- 0.5 tsp coriander-seed | ½ tsp ground coriander
+- 0.25 tsp cardamom | Seeds from 3 cardamom pods, ground in a mortar
+- 0.1 tsp nutmeg | Pinch of freshly grated nutmeg
+- 2 clove garlic | 2 garlic cloves, peeled
+- 0.25 each lemon | Juice of ¼ lemon
+- 15 g cilantro | Small bunch of coriander, leaves chopped
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-grilled-corn-with-chipotle-chilli-butter | Grilled Corn with Chipotle Chilli Butter | 4 | 15 | side | | Charred corn on the cob slathered with a smoky chipotle, cilantro and crumbled cheese butter.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/grilled-corn-with-chipotle-chilli-butter/
+- 3 tbsp olive-oil | Olive oil, for frying
+- 400 g sweet-corn | 4 whole corn on the cob, husks removed (kernels estimated)
+- 80 g butter | 80g butter, softened
+- 3 g chiles | 1–2 dried chipotle chillies, rehydrated and finely chopped
+- 2 tbsp cilantro | 2 tbsp chopped coriander leaves
+- 40 g cheddar | 4 tbsp crumbled Lancashire cheese
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-raspberry-millefeuille | Raspberry Millefeuille | 4 | 40 | dessert | | Crisp baked puff pastry layered with orange-scented vanilla cream and fresh raspberries.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/raspberry-millefeuille/
+- 320 g flour | 320–375g ready-rolled all-butter puff pastry
+- 3 tbsp powdered-sugar | 3 tbsp icing sugar, plus extra to dust
+- 2 tsp vanilla | Seeds from 2 vanilla pods
+- 600 ml heavy-cream | 600ml double cream
+- 1 each orange | Zest of 1 orange
+- 0.5 tbsp sake | ½ tbsp orange-flavoured liqueur, e.g. Grand Marnier
+- 200 g raspberries | 200g fresh raspberries
+
+## gordon-ramsay-fresh-prawn-rolls | Fresh Prawn Rolls | 6 | 40 | lunch | | Fresh rice paper rolls packed with king prawns, rice noodles, carrot and herbs, with a sweet-sour fish sauce dip.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/fresh-prawn-rolls/
+- 200 g rice-noodles | 200g dried vermicelli or fine rice noodles
+- 500 g shrimp | 500g cooked king prawns, peeled, deveined and roughly chopped (see page 167)
+- 200 g lettuce | 2 baby gem lettuces, shredded
+- 6 each scallions | 4 spring onions, trimmed and chopped; 2 spring onions, trimmed and finely sliced
+- 2 each carrots | 2 large carrots, peeled and grated
+- 8 tbsp cilantro | 4 tbsp chopped coriander; 4 tbsp chopped coriander
+- 4 tbsp basil | 4 tbsp chopped Thai basil
+- 8 tbsp mint | 4 tbsp chopped mint; 4 tbsp chopped mint
+- 2 each lime | Juice of 2 limes
+- 190 g rice | 24–28 round rice paper sheets (16cm diameter)
+- 4 tbsp sugar | 4 tbsp caster sugar
+- 4 tbsp rice-vinegar | 4 tbsp rice vinegar
+- 60 ml fish-sauce | 180ml fish sauce (dipping sauce; mostly not eaten)
+- 2 each chiles | 2 red chillies, deseeded and finely chopped
+- 2 clove garlic | 2 garlic cloves, peeled and finely chopped
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
