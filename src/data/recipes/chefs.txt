@@ -5216,6 +5216,50 @@ citation: Saveur | https://www.saveur.com/pike-quenelles-sauce-nantua-recipe/
 - 0.25 cup tomato-paste | 1⁄4 cup tomato paste
 - 60 ml sake | 2 oz. cognac
 
+## daniel-boulud-lyonnaise-salad-with-sausage-and-walnuts | Lyonnaise Salad with Sausage and Walnuts | 6 | 5 | lunch,side | | A Lyonnaise salad of cold sliced pistachio sausage with toasted walnuts, herbs and a walnut oil vinaigrette.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/lyonnaise-salad-sausage-walnuts-recipe/
+- 454 g italian-sausage | 1 lb. saucisson pistache or mortadella, sliced and quartered
+- 0.5 cup walnuts | 1⁄2 cup chopped toasted walnuts
+- 2 tbsp parsley | 2 tbsp. finely chopped parsley
+- 2 tbsp shallots | 2 tbsp. finely chopped shallots
+- 2 tbsp olive-oil | 2 tbsp. walnut oil
+- 1 tbsp white-vinegar | 1 tbsp. white wine vinegar
+- 0.25 tsp black-pepper | Freshly ground black pepper
+
+## thomas-keller-bouchon-bistro-macaroni-au-gratin | Bouchon Bistro Macaroni au Gratin | 9 | 75 | side,dinner | | Bouchon's baked macaroni in a nutmeg-scented Comté béchamel under a crisp breadcrumb topping.
+chef: Thomas Keller
+citation: Saveur | https://www.saveur.com/article/recipes/bouchon-bistro-macaroni-au-gratin/
+- 454 g pasta | 1 lb. elbow macaroni
+- 0.25 tsp salt | Kosher salt and freshly ground white pepper, to taste
+- 0.25 tsp black-pepper | Kosher salt and freshly ground white pepper, to taste
+- 12 tbsp butter | 12 tbsp. unsalted butter
+- 1 cup flour | 1 cup flour
+- 1 each onions | 1 medium yellow onion (1/2 minced, 1/2 whole)
+- 1 g cloves | 6 whole cloves
+- 1 g bay-leaves | 2 bay leaves
+- 8 cup milk | 8 cups whole milk
+- 454 g gruyere | 1 lb. Comté, fontina, or Gruyère, grated
+- 1 tsp nutmeg | 1 tbsp. freshly grated nutmeg
+- 0.25 cup panko | 1⁄4 cup bread crumbs
+
+## thomas-keller-thomas-kellers-coconut-cake | Thomas Keller's Coconut Cake | 12 | 150 | dessert | | A layered coconut cake filled and frosted with glossy Italian meringue and covered in shredded coconut.
+chef: Thomas Keller
+citation: Saveur | https://www.saveur.com/article/recipes/thomas-kellers-coconut-cake/
+- 2 cup flour | 2 cups flour
+- 1 cup coconut-flakes | 1 cup desiccated coconut
+- 1 tsp baking-powder | 1 tsp. baking powder
+- 1 tsp salt | 1 tsp. kosher salt
+- 3.17 cup sugar | 1 1⁄2 cups sugar; 1 2⁄3 cups sugar
+- 3 each eggs | 3 eggs, separated
+- 6 each egg-whites | 6 egg whites
+- 1.25 cup mayonnaise | 1 1⁄4 cups mayonnaise
+- 0.75 cup coconut-milk | 3⁄4 cup coconut milk
+- 9 tbsp buttermilk | 1⁄2 cup plus 1 tbsp. buttermilk
+- 2 tsp vanilla | 2 tsp. coconut extract
+- 2 tsp vanilla | 2 tsp. vanilla extract
+- 3 cup coconut-flakes | 3 cups sweetened shredded coconut
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

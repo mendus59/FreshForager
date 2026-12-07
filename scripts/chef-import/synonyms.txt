@@ -632,3 +632,6 @@ calf head = veal
 fromage blanc = greek-yogurt
 herring = pacific-herring
 pike = cod
+coconut extract = vanilla
+mortadella = italian-sausage
+walnut oil = olive-oil
