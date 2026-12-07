@@ -854,3 +854,88 @@ desc: A moist almond and ginger bundt cake finished with amaretto icing, pistach
 - 1 tbsp stem ginger syrup | 1 tbsp stem ginger syrup
 - 2 tbsp pistachio | 2tbsp chopped pistachios
 - 1 each lemon | Lemon zest
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-pan-fried-scallops-with-chorizo-and-green-sauce
+servings: 4
+minutes: 25
+meal: dinner
+desc: Seared scallops on crispy chorizo and shallots, finished with a bright herb and anchovy green sauce.
+- 10 g chiles | 1 x green chilli, de-seeded (optional)
+- 2 clove garlic | 2 cloves of garlic, peeled
+- 15 g parsley | Small bunch of flat leaf parsley
+- 15 g cilantro | Small bunch of coriander
+- 4 tbsp shallot | 2 tbsp finely chopped shallot; 2 tbsp finely chopped shallot
+- 10 g mint | Small bunch of mint
+- 20 g anchovy | 6 anchovies
+- 1 tsp white wine vinegar | Splash of white wine vinegar (optional)
+- 2 tbsp olive oil | Good glug of extra virgin olive oil
+- 0.25 tsp salt | Pinch of salt
+- 240 g scallop | 8 hand dived scallops, roe removed
+- 100 g chorizo | ½ chorizo sausage, diced
+- 50 g butter | 50g unsalted butter
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-griddled-mushrooms-on-toast
+servings: 4
+minutes: 20
+meal: lunch,breakfast
+desc: Honey-glazed field mushrooms on garlicky griddled sourdough with a sharp mustard dressing.
+- 1 tbsp vegetable oil | Vegetable oil
+- 450 g mushroom | 6 large field mushrooms, kept whole
+- 3 clove garlic | 2 cloves of garlic, minced; 1 clove garlic, crushed
+- 3 g tarragon | 2 sprigs of tarragon, leaves chopped
+- 2 g thyme | A few sprigs of thyme and rosemary
+- 2 g rosemary | A few sprigs of thyme and rosemary
+- 1.5 tbsp honey | 1-2 tbsp honey
+- 10 g butter | A knob of butter
+- 60 ml beef stock | A sprinkling of beef stock cube, to taste
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 90 ml olive oil | Olive oil; 75ml extra virgin olive oil
+- 320 g sourdough | 8 slices of sourdough
+- 25 ml white wine vinegar | 25ml white wine vinegar
+- 0.5 tsp wholegrain mustard | ½ tsp whole grain mustard
+- 0.5 tsp dijon mustard | ½ tsp Dijon mustard
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-omelette-arnold-bennett
+servings: 3
+minutes: 30
+meal: breakfast
+desc: A fluffy smoked haddock and Gruyère omelette finished under the grill with hollandaise and cream.
+- 160 g butter | Knob of butter; 150g butter, melted or clarified
+- 6 each egg | 6 free-range eggs
+- 2 each egg yolk | 2 free-range egg yolks
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 75 g gruyere | 75g Gruyere cheese, grated
+- 200 ml milk | 200ml milk (for poaching; counted in full)
+- 1 g bay leaf | 3 bay leaves
+- 2 g thyme | 3 sprigs thyme
+- 300 g smoked haddock | 300g undyed smoked haddock fillet
+- 1 tsp white wine vinegar | A splash of white wine vinegar
+- 50 ml heavy cream | 50ml double cream, whipped
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-pan-fried-pollock-with-mushroom-and-mushroom-veloute
+servings: 4
+minutes: 45
+meal: dinner
+desc: Pan-fried pollock with a creamy mushroom velouté, sautéed wild mushrooms and parsley.
+- 800 g pollock | 4 x 200g Pollock fillets, skinned
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 60 g butter | 25g butter; 25g of butter; Knob of butter
+- 1 tbsp olive oil | Olive oil
+- 1 each onion | 1 onion, sliced
+- 5 clove garlic | 5 garlic cloves, crushed
+- 3 g tarragon | Few sprigs of fresh tarragon
+- 2 g thyme | ¼ bunch of thyme
+- 1 g bay leaf | 2 bay leaves
+- 200 g chestnut mushroom | 200g chestnut mushrooms, sliced
+- 200 g button mushroom | 200g button mushrooms, sliced
+- 30 ml white wine | Splash of white wine
+- 30 ml madeira | Splash of madeira
+- 300 ml fish stock | 300ml Fish Stock
+- 50 ml heavy cream | 50ml double cream
+- 1 each lemon | 1 lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 400 g wild mushroom | 400g wild mushrooms, sliced
+- 2 tbsp parsley | 2 tbsp freshly chopped flat-leaf parsley
