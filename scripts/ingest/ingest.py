@@ -250,6 +250,12 @@ QTY_START = re.compile(r'^(?:\d|[½⅓⅔¼¾⅛⅜⅝⅞]|(?:a|an|one|two|three
 UNIT_START = re.compile(r'^(?:cups?|tbsps?|tsps?|tablespoons?|teaspoons?|pinch|dash|lbs?|pounds?|oz|ounces?|grams?|g|kg|ml|cloves?|bunch(?:es)?|handful)\b', re.I)
 
 
+STEP_START = re.compile(r'^(?:add|mix|stir|whisk|combine|place|put|peel|cut|chop|slice|dice|warm|heat|bring|cook|bake|roast|fry|saute|'
+                        r'sauté|simmer|boil|blanch|remove|transfer|serve|pour|toss|season|preheat|meanwhile|after|when|once|'
+                        r'let|set|cover|drain|return|reduce|garnish|top|spread|fold|beat|blend|puree|purée|strain|soak|rinse|'
+                        r'clean|trim|make|prepare|in a|in the|using|repeat|finish)\b', re.I)
+
+
 def page_title(page):
     for rx in (r'<h1[^>]*class="[^"]*(?:entry|post)-title[^"]*"[^>]*>(.*?)</h1>',
                r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', r'<h1[^>]*>(.*?)</h1>', r'<title>(.*?)</title>'):
@@ -277,6 +283,8 @@ def ingredient_like(line):
     words = line.split()
     if not words or len(line) > 110 or len(words) > 16:
         return False
+    if STEP_START.match(line):
+        return False  # "Mix the sauce in a small bowl": a step written without a full stop
     if re.search(r'[.!?]["”]?$', line) and not QTY_START.match(line):
         return False  # a sentence, not a list item
     return not re.match(r'(?i)(?:serves|yield|makes|prep|cook|total|step|directions|instructions|method|ingredients|for the|note)\b', line)
@@ -435,9 +443,12 @@ class Converter:
         rows, problems = [], []
         for raw in lines:
             line = clean_text(raw)
-            if not line:
+            # "1 cup (plus more, to taste) heavy cream", "2 cups or more, chicken stock"
+            parse_line = re.sub(r'\s*\((?:plus|or) more[^)]*\)', '', line)
+            parse_line = re.sub(r'\s+or more,?(?=\s)', '', parse_line)
+            if not re.search(r'[a-z]', line, re.I):
                 continue
-            qty, unit, name, _prep = parse_item(line)
+            qty, unit, name, _prep = parse_item(parse_line)
             key, iid = self.resolve(name)
             if iid == 'skip':
                 continue
@@ -510,7 +521,7 @@ def existing_recipes():
 
 
 NOT_POST = re.compile(r'/(?:tag|category|categories|author|page|feed|comments|wp-content|wp-json|wp-admin|search|cart|shop|'
-                      r'product|about|contact|privacy|terms|subscribe|newsletter|books?|events?|shop)(?:/|$)|[?#]|\.(?:jpe?g|png|gif|pdf|webp)$|'
+                      r'product|about|contact|privacy|terms|subscribe|newsletter|books?|events?|shop|blog|recipes|archives?)(?:/|$)|[?#]|\.(?:jpe?g|png|gif|pdf|webp)$|'
                       r'^https?://[^/]+/\d{4}/(?:\d{2}/)?(?:\d{2}/)?$', re.I)
 
 

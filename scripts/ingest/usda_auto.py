@@ -25,7 +25,7 @@ GROUPS = {
 }
 SKIP_GROUPS = {'0300', '2100', '2200', '3500', '3600'}
 SKIP_WORDS = re.compile(r'\b(?:babyfood|infant|formula|fast foods?|restaurant|school lunch|usda commodity|military|'
-                        r'mcdonald|burger king|kfc|wendy|taco bell|subway|pizza hut|dominos|denny|applebee|'
+                        r'industrial|mcdonald|burger king|kfc|wendy|taco bell|subway|pizza hut|dominos|denny|applebee|'
                         r'olive garden|kraft|kellogg|general mills|quaker|nabisco|pillsbury|campbell|heinz|nestle|'
                         r'hormel|oscar mayer|kashi|archway|keebler|malt-o-meal|ralston|post|morningstar|gardenburger|'
                         r'worthington|loma linda|silk|tyson|banquet|stouffer|lean cuisine|healthy choice|smart ones|'
@@ -51,11 +51,12 @@ SEASONS = [
 
 # Words that describe a food but never name one ("sweetened", "cold", "red green").
 FORM_WORDS = re.compile(r'\b(?:juices?|soups?|sauces?|dressings?|chips|bars?|drinks?|beverages?|snacks?|cereals?|'
-                        r'puffs|crackers?|cookies?|candies|candy|pudding|gravy|dinner|entree|meal|nectar|smoothie)\b', re.I)
+                        r'puffs|rolls|crackers?|cookies?|candies|candy|pudding|gravy|dinner|entree|meal|nectar|smoothie)\b', re.I)
 NOT_FOOD = set('''sweetened unsweetened unpeeled peeled soft hard cold hot warm red green yellow white black brown orange purple
 mixed roasted toasted fat lean light dark sweet sour spicy mild smoked cured plain regular low reduced free heavy thick thin
 cut whole half quarter neck giblet bone skin seed stem extra virgin pure natural organic raw cooked uncooked dry wet
-fine coarse instant quick old fashioned refrigerated prepared homemade store bought'''.split())
+fine coarse instant quick old fashioned refrigerated prepared homemade store bought granulated batter sauce rub
+ingredients mix'''.split())
 
 GENERIC_FIRST = set('''fish mollusks crustaceans spices oil beverages alcoholic beverage nuts seeds cereals snacks candies
 cookies sauce soup beans peppers squash lettuce cabbage cheese pork beef lamb veal chicken turkey game meat sausage bread
