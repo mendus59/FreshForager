@@ -59,3 +59,82 @@ desc: A herb-packed French sauce of chives, parsley, capers and shallots for ric
 - 2 each shallot | 2 small shallots, minced
 - 1 each egg | 1 hard boiled egg, finely chopped
 - 1 clove garlic | 1 garlic clove
+
+### https://www.saveur.com/calfs-head-tete-de-veau-recipe/
+servings: 11
+minutes: 210
+meal: dinner
+desc: Lyon's tête de veau, a whole simmered calf's head with vegetables and potatoes, served with a herby gribiche.
+- 2200 g calf head | 1 (12-15lb.) skin-on calf head, deboned, meat cut into 2-inch pieces (meat estimated at 2.2kg)
+- 1.5 tbsp salt | 1 1⁄2 tbsp. Kosher salt, plus more
+- 8 each carrot | 8 large carrots
+- 6 each celery | 6 ribs celery
+- 4 each leek | 4 leeks, trimmed and washed
+- 3 each onion | 3 medium yellow onions, peeled
+- 1 g bay leaf | 3 bay leaves
+- 1 g thyme | 3 sprigs thyme
+- 1 g clove | 6 whole cloves
+- 30 g parsley | 1 bunch parsley, plus 2 tsp., finely chopped
+- 680 g potato | 1 1⁄2 lb. fingerling or German butterball potatoes, peeled
+- 2 each egg | 2 hard-boiled eggs, peeled
+- 1 cup mayonnaise | 1 cup mayonnaise
+- 0.25 cup dijon mustard | 1⁄4 cup Dijon mustard
+- 2 tbsp red wine vinegar | 2 tbsp. red wine vinegar
+- 0.25 cup cornichon | 1⁄4 cup chopped cornichons
+- 2 tbsp caper | 2 tbsp. capers
+- 2 tsp chive | 2 tsp. finely chopped chives
+- 2 tsp tarragon | 2 tsp. finely chopped tarragon
+- 0.25 tsp cayenne pepper | 1⁄4 tsp. cayenne pepper
+
+### https://www.saveur.com/fromage-blanc-spread-recipe/
+servings: 4
+minutes: 5
+meal: snack,lunch
+desc: Cervelle de canut, a creamy herb and garlic fromage blanc spread from Lyon for toast, potatoes or salad.
+- 340 g fromage blanc | 12 oz. fromage blanc
+- 1.5 tbsp chervil | 1 1⁄2 tbsp. finely chopped chervil
+- 1.5 tbsp chive | 1 1⁄2 tbsp. finely chopped chives
+- 1.5 tbsp parsley | 1 1⁄2 tbsp. finely chopped parsley
+- 1.5 tbsp tarragon | 1 1⁄2 tbsp. finely chopped tarragon
+- 2 tsp olive oil | 2 tsp. olive oil
+- 2 tsp red wine vinegar | 2 tsp. red wine vinegar
+- 2 tsp white wine vinegar | 2 tsp. white wine vinegar
+- 1 clove garlic | 1 garlic clove, mashed into a paste
+- 0.25 tsp salt | Kosher salt and freshly ground pepper
+- 0.25 tsp black pepper | Kosher salt and freshly ground pepper
+
+### https://www.saveur.com/potato-salad-herring-recipe/
+servings: 6
+minutes: 20
+meal: side,lunch
+desc: Warm fingerling potatoes tossed with cured herring, onion, chives and a sharp red wine vinegar dressing.
+- 454 g potato | 1 lb. fingerling potatoes
+- 0.25 cup onion | 1⁄4 cup finely chopped white onion
+- 2 tbsp chive | 2 tbsp. finely chopped chives
+- 2 tbsp olive oil | 2 tbsp. olive oil
+- 2 tbsp red wine vinegar | 2 tbsp. red wine vinegar
+- 2 tbsp white wine | 2 tbsp. white wine
+- 142 g herring | 2 cured herring fillets (about 5 oz.)
+- 0.25 tsp salt | Kosher salt and freshly ground pepper
+- 0.25 tsp black pepper | Kosher salt and freshly ground pepper
+
+### https://www.saveur.com/pike-quenelles-sauce-nantua-recipe/
+servings: 4
+minutes: 1440
+meal: dinner
+desc: Poached pike quenelles baked in a rich crayfish cream sauce Nantua.
+- 680 g pike | 1 1⁄2 lb. skinless, boneless pike or sole, roughly chopped
+- 4 each egg | 4 large eggs, lightly beaten
+- 6 cup heavy cream | 6 cups heavy cream
+- 0.25 tsp salt | Kosher salt and freshly ground white pepper
+- 0.25 tsp white pepper | Kosher salt and freshly ground white pepper
+- 0.25 tsp cayenne pepper | Cayenne
+- 0.25 tsp nutmeg | Nutmeg
+- 200 g crayfish | 3 lb. crayfish or 1 lb. whole lobster, steamed (meat estimated at 200g)
+- 2 tbsp olive oil | 2 tbsp. olive oil
+- 4 each button mushroom | 4 large button mushrooms, roughly chopped
+- 2 each carrot | 2 carrots, peeled and roughly chopped
+- 2 each celery | 2 ribs celery, roughly chopped
+- 1 each leek | 1 leek, roughly chopped
+- 0.25 cup tomato paste | 1⁄4 cup tomato paste
+- 60 ml cognac | 2 oz. cognac

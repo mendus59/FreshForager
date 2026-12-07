@@ -628,3 +628,7 @@ redcurrant = cranberries
 pollock = cod
 rye bread = whole-wheat-bread
 custard powder = cornstarch
+calf head = veal
+fromage blanc = greek-yogurt
+herring = pacific-herring
+pike = cod

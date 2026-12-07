@@ -5145,6 +5145,77 @@ citation: Saveur | https://www.saveur.com/ravigote-sauce/
 - 1 each eggs | 1 hard boiled egg, finely chopped
 - 1 clove garlic | 1 garlic clove
 
+## daniel-boulud-tete-de-veau | Tête de Veau | 11 | 210 | dinner | | Lyon's tête de veau, a whole simmered calf's head with vegetables and potatoes, served with a herby gribiche.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/calfs-head-tete-de-veau-recipe/
+- 2200 g veal | 1 (12-15lb.) skin-on calf head, deboned, meat cut into 2-inch pieces (meat estimated at 2.2kg)
+- 1.5 tbsp salt | 1 1⁄2 tbsp. Kosher salt, plus more
+- 8 each carrots | 8 large carrots
+- 6 each celery | 6 ribs celery
+- 4 each leeks | 4 leeks, trimmed and washed
+- 3 each onions | 3 medium yellow onions, peeled
+- 1 g bay-leaves | 3 bay leaves
+- 1 g thyme | 3 sprigs thyme
+- 1 g cloves | 6 whole cloves
+- 30 g parsley | 1 bunch parsley, plus 2 tsp., finely chopped
+- 680 g potatoes | 1 1⁄2 lb. fingerling or German butterball potatoes, peeled
+- 2 each eggs | 2 hard-boiled eggs, peeled
+- 1 cup mayonnaise | 1 cup mayonnaise
+- 0.25 cup dijon | 1⁄4 cup Dijon mustard
+- 2 tbsp red-wine-vinegar | 2 tbsp. red wine vinegar
+- 0.25 cup pickles | 1⁄4 cup chopped cornichons
+- 2 tbsp capers | 2 tbsp. capers
+- 2 tsp chives | 2 tsp. finely chopped chives
+- 2 tsp tarragon | 2 tsp. finely chopped tarragon
+- 0.25 tsp cayenne | 1⁄4 tsp. cayenne pepper
+
+## daniel-boulud-cervelle-de-canut-fromage-blanc-cheese-spread | Cervelle de Canut (Fromage Blanc Cheese Spread) | 4 | 5 | snack,lunch | | Cervelle de canut, a creamy herb and garlic fromage blanc spread from Lyon for toast, potatoes or salad.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/fromage-blanc-spread-recipe/
+- 340 g greek-yogurt | 12 oz. fromage blanc
+- 1.5 tbsp parsley | 1 1⁄2 tbsp. finely chopped chervil
+- 1.5 tbsp chives | 1 1⁄2 tbsp. finely chopped chives
+- 1.5 tbsp parsley | 1 1⁄2 tbsp. finely chopped parsley
+- 1.5 tbsp tarragon | 1 1⁄2 tbsp. finely chopped tarragon
+- 2 tsp olive-oil | 2 tsp. olive oil
+- 2 tsp red-wine-vinegar | 2 tsp. red wine vinegar
+- 2 tsp white-vinegar | 2 tsp. white wine vinegar
+- 1 clove garlic | 1 garlic clove, mashed into a paste
+- 0.25 tsp salt | Kosher salt and freshly ground pepper
+- 0.25 tsp black-pepper | Kosher salt and freshly ground pepper
+
+## daniel-boulud-potato-salad-with-herring | Potato Salad with Herring | 6 | 20 | side,lunch | | Warm fingerling potatoes tossed with cured herring, onion, chives and a sharp red wine vinegar dressing.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/potato-salad-herring-recipe/
+- 454 g potatoes | 1 lb. fingerling potatoes
+- 0.25 cup onions | 1⁄4 cup finely chopped white onion
+- 2 tbsp chives | 2 tbsp. finely chopped chives
+- 2 tbsp olive-oil | 2 tbsp. olive oil
+- 2 tbsp red-wine-vinegar | 2 tbsp. red wine vinegar
+- 2 tbsp white-wine | 2 tbsp. white wine
+- 142 g pacific-herring | 2 cured herring fillets (about 5 oz.)
+- 0.25 tsp salt | Kosher salt and freshly ground pepper
+- 0.25 tsp black-pepper | Kosher salt and freshly ground pepper
+
+## daniel-boulud-quenelles-de-brochet-pike-quenelles-with-crayfish-sauce | Quenelles de Brochet (Pike Quenelles with Crayfish Sauce) | 4 | 1440 | dinner | | Poached pike quenelles baked in a rich crayfish cream sauce Nantua.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/pike-quenelles-sauce-nantua-recipe/
+- 680 g cod | 1 1⁄2 lb. skinless, boneless pike or sole, roughly chopped
+- 4 each eggs | 4 large eggs, lightly beaten
+- 6 cup heavy-cream | 6 cups heavy cream
+- 0.25 tsp salt | Kosher salt and freshly ground white pepper
+- 0.25 tsp black-pepper | Kosher salt and freshly ground white pepper
+- 0.25 tsp cayenne | Cayenne
+- 0.25 tsp nutmeg | Nutmeg
+- 200 g shrimp | 3 lb. crayfish or 1 lb. whole lobster, steamed (meat estimated at 200g)
+- 2 tbsp olive-oil | 2 tbsp. olive oil
+- 72.0 g white-mushrooms | 4 large button mushrooms, roughly chopped
+- 2 each carrots | 2 carrots, peeled and roughly chopped
+- 2 each celery | 2 ribs celery, roughly chopped
+- 1 each leeks | 1 leek, roughly chopped
+- 0.25 cup tomato-paste | 1⁄4 cup tomato paste
+- 60 ml sake | 2 oz. cognac
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
