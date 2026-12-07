@@ -7,6 +7,7 @@ import { recipeNutrition } from '../lib/nutrition.js'
 import { suggestPairings, suggestRecipes } from '../lib/suggest.js'
 import { unitFits } from '../lib/units.js'
 import { parseRecipes } from '../data/recipes/parse.js'
+import { CHEFS, CHEF_RECIPES } from '../data/chefRecipes.js'
 
 describe('seed data', () => {
   it('has unique ingredient ids and 18 nutrients each', () => {
@@ -120,5 +121,17 @@ citation: Example Kitchen | https://example.com/dish
     expect(r).toMatchObject({ id: 'test-dish', servings: 2, minutes: 10, meal: ['lunch', 'dinner'], styles: ['mediterranean'], citation: { name: 'Example Kitchen', url: 'https://example.com/dish' } })
     expect(r.ingredients[0]).toEqual({ ingredientId: 'olive-oil', qty: 1.5, unit: 'tbsp', prep: 'extra virgin' })
     expect(r.steps).toEqual(['Do the thing.'])
+  })
+})
+
+describe('chef recipe index', () => {
+  it('links every entry to a cited source and a known chef', () => {
+    expect(CHEF_RECIPES.length).toBeGreaterThan(400)
+    expect(new Set(CHEF_RECIPES.map((r) => r.url)).size).toBe(CHEF_RECIPES.length)
+    for (const r of CHEF_RECIPES) {
+      expect(r.url, r.title).toMatch(/^https:\/\//)
+      expect(r.title && r.source, r.url).toBeTruthy()
+      expect(CHEFS[r.chef], r.chef).toBeTruthy()
+    }
   })
 })
