@@ -728,3 +728,104 @@ desc: Toast topped with avocado, crisp Spanish chorizo and blistered sherry-glaz
 - 2 tbsp parsley | Parsley, chopped
 - 1 each avocado | 1 ripe avocado, sliced thin, plus salt and lemon juice
 - 120 g sourdough | 2 thick slices sourdough or country bread, toasted in a pan with butter
+
+### https://www.gordonramsay.com/gr/recipes/baconjamtoast/
+servings: 4
+minutes: 145
+meal: breakfast,lunch
+desc: Smoky maple-coffee bacon jam on toast under soft-scrambled eggs.
+- 454 g bacon | 1 pound thick cut bacon, sliced into 1-cm pieces
+- 1 each onion | 1 small yellow onion, chopped (about 1 ½ cups)
+- 3 each shallot | 3 shallots, halved and sliced into thin half moons (1 heaping cup)
+- 100 g brown sugar | ½ (100g) cup brown sugar
+- 0.5 cup maple syrup | ½ cup (155 ml) maple syrup
+- 125 ml coffee | ½ (125ml) cup freshly brewed coffee
+- 115 ml cider vinegar | ½ (115ml) cup apple cider vinegar
+- 0.25 tsp chili flake | ¼ - ½ teaspoon red pepper flakes
+- 6 each egg | 6 eggs, cold
+- 14 g butter | 1 tablespoon (14g) unsalted butter, cold
+- 0.25 tsp salt | Kosher salt and freshly ground black pepper
+- 1 tsp creme fraiche | 1 teaspoon crème fraîche, optional
+- 2 g chive | Chives, thinly sliced
+
+### https://www.gordonramsay.com/gr/recipes/beetcappelletti/
+servings: 4
+minutes: 150
+meal: dinner
+desc: Beet pasta cappelletti filled with lemony goat cheese in a thyme-shallot butter sauce with pistachio pesto.
+- 113 g beet | 1 medium-sized beet, scrubbed clean and trimmed, about 4 ounces
+- 1 tsp red wine vinegar | Splash of red wine vinegar
+- 256 g flour | 2 cups (256g) "00" Flour + more for kneading
+- 32 g semolina | ¼ cup (32g) semolina flour
+- 2 each egg | 2 whole eggs (100g)
+- 1 each egg yolk | 1 egg yolk (18g)
+- 1 tsp salt | 1 teaspoon (6g) salt
+- 5 tbsp olive oil | 2-3 teaspoons olive oil; 1 tablespoon Extra-Virgin Olive Oil; 3-4 tablespoons extra-virgin olive oil
+- 120 g goat cheese | 4 ounces (120g) goat cheese, softened at room temperature
+- 60 g creme fraiche | ¼ cup (60g) crème fraîche
+- 60 g ricotta | ¼ cup (60g) ricotta, drained
+- 6.5 tbsp parmesan | ¼ cup Parmigiano Reggiano; 2-3 tablespoons freshly grated Parmigiano Reggiano
+- 6 tbsp parsley | 2 tablespoons finely chopped minced herbs (parsley, mint, or basil); ¼ cup picked parsley leaves
+- 0.5 cup basil | ½ cup picked basil leaves
+- 2 each lemon | 1 tablespoon meyer lemon zest; 1 meyer lemon; 1 lemon, zested
+- 3 clove garlic | 3 garlic cloves
+- 0.5 cup pistachio | ½ cup toasted pistachios
+- 2 cup beet green | 2 cups beet greens, cleaned, stems removed, and sliced
+- 1 cup white wine | 1 cup dry white wine
+- 1 each shallot | 1 small shallot, stem intact, cut into quarters
+- 2 g thyme | 3 sprigs of fresh thyme
+- 227 g butter | 1 cup unsalted butter, cubed
+
+### https://www.gordonramsay.com/gr/recipes/ricottagnudi/
+servings: 4
+minutes: 45
+meal: dinner
+desc: Ricotta gnudi over wilted greens and spring vegetables in a lemon white wine butter sauce.
+- 454 g ricotta | 2 cups (16 oz) fresh ricotta cheese, best quality you can find
+- 1 each egg | 1 egg plus 1 yolk, whisked
+- 1 each egg yolk | 1 egg plus 1 yolk, whisked
+- 43 g parmesan | 1 cup (1.5 oz) Parmesan or Pecorino cheese
+- 1 each lemon | Zest of 1 small lemon; Lemon juice
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 65 g all-purpose flour | ½ cup (65g) all-purpose flour
+- 1 tbsp semolina | Semolina, for dusting
+- 2 tbsp olive oil | 2 tablespoons olive oil
+- 0.25 cup shallot | 1 shallot, finely minced, about ¼ cup
+- 71 g spinach | 3 cups (2.5 oz) baby spinach, roughly chopped or torn
+- 150 g kale | 1 bunch spigarello, de stemmed and roughly chopped
+- 6 tbsp butter | 1 tablespoon unsalted butter; 5 tablespoons unsalted butter
+- 100 g asparagus | ½ bunch asparagus, woody ends trimmed, sliced into 1-inch pieces diagonally
+- 1 cup snow pea | 1 cup snap peas, strings removed, sliced thinly on the diagonal
+- 100 g radish | ½ small watermelon radish, julienned
+- 3 clove garlic | 3 cloves garlic, minced
+- 0.25 tsp chili flake | Small pinch red pepper flakes
+- 60 ml white wine | ¼ cup dry white wine
+- 2 tbsp pine nut | 2 tablespoon pine nuts, toasted
+
+### https://www.gordonramsay.com/gr/recipes/ndujachicken/
+servings: 4
+minutes: 90
+meal: dinner
+desc: Chicken quarters stuffed with 'nduja, goat cheese and herbs, with honey-glazed potatoes and a garlicky chicory salad.
+- 16 clove garlic | ½ head of garlic; 2 garlic cloves, grated; 6 large garlic cloves, sliced thin
+- 6 tbsp olive oil | 1 tablespoon olive oil; 1 tablespoon of olive oil; ¼ cup olive oil
+- 0.25 tsp salt | Kosher salt and fresh cracked pepper
+- 2 g rosemary | 1 rosemary sprig, picked
+- 0.75 cup honey | ¾ cup of local good-quality honey
+- 1.5 tbsp chiles | 1-2 tablespoons chopped Calabrian chilies
+- 85 g goat cheese | 3 ounces goat cheese, room temperature
+- 85 g ricotta | 3 ounces ricotta cheese
+- 2 each lemon | 1 meyer lemon, zested; 1 meyer lemon, sliced into ¼-inch thick half moons
+- 113 g nduja | 4 ounces 'Nduja sausage
+- 2 tbsp parsley | 2 tablespoons fresh chopped parsley or picked thyme
+- 2 tbsp olive | 2 tablespoons finely chopped olives
+- 1100 g whole chicken | 1 - 4 pound chicken, cut into quarters (meat estimated)
+- 454 g potato | 1 pound peewee potatoes, halved if large
+- 2.5 each spring onion | 2-3 spring onions, trimmed and sliced on a bias into ½”
+- 2 tsp dijon mustard | 2 teaspoons dijon mustard
+- 3.5 tsp sherry vinegar | 3-4 teaspoons sherry vinegar
+- 170 g green bean | 6 ounces haricot vert, trimmed, blanched, shocked, and sliced in half
+- 3.5 cup endive | 3-4 cup chicories, cleaned and torn into bite sized pieces (escarole, treviso, endive)
+- 1 cup romaine | handful of little gems or baby bibb lettuce, torn into bite-sized pieces
+- 0.5 cup basil | handful torn fresh fine herbs (basil or parsley)
+- 100 g radish | 1 small watermelon radish, halved and sliced thin into half moons

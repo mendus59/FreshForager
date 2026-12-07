@@ -524,3 +524,6 @@ hoisin sauce = oyster-sauce
 black vinegar = rice-vinegar
 persian cucumber = cucumber
 jasmine rice = rice
+beet green = chard
+beet greens = chard
+coffee = coffee
