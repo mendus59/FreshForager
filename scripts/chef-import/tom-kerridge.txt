@@ -991,3 +991,318 @@ desc: Braised beef, pancetta and brown ale baked in a mustard-spiked hot water c
 - 100 g butter | 100g unsalted butter, diced
 - 100 g lard | 100g lard, diced
 - 2 each egg yolk | 2 large free-range egg yolks, beaten with a pinch of salt, to glaze
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-pears-with-peanut-brittle
+servings: 4
+minutes: 60
+meal: dessert
+desc: Spiced baked pears rolled in crushed peanut brittle and buttery cornflakes.
+- 4 each pear | 4 pears
+- 240 g butter | 100g butter, softened; 140g butter, melted
+- 375 g sugar | 75g caster sugar; 300g caster sugar
+- 1 g allspice | 1/2 tsp ground allspice
+- 1 each lemon | 1 lemon
+- 2 tbsp golden syrup | 2 tbsp golden syrup
+- 150 g peanut | 150g roasted and salted peanuts, lightly toasted in the oven
+- 180 g cornflake | 180g cornflakes
+- 50 g brown sugar | 50g demerara sugar
+- 50 g milk powder | 50g milk powder
+- 0.25 tsp salt | pinch of salt
+- 1 tbsp lemon thyme | 1 tablespoon lemon thyme leaves, to decorate
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-chicken-liver-parfait
+servings: 8
+minutes: 60
+meal: lunch,snack
+desc: A silky chicken liver parfait with port, brandy and red wine, set and served chilled.
+- 600 g chicken liver | 600g chicken livers, trimmed
+- 100 ml milk | 400ml whole milk (for soaking; mostly discarded)
+- 150 g butter | 150g butter
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 50 g bacon | 50g streaky bacon, sliced
+- 2 each shallot | 2 banana shallots, diced
+- 2 tsp thyme | 2 tsp thyme leaves
+- 4 clove garlic | 4 cloves garlic, sliced
+- 30 ml brandy | 30ml brandy
+- 50 ml port | 50ml port
+- 100 ml red wine | 100ml red wine
+- 150 ml heavy cream | 150ml double cream
+- 0.25 tsp salt | Sea salt flakes and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-cheese-and-pickle-croquettes
+servings: 4
+minutes: 170
+meal: snack,side
+desc: Fried croquettes of mature and smoked cheddar sauce studded with tangy pickle.
+- 50 g butter | 50g butter
+- 130 g all-purpose flour | 50g plain flour; 80g plain flour, to coat
+- 350 ml milk | 350ml whole milk
+- 2 g nutmeg | 1/4 nutmeg, finely grated
+- 1 tsp dijon mustard | 1 tsp Dijon mustard
+- 3 tbsp branston pickle | 3 tbsp Branston pickle
+- 180 g cheddar | 100g mature Cheddar, grated; 80g smoked Cheddar, cut into small dices
+- 2 tbsp parsley | 2 tbsp finely chopped flat-leaf parsley
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 2 each egg | 2 large free-range eggs, lightly beaten
+- 150 g panko breadcrumb | 150g panko breadcrumbs
+- 1 each vegetable oil | Vegetable oil, to fry
+- 20 g parmesan | 20g Parmesan, grated
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-sea-bass-with-squid-and-chorizo-ragu
+servings: 2
+minutes: 45
+meal: dinner
+desc: Crisp-skinned sea bass on a red wine ragu of squid, chorizo and tomato.
+- 4 tbsp olive oil | 2 tbsp olive oil; 2 tbsp extra virgin olive oil, to finish
+- 100 g chorizo | 100g cooking chorizo, diced
+- 1 each shallot | 1 echalion (banana) shallot, diced
+- 1 clove garlic | 1 garlic clove, finely chopped
+- 200 ml red wine | 200ml red wine
+- 200 g squid | 200g squid, cleaned and diced
+- 200 ml passata | 200ml passata
+- 100 g cherry tomato | 100g cherry tomatoes, halved
+- 2 tbsp parsley | 2 tbsp finely chopped flat-leaf parsley
+- 360 g sea bass | 2 sea bass fillets (180g), skin on and pin-boned
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 1 tbsp all-purpose flour | Plain flour for dusting
+- 1 tbsp butter | Knob of butter
+- 0.5 each lemon | Juice of half a lemon
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-rhubarb-crumble-pots
+servings: 4
+minutes: 45
+meal: dessert
+desc: Ginger and grenadine rhubarb layered with oat crumble and vanilla cream in glasses.
+- 80 g butter | 50g butter; 30g butter
+- 112 g sugar | 50g caster sugar; 2 tbsp caster sugar; 1 tbsp caster sugar; 2 tbsp sugar
+- 50 g all-purpose flour | 50g plain flour
+- 25 g rolled oats | 25g rolled oats
+- 450 g rhubarb | 400g rhubarb, cut into 4cm lengths; 1 stick rhubarb, cut into 5cm lengths
+- 30 g ginger | 3 pieces ginger in syrup
+- 2 tbsp golden syrup | plus 2 tbsp ginger syrup
+- 1 each orange | Zest and juice from 1 orange
+- 3 tbsp grenadine | 3 tbsp grenadine
+- 0.5 each lemon | Juice of half a lemon
+- 500 ml heavy cream | 500ml double cream
+- 1 each vanilla bean | 1 vanilla pod, seeds scraped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-courgettes-with-whipped-goats-cheese
+servings: 2
+minutes: 20
+meal: lunch,dinner
+desc: Sautéed courgettes over whipped goat's cheese with garlicky sourdough crumbs.
+- 100 g goat cheese | 100g soft goat's cheese
+- 100 g cream cheese | 100g cream cheese
+- 80 g greek yogurt | 80g Greek yoghurt
+- 1 each lemon | Zest and juice of half a lemon; Zest of half a lemon
+- 0.25 tsp salt | Sea salt flakes and freshly ground pepper
+- 2 tbsp olive oil | 1 tbsp olive oil; 1 tbsp extra virgin olive oil
+- 20 g butter | 20g butter
+- 50 g sourdough | 50g sourdough, blitzed into crumbs
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 1 each red chili | 1 red chilli, deseeded and finely diced
+- 400 g zucchini | 400g mixed courgettes, cut into 2cm pieces
+- 3 clove garlic | 3 garlic cloves, finely sliced
+- 1 tbsp sherry vinegar | 1 tbsp sherry vinegar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-sticky-toffee-puddings
+servings: 6
+minutes: 55
+meal: dessert
+desc: Date sponge puddings soaked in salted caramel sauce.
+- 150 g medjool date | 150g pitted Medjool dates, chopped
+- 1 tsp baking soda | 1 tsp bicarbonate of soda
+- 50 ml rum | 50ml dark rum
+- 80 g suet | 80g beef suet
+- 100 g brown sugar | 100g light brown sugar
+- 2 each egg | 2 large free range eggs
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 175 g self-rising flour | 175g self raising flour
+- 50 ml milk | 50ml whole milk
+- 99 g butter | 85g butter; 1 tbsp melted butter for greasing
+- 200 g sugar | 200g caster sugar
+- 250 ml heavy cream | 250ml double cream
+- 0.5 tsp salt | 1/2 tsp sea salt flakes
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-prawn-cocktail-with-bloody-mary-dressing
+servings: 4
+minutes: 15
+meal: lunch,dinner
+desc: Retro prawn cocktail with a spiked Bloody Mary dressing over little gem.
+- 2 each little gem lettuce | 2 little gem lettuce
+- 2 each celery | 2 celery sticks, peeled and finely diced
+- 0.5 each lemon | Juice of 1/2 lemon
+- 1.5 tbsp olive oil | 1-2 tbsp extra virgin olive oil
+- 500 g prawn | 250g large cooked peeled king prawns; 12 cooked tiger prawns, shelled but with tails left on
+- 6 tbsp mayonnaise | 6 tbsp good-quality mayonnaise
+- 1 tbsp tomato paste | 1 tbsp tomato purée
+- 2 tbsp ketchup | 2 tbsp tomato ketchup
+- 1 tsp horseradish | 1 tsp hot creamed horseradish
+- 1 tsp hot sauce | 5 good splashes of Tabasco
+- 0.5 tsp worcestershire sauce | 3 dashes of Worcestershire sauce
+- 1 tbsp vodka | 1 tbsp vodka
+- 0.5 tsp celery salt | 1/2 tsp celery salt
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 1 tbsp chive | 1 tbsp chopped chives
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-fried-chicken-burgers-with-blue-cheese-mayo
+servings: 2
+minutes: 60
+meal: lunch,dinner
+desc: Cajun-spiced buttermilk fried chicken thighs in buns with blue cheese mayo.
+- 300 g chicken thigh | 2 large boneless, skinless chicken thighs
+- 200 ml buttermilk | 200ml buttermilk
+- 2 tsp cajun seasoning | 2 tsp Cajun spice mix
+- 2 tsp garlic powder | 2 tsp garlic powder
+- 200 g all-purpose flour | 200g plain flour
+- 75 g cornstarch | 75g cornflour
+- 0.25 tsp salt | Salt and ground white pepper
+- 1 each vegetable oil | Vegetable oil, to fry
+- 2 tbsp mayonnaise | 2 tbsp good-quality mayonnaise
+- 2 tbsp sour cream | 2 tbsp soured cream
+- 50 g blue cheese | 50g blue cheese, crumbled
+- 1 tbsp cider vinegar | 1 tbsp cider vinegar
+- 1 tsp yellow mustard | 1 tsp American mustard
+- 2 tbsp chive | 2 tbsp finely chopped chives
+- 2 each burger bun | 2 burger buns
+- 30 g little gem lettuce | 6 little gem lettuce leaves
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-apricot-crumble-tart
+servings: 8
+minutes: 210
+meal: dessert
+desc: A sweet pastry case of apricot compote and amaretto apricots under an almond crumble.
+- 380 g all-purpose flour | 280g plain flour, plus extra to dust; 100g plain flour
+- 285 g butter | 165g butter, softened; 120g butter, diced
+- 80 g sugar | 80g caster sugar
+- 1 each egg yolk | 1 free-range egg yolk, lightly beaten with 1 tbsp water
+- 850 g apricot | 250g tinned apricots, diced; 600g tinned apricot halves, drained weight
+- 1 each lemon | Juice and zest of 1 lemon
+- 1 each vanilla bean | 1 vanilla pod
+- 6 tbsp sugar | 3 tbsp golden caster sugar; 3 tbsp golden caster sugar
+- 2 tbsp amaretto | 2 tbsp Amaretto
+- 2 tbsp cornstarch | 2 tbsp corn flour
+- 100 g ground almond | 100g ground almonds
+- 50 g brown sugar | 50g soft light brown sugar
+- 30 g flaked almond | 30g flaked almonds
+- 2 tbsp honey | 2 tbsp honey
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-zatar-fattoush-salad
+servings: 6
+minutes: 40
+meal: lunch,side
+desc: A crunchy za'atar flatbread salad with fresh vegetables, herbs and pomegranate dressing.
+- 100 g flatbread | 100g flatbread
+- 2 tbsp zaatar | 2 tbsp zaatar
+- 3 each tomato | 3 ripe tomatoes, cut into wedges
+- 3 each spring onion | 3 spring onions, thickly sliced
+- 6 each radish | 6 radishes, thickly sliced
+- 200 g cucumber | 2 baby cucumbers, thickly sliced on an angle
+- 150 g green bell pepper | 1 green pepper, deseeded and diced
+- 150 g iceberg lettuce | 1/4 iceberg lettuce, cut into 1-inch pieces
+- 15 g parsley | 1 handful flat leaf parsley leaves, roughly chopped
+- 15 g mint | 1 handful mint leaves, roughly chopped
+- 6 tbsp olive oil | 2 tbsp extra virgin olive oil; 4 tbsp extra virgin olive oil
+- 2 tbsp pomegranate molasses | 2 tbsp pomegranate molasses
+- 1 each lemon | Juice of 1 lemon
+- 0.5 tsp dried mint | 1/2 tsp dried mint
+- 0.5 tsp sumac | 1/2 tsp sumac
+- 0.25 tsp salt | Salt and freshly ground pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-best-roast-beef-with-mushroom-and-madeira-gravy
+servings: 8
+minutes: 90
+meal: dinner
+desc: Roast topside of beef with a mushroom, porcini and Madeira gravy.
+- 2200 g beef topside | 2.2kg rolled topside of beef
+- 2 tbsp beef dripping | 2 tbsp beef dripping
+- 4 each shallot | 4 banana shallots, halved
+- 3 each carrot | 3 large carrots, roughly chopped
+- 2 each celery | 2 celery sticks, cut into 2.5cm pieces
+- 6 clove garlic | 6 garlic cloves (unpeeled)
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 2 tbsp butter | 2 tbsp butter
+- 250 g chestnut mushroom | 250g chestnut mushrooms, thickly sliced
+- 20 g dried porcini | 20g dried porcini mushrooms, soaked in 100ml boiling water
+- 2 tbsp all-purpose flour | 2 tbsp plain flour
+- 300 ml madeira | 300ml Madeira
+- 500 ml beef stock | 500ml beef stock
+- 2 g thyme | 4 sprigs of thyme
+- 1 g bay leaf | 1 bay leaf
+- 2 g rosemary | 1 sprig of rosemary
+- 1 tbsp red wine vinegar | 1 tbsp red wine vinegar
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-spring-onion-and-sesame-noodles
+servings: 4
+minutes: 20
+meal: side
+desc: Quick egg noodles stir-fried with spring onion, mangetout, bok choy and sesame.
+- 300 g egg noodle | 300g dried egg noodles
+- 8 each spring onion | 8 spring onions
+- 60 ml vegetable oil | 60ml vegetable oil
+- 3 clove garlic | 3 garlic cloves, finely chopped
+- 150 g snow pea | 150g mangetout, thinly sliced on an angle
+- 3 each bok choy | 3 baby bok choy, leaves separated and halved lengthways
+- 2 tbsp soy sauce | 2 tbsp soy sauce
+- 1 tbsp sesame oil | 1 tbsp sesame oil
+- 100 g bean sprout | 100g beansprouts
+- 4 tbsp sesame seed | 4 tbsp roasted sesame seeds
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-speedy-roast-lamb-with-watercress-sauce
+servings: 6
+minutes: 99
+meal: dinner
+desc: Griddled and roasted butterflied lamb leg with a herby watercress, caper and anchovy sauce.
+- 2300 g lamb leg | 2.3kg leg of lamb, butterflied
+- 150 ml olive oil | 2 tbsp olive oil; 120ml extra virgin olive oil
+- 4 g rosemary | 2 sprigs rosemary, tied together
+- 60 g arugula | 2 handfuls rocket
+- 60 g watercress | 2 handfuls watercress leaves
+- 15 g basil | 1 handful basil leaves
+- 15 g mint | 1 handful mint leaves
+- 1 clove garlic | 1 clove of garlic, finely grated
+- 4 each anchovy | 4 anchovies, roughly chopped
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 3 tbsp caper | 3 tbsp baby capers
+- 1 each shallot | 1 banana shallot, finely chopped
+- 2 tbsp red wine vinegar | 2 tbsp red wine vinegar
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-salted-caramel-apple-pie
+servings: 8
+minutes: 165
+meal: dessert
+desc: A lattice-topped apple pie layered with homemade salted caramel.
+- 424 g all-purpose flour | 400g plain flour, plus extra for dusting; 3 tbsp plain flour
+- 284 g sugar | 3 tbsp golden caster sugar; 200g caster sugar; 2 tbsp golden caster sugar; 2 tbsp demerara sugar
+- 290 g butter | 250g cold butter, diced; 40g butter
+- 2 each egg | 1 large free-range egg, lightly beaten with 2 tbsp cold water; 1 lightly beaten egg (to glaze)
+- 100 ml heavy cream | 100ml double cream
+- 0.5 tsp salt | 1/2 tsp sea salt
+- 3 each apple | 3 granny smith apples (eg Jazz, Braeburn or Pink Lady)
+- 0.5 each lemon | Juice of 1/2 lemon
+- 2 tsp vanilla extract | 2 tsp vanilla paste
+- 1 tsp cinnamon | 1 tsp ground cinnamon
+- 1 tbsp cornstarch | 1 tbsp cornflour
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-roast-five-spice-duck-with-plum-sauce
+servings: 4
+minutes: 335
+meal: dinner
+desc: Crisp five-spice roast duck with a jammy plum sauce, pancakes, cucumber and spring onion.
+- 1100 g duck | 2.2kg whole duck (edible meat estimated at half)
+- 2 tbsp salt | 2 tbsp sea salt flakes
+- 7 tsp five-spice | 2 tbsp Chinese five-spice; 1 tsp Chinese five-spice
+- 2 each star anise | 2 star anise
+- 1 tbsp sichuan peppercorn | 1 tbsp Sichuan peppercorns
+- 1 g white pepper | A large pinch ground white pepper
+- 400 g plum | 400g plums
+- 1 clove garlic | 1 garlic clove, minced
+- 5 g ginger | 2cm fresh ginger, grated
+- 40 ml red wine vinegar | 40ml red wine vinegar
+- 1 tbsp brown sugar | 1 tbsp brown sugar
+- 1 tbsp soy sauce | 1 tbsp soy sauce
+- 0.5 each cucumber | 1/2 cucumber, sliced into thin strips
+- 6 each spring onion | 6 spring onions, sliced into thin strips
+- 12 each chinese pancake | 12 shop-bought Chinese pancakes
