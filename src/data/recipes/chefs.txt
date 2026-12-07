@@ -1222,6 +1222,68 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/potato-and-
 - 0.25 tsp black-pepper | A few cracks of freshly ground black pepper
 - 1 tbsp butter | Butter, for greasing
 
+## gordon-ramsay-mini-apple-galettes | Mini Apple Galettes | 4 | 105 | dessert | | Individual apple galettes with a cardamom and orange-spiced filling in a cinnamon pastry.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mini-apple-galettes/
+- 225 g flour | 225g (1 ⅔ cups) AP flour, plus more for dusting
+- 2 tbsp powdered-sugar | 2 tablespoons powdered sugar
+- 2 tsp cinnamon | 1 teaspoon ground cinnamon; 1 teaspoon ground cinnamon
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 170 g butter | 170g (6 ounces, ¾ cup, or 1 ½ sticks) cold butter, diced
+- 2 each eggs | 1 egg, beaten; 1 egg
+- 454 g apples | 1 pound apples (such as Grannysmith or Pink Lady), peeled if desired, sliced thinly
+- 0.25 cup sugar | ¼ cup granulated sugar
+- 0.5 tsp cardamom | ½ teaspoon ground cardamom
+- 0.25 tsp cloves | ¼ teaspoon ground cloves
+- 1 each orange | Zest of 1 orange
+- 1 tbsp lemon | 1 tablespoon fresh lemon juice
+- 0.5 tsp vanilla | ½ teaspoon vanilla extract
+- 1 tbsp heavy-cream | 1 tablespoon heavy cream
+- 1 tbsp brown-sugar | Demerara or turbinado sugar, for sprinkling
+
+## gordon-ramsay-pumpkin-curry | Pumpkin Curry | 6 | 70 | dinner | | Acorn squash simmered in a spicy coconut curry with ginger, chilies and lime leaves, finished with lime and cilantro.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pumpkincurry/
+- 700 g winter-squash | 1 Acorn Squash (known as Pumpkin)
+- 2 tbsp ghee | Ghee
+- 3 each onions | 3 Onions, Sliced
+- 2 clove garlic | 2 Cloves of Garlic, Chopped
+- 1 tbsp ginger | 1 Inch Piece of Ginger, Chopped
+- 2 each chiles | 2 Green Chilis,  Chopped with Seeds In
+- 3 g chiles | 3 Red Dried Chilis
+- 1.5 cup coconut-milk | 1 1/2 Cups of Coconut Milk
+- 3 each tomatoes | 3 Roma Tomatoes, Chopped
+- 2 each scallions | 2 Green Onions, Chopped
+- 30 g cilantro | 1 Bushel of Coriander/Cilantro, Chopped
+- 1 tsp chili-powder | Red Chili Powder (This should be spicy); Chili Powder
+- 1 tsp coriander-seed | Ground Coriander
+- 1 tsp turmeric | Turmeric
+- 4 tbsp brown-sugar | Palm Sugar; 3 Tablespoons Jaggery Sugar
+- 1 each lime | 1 Lime
+- 0.25 cup coconut | 1/4 Cup of Coconut Meal plus extra for Topping
+
+## gordon-ramsay-ultimate-grilled-cheese-sandwich | Ultimate Grilled Cheese Sandwich | 1 | 15 | lunch | | A crisp country-bread grilled cheese with Romano, Asiago and kimchi, fried in olive oil and butter.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/grilledcheese/
+- 40 g pecorino | Romano Cheese, Sliced to fit bread (depending on size of bread, around 4 slices)
+- 40 g parmesan | Asiago Cheese, Sliced to fit bread (depending on size of bread, around 4 slices)
+- 40 g cabbage | Kimchi
+- 1 tbsp butter | Butter
+- 80 g sourdough | 2 Slices of Country Bread
+- 0.1 tsp salt | Salt
+- 1 tbsp olive-oil | Olive Oil
+
+## gordon-ramsay-reindeer-omelette | Reindeer Omelette | 2 | 20 | breakfast | | A hearty omelette filled with sliced reindeer or venison sausage, mushrooms and melted Norwegian brown cheese.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/reindeeromelette/
+- 100 g italian-sausage | 1 Reindeer Sausage, Sliced (you can use venison as a substitute)
+- 80 g mushrooms-cremini | 4-5 Mushrooms, Thinly Sliced
+- 4 each eggs | 4 Eggs
+- 1 tbsp butter | Butter
+- 40 g swiss-cheese | Brunost Cheese (Brown Cheese)
+- 2 each tomatoes | 2 Slow Roasted Tomatoes (Optional)
+- 0.1 tsp salt | Salt
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

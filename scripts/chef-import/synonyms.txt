@@ -547,3 +547,6 @@ garlic chive = chives
 labneh = greek-yogurt
 taleggio = brie
 cornbread = polenta
+brunost = swiss-cheese
+lime leaf = skip
+venison sausage = italian-sausage

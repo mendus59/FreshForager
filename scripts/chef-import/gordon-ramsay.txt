@@ -1353,3 +1353,74 @@ desc: Creamy layered potato and butternut squash gratin under gruyere and crisp 
 - 113 g gruyere | 4 ounces gruyere cheese, finely grated
 - 0.25 tsp black pepper | A few cracks of freshly ground black pepper
 - 1 tbsp butter | Butter, for greasing
+
+### https://www.gordonramsay.com/gr/recipes/mini-apple-galettes/
+servings: 4
+minutes: 105
+meal: dessert
+desc: Individual apple galettes with a cardamom and orange-spiced filling in a cinnamon pastry.
+- 225 g flour | 225g (1 ⅔ cups) AP flour, plus more for dusting
+- 2 tbsp powdered sugar | 2 tablespoons powdered sugar
+- 2 tsp cinnamon | 1 teaspoon ground cinnamon; 1 teaspoon ground cinnamon
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 170 g butter | 170g (6 ounces, ¾ cup, or 1 ½ sticks) cold butter, diced
+- 2 each egg | 1 egg, beaten; 1 egg
+- 454 g apple | 1 pound apples (such as Grannysmith or Pink Lady), peeled if desired, sliced thinly
+- 0.25 cup sugar | ¼ cup granulated sugar
+- 0.5 tsp cardamom | ½ teaspoon ground cardamom
+- 0.25 tsp clove | ¼ teaspoon ground cloves
+- 1 each orange | Zest of 1 orange
+- 1 tbsp lemon juice | 1 tablespoon fresh lemon juice
+- 0.5 tsp vanilla extract | ½ teaspoon vanilla extract
+- 1 tbsp heavy cream | 1 tablespoon heavy cream
+- 1 tbsp brown sugar | Demerara or turbinado sugar, for sprinkling
+
+### https://www.gordonramsay.com/gr/recipes/pumpkincurry/
+servings: 6
+minutes: 70
+meal: dinner
+desc: Acorn squash simmered in a spicy coconut curry with ginger, chilies and lime leaves, finished with lime and cilantro.
+- 700 g winter squash | 1 Acorn Squash (known as Pumpkin)
+- 2 tbsp ghee | Ghee
+- 3 each onion | 3 Onions, Sliced
+- 2 clove garlic | 2 Cloves of Garlic, Chopped
+- 1 tbsp ginger | 1 Inch Piece of Ginger, Chopped
+- 2 each jalapeno | 2 Green Chilis,  Chopped with Seeds In
+- 1 g lime leaf | 5-6 Kaffir Lime Leaves
+- 3 g dried chili | 3 Red Dried Chilis
+- 1.5 cup coconut milk | 1 1/2 Cups of Coconut Milk
+- 3 each tomato | 3 Roma Tomatoes, Chopped
+- 2 each scallion | 2 Green Onions, Chopped
+- 30 g cilantro | 1 Bushel of Coriander/Cilantro, Chopped
+- 1 tsp chili powder | Red Chili Powder (This should be spicy); Chili Powder
+- 1 tsp coriander seed | Ground Coriander
+- 1 tsp turmeric | Turmeric
+- 4 tbsp brown sugar | Palm Sugar; 3 Tablespoons Jaggery Sugar
+- 1 each lime | 1 Lime
+- 0.25 cup coconut | 1/4 Cup of Coconut Meal plus extra for Topping
+
+### https://www.gordonramsay.com/gr/recipes/grilledcheese/
+servings: 1
+minutes: 15
+meal: lunch
+desc: A crisp country-bread grilled cheese with Romano, Asiago and kimchi, fried in olive oil and butter.
+- 40 g pecorino | Romano Cheese, Sliced to fit bread (depending on size of bread, around 4 slices)
+- 40 g asiago | Asiago Cheese, Sliced to fit bread (depending on size of bread, around 4 slices)
+- 40 g kimchi | Kimchi
+- 1 tbsp butter | Butter
+- 80 g sourdough | 2 Slices of Country Bread
+- 0.1 tsp salt | Salt
+- 1 tbsp olive oil | Olive Oil
+
+### https://www.gordonramsay.com/gr/recipes/reindeeromelette/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: A hearty omelette filled with sliced reindeer or venison sausage, mushrooms and melted Norwegian brown cheese.
+- 100 g venison sausage | 1 Reindeer Sausage, Sliced (you can use venison as a substitute)
+- 80 g mushroom | 4-5 Mushrooms, Thinly Sliced
+- 4 each egg | 4 Eggs
+- 1 tbsp butter | Butter
+- 40 g brunost | Brunost Cheese (Brown Cheese)
+- 2 each tomato | 2 Slow Roasted Tomatoes (Optional)
+- 0.1 tsp salt | Salt
