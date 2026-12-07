@@ -34,6 +34,7 @@ SHELLFISH = re.compile(r'\b(?:crustaceans|mollusks|shrimp|crab|lobster|clam|oyst
 GLUTEN = re.compile(r'\b(?:wheat|barley|rye|semolina|durum|spelt|bulgur|couscous|farina|bread|pasta|noodles|flour)\b', re.I)
 
 # Typical US months for produce, by keyword (PNW-specific items already live in the catalog).
+SEASON_UNKNOWN = 'Season unknown, listed for review.'
 SEASONS = [
     (r'asparagus|ramps|fiddlehead|morel|artichoke|fava|pea shoots|green garlic|spring onion', '3-6'),
     (r'strawberr|rhubarb|cherr|apricot', '5-7'),
@@ -49,6 +50,8 @@ SEASONS = [
 ]
 
 # Words that describe a food but never name one ("sweetened", "cold", "red green").
+FORM_WORDS = re.compile(r'\b(?:juices?|soups?|sauces?|dressings?|chips|bars?|drinks?|beverages?|snacks?|cereals?|'
+                        r'puffs|crackers?|cookies?|candies|candy|pudding|gravy|dinner|entree|meal|nectar|smoothie)\b', re.I)
 NOT_FOOD = set('''sweetened unsweetened unpeeled peeled soft hard cold hot warm red green yellow white black brown orange purple
 mixed roasted toasted fat lean light dark sweet sour spicy mild smoked cured plain regular low reduced free heavy thick thin
 cut whole half quarter neck giblet bone skin seed stem extra virgin pure natural organic raw cooked uncooked dry wet
@@ -103,6 +106,8 @@ class UsdaIndex:
                 continue
             if not all(w in words for w in need):
                 continue
+            if FORM_WORDS.search(desc) and not FORM_WORDS.search(name):
+                continue  # "green vegetable" must not become "Vegetable juice"
             first = desc.split(',')[0].lower()
             if not (set(_words(first)) & set(need)) and first not in GENERIC_FIRST:
                 continue  # "cheese curds" must not become "Soybean, curd cheese"
@@ -152,6 +157,8 @@ def new_row(name, match, existing_ids):
     title = name[:1].upper() + name[1:]
     regex = '^' + re.escape(desc).replace('\\ ', ' ').replace('\\,', ',').replace('\\-', '-') + '$'
     note = 'Added by the recipe importer; nutrition from USDA SR28.'
+    if cat in ('vegetable', 'fruit') and months == 'all':
+        note += ' ' + SEASON_UNKNOWN
     row = '|'.join([cid, title, cat, months, '0', str(staple), '0', ';'.join(flags), '', regex, note])
     return cid, title, cat, flags, bool(staple), row
 

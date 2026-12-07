@@ -213,7 +213,7 @@ function Citation({ recipe }) {
         Recipe from{' '}
         <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name || c.url}</a>
         {recipe.rating && <>, rated {recipe.rating.value.toFixed(1)} from {recipe.rating.count.toLocaleString()} ratings</>}.
-        Ingredients and steps are as published; nutrition is estimated from the closest catalog matches.
+        {recipe.steps.length ? ' Ingredients and steps are as published' : ' Ingredients are as published, and the method is on the source page'}; nutrition is estimated from the closest catalog matches.
       </p>
     )
   }

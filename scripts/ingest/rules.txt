@@ -457,7 +457,7 @@ oregano|oregano leaves|fresh oregano|greek oregano = oregano
 tarragon = tarragon
 marjoram = marjoram
 savory = savory
-curry leaves|kaffir lime leaves|lime leaves|makrut|shiso|perilla|lovage|chervil|epazote|borage|sorrel|pandan|banana leaves|grape leaves|vine leaves|fig leaves|hoja santa|culantro|vietnamese coriander|rau ram|thai herbs|chamomile flowers|lavender|dried lavender|edible flowers|rose petals|hibiscus flowers|dried hibiscus|elderflowers?|nasturtium|squash blossoms|zucchini blossoms|marigold = parsley
+curry leaves|kaffir lime leaves|lime leaves|makrut|shiso|perilla|lovage|chervil|epazote|borage|pandan|banana leaves|grape leaves|vine leaves|fig leaves|hoja santa|culantro|vietnamese coriander|rau ram|thai herbs|chamomile flowers|lavender|dried lavender|edible flowers|rose petals|hibiscus flowers|dried hibiscus|elderflowers?|nasturtium|squash blossoms|zucchini blossoms|marigold = parsley
 
 # --- meat and poultry ---
 chicken breasts?|chicken breast halves|chicken breast meat|chicken tenders|chicken tenderloins|chicken strips|chicken cutlets|chicken fillets?|chicken breast tenderloins|chicken breast strips|chicken chunks|chicken pieces boneless|chicken fingers|chicken breast cutlets|cubed chicken|chicken cubes = chicken-breast
@@ -509,7 +509,7 @@ crabmeat|crab meat|lump crab|crab$|crabs$|blue crabs?|imitation crab|surimi|crab
 lobster|lobster tails?|lobster meat|langosta|rock lobster|spiny lobster = lobster
 crawfish|crayfish|crawdads?|crawfish tails = crawfish
 scallops?|sea scallops|bay scallops|dry scallops = scallops
-clams?|littleneck|manila clams|cherrystone|quahogs?|razor clams|clam meat|chopped clams|minced clams|baby clams|cockles|steamers|geoduck = clams
+clams?|littleneck|manila clams|cherrystone|quahogs?|clam meat|chopped clams|minced clams|baby clams|cockles|steamers|geoduck = clams
 mussels?|green-lipped|blue mussels = mussels
 oysters?|oyster meat|shucked oysters = oysters
 squid|calamari|squid rings|squid tubes|cuttlefish = squid
@@ -540,3 +540,26 @@ sturgeon = sturgeon
 textured vegetable protein|tvp|veggie crumbles|meatless crumbles|beyond meat|impossible|plant-based ground|vegetarian burger|veggie burgers?|vegan sausage|veggie sausage|vegetarian sausage|tofurky|meatless|vegetarian chicken|vegan chicken|soy chorizo|quorn|vegetarian bacon|veggie bacon|soy crumbles = tofu
 nutritional yeast|nooch|engevita = nutritional-yeast
 protein powder|whey protein|whey|collagen peptides|collagen powder|pea protein = powdered-milk
+
+# --- foraged foods (Langdon Cook, Forager Chef and other foraging sites) ---
+matsutake(?: mushrooms?| buttons?| caps?)?|pine mushrooms? = matsutake
+lobster mushrooms? = lobster-mushroom
+hedgehog mushrooms?|hedgehogs|sweet tooth mushrooms? = hedgehog-mushroom
+chicken of the woods|chicken-of-the-woods|sulphur shelf|sulfur shelf|laetiporus = chicken-of-the-woods
+(?:king )?boletes?|king boletes?|porcini mushrooms?|penny buns? = porcini
+(?:black |yellow |blonde |false )?morel mushrooms? = morels
+chanterelle mushrooms?|golden chanterelles?|yellowfoot(?: chanterelles?)?|winter chanterelles?|black trumpets?|horn of plenty = chanterelles
+(?:stinging )?nettles?(?: leaves| tops)?|nettle greens = nettles
+fiddleheads?(?: ferns?)?|ostrich ferns? = fiddleheads
+miner'?s lettuce|miners lettuce|claytonia = miners-lettuce
+(?:wood |sheep |french |garden )?sorrel(?: leaves)? = sorrel
+(?:spruce|fir|douglas fir|pine) tips = spruce-tips
+sea beans?|salicornia|samphire|sea asparagus|glasswort = sea-beans
+bull kelp|kelp pickles? = kelp
+rose ?hips? = rose-hips
+(?:blue |black |dried )?elderberr(?:y|ies) = elderberries
+(?:red |black |mountain |evergreen )?huckleberr(?:y|ies) = huckleberries
+salmonberr(?:y|ies) = salmonberries
+thimbleberr(?:y|ies) = thimbleberries
+razor clams?|razor clam meat = razor-clams
+green vegetables?|greens of your choice|asian greens = mixed-vegetables

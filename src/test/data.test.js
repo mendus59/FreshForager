@@ -155,7 +155,8 @@ rating: 4.7 | 1234
       expect(ids.has(r.id), `duplicate id ${r.id}`).toBe(false)
       ids.add(r.id)
       expect(r.citation?.url, r.id).toMatch(/^https:\/\//)
-      expect(r.rating?.value, r.id).toBeGreaterThan(0)
+      // Rated sites carry a rating; recipes from Patrick's own source list may not.
+      if (r.rating) expect(r.rating.value, r.id).toBeGreaterThan(0)
       // Recipes from the Allrecipes data set have no steps; their method links to the source.
       expect(r.steps.length || (r.citation?.url ? 1 : 0), r.id).toBeGreaterThan(0)
       expect(r.servings, r.id).toBeGreaterThan(0)
