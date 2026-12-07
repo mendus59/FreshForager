@@ -3332,6 +3332,61 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-summe
 - 250 g raspberries | 250g raspberries, for the sauce
 - 300 ml heavy-cream | 300ml thick double or clotted cream, to serve
 
+## michel-roux-jr-lamb-with-cannellini-beans | Lamb with Cannellini Beans | 6 | 145 | dinner | | Slow-cooked lamb neck or shoulder simmered with herby cannellini beans, carrots and tomato.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-lamb-with-cannellini-beans
+- 500 g white-beans | 500g dried cannellini beans
+- 2 each onions | 2 onions, peeled and diced
+- 0.5 g bay-leaves | 1 bay leaf
+- 4 clove garlic | 4 garlic cloves, peeled and crushed
+- 2 g thyme | 2 bouquets garnis
+- 4 tbsp vegetable-oil | 4 tbsp vegetable oil
+- 1200 g lamb | 1.2kg boned lamb neck or shoulder, cut into 4cm pieces
+- 2 each carrots | 2 Carrots, peeled and diced
+- 2 tbsp tomato-paste | 2 tbsp tomato paste
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Salt and freshly ground black pepper
+
+## michel-roux-jr-pot-roast-chicken-with-mustard | Pot-Roast Chicken with Mustard | 4 | 100 | dinner | | Pot-roast chicken with button mushrooms in a creamy tarragon sauce made with three mustards.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-pot-roast-chicken-with-mustard
+- 64 g butter | 50g unsalted butter; 1 tbsp unsalted butter
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 960 g chicken-thigh | 1 x 1.6kg free-range chicken (meat estimated at 60%)
+- 200 ml white-wine | 200ml dry white wine
+- 300 g mushrooms-cremini | 300g button mushrooms, wiped
+- 50 ml sake | 100ml cognac (flambéed; counted at half)
+- 1 tbsp flour | 1 tbsp flour
+- 500 ml milk | 500ml milk
+- 200 ml sour-cream | 200ml crème fraîche
+- 6 tbsp dijon | 2 tbsp grain mustard; 2 tbsp strong Dijon mustard; 2 tbsp Savora mustard
+- 15 g tarragon | 1 bunch of fresh tarragon, finely chopped
+
+## michel-roux-jr-croissant-and-butter-pudding | Croissant and Butter Pudding | 4 | 50 | dessert | | Stale croissants baked in a vanilla custard with rum-soaked raisins.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-croissant-and-butter-pudding
+- 240 g flour | 240g stale croissants (approx 4-5)
+- 3 each eggs | 3 whole eggs
+- 100 g sugar | 100g white sugar, plus a little to sprinkle on top
+- 1 tsp vanilla | 1 vanilla pod
+- 180 ml milk | 180g whole milk
+- 2 tbsp sake | 2 tbsp rum
+- 45 g raisins | 45g raisins
+- 15 g butter | 15g diced butter, plus a little for greasing
+
+## michel-roux-jr-pavlovas-with-caramelised-peaches | Pavlovas with Caramelised Peaches | 4 | 65 | dessert | | Meringue nests piled with vanilla cream and peaches caramelized in butter, sugar and coconut liqueur.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-pavlovas-with-caramelised-peaches
+- 4 each egg-whites | 4 egg whites
+- 225 g sugar | 200g caster sugar; 2 tbsp caster sugar
+- 1 tbsp cornstarch | 1 tbsp cornflour
+- 4 each peaches | 4 peaches, cut into segments
+- 25 g butter | 25g butter
+- 1 tbsp sake | 1 tbsp coconut liqueur
+- 300 ml heavy-cream | 300ml whipping cream
+- 3 tbsp powdered-sugar | 3 tbsp icing sugar
+- 1 tsp vanilla | 1 vanilla pod, seeds scraped
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

@@ -528,3 +528,66 @@ desc: A chilled pudding of poached summer berries wrapped in syrup-soaked brioch
 - 300 g brioche | 10 slices of brioche
 - 250 g raspberry | 250g raspberries, for the sauce
 - 300 ml heavy cream | 300ml thick double or clotted cream, to serve
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-lamb-with-cannellini-beans
+servings: 6
+minutes: 145
+meal: dinner
+desc: Slow-cooked lamb neck or shoulder simmered with herby cannellini beans, carrots and tomato.
+- 500 g cannellini bean | 500g dried cannellini beans
+- 2 each onion | 2 onions, peeled and diced
+- 0.5 g bay leaf | 1 bay leaf
+- 4 clove garlic | 4 garlic cloves, peeled and crushed
+- 2 g thyme | 2 bouquets garnis
+- 4 tbsp vegetable oil | 4 tbsp vegetable oil
+- 1200 g lamb | 1.2kg boned lamb neck or shoulder, cut into 4cm pieces
+- 2 each carrot | 2 Carrots, peeled and diced
+- 2 tbsp tomato paste | 2 tbsp tomato paste
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 0.25 tsp black pepper | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-pot-roast-chicken-with-mustard
+servings: 4
+minutes: 100
+meal: dinner
+desc: Pot-roast chicken with button mushrooms in a creamy tarragon sauce made with three mustards.
+- 64 g butter | 50g unsalted butter; 1 tbsp unsalted butter
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 960 g chicken thigh | 1 x 1.6kg free-range chicken (meat estimated at 60%)
+- 200 ml white wine | 200ml dry white wine
+- 300 g mushroom | 300g button mushrooms, wiped
+- 50 ml brandy | 100ml cognac (flambéed; counted at half)
+- 1 tbsp flour | 1 tbsp flour
+- 500 ml milk | 500ml milk
+- 200 ml creme fraiche | 200ml crème fraîche
+- 6 tbsp mustard | 2 tbsp grain mustard; 2 tbsp strong Dijon mustard; 2 tbsp Savora mustard
+- 15 g tarragon | 1 bunch of fresh tarragon, finely chopped
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-croissant-and-butter-pudding
+servings: 4
+minutes: 50
+meal: dessert
+desc: Stale croissants baked in a vanilla custard with rum-soaked raisins.
+- 240 g croissant | 240g stale croissants (approx 4-5)
+- 3 each egg | 3 whole eggs
+- 100 g sugar | 100g white sugar, plus a little to sprinkle on top
+- 1 tsp vanilla extract | 1 vanilla pod
+- 180 ml milk | 180g whole milk
+- 2 tbsp rum | 2 tbsp rum
+- 45 g raisin | 45g raisins
+- 15 g butter | 15g diced butter, plus a little for greasing
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-pavlovas-with-caramelised-peaches
+servings: 4
+minutes: 65
+meal: dessert
+desc: Meringue nests piled with vanilla cream and peaches caramelized in butter, sugar and coconut liqueur.
+- 4 each egg white | 4 egg whites
+- 225 g sugar | 200g caster sugar; 2 tbsp caster sugar
+- 1 tbsp cornstarch | 1 tbsp cornflour
+- 4 each peach | 4 peaches, cut into segments
+- 25 g butter | 25g butter
+- 1 tbsp coconut rum | 1 tbsp coconut liqueur
+- 300 ml heavy cream | 300ml whipping cream
+- 3 tbsp powdered sugar | 3 tbsp icing sugar
+- 1 tsp vanilla extract | 1 vanilla pod, seeds scraped
