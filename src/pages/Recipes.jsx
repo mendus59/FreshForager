@@ -1,0 +1,82 @@
+import { useMemo, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { analyze, seasonality, usesForaged } from '../lib/recipes.js'
+import { matchesDiets } from '../lib/diets.js'
+import { INGREDIENT_BY_ID } from '../data/ingredients.js'
+import { currentMonth } from '../lib/season.js'
+import { useData } from '../state/DataContext.jsx'
+import DietFilter, { useDietFilter } from '../components/DietFilter.jsx'
+import RecipeCard from '../components/RecipeCard.jsx'
+
+const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'side', 'appetizer', 'dessert']
+
+export default function Recipes() {
+  const { allRecipes, saved } = useData()
+  const dietFilter = useDietFilter()
+  const [q, setQ] = useState('')
+  const [meal, setMeal] = useState('')
+  const [source, setSource] = useState('all')
+  const [seasonalOnly, setSeasonalOnly] = useState(false)
+  const [forageOnly, setForageOnly] = useState(false)
+  const [sort, setSort] = useState('season')
+  const month = currentMonth()
+
+  const list = useMemo(() => {
+    const term = q.trim().toLowerCase()
+    return allRecipes
+      .filter((r) => {
+        if (source === 'saved' && !saved.includes(r.id)) return false
+        if (source === 'mine' && r.source !== 'user') return false
+        if (source === 'friends' && r.source !== 'friend') return false
+        if (meal && !(r.meal || []).includes(meal)) return false
+        if (forageOnly && !usesForaged(r)) return false
+        if (seasonalOnly && seasonality(r, month).score < 0.75) return false
+        if (term) {
+          const hay = [r.title, r.description, ...r.ingredients.map((i) => INGREDIENT_BY_ID[i.ingredientId]?.name || '')].join(' ').toLowerCase()
+          if (!hay.includes(term)) return false
+        }
+        return matchesDiets(analyze(r).tags, dietFilter.required)
+      })
+      .sort((a, b) => {
+        if (sort === 'kcal') return analyze(a).perServing.kcal - analyze(b).perServing.kcal
+        if (sort === 'protein') return analyze(b).perServing.protein - analyze(a).perServing.protein
+        if (sort === 'time') return a.minutes - b.minutes
+        return seasonality(b, month).score - seasonality(a, month).score
+      })
+  }, [allRecipes, saved, q, meal, source, seasonalOnly, forageOnly, sort, month, dietFilter.required])
+
+  return (
+    <div>
+      <div className="section-head">
+        <h1>Recipes</h1>
+        <Link to="/my-recipes/new" className="button">+ Add a recipe</Link>
+      </div>
+      <div className="toolbar">
+        <input type="search" placeholder="Search recipes or ingredients" value={q} onChange={(e) => setQ(e.target.value)} />
+        <select value={meal} onChange={(e) => setMeal(e.target.value)} aria-label="Meal">
+          <option value="">Any meal</option>
+          {MEAL_TYPES.map((m) => <option key={m} value={m}>{m[0].toUpperCase() + m.slice(1)}</option>)}
+        </select>
+        <select value={source} onChange={(e) => setSource(e.target.value)} aria-label="Source">
+          <option value="all">All recipes</option>
+          <option value="saved">Saved</option>
+          <option value="mine">My recipes</option>
+          <option value="friends">Friends' recipes</option>
+        </select>
+        <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort">
+          <option value="season">Most in season</option>
+          <option value="time">Quickest</option>
+          <option value="kcal">Fewest calories</option>
+          <option value="protein">Most protein</option>
+        </select>
+        <label className="check small"><input type="checkbox" checked={seasonalOnly} onChange={(e) => setSeasonalOnly(e.target.checked)} /> In season now</label>
+        <label className="check small"><input type="checkbox" checked={forageOnly} onChange={(e) => setForageOnly(e.target.checked)} /> Uses foraged foods</label>
+      </div>
+      <DietFilter filter={dietFilter} />
+      <p className="muted small">{list.length} recipe{list.length === 1 ? '' : 's'}</p>
+      <div className="recipe-grid">
+        {list.map((r) => <RecipeCard key={r.id} recipe={r} month={month} required={dietFilter.required} />)}
+      </div>
+    </div>
+  )
+}

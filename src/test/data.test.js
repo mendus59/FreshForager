@@ -1,0 +1,65 @@
+import { describe, it, expect } from 'vitest'
+import { INGREDIENTS, INGREDIENT_BY_ID } from '../data/ingredients.js'
+import { SEED_RECIPES } from '../data/recipes.js'
+import { SUBSTITUTIONS } from '../data/substitutions.js'
+import { analyze } from '../lib/recipes.js'
+import { recipeNutrition } from '../lib/nutrition.js'
+import { suggestPairings, suggestRecipes } from '../lib/suggest.js'
+
+describe('seed data', () => {
+  it('has unique ingredient ids and 18 nutrients each', () => {
+    expect(new Set(INGREDIENTS.map((i) => i.id)).size).toBe(INGREDIENTS.length)
+    for (const i of INGREDIENTS) expect(Object.keys(i.nutrition)).toHaveLength(18)
+  })
+  it('recipes reference known ingredients', () => {
+    for (const r of SEED_RECIPES) for (const row of r.ingredients) expect(INGREDIENT_BY_ID[row.ingredientId], `${r.id}: ${row.ingredientId}`).toBeTruthy()
+  })
+  it('substitutions reference known ingredients', () => {
+    for (const [k, list] of Object.entries(SUBSTITUTIONS)) {
+      expect(INGREDIENT_BY_ID[k], k).toBeTruthy()
+      for (const s of list) expect(INGREDIENT_BY_ID[s.id], `${k} -> ${s.id}`).toBeTruthy()
+    }
+  })
+  it('recipes have plausible calories per serving', () => {
+    for (const r of SEED_RECIPES) {
+      const { perServing } = analyze(r)
+      expect(perServing.kcal, r.id).toBeGreaterThan(20)
+      expect(perServing.kcal, r.id).toBeLessThan(1200)
+    }
+  })
+})
+
+describe('diet tags', () => {
+  const tags = (id) => analyze(SEED_RECIPES.find((r) => r.id === id)).tags
+  it('tags vegan and keto recipes', () => {
+    expect(tags('butternut-ginger-soup')).toContain('vegan')
+    expect(tags('dungeness-crab-cakes')).toContain('keto')
+    expect(tags('dungeness-crab-cakes')).toContain('gluten-free')
+    expect(tags('salmon-dill-yogurt')).toContain('pescetarian')
+    expect(tags('salmon-dill-yogurt')).not.toContain('vegetarian')
+    expect(tags('wild-greens-pesto-pasta')).not.toContain('gluten-free')
+  })
+  it('substitutions change tags', () => {
+    const r = SEED_RECIPES.find((x) => x.id === 'porcini-pasta')
+    const idx = r.ingredients.findIndex((x) => x.ingredientId === 'pasta')
+    const { rows } = recipeNutrition(r, { subs: { [idx]: 'zucchini' } })
+    expect(rows[idx].ingredientId).toBe('zucchini')
+    expect(rows.some((x) => x.ingredientId === 'pasta')).toBe(false)
+  })
+  it('scales servings', () => {
+    const r = SEED_RECIPES[0]
+    const a = recipeNutrition(r)
+    const b = recipeNutrition(r, { servings: r.servings * 2 })
+    expect(b.total.kcal).toBeCloseTo(a.total.kcal * 2)
+    expect(b.perServing.kcal).toBeCloseTo(a.perServing.kcal)
+  })
+})
+
+describe('suggestions', () => {
+  it('suggests pairings and recipes', () => {
+    const p = suggestPairings(['asparagus'], 5)
+    expect(p.map((x) => x.id)).toContain('morels')
+    const recs = suggestRecipes(SEED_RECIPES, { selected: ['asparagus'], extras: ['morels'], month: 5 })
+    expect(recs[0].recipe.id).toBe('morel-asparagus-risotto')
+  })
+})
