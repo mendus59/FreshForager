@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T18:29:18+00:00",
+ "updatedAt": "2026-12-07T19:35:16+00:00",
  "unmatched": [
   {
    "name": "turkey carcass",
@@ -32,18 +32,18 @@
    "name": "chili bean paste",
    "recipes": 3,
    "examples": [
-    "https://www.allrecipes.com/recipe/176283/dol-sot-bi-bim-bap/",
+    "https://langdoncook.com/2010/06/04/sichuan-fish-fragrant-geoduck-with-morels/",
     "https://langdoncook.com/2022/11/11/matsutake-ramen/",
-    "https://langdoncook.com/2010/06/04/sichuan-fish-fragrant-geoduck-with-morels/"
+    "https://www.allrecipes.com/recipe/176283/dol-sot-bi-bim-bap/"
    ]
   },
   {
    "name": "sichuan peppercorns",
    "recipes": 3,
    "examples": [
-    "https://langdoncook.com/2014/04/29/sichuan-pickled-fiddleheads-with-ground-pork/",
+    "https://langdoncook.com/2010/04/30/sichuan-dry-fried-chicken-with-fiddleheads/",
     "https://langdoncook.com/2011/04/30/sichuan-dry-fried-fiddleheads/",
-    "https://langdoncook.com/2010/04/30/sichuan-dry-fried-chicken-with-fiddleheads/"
+    "https://langdoncook.com/2014/04/29/sichuan-pickled-fiddleheads-with-ground-pork/"
    ]
   },
   {
@@ -59,9 +59,9 @@
    "name": "tamarind paste",
    "recipes": 3,
    "examples": [
+    "https://langdoncook.com/2013/06/03/salmon-head-curry-2/",
     "https://www.allrecipes.com/recipe/246110/zucchini-noodles-pad-thai/",
-    "https://www.allrecipes.com/recipe/71750/sweet-tamarind-chutney/",
-    "https://langdoncook.com/2013/06/03/salmon-head-curry-2/"
+    "https://www.allrecipes.com/recipe/71750/sweet-tamarind-chutney/"
    ]
   },
   {
@@ -84,8 +84,8 @@
    "name": "chili bean sauce",
    "recipes": 2,
    "examples": [
-    "https://langdoncook.com/2011/11/05/sichuan-chicken-matsutake-with-vinegar/",
-    "https://langdoncook.com/2011/04/30/sichuan-dry-fried-fiddleheads/"
+    "https://langdoncook.com/2011/04/30/sichuan-dry-fried-fiddleheads/",
+    "https://langdoncook.com/2011/11/05/sichuan-chicken-matsutake-with-vinegar/"
    ]
   },
   {
@@ -100,8 +100,8 @@
    "name": "dandelion petals",
    "recipes": 2,
    "examples": [
-    "https://langdoncook.com/2010/04/27/dandelion-jelly/",
-    "https://langdoncook.com/2008/04/04/dandy-muffins-and-bread/"
+    "https://langdoncook.com/2008/04/04/dandy-muffins-and-bread/",
+    "https://langdoncook.com/2010/04/27/dandelion-jelly/"
    ]
   },
   {
@@ -124,8 +124,8 @@
    "name": "fresh fettucini",
    "recipes": 2,
    "examples": [
-    "https://langdoncook.com/2009/07/01/fettucini-with-porcini-pancetta-tomato-cream-sauce/",
-    "https://langdoncook.com/2008/07/29/fettucini-with-porcini-garlic-parmesan/"
+    "https://langdoncook.com/2008/07/29/fettucini-with-porcini-garlic-parmesan/",
+    "https://langdoncook.com/2009/07/01/fettucini-with-porcini-pancetta-tomato-cream-sauce/"
    ]
   },
   {
@@ -164,8 +164,8 @@
    "name": "soy",
    "recipes": 2,
    "examples": [
-    "https://langdoncook.com/2018/10/29/matsutake-dobin-mushi/",
-    "https://langdoncook.com/2010/03/20/gobo-mojo/"
+    "https://langdoncook.com/2010/03/20/gobo-mojo/",
+    "https://langdoncook.com/2018/10/29/matsutake-dobin-mushi/"
    ]
   },
   {
@@ -1011,6 +1011,13 @@
    ]
   },
   {
+   "name": "oil butter",
+   "recipes": 1,
+   "examples": [
+    "https://langdoncook.com/2010/05/10/hangtown-fry/"
+   ]
+  },
+  {
    "name": "oil from sun-dried tomato jar",
    "recipes": 1,
    "examples": [
@@ -1323,6 +1330,13 @@
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/69274/turkish-fish-stew/"
+   ]
+  },
+  {
+   "name": "sweet cheese",
+   "recipes": 1,
+   "examples": [
+    "https://langdoncook.com/2010/07/31/wild-berry-tartlets/"
    ]
   },
   {

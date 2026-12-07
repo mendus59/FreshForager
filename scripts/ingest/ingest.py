@@ -659,7 +659,7 @@ def main():
     ap.add_argument('--count', type=int, help='recipes to add this run (default: config perRun)')
     ap.add_argument('--max-fetches', type=int, help='pages to fetch at most (default: config maxFetchesPerRun)')
     ap.add_argument('--site', help='only this site key')
-    ap.add_argument('--max-minutes', type=float, default=330, help='stop after this many minutes')
+    ap.add_argument('--max-minutes', type=float, help='stop fetching after this many minutes (default: config maxMinutesPerRun)')
     ap.add_argument('--dry-run', action='store_true', help='fetch and report, write nothing')
     args = ap.parse_args()
 
@@ -668,6 +668,8 @@ def main():
     max_fetch = args.max_fetches or cfg.get('maxFetchesPerRun', max(want * 8, 500))
     min_rating, min_count = cfg.get('minRating', 4.5), cfg.get('minRatingCount', 25)
     started = time.time()
+    # Stop in time to write and commit what was found: a cancelled or timed-out job keeps nothing.
+    args.max_minutes = args.max_minutes or cfg.get('maxMinutesPerRun', 45)
     rng = random.Random(dt.date.today().toordinal())
 
     conv = Converter(cfg)
