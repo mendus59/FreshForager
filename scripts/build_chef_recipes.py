@@ -26,7 +26,7 @@ OUT = os.path.join(ROOT, 'src/data/recipes/chefs.txt')
 # Small herbs and spices often given as sprigs or leaves: grams per item.
 EACH_GRAMS = {'thyme': 1, 'rosemary': 1, 'sage': 0.7, 'parsley': 1, 'basil': 0.5, 'dill': 1, 'mint': 0.5,
               'tarragon': 1, 'cilantro': 1, 'chives': 0.3, 'oregano': 1, 'bay-leaves': 0.2, 'cloves': 0.1,
-              'cardamom': 0.2, 'vanilla': 2, 'gelatin': 2, 'salt': 0.5, 'anise-seed': 0.5, 'cinnamon': 3, 'ginger': 15, 'pickles': 7, 'scallions': 15, 'mushrooms-cremini': 18, 'white-mushrooms': 18, 'cherry-tomatoes': 17, 'radishes': 5, 'figs': 50, 'dates': 24, 'chorizo': 60, 'crackers': 10, 'pine-nuts': 0.2, 'olives': 4, 'anchovies': 4, 'capers': 0.5, 'lemongrass': 15, 'chiles': 14, 'black-pepper': 0.1, 'saffron': 0.01}
+              'cardamom': 0.2, 'vanilla': 2, 'gelatin': 2, 'salt': 0.5, 'anise-seed': 0.5, 'cinnamon': 3, 'ginger': 15, 'pickles': 7, 'scallions': 15, 'mushrooms-cremini': 18, 'white-mushrooms': 18, 'cherry-tomatoes': 17, 'radishes': 5, 'figs': 50, 'dates': 24, 'chorizo': 60, 'crackers': 10, 'pine-nuts': 0.2, 'olives': 4, 'anchovies': 4, 'capers': 0.5, 'lemongrass': 15, 'chiles': 14, 'black-pepper': 0.1, 'saffron': 0.01, 'chestnuts': 10, 'prunes': 10, 'red-onion': 150, 'apricots': 35, 'walnuts': 4, 'almonds': 1.2, 'hazelnuts': 1.5, 'shallots': 40, 'juniper': 0.2}
 
 catalog = json.load(open(os.path.join(ROOT, 'scripts/chef-import/catalog.json'), encoding='utf-8'))
 IDS = {c[0] for c in catalog}
