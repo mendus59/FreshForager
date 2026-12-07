@@ -17,7 +17,7 @@ Only ingredient lists are imported (mapped to catalog ids, with the published
 line kept as the preparation note). Methods stay on the source site, which the
 recipe links to. Chef, title and source come from src/data/chef-recipes.psv.
 """
-import glob, json, os, re, sys
+import glob, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, 'src/data/chef-recipes.psv')
@@ -26,7 +26,7 @@ OUT = os.path.join(ROOT, 'src/data/recipes/chefs.txt')
 # Small herbs and spices often given as sprigs or leaves: grams per item.
 EACH_GRAMS = {'thyme': 1, 'rosemary': 1, 'sage': 0.7, 'parsley': 1, 'basil': 0.5, 'dill': 1, 'mint': 0.5,
               'tarragon': 1, 'cilantro': 1, 'chives': 0.3, 'oregano': 1, 'bay-leaves': 0.2, 'cloves': 0.1,
-              'cardamom': 0.2, 'lemongrass': 15, 'chiles': 14, 'black-pepper': 0.1, 'saffron': 0.01}
+              'cardamom': 0.2, 'vanilla': 2, 'gelatin': 2, 'salt': 0.5, 'anise-seed': 0.5, 'cinnamon': 3, 'ginger': 15, 'pickles': 7, 'scallions': 15, 'mushrooms-cremini': 18, 'white-mushrooms': 18, 'cherry-tomatoes': 17, 'radishes': 5, 'figs': 50, 'dates': 24, 'chorizo': 60, 'crackers': 10, 'pine-nuts': 0.2, 'olives': 4, 'anchovies': 4, 'capers': 0.5, 'lemongrass': 15, 'chiles': 14, 'black-pepper': 0.1, 'saffron': 0.01}
 
 catalog = json.load(open(os.path.join(ROOT, 'scripts/chef-import/catalog.json'), encoding='utf-8'))
 IDS = {c[0] for c in catalog}
@@ -44,7 +44,7 @@ GENERIC = {'g', 'ml', 'tsp', 'tbsp', 'cup', 'pinch', 'kg', 'oz', 'lb', 'l'}
 
 def to_id(name):
     n = name.lower().strip().rstrip('.')
-    for cand in (n, n + 's', n + 'es', n[:-1] if n.endswith('s') else n, n[:-2] if n.endswith('es') else n):
+    for cand in (n, n + 's', n + 'es', n[:-1] + 'ies' if n.endswith('y') else n, n[:-1] if n.endswith('s') else n, n[:-2] if n.endswith('es') else n):
         if cand in SYN:
             return SYN[cand]
         if cand.replace(' ', '-') in IDS:
@@ -63,7 +63,7 @@ for line in open(INDEX, encoding='utf-8'):
     index[url] = (chef, title, source)
 
 def slug(s):
-    s = s.lower().replace('&', 'and')
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower().replace('&', 'and')
     s = re.sub(r"['’]", '', s)
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:70]
 
@@ -101,10 +101,19 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'scripts/chef-import/*.txt'))):
                 if not iid:
                     unknown.setdefault(name.lower(), url)
                     continue
+                if (iid.endswith('-oil') or iid == 'ghee') and re.search(r'\bfor (deep[- ])?fry|to fry|for frying|for shallow', orig, re.I):
+                    qty, unit = '3', 'tbsp'  # frying oil: count roughly what is absorbed
                 if unit == 'clove' and iid != 'garlic':
                     unit = 'each'
+                if unit == 'each' and 'each' not in UNITS[iid]:
+                    for alt in ('fillet', 'slice', 'can', 'block', 'head', 'bunch'):
+                        if alt in UNITS[iid]:
+                            unit = alt
+                            break
                 if unit not in GENERIC and unit not in UNITS[iid]:
-                    if iid in EACH_GRAMS:
+                    if iid.endswith('-oil') or iid == 'ghee':
+                        qty, unit = '2', 'tbsp'  # oil "for frying": count what is absorbed
+                    elif iid in EACH_GRAMS:
                         qty, unit = str(round(float(qty) * EACH_GRAMS[iid], 2)), 'g'
                     else:
                         unknown.setdefault(f'UNIT {unit} for {iid}', url)
