@@ -946,3 +946,99 @@ desc: A plant-based eggplant steak with red wine mushrooms, garlic mash and a ve
 - 1 tbsp tomato paste | 1 tablespoon tomato paste
 - 10 g kombu | 1 strip of kombu (optional)
 - 0.5 g bay leaf | 1 bay leaf
+
+### https://www.gordonramsay.com/gr/recipes/sesamecrustedshrimp/
+servings: 4
+minutes: 60
+meal: dinner
+desc: Sesame-crusted shrimp on black rice with stir-fried bok choy, kimchi carrot slaw and a ginger sauce.
+- 1 cup black rice | 1 cup black rice, rinsed in cold water
+- 1 tsp vegetable stock | 1 teaspoon vegetable or seafood bouillon paste
+- 2 tbsp soy sauce | 2 tablespoons soy sauce or tamari
+- 2 tbsp rice vinegar | 2 tablespoons rice vinegar
+- 1 tsp sesame oil | 1 teaspoon sesame oil
+- 2 clove garlic | 2 garlic cloves, grated
+- 1 tsp sugar | 1 teaspoon sugar or honey
+- 227 g shrimp | ½ pound (8 oz) shrimp, raw, peeled and deveined
+- 1 each egg white | 1 egg white, whipped
+- 0.5 cup sesame seed | ½ cup sesame seeds (black, white or mixed)
+- 0.5 each onion | ½ yellow onion, chopped (about ¾ cup)
+- 3 tbsp ginger | 1, 3-inch piece ginger, peeled and roughly chopped, about 3 tablespoons
+- 2 tbsp lemon juice | 2 tablespoons lemon juice
+- 0.5 cup kimchi | ½ cup kimchi, thinly sliced
+- 1 each carrot | 1 large carrot, shredded
+- 0.25 tsp salt | Small pinch kosher salt
+- 1 tbsp vegetable oil | 1 tablespoon vegetable oil
+- 3 each bok choy | 3 heads baby bok choy
+- 2 cup napa cabbage | ¼ head napa or savoy cabbage, sliced thinly (about 2 cups)
+- 1 tbsp oyster sauce | 1 tablespoon oyster sauce
+
+### https://www.gordonramsay.com/gr/recipes/marinatedbeetsalad/
+servings: 2
+minutes: 150
+meal: lunch,dinner
+desc: Roasted marinated beets with herbed goat cheese, pickled apple, crisp prosciutto and candied pistachios.
+- 907 g beet | 2 pounds beets, any color but about the same size, washed and dried
+- 8 tbsp olive oil | 5 tablespoons olive oil, divided; 3 tablespoons olive oil
+- 0.5 cup white wine vinegar | ½ cup Champagne or raspberry vinegar, or a mix of both, divided
+- 3 tbsp sugar | ⅓ cup granulated sugar (pickling liquid); 3 tablespoons granulated sugar
+- 1 tsp salt | 1 tablespoon salt (pickling liquid)
+- 1 tsp black pepper | 1 teaspoon black peppercorns; Generous cracks fresh black pepper
+- 0.25 cup white vinegar | 1 cup distilled white vinegar (pickling liquid; mostly discarded)
+- 1 each apple | 1 granny smith apple (or any tart apple), sliced into wedges then cut in half to make triangles
+- 2 g dill | 2 sprigs dill
+- 0.5 cup pistachio | ½ cup roasted and salted pistachios
+- 227 g goat cheese | 8 oz fresh chevre (good quality goat's cheese), at room temperature
+- 2 tbsp heavy cream | Heavy cream, to thin
+- 3 tbsp tarragon | 3 tablespoons mixed soft herbs such as tarragon, chives, parsley, dill, and mint, chopped
+- 1 each lemon | Zest of ½ lemon; Juice of ½ lemon
+- 6 slice prosciutto | 6 thin slices Prosciutto
+- 2 tsp honey | 2 teaspoons honey
+- 2 each beet | 2 small Chioggia (candy cane) beets, peeled, shaved thinly
+- 3 cup endive | 2-3 small heads of chicories, torn into bite-size pieces
+
+### https://www.gordonramsay.com/gr/recipes/tortillasoup/
+servings: 4
+minutes: 180
+meal: dinner
+desc: Chicken tortilla soup with crispy tortilla strips, chicken quesadillas and spicy pickled jalapeños.
+- 2.5 each onion | 1 yellow onion, quartered; ½ white onion, sliced; 1 small white onion, quartered
+- 700 g carrot | 2 large carrots, cut into 2” chunks; 1 pound carrots, peeled and sliced diagonally
+- 15 clove garlic | 4 cloves garlic; 6 cloves of garlic, peeled; 5 garlic cloves, peels still on
+- 3 tsp dried oregano | 2 teaspoons dried mexican oregano; 1 teaspoon dried oregano, preferably Mexican
+- 1 tsp cumin seed | ½ teaspoon cumin seeds
+- 2 each chicken breast | 2 chicken breasts, boneless skinless
+- 3 tbsp vegetable oil | 1 tablespoon neutral oil, such as canola; Vegetable oil, for frying
+- 110 g jalapeno | 1 pound jalapeños, sliced into long strips (pickled; about a quarter served)
+- 1 tsp black pepper | 1 teaspoon black peppercorns
+- 0.5 g bay leaf | 2 bay leaves
+- 0.5 cup white vinegar | 2 cups distilled white vinegar (pickling liquid; mostly discarded)
+- 5 each plum tomato | 5 roma tomatoes
+- 15 g dried chili | 2 dried guajillo chiles, stemmed and seeds removed (3 if you want it spicier)
+- 9 each corn tortilla | 3, 6-inch corn tortillas, torn; 6 corn tortillas, cut into ½-inch strips
+- 7 cup chicken stock | 6-8 cups homemade chicken stock (made from 2 pounds raw chicken bones)
+- 1.25 tsp salt | 1 teaspoon kosher salt; Kosher salt
+- 1 cup mozzarella | ½ cup shredded Oaxaca cheese; ½ cup cheddar cheese or low-moisture mozzarella, shredded
+
+### https://www.gordonramsay.com/gr/recipes/kingcakestackwithmapleglaze/
+servings: 4
+minutes: 170
+meal: dessert
+desc: Cinnamon-swirled king cake rolls with cream cheese filling, stacked under a warm maple pecan glaze.
+- 7 g yeast | 1 (¼ oz) package active dry yeast
+- 79 g sugar | ¼ cup (50g) + 1 teaspoon granulated sugar, divided; 2 tablespoons granulated sugar
+- 0.75 cup milk | ½ cup (4 oz) whole milk, room temperature; ¼ cup milk
+- 75 g brown sugar | 3 tablespoons (45g) brown sugar; 2 tablespoons (30g) brown sugar
+- 3 tsp vanilla extract | 1 teaspoon vanilla extract; 2 teaspoons vanilla extract
+- 1 each egg | 1 egg
+- 3 each egg yolk | 2 egg yolks; Egg wash (1 egg yolk mixed with a splash of heavy cream)
+- 420 g bread flour | 3 cups (420g) bread flour
+- 0.75 tsp salt | ½ teaspoon kosher salt; Pinch of kosher salt
+- 211 g butter | ½ cup (113g) unsalted butter, softened; 3 tablespoons unsalted butter, melted; 4 tablespoons (56g) unsalted butter
+- 227 g cream cheese | 8 oz cream cheese, room temperature
+- 375 g powdered sugar | 1 cup (125g) powdered sugar; 2 cups (250g) powdered sugar
+- 0.5 tbsp cinnamon | ½ tablespoon cinnamon
+- 0.25 cup heavy cream | ¼ cup heavy cream
+- 0.25 cup maple syrup | ¼ cup maple syrup
+- 0.25 cup pecan | ¼ cup pecans
+- 1 tbsp sugar | Green, purple, and gold sanding sugars, for decorating
