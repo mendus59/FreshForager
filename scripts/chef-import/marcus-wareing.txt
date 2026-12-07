@@ -467,3 +467,87 @@ desc: A chilled tomato and almond soup topped with crab and a quick pickled cucu
 - 100 g crab meat | 100g white crab meat
 - 10 g chiles | Few slices of red chilli
 - 0.25 tsp chili flake | Pinch of chilli flakes
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-cranberry-pear-and-orange-chutney
+servings: 8
+minutes: 40
+meal: side
+desc: A sweet-tart chutney of cranberries, pears, orange and ginger for cold cuts and cheese.
+- 250 g dried cranberry | 250g dried cranberries
+- 1 each orange | 1 orange, zested and juiced
+- 1 each red onion | 1 red onion, finely chopped
+- 1 clove garlic | 1 garlic clove, sliced
+- 10 g ginger | ginger, peeled and grated
+- 120 ml red wine vinegar | 120ml red wine vinegar
+- 100 g brown sugar | 100g soft brown sugar
+- 1 tsp ground ginger | 1 tsp ground ginger
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp allspice | ½ tsp allspice
+- 4 each pear | 4 pears, cored and chopped into cubes
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-ultimate-prawn-cocktail-with-tiger-prawns-and-a-crisp-chilli-garnish
+servings: 4
+minutes: 25
+meal: lunch,dinner
+desc: A spiced take on the classic prawn cocktail, topped with a grilled tiger prawn and crisp fried chilli and garlic.
+- 6 tbsp mayonnaise | 6 tbsp mayonnaise
+- 2 tbsp ketchup | 2 tbsp tomato ketchup
+- 0.25 tsp tabasco sauce | Splash of Tabasco sauce
+- 0.25 tsp worcestershire sauce | Splash Worcestershire sauce
+- 0.25 tsp cayenne pepper | Pinch of cayenne pepper
+- 1.25 tsp paprika | Pinch of smoked paprika; 1 tsp paprika
+- 0.5 tsp salt | Salt and pepper; 3 tbsp sea salt (for the crisp garnish; counted at 1/2 tsp)
+- 0.25 tsp black pepper | Salt and pepper
+- 610 g prawn | 450g cooked and peeled cold water prawns; 4 raw large tiger prawns, peeled, de-veined
+- 150 g romaine lettuce | ½ romaine lettuce, shredded
+- 2 tbsp olive oil | Olive oil
+- 20 g chiles | 1 red chilli; 1 green chilli, roughly chopped
+- 2 clove garlic | 2 garlic cloves, bashed (skin on) and kept whole
+- 1 tbsp butter | Butter, for cooking
+- 1 each egg white | 1 egg white
+- 160 g soda bread | 4 slices of soda bread, spread with butter
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-tender-fillet-of-beef-and-a-green-peppercorn-sauce
+servings: 4
+minutes: 45
+meal: dinner
+desc: Seared beef fillet roasted with garlic and herbs, with a brandy green peppercorn sauce.
+- 1200 g beef fillet | 2 x fillets of beef (approx 600g each), trimmed
+- 2 g thyme | Few sprigs of thyme
+- 8 clove garlic | ½ bulb of garlic, halved; 3 cloves of garlic, finely chopped
+- 2 tsp black peppercorn | 2 tsp black peppercorns, crushed; Cracked black pepper
+- 1 g bay leaf | 1 bay leaf; 2 bay leaves
+- 100 g butter | 100g butter
+- 0.25 tsp salt | Sea salt
+- 2 tbsp vegetable oil | Vegetable oil, for cooking
+- 1 each shallot | 1 banana shallot, peeled and finely chopped
+- 1.5 tsp green peppercorn | 1 tsp green peppercorns (plus extra, to garnish)
+- 2 tbsp dijon mustard | 2 tbsp French mustard
+- 250 ml beef stock | 1 x beef stock cube (made up)
+- 100 ml brandy | 100ml brandy
+- 1 tbsp creme fraiche | 1 tbsp crème fraîche
+- 10 g parsley | Small bunch of flat-leaf parsley, chopped
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-ginger-cheesecake-crowned-with-fresh-figs
+servings: 10
+minutes: 180
+meal: dessert
+desc: A chilled ginger cheesecake on a ginger biscuit base, topped with fresh figs and a spiced berry compote.
+- 200 g ginger biscuit | 200g ginger biscuits
+- 100 g stem ginger | 100g stem ginger in syrup, finely diced
+- 100 g butter | 100g butter, melted
+- 6 g gelatin | 3 gelatine leaves
+- 300 g cream cheese | 300g full-fat cream cheese
+- 200 g creme fraiche | 200g crème fraîche
+- 60 g icing sugar | 60g icing sugar, sieved
+- 50 ml ginger wine | 50ml ginger wine
+- 6 tbsp stem ginger syrup | 6 tbsp stem ginger syrup
+- 125 ml heavy cream | 125ml double cream lightly whisked
+- 500 g mixed berry | 500g frozen black forest fruits, defrosted
+- 85 g sugar | 85g golden caster sugar
+- 2 g cinnamon | 1 cinnamon stick
+- 1 g star anise | 3 star anise
+- 250 g fig | 5 ripe figs

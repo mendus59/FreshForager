@@ -3280,6 +3280,82 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ch
 - 10 g chiles | Few slices of red chilli
 - 0.25 tsp chili-flakes | Pinch of chilli flakes
 
+## marcus-wareing-cranberry-pear-and-orange-chutney | Cranberry, Pear and Orange Chutney | 8 | 40 | side | | A sweet-tart chutney of cranberries, pears, orange and ginger for cold cuts and cheese.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-cranberry-pear-and-orange-chutney
+- 250 g dried-cranberries | 250g dried cranberries
+- 1 each orange | 1 orange, zested and juiced
+- 150.0 g red-onion | 1 red onion, finely chopped
+- 1 clove garlic | 1 garlic clove, sliced
+- 10 g ginger | ginger, peeled and grated
+- 120 ml red-wine-vinegar | 120ml red wine vinegar
+- 100 g brown-sugar | 100g soft brown sugar
+- 1 tsp ground-ginger | 1 tsp ground ginger
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp allspice | ½ tsp allspice
+- 4 each pears | 4 pears, cored and chopped into cubes
+- 1 tbsp olive-oil | Olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-ultimate-prawn-cocktail-with-tiger-prawns-and-a-crisp-c | Ultimate Prawn Cocktail with Tiger Prawns and a Crisp Chilli Garnish | 4 | 25 | lunch,dinner | | A spiced take on the classic prawn cocktail, topped with a grilled tiger prawn and crisp fried chilli and garlic.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ultimate-prawn-cocktail-with-tiger-prawns-and-a-crisp-chilli-garnish
+- 6 tbsp mayonnaise | 6 tbsp mayonnaise
+- 2 tbsp ketchup | 2 tbsp tomato ketchup
+- 0.25 tsp hot-sauce | Splash of Tabasco sauce
+- 0.25 tsp worcestershire | Splash Worcestershire sauce
+- 0.25 tsp cayenne | Pinch of cayenne pepper
+- 1.25 tsp paprika | Pinch of smoked paprika; 1 tsp paprika
+- 0.5 tsp salt | Salt and pepper; 3 tbsp sea salt (for the crisp garnish; counted at 1/2 tsp)
+- 0.25 tsp black-pepper | Salt and pepper
+- 610 g shrimp | 450g cooked and peeled cold water prawns; 4 raw large tiger prawns, peeled, de-veined
+- 150 g romaine | ½ romaine lettuce, shredded
+- 2 tbsp olive-oil | Olive oil
+- 20 g chiles | 1 red chilli; 1 green chilli, roughly chopped
+- 2 clove garlic | 2 garlic cloves, bashed (skin on) and kept whole
+- 1 tbsp butter | Butter, for cooking
+- 1 each egg-whites | 1 egg white
+- 160 g sourdough | 4 slices of soda bread, spread with butter
+
+## marcus-wareing-tender-fillet-of-beef-and-a-green-peppercorn-sauce | Tender Fillet of Beef and a Green Peppercorn Sauce | 4 | 45 | dinner | | Seared beef fillet roasted with garlic and herbs, with a brandy green peppercorn sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-tender-fillet-of-beef-and-a-green-peppercorn-sauce
+- 1200 g steak | 2 x fillets of beef (approx 600g each), trimmed
+- 2 g thyme | Few sprigs of thyme
+- 8 clove garlic | ½ bulb of garlic, halved; 3 cloves of garlic, finely chopped
+- 2 tsp black-pepper | 2 tsp black peppercorns, crushed; Cracked black pepper
+- 1 g bay-leaves | 1 bay leaf; 2 bay leaves
+- 100 g butter | 100g butter
+- 0.25 tsp salt | Sea salt
+- 2 tbsp vegetable-oil | Vegetable oil, for cooking
+- 1 each shallots | 1 banana shallot, peeled and finely chopped
+- 1.5 tsp black-pepper | 1 tsp green peppercorns (plus extra, to garnish)
+- 2 tbsp dijon | 2 tbsp French mustard
+- 250 ml beef-broth | 1 x beef stock cube (made up)
+- 100 ml sake | 100ml brandy
+- 1 tbsp sour-cream | 1 tbsp crème fraîche
+- 10 g parsley | Small bunch of flat-leaf parsley, chopped
+
+## marcus-wareing-ginger-cheesecake-crowned-with-fresh-figs | Ginger Cheesecake Crowned with Fresh Figs | 10 | 180 | dessert | | A chilled ginger cheesecake on a ginger biscuit base, topped with fresh figs and a spiced berry compote.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ginger-cheesecake-crowned-with-fresh-figs
+- 200 g crackers | 200g ginger biscuits
+- 100 g ginger | 100g stem ginger in syrup, finely diced
+- 100 g butter | 100g butter, melted
+- 6 g gelatin | 3 gelatine leaves
+- 300 g cream-cheese | 300g full-fat cream cheese
+- 200 g sour-cream | 200g crème fraîche
+- 60 g powdered-sugar | 60g icing sugar, sieved
+- 50 ml sake | 50ml ginger wine
+- 6 tbsp honey | 6 tbsp stem ginger syrup
+- 125 ml heavy-cream | 125ml double cream lightly whisked
+- 500 g raspberries | 500g frozen black forest fruits, defrosted
+- 85 g sugar | 85g golden caster sugar
+- 2 g cinnamon | 1 cinnamon stick
+- 1 g anise-seed | 3 star anise
+- 250 g figs | 5 ripe figs
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
