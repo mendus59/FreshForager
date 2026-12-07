@@ -570,3 +570,79 @@ desc: Crispy pegao rice with leftover chicken and chorizo, topped with a soft eg
 - 2 tbsp butter | Unsalted butter
 - 2 each egg | 2 eggs
 - 0.5 cup cilantro | ½ cup chopped cilantro
+
+### https://www.gordonramsay.com/gr/recipes/croatiatruffleeggs/
+servings: 2
+minutes: 15
+meal: breakfast,lunch
+desc: Buttery crème fraîche scrambled eggs on toasted baguette with goat cheese and shaved truffle.
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 150 g baguette | Day-old baguette, sliced open lengthwise
+- 40 g goat cheese | Firm goat cheese
+- 5 g truffle | Croatian truffle
+- 5 each egg | 5 eggs
+- 2 tbsp butter | Unsalted butter
+- 2 tbsp creme fraiche | 2 tablespoons crème fraîche
+
+### https://www.gordonramsay.com/gr/recipes/lobsteromelettefromscrambled/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: A mascarpone omelette folded over lobster, cherry tomatoes and seaweed-herb butter.
+- 30 g butter | ½ cup (115g) unsalted butter, room temperature (seaweed butter; about a quarter used)
+- 2 tbsp seaweed | 2 tablespoons edible seaweed, such as red wakame or dulse, rehydrated and chopped
+- 2 tbsp tarragon | 2 tablespoons tarragon leaves, finely chopped
+- 1 each lemon | zest of 1 lemon; 1 lemon
+- 3 clove garlic | 1 teaspoon minced garlic; 2 cloves garlic thinly sliced
+- 1 tsp smoked paprika | 1 teaspoon smoked paprika
+- 0.25 tsp salt | ¼ teaspoon salt
+- 1 each red onion | 1 red onion, diced
+- 1 each chiles | 1 fresno chili, finely diced
+- 1.5 cup lobster | 1 ½ cups lobster meat, cut into large chunks
+- 5 each cherry tomato | 5 heirloom cherry tomatoes, sliced in half
+- 5 g chive | Small handful of chives, thinly sliced
+- 5 each egg | 5 eggs
+- 2 tbsp mascarpone | 2 tablespoons mascarpone cheese
+- 2 tsp olive oil | a couple teaspoons of olive oil
+
+### https://www.gordonramsay.com/gr/recipes/pistachiorhubarblayercake/
+servings: 12
+minutes: 120
+meal: dessert
+desc: Brown-butter pistachio layer cake with rhubarb-strawberry compote and ginger toffee.
+- 0.25 cup pistachio | ¼ cup roasted salted pistachios
+- 0.25 cup candied ginger | ¼ cup candied ginger
+- 467 g sugar | ⅓ cup (67g) sugar; 1 cup (200g) granulated sugar; 1 cup (200g) granulated sugar
+- 0.5 each vanilla bean | ½ vanilla bean, split lengthwise, seeds scraped
+- 454 g rhubarb | 1 pound rhubarb stalks, red and pink parts only, sliced into 1-inch pieces diagonally
+- 227 g strawberry | ½ pound strawberries, hulled and sliced in half (quarters if large)
+- 60 ml white wine | ¼ cup (60ml) Prosecco or sparkling wine
+- 193 g all-purpose flour | 1 cup (130g) cake flour; ½ cup (63g) all purpose flour
+- 1.5 tsp baking powder | 1 ½ teaspoons (6g) baking powder
+- 2 g salt | Scant ½ teaspoon (2g) kosher salt; Tiny pinch kosher salt
+- 40 g pistachio | ⅓ cup (40g) pistachio flour
+- 614 g butter | ¾ cup (161g) browned butter; 1 ½ cups (340g) unsalted butter; ½ cup (113g) unsalted butter
+- 1 tsp vanilla extract | 1 teaspoon (5ml) vanilla extract
+- 2 each egg | 2 large eggs
+- 157 ml buttermilk | ⅔ cup (157ml) buttermilk
+- 4 each egg white | ½ cup (125ml) egg whites
+- 60 g sour cream | ¼ cup (60g) sour cream
+- 62 g heavy cream | ¼ cup (62g) heavy cream
+- 100 g brown sugar | ½ cup (100g) brown sugar
+- 1 tbsp ginger | 1 tablespoon grated ginger
+
+### https://www.gordonramsay.com/gr/recipes/portugueseporkandeggs/
+servings: 3
+minutes: 25
+meal: breakfast
+desc: Seared pork skirt steak with sautéed peppers and mushrooms and gently cooked eggs.
+- 2 tbsp olive oil | Olive oil
+- 2 tbsp butter | Unsalted butter
+- 1 each red onion | 1 red onion, thinly sliced
+- 20 g padron pepper | 2 padron peppers, sliced
+- 1 each bell pepper | 1 red bell pepper, thinly sliced
+- 2 each white mushroom | 2 button mushrooms, thickly sliced
+- 3 each egg | 3 eggs
+- 454 g pork | 1 pound Porco Preto skirt steak, sliced at an angle (substitute Kurobuta pork)
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
