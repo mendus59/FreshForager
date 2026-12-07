@@ -1947,3 +1947,60 @@ desc: Oven-crisped chicken in a puffed rice crust, served in wholemeal buns with
 - 75 ml greek yogurt | 75ml Greek yoghurt
 - 0.5 clove garlic | ½ garlic clove, crushed
 - 1 tsp apple cider vinegar | 1 tsp cider vinegar
+
+### https://www.gordonramsay.com/gr/recipes/courgetti-spaghetti-and-turkey-meatballs/
+servings: 4
+minutes: 60
+meal: dinner
+desc: Lean turkey meatballs simmered in tomato sauce and served over spiralized zucchini noodles.
+- 4 each zucchini | 4 large courgettes, trimmed
+- 2 tbsp olive oil | Olive oil, for frying
+- 500 g ground turkey | 500g lean turkey mince
+- 2 each onion | 1 small onion, peeled and very finely chopped; 1 onion, peeled and diced
+- 4 clove garlic | 2 garlic cloves, peeled and very finely chopped; 2 garlic cloves, peeled and crushed
+- 2 tsp worcestershire sauce | 2 tsp Worcestershire sauce
+- 1 each egg | 1 egg, beaten
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 1 tbsp tomato paste | 1 tbsp tomato purée
+- 800 g canned tomato | 2 x 400g tins chopped tomatoes
+- 0.5 tsp oregano | ½ tsp dried oregano
+- 0.5 tsp balsamic vinegar | ½ tsp balsamic vinegar
+
+### https://www.gordonramsay.com/gr/recipes/cheesecake-in-a-jam-jar/
+servings: 4
+minutes: 80
+meal: dessert
+desc: A no-bake cheesecake in jars with a crunchy almond base, vanilla yogurt cream cheese and blueberries.
+- 200 g almond | 200g almonds, skins on
+- 3 tbsp coconut oil | 3 tbsp coconut oil
+- 3 tbsp brown sugar | 2 tbsp coconut sugar or golden caster sugar; 1–2 tbsp coconut sugar, maple syrup or runny honey, to taste
+- 250 g cream cheese | 250g low-fat cream cheese, at room temperature
+- 300 g greek yogurt | 300g Greek yoghurt
+- 1 tbsp lemon juice | 1 tbsp lemon juice
+- 1 tbsp vanilla extract | 1 tbsp vanilla extract
+- 200 g blueberry | 200g frozen blueberries, defrosted
+- 0.1 tsp salt | Pinch of salt
+
+### https://www.gordonramsay.com/gr/recipes/banana-ice-cream/
+servings: 2
+minutes: 490
+meal: dessert
+desc: Frozen ripe bananas blended into a one-ingredient soft-serve.
+- 4 each banana | 4 ripe bananas, peeled
+
+### https://www.gordonramsay.com/gr/recipes/tray-baked-chicken-with-butter-beans-leeks-and-spinach/
+servings: 4
+minutes: 65
+meal: dinner
+desc: Skinless chicken pieces baked on one tray with butter beans, leeks, garlic, wine and spinach.
+- 900 g chicken thigh | 1 whole chicken, jointed, or 2 breasts, 2 thighs and 2 drumsticks, skin removed (meat estimated)
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 10 clove garlic | 1 head of garlic, cut in half horizontally
+- 1 each leek | 1 leek, trimmed, halved lengthways and sliced
+- 200 ml white wine | 200ml dry white wine
+- 400 ml chicken stock | 400ml chicken or vegetable stock
+- 1 g thyme | 2 thyme sprigs
+- 480 g butter bean | 2 x 400g tins butter beans, drained and rinsed
+- 250 g spinach | 250g baby spinach leaves
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper

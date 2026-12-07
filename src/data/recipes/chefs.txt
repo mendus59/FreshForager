@@ -1750,6 +1750,55 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/california-
 - 0.5 clove garlic | ½ garlic clove, crushed
 - 1 tsp apple-cider-vinegar | 1 tsp cider vinegar
 
+## gordon-ramsay-courgetti-spaghetti-and-turkey-meatballs | Courgetti Spaghetti and Turkey Meatballs | 4 | 60 | dinner | | Lean turkey meatballs simmered in tomato sauce and served over spiralized zucchini noodles.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/courgetti-spaghetti-and-turkey-meatballs/
+- 4 each zucchini | 4 large courgettes, trimmed
+- 3 tbsp olive-oil | Olive oil, for frying
+- 500 g turkey | 500g lean turkey mince
+- 2 each onions | 1 small onion, peeled and very finely chopped; 1 onion, peeled and diced
+- 4 clove garlic | 2 garlic cloves, peeled and very finely chopped; 2 garlic cloves, peeled and crushed
+- 2 tsp worcestershire | 2 tsp Worcestershire sauce
+- 1 each eggs | 1 egg, beaten
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 1 tbsp tomato-paste | 1 tbsp tomato purée
+- 800 g canned-tomatoes | 2 x 400g tins chopped tomatoes
+- 0.5 tsp oregano | ½ tsp dried oregano
+- 0.5 tsp balsamic | ½ tsp balsamic vinegar
+
+## gordon-ramsay-cheesecake-in-a-jam-jar | Cheesecake in a Jam Jar | 4 | 80 | dessert | | A no-bake cheesecake in jars with a crunchy almond base, vanilla yogurt cream cheese and blueberries.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/cheesecake-in-a-jam-jar/
+- 200 g almonds | 200g almonds, skins on
+- 3 tbsp coconut-oil | 3 tbsp coconut oil
+- 3 tbsp brown-sugar | 2 tbsp coconut sugar or golden caster sugar; 1–2 tbsp coconut sugar, maple syrup or runny honey, to taste
+- 250 g cream-cheese | 250g low-fat cream cheese, at room temperature
+- 300 g greek-yogurt | 300g Greek yoghurt
+- 1 tbsp lemon | 1 tbsp lemon juice
+- 1 tbsp vanilla | 1 tbsp vanilla extract
+- 200 g blueberries | 200g frozen blueberries, defrosted
+- 0.1 tsp salt | Pinch of salt
+
+## gordon-ramsay-banana-ice-cream | Banana Ice Cream | 2 | 490 | dessert | | Frozen ripe bananas blended into a one-ingredient soft-serve.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/banana-ice-cream/
+- 4 each banana | 4 ripe bananas, peeled
+
+## gordon-ramsay-tray-baked-chicken-with-butter-beans-leeks-and-spinach | Tray-Baked Chicken with Butter Beans, Leeks and Spinach | 4 | 65 | dinner | | Skinless chicken pieces baked on one tray with butter beans, leeks, garlic, wine and spinach.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/tray-baked-chicken-with-butter-beans-leeks-and-spinach/
+- 900 g chicken-thigh | 1 whole chicken, jointed, or 2 breasts, 2 thighs and 2 drumsticks, skin removed (meat estimated)
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 10 clove garlic | 1 head of garlic, cut in half horizontally
+- 1 each leeks | 1 leek, trimmed, halved lengthways and sliced
+- 200 ml white-wine | 200ml dry white wine
+- 400 ml stock | 400ml chicken or vegetable stock
+- 1 g thyme | 2 thyme sprigs
+- 480 g lima-beans | 2 x 400g tins butter beans, drained and rinsed
+- 250 g spinach | 250g baby spinach leaves
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
