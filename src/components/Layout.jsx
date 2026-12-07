@@ -4,6 +4,7 @@ import { useData } from '../state/DataContext.jsx'
 const NAV = [
   ['/', 'Explore'],
   ['/recipes', 'Recipes'],
+  ['/chef-recipes', 'Chef recipes'],
   ['/planner', 'Meal plan'],
   ['/grocery', 'Groceries'],
   ['/my-recipes', 'My recipes'],
