@@ -1495,3 +1495,158 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-whit
 - 3 tbsp sake | 3 tbsp raspberry liquor
 - 600 ml heavy-cream | 600ml whipping cream
 - 20 g almonds | 20g flaked almonds, toasted
+
+## tom-kerridge-spiced-whole-carrots | Spiced Whole Carrots | 6 | 35 | side | | Whole carrots glazed in spiced butter with star anise, cinnamon, cardamom and juniper.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-spiced-whole-carrots
+- 200 g butter | 200g salted butter, cubed
+- 125 g sugar | 125g golden caster sugar
+- 2 g anise-seed | 4 star anise
+- 1 g cardamom | 4 cardamom pods, lightly crushed
+- 4 g cinnamon | 2 cinnamon sticks
+- 1 g cloves | 4 cloves
+- 1 g black-pepper | 6 juniper berries
+- 400 ml veg-stock | 400ml vegetable stock
+- 9 each carrots | 9 large carrots, peeled
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 0.25 tsp salt | Sea salt
+
+## tom-kerridge-cauliflower-cheese-with-butter-beans-and-mozzarella | Cauliflower Cheese with Butter Beans and Mozzarella | 6 | 65 | dinner | | Curry-spiced cauliflower and butter beans in a cheddar and mozzarella sauce under crisp crumbs.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-cauliflower-cheese-with-butter-beans-and-mozzarella
+- 800 g cauliflower | 800g cauliflower, broken into florets and leaves
+- 1.5 tsp curry-powder | 1½ tsps medium curry powder
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 1 each shallots | 1 banana shallot, peeled and thinly sliced
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 60 g butter | 60g butter
+- 60 g flour | 60g plain flour
+- 600 ml milk | 600ml whole milk
+- 150 ml sour-cream | 150ml crème fraiche
+- 2 tsp dijon | 2 tsp wholegrain mustard
+- 1.5 g nutmeg | ¼ of a nutmeg, finely grated
+- 125 g mozzarella | 125g mozzarella
+- 180 g cheddar | 180g mature Cheddar cheese, grated
+- 400 g lima-beans | 400g butter beans (jar or tinned), drained
+- 50 g sourdough | 50g fresh sourdough breadcrumbs
+
+## tom-kerridge-best-red-cabbage-with-cranberry-sauce | Best Red Cabbage with Cranberry Sauce | 6 | 100 | side | | Quick braised red cabbage with caraway and red wine, served with an orange cranberry sauce.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-best-red-cabbage-with-cranberry-sauce
+- 300 ml orange | 300ml orange juice
+- 213 g brown-sugar | 200g soft light brown sugar + 1 tbsp light soft brown sugar
+- 400 g cranberries | 400g frozen cranberries
+- 2 g cinnamon | 1 cinnamon stick
+- 0.5 each orange | Zest of half a large orange
+- 800 g red-cabbage | 800g red cabbage, finely shredded
+- 1 tsp salt | 2 tbsp sea salt flakes (for salting; mostly rinsed off)
+- 2 g caraway | 1 heaped tsp caraway seeds
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 100 ml red-wine | 100ml red wine
+- 1 tbsp red-wine-vinegar | 1 tbsp red wine vinegar
+
+## tom-kerridge-pea-pilau-rice | Pea Pilau Rice | 6 | 45 | side | | Golden basmati pilau with fried onion, whole spices, saffron and peas.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pea-pilau-rice
+- 3 tbsp ghee | 3 tbsp ghee/butter
+- 1 each onions | 1 large onion, finely sliced
+- 0.25 g saffron | A pinch of saffron
+- 5 tbsp cumin | 5 tbsp cumin seeds
+- 0.5 g cloves | 5 cloves
+- 2 g cardamom | 5 cardamom pods (green)
+- 2 g cinnamon | 1 cinnamon stick
+- 500 g rice | 500g basmati rice
+- 1000 ml stock | 1 litre chicken or beef stock
+- 200 g peas | 200g frozen peas
+
+## tom-kerridge-mango-and-passion-fruit-pavlovas | Mango and Passion Fruit Pavlovas | 6 | 120 | dessert | | Meringue nests filled with cardamom cream and topped with mango and passion fruit.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-mango-and-passion-fruit-pavlovas
+- 4 each egg-whites | 4 large egg whites
+- 288 g sugar | 250g caster sugar; 3 tbsp caster sugar
+- 2 tsp cornstarch | 2 tsp cornflour
+- 1 tsp white-vinegar | 1 tsp white wine vinegar
+- 400 ml heavy-cream | 400ml double cream
+- 2.0 g vanilla | 1 vanilla pod, seeds scraped
+- 1 g cardamom | 1/2 tsp ground cardamom
+- 300 g greek-yogurt | 300ml greek yoghurt
+- 150 g mango | 150g canned mango pulp
+- 2 each mango | 2 ripe mangoes, deseeded and diced
+- 3 each passion-fruit | 3 large passion fruits
+- 4 tbsp coconut-flakes | 4 tbsp toasted coconut flakes to garnish
+- 2 tbsp pistachios | 2 tbsp finely chopped pistachios to garnish
+
+## tom-kerridge-garlic-and-coriander-naan-bread | Garlic and Coriander Naan Bread | 12 | 32 | side | | Quick yoghurt-dough naan brushed with garlic and coriander butter.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/garlic-and-coriander-naan-bread
+- 420 g flour | 420g self-raising flour; Extra flour for dusting
+- 1 tsp baking-powder | 1 tsp baking powder
+- 375 g plain-yogurt | 375g natural yoghurt
+- 130 g butter | 30g melted ghee/butter; 100g butter
+- 1.5 tsp salt | 1 1/2 tsp salt
+- 2 clove garlic | 2 cloves garlic, finely chopped
+- 2 tbsp cilantro | 2 tbsp fresh coriander, finely chopped
+
+## tom-kerridge-crispy-shallots | Crispy Shallots | 6 | 16 | side | | Thin shallot rings fried in seasoned flour until golden and crunchy.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-crispy-shallots
+- 4 each shallots | 4 banana shallots, sliced very thinly lengthways
+- 4 tbsp flour | 4 tbsp plain flour
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 2 tbsp vegetable-oil | Vegetable oil to shallow fry
+
+## tom-kerridge-creamy-celeriac-and-potato-mash | Creamy Celeriac and Potato Mash | 6 | 40 | side | | Buttery potato and celeriac mash with a little Dijon and nutmeg.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-creamy-celeriac-and-potato-mash
+- 1200 g potatoes | 1.2kg Maris Piper or King Edward potatoes, peeled and cut into 2.5cm chunks
+- 800 g celeriac | 800g celeriac, peeled and cut into 1cm chunks
+- 150 g butter | 150g butter
+- 150 ml milk | 150ml milk
+- 150 ml heavy-cream | 150ml double cream
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 1 tbsp dijon | 1 tbsp Dijon mustard
+- 1.5 g nutmeg | 1/4 nutmeg, finely grated
+
+## tom-kerridge-braised-kale-and-cavolo-nero | Braised Kale and Cavolo Nero | 6 | 15 | side | | Kale and cavolo nero braised quickly in stock with garlic and butter.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-braised-kale-and-cavolo-nero
+- 2 tbsp olive-oil | 2 tbsp extra virgin olive oil
+- 50 g butter | 50g butter
+- 2 clove garlic | 2 cloves garlic, sliced
+- 300 g kale | 300g kale, roughly torn into 5cm pieces
+- 300 g kale | 300g cavolo nero, roughly chopped
+- 100 ml stock | 100ml good quality chicken stock
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-best-roast-potatoes | Best Roast Potatoes | 6 | 75 | side | | Crisp roast potatoes with garlic and rosemary.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-best-roast-potatoes
+- 1800 g potatoes | 8 large Maris Piper potatoes (1.8kg)
+- 80 ml vegetable-oil | 80ml vegetable oil
+- 4 clove garlic | 4 garlic cloves, peeled
+- 2 g rosemary | 2 sprigs rosemary
+- 0.25 tsp salt | Sea salt flakes to season
+
+## tom-kerridge-savoy-cabbage-wedges | Savoy Cabbage Wedges | 6 | 35 | side | | Savoy cabbage wedges charred in butter and finished in stock.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-savoy-cabbage-wedges
+- 750 g cabbage | 1 large Savoy cabbage (750g) cut into 6 even-sized wedges
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 80 g butter | 80g butter
+- 200 ml stock | 200ml chicken stock
+- 0.25 tsp salt | Salt and freshly ground pepper
+
+## tom-kerridge-salsa-verde | Salsa Verde | 6 | 8 | side | | A punchy green herb sauce with anchovy, capers and cornichons.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-salsa-verde
+- 120 ml olive-oil | 120ml extra virgin olive oil
+- 10 g mint | 1 handful mint leaves, finely chopped
+- 10 g basil | 1 handful basil leaves, finely chopped
+- 40 g parsley | 2 large handfuls of flat leaf parsley leaves, finely chopped
+- 3 tbsp tarragon | 3 tbsp tarragon leaves, finely chopped
+- 16.0 g anchovies | 4 anchovies, finely chopped
+- 4 each pickles | 4 cornichons, finely chopped
+- 2 tbsp capers | 2 tbsp baby capers
+- 1 tbsp dijon | 1 tbsp Dijon mustard
+- 2 tbsp red-wine-vinegar | 2 tbsp red wine vinegar
+- 0.25 tsp salt | Salt and freshly ground black pepper

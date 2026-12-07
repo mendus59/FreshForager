@@ -1664,3 +1664,182 @@ desc: A layered trifle of raspberry-cranberry jelly, Swiss roll, white chocolate
 - 3 tbsp raspberry liqueur | 3 tbsp raspberry liquor
 - 600 ml heavy cream | 600ml whipping cream
 - 20 g flaked almond | 20g flaked almonds, toasted
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-spiced-whole-carrots
+servings: 6
+minutes: 35
+meal: side
+desc: Whole carrots glazed in spiced butter with star anise, cinnamon, cardamom and juniper.
+- 200 g butter | 200g salted butter, cubed
+- 125 g sugar | 125g golden caster sugar
+- 2 g star anise | 4 star anise
+- 1 g cardamom | 4 cardamom pods, lightly crushed
+- 4 g cinnamon | 2 cinnamon sticks
+- 1 g clove | 4 cloves
+- 1 g juniper berry | 6 juniper berries
+- 400 ml vegetable stock | 400ml vegetable stock
+- 9 each carrot | 9 large carrots, peeled
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 0.25 tsp salt | Sea salt
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-cauliflower-cheese-with-butter-beans-and-mozzarella
+servings: 6
+minutes: 65
+meal: dinner
+desc: Curry-spiced cauliflower and butter beans in a cheddar and mozzarella sauce under crisp crumbs.
+- 800 g cauliflower | 800g cauliflower, broken into florets and leaves
+- 1.5 tsp curry powder | 1½ tsps medium curry powder
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 1 each shallot | 1 banana shallot, peeled and thinly sliced
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 60 g butter | 60g butter
+- 60 g all-purpose flour | 60g plain flour
+- 600 ml milk | 600ml whole milk
+- 150 ml creme fraiche | 150ml crème fraiche
+- 2 tsp wholegrain mustard | 2 tsp wholegrain mustard
+- 1.5 g nutmeg | ¼ of a nutmeg, finely grated
+- 125 g mozzarella | 125g mozzarella
+- 180 g cheddar | 180g mature Cheddar cheese, grated
+- 400 g butter bean | 400g butter beans (jar or tinned), drained
+- 50 g sourdough | 50g fresh sourdough breadcrumbs
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-best-red-cabbage-with-cranberry-sauce
+servings: 6
+minutes: 100
+meal: side
+desc: Quick braised red cabbage with caraway and red wine, served with an orange cranberry sauce.
+- 300 ml orange juice | 300ml orange juice
+- 213 g brown sugar | 200g soft light brown sugar + 1 tbsp light soft brown sugar
+- 400 g cranberry | 400g frozen cranberries
+- 2 g cinnamon | 1 cinnamon stick
+- 0.5 each orange | Zest of half a large orange
+- 800 g red cabbage | 800g red cabbage, finely shredded
+- 1 tsp salt | 2 tbsp sea salt flakes (for salting; mostly rinsed off)
+- 2 g caraway seed | 1 heaped tsp caraway seeds
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 100 ml red wine | 100ml red wine
+- 1 tbsp red wine vinegar | 1 tbsp red wine vinegar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pea-pilau-rice
+servings: 6
+minutes: 45
+meal: side
+desc: Golden basmati pilau with fried onion, whole spices, saffron and peas.
+- 3 tbsp ghee | 3 tbsp ghee/butter
+- 1 each onion | 1 large onion, finely sliced
+- 0.25 g saffron | A pinch of saffron
+- 5 tbsp cumin seed | 5 tbsp cumin seeds
+- 0.5 g clove | 5 cloves
+- 2 g cardamom | 5 cardamom pods (green)
+- 2 g cinnamon | 1 cinnamon stick
+- 500 g basmati rice | 500g basmati rice
+- 1000 ml stock | 1 litre chicken or beef stock
+- 200 g pea | 200g frozen peas
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mango-and-passion-fruit-pavlovas
+servings: 6
+minutes: 120
+meal: dessert
+desc: Meringue nests filled with cardamom cream and topped with mango and passion fruit.
+- 4 each egg white | 4 large egg whites
+- 288 g sugar | 250g caster sugar; 3 tbsp caster sugar
+- 2 tsp cornstarch | 2 tsp cornflour
+- 1 tsp white wine vinegar | 1 tsp white wine vinegar
+- 400 ml heavy cream | 400ml double cream
+- 1 each vanilla bean | 1 vanilla pod, seeds scraped
+- 1 g cardamom | 1/2 tsp ground cardamom
+- 300 g greek yogurt | 300ml greek yoghurt
+- 150 g mango | 150g canned mango pulp
+- 2 each mango | 2 ripe mangoes, deseeded and diced
+- 3 each passion fruit | 3 large passion fruits
+- 4 tbsp coconut flake | 4 tbsp toasted coconut flakes to garnish
+- 2 tbsp pistachio | 2 tbsp finely chopped pistachios to garnish
+
+### https://foodnetwork.co.uk/recipes/garlic-and-coriander-naan-bread
+servings: 12
+minutes: 32
+meal: side
+desc: Quick yoghurt-dough naan brushed with garlic and coriander butter.
+- 420 g self-rising flour | 420g self-raising flour; Extra flour for dusting
+- 1 tsp baking powder | 1 tsp baking powder
+- 375 g yogurt | 375g natural yoghurt
+- 130 g butter | 30g melted ghee/butter; 100g butter
+- 1.5 tsp salt | 1 1/2 tsp salt
+- 2 clove garlic | 2 cloves garlic, finely chopped
+- 2 tbsp cilantro | 2 tbsp fresh coriander, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crispy-shallots
+servings: 6
+minutes: 16
+meal: side
+desc: Thin shallot rings fried in seasoned flour until golden and crunchy.
+- 4 each shallot | 4 banana shallots, sliced very thinly lengthways
+- 4 tbsp all-purpose flour | 4 tbsp plain flour
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 1 each vegetable oil | Vegetable oil to shallow fry
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-creamy-celeriac-and-potato-mash
+servings: 6
+minutes: 40
+meal: side
+desc: Buttery potato and celeriac mash with a little Dijon and nutmeg.
+- 1200 g potato | 1.2kg Maris Piper or King Edward potatoes, peeled and cut into 2.5cm chunks
+- 800 g celeriac | 800g celeriac, peeled and cut into 1cm chunks
+- 150 g butter | 150g butter
+- 150 ml milk | 150ml milk
+- 150 ml heavy cream | 150ml double cream
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 1 tbsp dijon mustard | 1 tbsp Dijon mustard
+- 1.5 g nutmeg | 1/4 nutmeg, finely grated
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-braised-kale-and-cavolo-nero
+servings: 6
+minutes: 15
+meal: side
+desc: Kale and cavolo nero braised quickly in stock with garlic and butter.
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 50 g butter | 50g butter
+- 2 clove garlic | 2 cloves garlic, sliced
+- 300 g kale | 300g kale, roughly torn into 5cm pieces
+- 300 g cavolo nero | 300g cavolo nero, roughly chopped
+- 100 ml chicken stock | 100ml good quality chicken stock
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-best-roast-potatoes
+servings: 6
+minutes: 75
+meal: side
+desc: Crisp roast potatoes with garlic and rosemary.
+- 1800 g potato | 8 large Maris Piper potatoes (1.8kg)
+- 80 ml vegetable oil | 80ml vegetable oil
+- 4 clove garlic | 4 garlic cloves, peeled
+- 2 g rosemary | 2 sprigs rosemary
+- 0.25 tsp salt | Sea salt flakes to season
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-savoy-cabbage-wedges
+servings: 6
+minutes: 35
+meal: side
+desc: Savoy cabbage wedges charred in butter and finished in stock.
+- 750 g cabbage | 1 large Savoy cabbage (750g) cut into 6 even-sized wedges
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 80 g butter | 80g butter
+- 200 ml chicken stock | 200ml chicken stock
+- 0.25 tsp salt | Salt and freshly ground pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-salsa-verde
+servings: 6
+minutes: 8
+meal: side
+desc: A punchy green herb sauce with anchovy, capers and cornichons.
+- 120 ml olive oil | 120ml extra virgin olive oil
+- 10 g mint | 1 handful mint leaves, finely chopped
+- 10 g basil | 1 handful basil leaves, finely chopped
+- 40 g parsley | 2 large handfuls of flat leaf parsley leaves, finely chopped
+- 3 tbsp tarragon | 3 tbsp tarragon leaves, finely chopped
+- 4 each anchovy | 4 anchovies, finely chopped
+- 4 each cornichon | 4 cornichons, finely chopped
+- 2 tbsp caper | 2 tbsp baby capers
+- 1 tbsp dijon mustard | 1 tbsp Dijon mustard
+- 2 tbsp red wine vinegar | 2 tbsp red wine vinegar
+- 0.25 tsp salt | Salt and freshly ground black pepper
