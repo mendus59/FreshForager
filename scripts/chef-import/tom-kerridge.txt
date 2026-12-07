@@ -2209,3 +2209,125 @@ desc: A lemon, almond and polenta cake soaked in rosemary syrup.
 - 2 tsp baking powder | 2 tsp baking powder
 - 300 ml heavy cream | 300ml double cream
 - 2 tbsp powdered sugar | 2 tbsp icing sugar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-radicchio-and-spinach-salad
+servings: 6
+minutes: 10
+meal: side
+desc: Bitter radicchio and baby spinach with a honey-mustard dressing and toasted pine nuts.
+- 1 each radicchio | ½ red or pink radicchio; ½ castelfranco radicchio
+- 100 g spinach | 100g baby spinach
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 2 tbsp white wine vinegar | 2 tbsp white wine vinegar
+- 1 tsp dijon mustard | 1 heaped tsp Dijon mustard
+- 1 tsp honey | 1 tsp honey
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 40 g pine nut | 40g toasted pine nuts
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mushroom-and-aubergine-cannelloni
+servings: 6
+minutes: 110
+meal: dinner
+desc: Pasta sheets rolled around aubergine and mushroom, baked in tomato and a cheesy white sauce.
+- 5 tbsp olive oil | 3 tbsp olive oil; 2 tbsp olive oil
+- 2 each onion | 2 onions, diced
+- 6 clove garlic | 4 cloves garlic, chopped; 2 cloves garlic, thinly sliced
+- 1100 g mushroom | 600g portobello mushrooms, cut into large dice; 500g chestnut mushrooms, thickly sliced
+- 500 g eggplant | 500g aubergines, cut into large dice
+- 3 tbsp tomato paste | 3 tbsp umami paste
+- 2 tbsp oregano | 2 tbsp fresh oregano leaves, roughly chopped
+- 1 tbsp rosemary | 1 tbsp fresh rosemary leaves, finely chopped
+- 800 g chopped tomato | 2 x 400ml cans chopped tomatoes
+- 200 g ricotta | 200g soft ricotta cheese
+- 70 g breadcrumb | 70g fresh breadcrumbs
+- 250 g pasta | 10-12 fresh pasta sheets
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 110 g butter | 50g butter; 60g butter
+- 1.5 tbsp thyme | 1-2 tbsp thyme leaves
+- 200 ml white wine | 200ml white wine
+- 60 g all-purpose flour | 60g plain flour
+- 750 ml milk | 750ml whole milk
+- 1 tbsp wholegrain mustard | 1 tbsp wholegrain mustard
+- 3 g nutmeg | ½ nutmeg, grated
+- 125 g mozzarella | 125g mozzarella balls, diced
+- 65 g parmesan | 40g parmesan, grated; Extra 25g grated parmesan to sprinkle over the top
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-extra-special-garlic-bread
+servings: 6
+minutes: 65
+meal: side
+desc: Ciabatta spread with roasted garlic, herb and parmesan butter.
+- 10 clove garlic | 1 head of garlic
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 400 g ciabatta | 1 large (400g) ciabatta loaf, cut in half lengthways
+- 150 g butter | 150g softened butter
+- 50 g parmesan | 50g parmesan, finely grated
+- 1 tbsp thyme | 1 tbsp thyme leaves, chopped
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, finely chopped
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-churros-with-salted-caramel-and-chocolate-sauce
+servings: 6
+minutes: 23
+meal: dessert
+desc: Cinnamon-sugar churros with a salted caramel chocolate dipping sauce.
+- 500 g all-purpose flour | 500g plain flour
+- 2 tsp baking powder | 2 tsp baking powder
+- 1 tsp salt | Pinch of salt; Pinch of salt; ½ tsp sea salt flakes
+- 2 tsp vanilla extract | 2 tsp vanilla extract
+- 168 g butter | 120ml melted butter; 60g butter
+- 1 each vegetable oil | Vegetable oil for deep frying
+- 370 g sugar | 250g caster sugar; 120g light muscovado sugar
+- 2 tsp cinnamon | 2 tsp ground cinnamon
+- 500 ml heavy cream | 250ml double cream; 250ml whipped double cream
+- 80 g dark chocolate | 80g dark chocolate chips
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pink-pickled-onions
+servings: 6
+minutes: 45
+meal: side
+desc: Quick lime and cumin pickled red onions that turn bright pink.
+- 3 each red onion | 3 small red onions, finely sliced
+- 0.5 tsp cumin seed | ½ tsp cumin seeds
+- 3 each lime | Juice of 3 limes
+- 0.25 tsp salt | Salt to season
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-slow-cooked-beef-brisket
+servings: 8
+minutes: 255
+meal: dinner
+desc: Brisket slow-cooked in a smoky three-chilli sauce until it pulls apart.
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 2500 g beef brisket | 2.5kg piece of beef brisket, cut into 6 equal size pieces
+- 2 each onion | 2 large onions, peeled and each half cut into quarters
+- 6 clove garlic | 6 garlic cloves, peeled and halved
+- 1 tsp cumin seed | 1 tsp cumin seeds
+- 2 tsp smoked paprika | 2 tsp hot smoked paprika
+- 50 g dried chili | 3 dried guajillo chillies; 2 dried ancho chillies; 6 dried chipotle chillies (stems and seeds removed)
+- 400 g chopped tomato | 400g can chopped tomatoes
+- 1000 ml beef stock | 1 litre beef stock
+- 2 tsp dried oregano | 2 tsp Mexican oregano
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pineapple-salsa
+servings: 6
+minutes: 5
+meal: side
+desc: Pineapple salsa with lime, jalapeño and coriander.
+- 500 g pineapple | 500g ripe pineapple, peeled and diced
+- 1 each jalapeno | 1 large green jalapeno, deseeded and finely diced
+- 1 each lime | Juice of 1 lime
+- 2 tbsp cilantro | 2 tbsp fresh coriander, finely chopped
+- 0.25 tsp salt | Sea salt flakes
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-red-and-white-slaw
+servings: 6
+minutes: 5
+meal: side
+desc: A mayo-free red and white cabbage slaw with coriander, olive oil and lemon.
+- 400 g cabbage | ½ small white cabbage, finely shredded
+- 400 g red cabbage | ½ small red cabbage, finely shredded
+- 3 tbsp cilantro | 3 tbsp fresh coriander, roughly chopped
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 1 each lemon | Juice of 1 lemon
+- 0.25 tsp salt | Salt and freshly ground black pepper
