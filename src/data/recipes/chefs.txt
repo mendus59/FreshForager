@@ -4074,6 +4074,51 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-perfe
 - 5 g basil | 1 x bunch of herbs (basil, tarragon)
 - 5 g tarragon | 1 x bunch of herbs (basil, tarragon)
 
+## michel-roux-jr-raspberry-frangipane-tart | Raspberry Frangipane Tart | 8 | 140 | dessert | | A buttery almond tart layered with raspberry jam and fresh raspberries.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-raspberry-frangipane-tart
+- 350 g butter | 150g soft butter + 200g soft butter
+- 290 g sugar | 90g sugar + 200g sugar
+- 6 each eggs | 2 x eggs + 4 x eggs
+- 0.25 tsp salt | Salt
+- 256 g flour | 240g flour + 2 tablespoons of flour
+- 275 g almond-flour | 75g ground almonds + 200g ground almonds
+- 15 ml sake | Generous splash of dark rum
+- 3 tbsp jam | 3 tablespoons of raspberry jam
+- 250 g raspberries | 250g raspberries
+
+## michel-roux-jr-roast-chicken-with-herb-butter | Roast Chicken with Herb Butter | 4 | 90 | dinner | | A family roast chicken with herb butter under the skin, cooked over new potatoes.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-roast-chicken-with-herb-butter
+- 750 g potatoes | 750g new potatoes
+- 10 clove garlic | 1 x head of garlic
+- 100 g butter | 100g lemon and herb butter (pre made)
+- 2.5 tbsp panko | 2-3 tablespoons of dried breadcrumbs
+- 1100 g chicken-thigh | 1.8kg whole chicken (meat estimated at 60%)
+- 0.25 tsp salt | Salt
+- 0.25 tsp black-pepper | Pepper
+- 1 tbsp olive-oil | Olive oil
+- 100 ml white-wine | 100ml white wine
+- 120 ml stock | 120ml chicken stock
+
+## michel-roux-jr-steak-hache | Steak Haché | 2 | 15 | dinner | | Seared beef patties with caramelised onion and a fried egg, served with a lamb's lettuce salad.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-steak-hache
+- 2 tbsp vegetable-oil | 2 tablespoons of vegetable oil
+- 1 tbsp butter | 1 tablespoon of butter
+- 1 each onions | 1 x large onion
+- 0.25 tsp salt | Salt
+- 0.25 tsp black-pepper | Pepper
+- 1 tsp sugar | 1 teaspoon of sugar
+- 2.25 tsp red-wine-vinegar | 2 teaspoons of red wine vinegar; Splash of red wine vinegar
+- 320 g ground-beef | 2 x 160g minced beef patties
+- 2 each eggs | 2 x large free range eggs
+- 1 tsp dijon | Teaspoon of Honey Dijon mustard
+- 3 tbsp olive-oil | 3 x tablespoons of extra virgin olive oil
+- 8 each pickles | 8 x cornichons, finely chopped
+- 1.5 tbsp chives | 1-2 tablespoons of chives, finely chopped
+- 60 g arugula | 2 x large handfuls of mache
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

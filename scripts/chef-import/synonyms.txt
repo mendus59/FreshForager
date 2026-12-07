@@ -592,3 +592,6 @@ hazelnut oil = olive-oil
 mixed greens = lettuce
 dandelion green = arugula
 escarole = endive
+mache = arugula
+honey dijon mustard = dijon
+chicken = chicken-thigh

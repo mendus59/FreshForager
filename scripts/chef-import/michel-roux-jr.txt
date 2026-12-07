@@ -1367,3 +1367,54 @@ desc: A big composed salad of mixed leaves, vegetables, chickpeas and garlic cro
 - 150 g cherry tomato | 1 x handful of cherry tomatoes
 - 5 g basil | 1 x bunch of herbs (basil, tarragon)
 - 5 g tarragon | 1 x bunch of herbs (basil, tarragon)
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-raspberry-frangipane-tart
+servings: 8
+minutes: 140
+meal: dessert
+desc: A buttery almond tart layered with raspberry jam and fresh raspberries.
+- 350 g butter | 150g soft butter + 200g soft butter
+- 290 g sugar | 90g sugar + 200g sugar
+- 6 each egg | 2 x eggs + 4 x eggs
+- 0.25 tsp salt | Salt
+- 256 g flour | 240g flour + 2 tablespoons of flour
+- 275 g ground almond | 75g ground almonds + 200g ground almonds
+- 15 ml dark rum | Generous splash of dark rum
+- 3 tbsp raspberry jam | 3 tablespoons of raspberry jam
+- 250 g raspberry | 250g raspberries
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-roast-chicken-with-herb-butter
+servings: 4
+minutes: 90
+meal: dinner
+desc: A family roast chicken with herb butter under the skin, cooked over new potatoes.
+- 750 g potato | 750g new potatoes
+- 10 clove garlic | 1 x head of garlic
+- 100 g butter | 100g lemon and herb butter (pre made)
+- 2.5 tbsp breadcrumb | 2-3 tablespoons of dried breadcrumbs
+- 1100 g chicken | 1.8kg whole chicken (meat estimated at 60%)
+- 0.25 tsp salt | Salt
+- 0.25 tsp black pepper | Pepper
+- 1 tbsp olive oil | Olive oil
+- 100 ml white wine | 100ml white wine
+- 120 ml chicken stock | 120ml chicken stock
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-steak-hache
+servings: 2
+minutes: 15
+meal: dinner
+desc: Seared beef patties with caramelised onion and a fried egg, served with a lamb's lettuce salad.
+- 2 tbsp vegetable oil | 2 tablespoons of vegetable oil
+- 1 tbsp butter | 1 tablespoon of butter
+- 1 each onion | 1 x large onion
+- 0.25 tsp salt | Salt
+- 0.25 tsp black pepper | Pepper
+- 1 tsp sugar | 1 teaspoon of sugar
+- 2.25 tsp red wine vinegar | 2 teaspoons of red wine vinegar; Splash of red wine vinegar
+- 320 g ground beef | 2 x 160g minced beef patties
+- 2 each egg | 2 x large free range eggs
+- 1 tsp honey dijon mustard | Teaspoon of Honey Dijon mustard
+- 3 tbsp extra virgin olive oil | 3 x tablespoons of extra virgin olive oil
+- 8 each cornichon | 8 x cornichons, finely chopped
+- 1.5 tbsp chive | 1-2 tablespoons of chives, finely chopped
+- 60 g mache | 2 x large handfuls of mache
