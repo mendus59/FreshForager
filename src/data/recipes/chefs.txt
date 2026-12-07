@@ -3130,6 +3130,74 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st
 - 1 each egg-whites | 1 egg white
 - 1 tsp lemon | Lemon juice
 
+## marcus-wareing-steak-pintxos-with-green-olive-sauce | Steak Pintxos with Green Olive Sauce | 2 | 25 | snack,lunch | | Seared steak on toasted bread with green olive sauce, finished with skewered pickles and chillies.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-steak-pintxos-with-green-olive-sauce
+- 4 tbsp olive-oil | 2 tbsp olive oil; 2 tbsp of olive oil
+- 400 g steak | 2 beef steaks (estimated at 200g each)
+- 20 g butter | 2 knobs of butter
+- 100 g sourdough | 2 slices of rustic bread
+- 75.0 g red-onion | 1/2 red onion, diced
+- 150 g olives | 150g green olives, pitted; Olives, pitted
+- 0.25 tsp chili-flakes | Chilli flakes
+- 1 tsp red-wine-vinegar | Splash of red wine vinegar
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 2 g parsley | Sprig of parsley
+- 2 g mint | Sprig of mint
+- 2 g cilantro | Sprig of coriander
+- 30 g pickles | Pickles
+- 20 g chiles | Chillies
+
+## marcus-wareing-spanish-tortilla-with-alioli | Spanish Tortilla with Alioli | 6 | 70 | lunch,dinner | | A thick Spanish potato and pepper omelette served with a garlicky egg-yolk alioli.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-spanish-tortilla-with-alioli
+- 2 each onions | 2 white onions, peeled and finely sliced
+- 4 tbsp olive-oil | 250ml of olive oil (mostly for confit and alioli; counted at 4 tbsp)
+- 650 g potatoes | 3 potatoes (650g) peeled and finely sliced
+- 300 g green-bell-pepper | 2 green romero peppers
+- 15 g chiles | 1 red chilli
+- 8 each eggs | 8 large eggs
+- 20 g parmesan | Hard cheese, finely grated
+- 1 tsp oregano | Dried herbs
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 2 clove garlic | 2 garlic cloves
+- 2 each eggs | 2 egg yolks
+- 1 tsp dijon | 1 tsp Dijon mustard
+
+## marcus-wareing-chargrilled-squid-with-courgettes-white-beans-and-lemon | Chargrilled Squid with Courgettes, White Beans and Lemon Dressing | 4 | 30 | lunch,dinner | | Chargrilled squid on courgettes and white beans with a bright lemon dressing.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-chargrilled-squid-with-courgettes-white-beans-and-lemon-dressing
+- 2 each lemon | 2 lemons, zested and juiced
+- 5 tbsp olive-oil | 4 tbsp extra virgin olive oil, plus extra for drizzling
+- 1 tsp black-pepper | Mixed peppercorns, crushed
+- 2 clove garlic | 2 garlic cloves, finely grated
+- 0.5 tsp fennel-seed | Pastis or ½ tsp fennel seeds, toasted and finely crushed
+- 500 g squid | 5 squid tubes, cleaned
+- 400 g zucchini | 2 courgettes, cut into 5 mm-thick diagonal slices
+- 400 g white-beans | 400g white beans, drained
+- 2 each shallots | Spring onions, chopped or 2 shallots, finely diced
+- 2 tbsp parsley | 2 tbsp chopped flat-leaf parsley
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## marcus-wareing-whole-roasted-john-dory-with-potato-salad | Whole Roasted John Dory with Potato Salad | 4 | 40 | dinner | | Whole John Dory cooked over fire with fennel and lemon, served with a tangy potato salad.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-whole-roasted-john-dory-with-potato-salad
+- 2 each fennel | 2 fennel, with fronds and roots
+- 4 clove garlic | 4 garlic cloves
+- 2 g rosemary | Sprig of rosemary
+- 1 tbsp ghee | Pork Fat or Olive Oil
+- 500 g cod | 1 John Dory, gutted (fillets estimated at 500g)
+- 2 each lemon | 2 lemons, one sliced into rounds and one cut into wedges
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 800 g potatoes | 800g cooked potatoes, quartered
+- 40 g pickles | Handful of gherkins, chopped
+- 2 tsp capers | 2 tsp capers
+- 3 tbsp mayonnaise | 2-4 tbsp mayonnaise (to taste)
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/

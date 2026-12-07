@@ -301,3 +301,79 @@ desc: Courgette flowers filled with a light prawn mousse, steamed and served on 
 - 200 g prawn | 200g raw tiger prawns, peeled and deveined
 - 1 each egg white | 1 egg white
 - 1 tsp lemon juice | Lemon juice
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-steak-pintxos-with-green-olive-sauce
+servings: 2
+minutes: 25
+meal: snack,lunch
+desc: Seared steak on toasted bread with green olive sauce, finished with skewered pickles and chillies.
+- 4 tbsp olive oil | 2 tbsp olive oil; 2 tbsp of olive oil
+- 400 g steak | 2 beef steaks (estimated at 200g each)
+- 20 g butter | 2 knobs of butter
+- 100 g sourdough | 2 slices of rustic bread
+- 0.5 each red onion | 1/2 red onion, diced
+- 150 g green olive | 150g green olives, pitted; Olives, pitted
+- 0.25 tsp chili flake | Chilli flakes
+- 1 tsp red wine vinegar | Splash of red wine vinegar
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 2 g parsley | Sprig of parsley
+- 2 g mint | Sprig of mint
+- 2 g cilantro | Sprig of coriander
+- 30 g pickle | Pickles
+- 20 g chiles | Chillies
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-spanish-tortilla-with-alioli
+servings: 6
+minutes: 70
+meal: lunch,dinner
+desc: A thick Spanish potato and pepper omelette served with a garlicky egg-yolk alioli.
+- 2 each onion | 2 white onions, peeled and finely sliced
+- 4 tbsp olive oil | 250ml of olive oil (mostly for confit and alioli; counted at 4 tbsp)
+- 650 g potato | 3 potatoes (650g) peeled and finely sliced
+- 300 g green bell pepper | 2 green romero peppers
+- 15 g chiles | 1 red chilli
+- 8 each egg | 8 large eggs
+- 20 g parmesan | Hard cheese, finely grated
+- 1 tsp oregano | Dried herbs
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 2 clove garlic | 2 garlic cloves
+- 2 each egg yolk | 2 egg yolks
+- 1 tsp dijon mustard | 1 tsp Dijon mustard
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-chargrilled-squid-with-courgettes-white-beans-and-lemon-dressing
+servings: 4
+minutes: 30
+meal: lunch,dinner
+desc: Chargrilled squid on courgettes and white beans with a bright lemon dressing.
+- 2 each lemon | 2 lemons, zested and juiced
+- 5 tbsp olive oil | 4 tbsp extra virgin olive oil, plus extra for drizzling
+- 1 tsp black peppercorn | Mixed peppercorns, crushed
+- 2 clove garlic | 2 garlic cloves, finely grated
+- 0.5 tsp fennel seed | Pastis or ½ tsp fennel seeds, toasted and finely crushed
+- 500 g squid | 5 squid tubes, cleaned
+- 400 g zucchini | 2 courgettes, cut into 5 mm-thick diagonal slices
+- 400 g white bean | 400g white beans, drained
+- 2 each shallot | Spring onions, chopped or 2 shallots, finely diced
+- 2 tbsp parsley | 2 tbsp chopped flat-leaf parsley
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-whole-roasted-john-dory-with-potato-salad
+servings: 4
+minutes: 40
+meal: dinner
+desc: Whole John Dory cooked over fire with fennel and lemon, served with a tangy potato salad.
+- 2 each fennel | 2 fennel, with fronds and roots
+- 4 clove garlic | 4 garlic cloves
+- 2 g rosemary | Sprig of rosemary
+- 1 tbsp pork fat | Pork Fat or Olive Oil
+- 500 g john dory | 1 John Dory, gutted (fillets estimated at 500g)
+- 2 each lemon | 2 lemons, one sliced into rounds and one cut into wedges
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 800 g potato | 800g cooked potatoes, quartered
+- 40 g pickle | Handful of gherkins, chopped
+- 2 tsp caper | 2 tsp capers
+- 3 tbsp mayonnaise | 2-4 tbsp mayonnaise (to taste)
