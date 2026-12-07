@@ -3500,6 +3500,56 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-roast
 - 700 g potatoes | 6 even-sized medium potatoes (about 700g)
 - 2 tbsp canola-oil | 2 tbsp rapeseed oil
 
+## michel-roux-jr-pear-and-plum-crumble | Pear and Plum Crumble | 6 | 45 | dessert | | Pears and plums simmered with vanilla and port under a crunchy oat and pecan crumble.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-pear-and-plum-crumble
+- 600 g plums | 600g plums halved and de-stoned- approx. 6 plums
+- 500 g pears | 500g pears, peeled, cored and roughly chopped- approx. 3 large pears
+- 2 tsp vanilla | 2 sticks vanilla, split and seeds removed
+- 100 g sugar | 100g sugar
+- 100 ml red-wine | 100ml port
+- 75 g butter | 75g cold butter, cubed
+- 100 g flour | 100g self-raising flour
+- 50 g oats | 50g rolled oats
+- 60 g pecans | 60g pecan nuts, chopped
+- 100 g brown-sugar | 100g demerara sugar
+
+## michel-roux-jr-baked-apples-in-puff-pastry | Baked Apples in Puff Pastry | 2 | 30 | dessert | | Cox apples stuffed with prunes, sultanas, orange zest and cinnamon, wrapped in puff pastry strips and baked.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-baked-apples-in-puff-pastry
+- 60.0 g prunes | 6 prunes
+- 20 g raisins | 20g sultanas
+- 2 tbsp brown-sugar | 2 tbsp course demerara sugar
+- 1 each orange | Finely grated zest of 1 orange
+- 0.5 tsp cinnamon | 1/2 tsp cinnamon
+- 2 each apples | 2 cox apples
+- 120 g flour | 2 strips puff pastry 2cm x 32cm
+- 1 each eggs | 1 egg, beaten
+- 1 tbsp butter | 2 small knobs of butter
+
+## michel-roux-jr-watercress-soup-with-poached-egg | Watercress Soup with Poached Egg | 4 | 35 | lunch,dinner | | A silky watercress and potato soup topped with a soft poached egg.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-watercress-soup-with-poached-egg
+- 1 each onions | 1 medium onion, roughly chopped
+- 1 each celery | 1 celery stick, roughly chopped
+- 300 g potatoes | 300g of potatoes, peeled and diced
+- 200 g butter | 200g butter
+- 250 g watercress | 250g watercress
+- 0.5 each lemon | 1/2 lemon, juiced
+- 4 each eggs | 4 large eggs
+- 1 tbsp olive-oil | Heat 1 tbsp olive oil in a saucepan over a medium heat.
+
+## michel-roux-jr-smoked-duck-burger-with-girolle-mushrooms | Smoked Duck Burger with Girolle Mushrooms | 2 | 30 | dinner | | Duck burgers with a molten cheese center, smoked duck rashers and buttery wild mushrooms in brioche buns.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-smoked-duck-burger-with-girolle-mushrooms
+- 500 g duck | 2 large duck breasts with skin, or 400g duck breast minced with the fat; 1 smoked duck breast
+- 100 g brie | 100g Vacherin or Tunworth cheese
+- 25 g butter | 25g butter
+- 250 g chanterelles | 250g girolle or mixed wild mushrooms
+- 2 each english-muffins | 2 good quality brioche buns
+- 2 tsp dijon | 2 tsp Dijon mustard
+- 20 g lettuce | Few leaves of your favourite lettuce
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

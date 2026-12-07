@@ -721,3 +721,61 @@ desc: Flattened roast chicken with garlic rosemary butter and crisp rosemary pan
 - 3 tbsp olive oil | 1 tablespoon olive oil; 2 tbsp olive oil
 - 700 g potato | 6 even-sized medium potatoes (about 700g)
 - 2 tbsp canola oil | 2 tbsp rapeseed oil
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-pear-and-plum-crumble
+servings: 6
+minutes: 45
+meal: dessert
+desc: Pears and plums simmered with vanilla and port under a crunchy oat and pecan crumble.
+- 600 g plum | 600g plums halved and de-stoned- approx. 6 plums
+- 500 g pear | 500g pears, peeled, cored and roughly chopped- approx. 3 large pears
+- 2 tsp vanilla extract | 2 sticks vanilla, split and seeds removed
+- 100 g sugar | 100g sugar
+- 100 ml port | 100ml port
+- 75 g butter | 75g cold butter, cubed
+- 100 g flour | 100g self-raising flour
+- 50 g oats | 50g rolled oats
+- 60 g pecan | 60g pecan nuts, chopped
+- 100 g brown sugar | 100g demerara sugar
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-baked-apples-in-puff-pastry
+servings: 2
+minutes: 30
+meal: dessert
+desc: Cox apples stuffed with prunes, sultanas, orange zest and cinnamon, wrapped in puff pastry strips and baked.
+- 6 each prune | 6 prunes
+- 20 g raisin | 20g sultanas
+- 2 tbsp brown sugar | 2 tbsp course demerara sugar
+- 1 each orange | Finely grated zest of 1 orange
+- 0.5 tsp cinnamon | 1/2 tsp cinnamon
+- 2 each apple | 2 cox apples
+- 120 g puff pastry | 2 strips puff pastry 2cm x 32cm
+- 1 each egg | 1 egg, beaten
+- 1 tbsp butter | 2 small knobs of butter
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-watercress-soup-with-poached-egg
+servings: 4
+minutes: 35
+meal: lunch,dinner
+desc: A silky watercress and potato soup topped with a soft poached egg.
+- 1 each onion | 1 medium onion, roughly chopped
+- 1 each celery | 1 celery stick, roughly chopped
+- 300 g potato | 300g of potatoes, peeled and diced
+- 200 g butter | 200g butter
+- 250 g watercress | 250g watercress
+- 0.5 each lemon | 1/2 lemon, juiced
+- 4 each egg | 4 large eggs
+- 1 tbsp olive oil | Heat 1 tbsp olive oil in a saucepan over a medium heat.
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-smoked-duck-burger-with-girolle-mushrooms
+servings: 2
+minutes: 30
+meal: dinner
+desc: Duck burgers with a molten cheese center, smoked duck rashers and buttery wild mushrooms in brioche buns.
+- 500 g duck | 2 large duck breasts with skin, or 400g duck breast minced with the fat; 1 smoked duck breast
+- 100 g brie | 100g Vacherin or Tunworth cheese
+- 25 g butter | 25g butter
+- 250 g chanterelles | 250g girolle or mixed wild mushrooms
+- 2 each burger bun | 2 good quality brioche buns
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 20 g lettuce | Few leaves of your favourite lettuce
