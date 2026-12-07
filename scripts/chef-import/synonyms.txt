@@ -493,3 +493,7 @@ roasted red pepper = bell-pepper
 gouda = swiss-cheese
 white bread = whole-wheat-bread
 brioche = whole-wheat-bread
+mostarda = jam
+breakfast sausage = italian-sausage
+wakame = kelp
+dulse = kelp

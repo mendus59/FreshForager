@@ -330,3 +330,81 @@ desc: Seared hanger steak and charred cactus in blue corn tortillas with pico de
 - 1 each avocado | 1 avocado, sliced thick
 - 4 each corn tortilla | 4 blue corn tortillas
 - 4 tbsp sour cream | Mexican crema or sour cream
+
+### https://www.gordonramsay.com/gr/recipes/portuguesebifana/
+servings: 2
+minutes: 50
+meal: lunch,dinner
+desc: A Portuguese-style pork sandwich with mostarda, grilled peppers and onion, prosciutto and sheep's cheese.
+- 200 g pork chop | 1 thinly sliced pork chop
+- 3 tbsp mostarda | 3 tablespoons mostarda
+- 2 clove garlic | 2 cloves garlic, thinly sliced
+- 3 tbsp olive oil | Olive oil
+- 1 tbsp smoked paprika | 1 tablespoon smoked paprika
+- 400 g sourdough | 1 large loaf crusty bread, ends trimmed and sliced in half lengthwise
+- 0.25 tsp salt | Kosher salt
+- 1 each bell pepper | 1 large red bell pepper, thickly sliced
+- 1 each red onion | 1 red onion, thickly sliced
+- 2 each chiles | 2 chiles, preferably 1 red and 1 green, sliced
+- 0.5 cup cilantro | ½ cup chopped cilantro
+- 0.5 each lemon | ½ lemon
+- 2 slice prosciutto | 2 slices prosciutto
+- 150 g pecorino | 1 ball semi-hard sheep's cheese, sliced ½-inch thick
+- 1 tbsp yellow mustard | Yellow mustard
+- 30 g arugula | Arugula
+
+### https://www.gordonramsay.com/gr/recipes/lobsterblt/
+servings: 1
+minutes: 60
+meal: lunch
+desc: A lobster, bacon, egg and tomato sandwich with seaweed butter and seaweed mayo.
+- 30 g butter | ½ cup (115g) unsalted butter, room temperature (seaweed butter; about a quarter used)
+- 4 tbsp seaweed | 2 tablespoons edible seaweed, such as red wakame or dulse, rehydrated and chopped
+- 2 tbsp tarragon | 2 tablespoons tarragon leaves, finely chopped
+- 1 each lemon | zest of 1 lemon
+- 1 clove garlic | 1 teaspoon minced garlic
+- 1 tsp smoked paprika | 1 teaspoon smoked paprika
+- 0.25 tsp salt | ¼ teaspoon salt
+- 120 g bacon | 4 slices extra thick-cut bacon
+- 2 each egg | 2 eggs
+- 150 g lobster | 1 whole lobster, blanched and meat removed in-tact
+- 0.5 each avocado | ½ avocado, pit removed
+- 1 each onion | 1 yellow onion, sliced into ½-inch rounds
+- 2 slice whole-wheat bread | 2 slices artisanal bread
+- 1 tbsp mayonnaise | 1 tablespoon mayonnaise
+- 1 each tomato | 1 large heirloom tomato, sliced into ½-inch rounds
+- 20 g little gem lettuce | Baby gem lettuce leaves
+
+### https://www.gordonramsay.com/gr/recipes/mushroomtoast/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: Toast topped with garlic-thyme creamed mushrooms, dressed arugula and a soft poached egg.
+- 2 tbsp butter | 2 tablespoons unsalted butter, more as needed
+- 1 tbsp olive oil | Olive oil
+- 227 g mushroom | 8 ounces mushrooms, ends trimmed and sliced into even pieces
+- 3 clove garlic | 3 cloves garlic, smashed
+- 3 g thyme | 3 large sprigs of thyme
+- 2 tbsp shallot | ½ shallot, finely minced, about 2 tablespoons
+- 0.25 tsp salt | Kosher salt and freshly ground black pepper
+- 1 tsp sherry vinegar | Sherry vinegar
+- 3 tbsp creme fraiche | 3 tablespoons crème fraîche
+- 120 g sourdough | 2 thick slices sourdough or country bread, toasted in a pan with butter
+- 30 g arugula | Handful of arugula, tossed with olive oil, lemon juice and salt
+- 2 each egg | 2 soft-poached eggs, topped with flaky salt and black pepper
+
+### https://www.gordonramsay.com/gr/recipes/rootvegetablehashbrown/
+servings: 2
+minutes: 30
+meal: breakfast
+desc: A skillet hash of crisp potatoes, beets and breakfast sausage topped with fried eggs and herbs.
+- 1 each red onion | 1 small red onion, sliced
+- 150 g breakfast sausage | 3 pork breakfast sausage, sliced into rounds
+- 2 tbsp olive oil | Olive oil
+- 2 each potato | 2 new potatoes (or other medium waxy potato), sliced thinly into half moons
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 3 each beet | 3 small beets (preferably both golden and red), cooked, sliced into ½-inch rounds
+- 1 tbsp butter | Unsalted butter
+- 1 tbsp dill | 1 tablespoon finely chopped dill
+- 1 tbsp chive | 1 tablespoon finely chopped chives
+- 2 each egg | 2 eggs
