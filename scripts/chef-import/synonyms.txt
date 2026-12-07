@@ -554,3 +554,4 @@ chili paste = chili-powder
 croissant = flour
 galangal = ginger
 old bay = paprika
+sea urchin = scallops

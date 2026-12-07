@@ -1493,3 +1493,80 @@ desc: Soft scrambled eggs finished with crème fraîche and topped with a fresh 
 - 2 each tomato | 2 Roma Tomatoes
 - 0.5 each red onion | 1/2 Red Onion
 - 1 each serrano | 1 Serrano Pepper
+
+### https://www.gordonramsay.com/gr/recipes/sea-urchin/
+servings: 2
+minutes: 10
+meal: breakfast
+desc: Soft scrambled eggs folded with sea urchin and served back in the shell with sea asparagus.
+- 5 each egg | 4-6 Eggs
+- 60 g sea urchin | 4-6 Slices of Sea Urchin
+- 15 g sea bean | 1 Sea Asparagus (substitute with thin haricots verts)
+- 0.25 tsp black pepper | Tasmanian Pepper Berries (substitute with Chinese Szechwan Peppercorn)
+- 0.25 each lemon | Lemon
+- 2 tbsp butter | Butter
+
+### https://www.gordonramsay.com/gr/recipes/bangers-and-mash-in-10-minutes/
+servings: 2
+minutes: 10
+meal: dinner
+desc: Quick pork sausages and buttery mash with a sticky balsamic red onion gravy.
+- 225 g sausage | 3 Pork Sausage
+- 450 g potato | 3 Peeled Potatoes, Chopped
+- 1 each red onion | 1 Red Onion, Sliced
+- 3 clove garlic | 3 Garlic Cloves
+- 10 g chives | 1 Bunch of Chives, Chopped
+- 1 g rosemary | 2. Rosemary Sprigs
+- 1 tsp sugar | 1 Teaspoon Sugar
+- 4 tbsp beef stock | 4 Tablespoons of Beef Stock (or other stock)
+- 2 tbsp olive oil | Olive Oil
+- 3 tbsp butter | Butter
+- 2 tsp worcestershire sauce | 2 Teaspoons of Worcestershire Sauce
+- 3 tbsp balsamic vinegar | 3 Tablespoons of Balsamic Vinegar
+- 1 tbsp mustard | 1 Tablespoon Grain Mustard
+- 0.25 tsp salt | Smoked Salt
+
+### https://www.gordonramsay.com/gr/recipes/steak-with-chimichurri-and-potatoes-from-ramsay-in-10-live/
+servings: 1
+minutes: 30
+meal: dinner
+desc: Seared sirloin with a herb and chili chimichurri, crisp sliced potatoes, mushrooms and vine tomatoes.
+- 200 g steak | 180g-200g Sirloin Steak
+- 2 tbsp olive oil | 2 Tablespoons of Olive Oil
+- 250 g potato | 10 New Potaoes (or whatever leftovers you have), thinly sliced
+- 100 g mushroom | 6 Whole Mushrooms
+- 4 each cherry tomato | 4-5 Small Vine Ripe Tomatoes
+- 3 each scallion | 3-4 Spring Onions Chopped
+- 1.5 clove garlic | 1 1/2 Garlic Cloves
+- 0.5 each red onion | 1 Red Onion, Thinly sliced
+- 15 g parsley | Handful of Parsley
+- 0.25 tsp salt | Salt
+- 0.25 tsp black pepper | Pepper
+- 1 tbsp butter | Butter
+- 5 g mint | A handful of Mint
+- 5 g basil | A handful of Basil
+- 1 each jalapeno | 1 Chili, sliced
+- 1 tbsp red wine vinegar | 1 Tablespoon Red Wine Vinegar
+- 1 tbsp honey | 1 Tablespoon of Honey
+- 0.25 each lemon | Lemon Zest
+
+### https://www.gordonramsay.com/gr/recipes/quick-butternut-squash-curry/
+servings: 2
+minutes: 15
+meal: dinner
+desc: A fast chicken curry with grated butternut squash, peas and coconut milk, served with quick charred flatbreads.
+- 400 g chicken breast | 2 Chicken Breasts, Diced
+- 400 g butternut squash | 1 Butternut Squash, peeled
+- 1 each red onion | 1 Red Onion
+- 10 g ginger | 1 inch of Ginger
+- 0.33 cup pea | 1/3 Cup of Peas
+- 1 cup canned tomato | 1 Cup of Canned Tomatoes
+- 1 cup coconut milk | 1 Cup Coconut Milk
+- 2.5 tsp curry powder | 2 1/2 Teaspoons of Curry Powder
+- 2 tbsp chicken stock | Chicken or Vegetable Stock
+- 1 each jalapeno | 1 Chili, Chopped
+- 0.5 cup spinach | 1/2 Cup of Spinach
+- 1 tbsp vegetable oil | Oil
+- 0.25 cup flour | 1/4 Cup Flour
+- 1 tsp salt | 1 Teaspoon Salt
+- 2 tbsp olive oil | 2 Tablespoons of Olive Oil
