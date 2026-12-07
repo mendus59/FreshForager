@@ -1,0 +1,211 @@
+{
+ "finishedAt": "2026-12-07T18:29:18+00:00",
+ "minutes": 3.2,
+ "dryRun": false,
+ "target": 300,
+ "added": 85,
+ "fetched": 192,
+ "totalImported": 5107,
+ "outcomes": {
+  "accepted": 85,
+  "unmapped": 72,
+  "no-recipe-data": 31,
+  "duplicate": 1,
+  "http-404": 1
+ },
+ "sites": {
+  "langdoncook": {
+   "tried": 190,
+   "accepted": 85,
+   "unmapped": 72,
+   "no-recipe-data": 31,
+   "duplicate": 1,
+   "http-404": 1
+  }
+ },
+ "addedBySite": {
+  "langdoncook": 85
+ },
+ "newIngredients": [
+  "burdock-root",
+  "granulated",
+  "sweet-cheese",
+  "oil-deep-frying",
+  "oil-butter",
+  "batter",
+  "sauce"
+ ],
+ "topUnmapped": [
+  [
+   "sichuan peppercorns",
+   3
+  ],
+  [
+   "chili bean paste",
+   2
+  ],
+  [
+   "soy",
+   2
+  ],
+  [
+   "chili bean sauce",
+   2
+  ],
+  [
+   "fresh fettucini",
+   2
+  ],
+  [
+   "dandelion petals",
+   2
+  ],
+  [
+   "1 cup (plus more, to taste) heavy cream",
+   1
+  ],
+  [
+   "sauce ingredients",
+   1
+  ],
+  [
+   "gochujiang",
+   1
+  ],
+  [
+   "loose cups bear s head fungus",
+   1
+  ],
+  [
+   "worcester sauce",
+   1
+  ],
+  [
+   "yuzu",
+   1
+  ],
+  [
+   "rice to accompany",
+   1
+  ],
+  [
+   "pickling spices",
+   1
+  ],
+  [
+   "2 cups or more, chicken stock",
+   1
+  ],
+  [
+   "chinese leafy green",
+   1
+  ],
+  [
+   "rub",
+   1
+  ],
+  [
+   "after dicing chicken",
+   1
+  ],
+  [
+   "mix the sauce in a small bowl",
+   1
+  ],
+  [
+   "add batter ingredients to marinated chicken and stir well in one direction",
+   1
+  ],
+  [
+   "peel and cut squash",
+   1
+  ],
+  [
+   "warm stock in a pot",
+   1
+  ],
+  [
+   "1 cup or more heavy cream",
+   1
+  ],
+  [
+   "warm stock just below simmer in a pot on stovetop",
+   1
+  ],
+  [
+   "1 cup or more chicken stock (or vegetable)",
+   1
+  ],
+  [
+   "parm",
+   1
+  ],
+  [
+   "maple blossoms",
+   1
+  ],
+  [
+   "szechuan peppercorns",
+   1
+  ],
+  [
+   "splash madiera",
+   1
+  ],
+  [
+   "white truffles",
+   1
+  ],
+  [
+   "knob butter",
+   1
+  ],
+  [
+   "***",
+   1
+  ],
+  [
+   "inch piece yellow rock sugar",
+   1
+  ],
+  [
+   "place food processor bowl and blade in freezer for 15 minutes if possible",
+   1
+  ],
+  [
+   "marinated bulgogi",
+   1
+  ],
+  [
+   "sized jar with lid",
+   1
+  ],
+  [
+   "rock or sea salt",
+   1
+  ],
+  [
+   "1 lb or more vegetables, such as string beans, slice carrot, daikon radish, etc.",
+   1
+  ],
+  [
+   "dissolve salt in boiling water and set aside to cool",
+   1
+  ],
+  [
+   "add pickling spices to jar and add cooled water cover and shake to mix",
+   1
+  ]
+ ],
+ "fetchErrors": {
+  "HTTP 404": 1
+ },
+ "hostsSkipped": [],
+ "settings": {
+  "minRating": 4.5,
+  "minRatingCount": 25,
+  "perRun": 150,
+  "maxFetchesPerRun": 1500,
+  "requireSteps": true
+ }
+}

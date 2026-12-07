@@ -1,0 +1,1126 @@
+# Recipes from Langdon Cook, added by scripts/ingest/ingest.py. Each links to its source.
+
+## langdoncook-khao-soi-with-chicken-and-chanterelles | Khao Soi with Chicken & Chanterelles | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/blog/
+- 425 g spice-blend | 1 can (4-oz) Penang curry paste
+- 15 g curry-powder | yellow curry powder (enough to fill 1/2 the empty curry paste can)
+- 3.5 tbsp fish-sauce | 3-4 tbsp fish sauce
+- 3 tbsp canola-oil | 3 tbsp canola oil, plus more if needed
+- 4.5 each chicken-thigh | 4-5 chicken thighs, skin on, bone in
+- 2.5 each shallots | 2 or 3 shallots, diced
+- 1 cup stock | 1 cup chicken stock
+- 425 g coconut-milk | 1 can (14-oz) unsweetened coconut milk
+- 2.5 tbsp brown-sugar | 2-3 tbsp palm sugar
+- 453.6 g chanterelles | 1 lb chanterelles, torn into pieces
+- 225 g ramen-noodles | 1 package Chinese egg noodles
+- 1 each lime | garnish: lime wedges, cilantro, chili sauce, pickled cabbage or mustard greens
+
+## langdoncook-creamy-polenta-with-wild-mushrooms | Creamy Polenta with Wild Mushrooms | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2019/10/30/creamy-polenta-with-wild-mushrooms/
+- 30 g cornmeal | For polenta:
+- 1 cup water | 1 cup water (plus more as it cooks)
+- 0.5 cup milk | 1/2 cup milk
+- 0.5 cup polenta | 1/2 cup polenta
+- 0.5 tsp salt | 1/2 tsp salt
+- 1 tbsp butter | 1 tbsp butter
+- 30 g parmesan | Parmesan cheese, grated (optional)
+- 18 g white-mushrooms | For mushrooms:
+- 113.4 g white-mushrooms | 1/4 lb (or more) wild mushrooms, roughly cut into pieces
+- 2 tbsp butter | 2 tbsp butter, divided
+- 2 clove garlic | 2 cloves garlic, minced
+- 2 tbsp porcini | 2 tbsp porcini powder*, rehydrated with 1/2 cup warm water
+- 1 tbsp soy-sauce | 1 tbsp soy sauce
+- 1 tbsp heavy-cream | 1 tbsp heavy cream
+- 1 tsp olive-oil | 1 tsp olive oil
+- 0.25 tsp salt | Salt and pepper
+
+## langdoncook-stir-fried-oyster-mushrooms-with-chicken | Stir-fried Oyster Mushrooms with Chicken | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2019/04/23/stir-fried-oyster-mushrooms-with-chicken/
+- 3 tbsp vegetable-oil | 3 tbsp peanut oil
+- 340.2 g oyster-mushrooms | 3/4 lb oyster mushrooms, cut into half-dollar pieces
+- 340.2 g chicken-breast | 3/4 lb chicken breast, thinly sliced into a similar size as mushrooms
+- 4 each scallions | 4 green onions, cut into 2-inch pieces
+- 3 clove garlic | 3 large cloves garlic, thinly sliced
+- 15 g ginger | 1 large thumb-sized piece of ginger, thinly sliced
+- 0.25 tsp salt | salt and white pepper, to taste
+- 0.5 tsp salt | 1/2 tsp salt
+- 1 tsp white-wine | 1 tsp Chinese cooking wine (Shaoxing)
+- 1 tsp cornstarch | 1 tsp potato starch
+- 3 tbsp stock | 3 tbsp chicken stock
+- 1 tbsp oyster-sauce | 1 tbsp oyster sauce
+- 0.5 tsp cornstarch | 1/2 tsp potato starch
+
+## langdoncook-candy-cap-custard | Candy Cap Custard | 4 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2017/02/14/candy-cap-custard/
+- 1 each candy | 1 small handful dried candy caps
+- 1 cup evaporated-milk | 1 cup evaporated milk
+- 1 cup water | 1 cup water
+- 4 each eggs | 4 egg yolks
+- 0.333 cup sugar | 1/3 cup sugar
+- 0.25 tsp salt | 1/4 tsp salt
+- 0.5 tsp vanilla | 1/2 tsp vanilla extract
+- 0.5 cup huckleberries | 1/2 cup huckleberries (or blueberries)
+- 0.25 tsp nutmeg | fresh nutmeg or cinnamon, grated to taste
+
+## langdoncook-wild-mushroom-bread-pudding | Wild Mushroom Bread Pudding | 4 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2016/11/03/wild-mushroom-bread-pudding/
+- 4 slice white-bread | 4 – 6 cups stale country bread, cut into 1-inch cubes
+- 4 tbsp butter | 4 tbsp butter, divided (plus more if needed)
+- 2 each onions | 2 medium yellow onions, chopped
+- 453.6 g white-mushrooms | 1 lb wild mushrooms (e.g., chanterelles, porcini, hedgehogs, etc.), rough cut
+- 3 each eggs | 3 large eggs
+- 2 cup half-and-half | 2 cups half and half
+- 1 cup gruyere | 1 heaping cup grated Gruyère cheese
+- 0.25 tsp parsley | handful parsley, chopped
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-pasta-with-oyster-mushrooms-and-smoked-ham-hock | Pasta with Oyster Mushrooms and Smoked Ham Hock | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2016/04/21/pasta-with-oyster-mushrooms-and-smoked-ham-hock/
+- 150 g pork-ribs | Braised Ham Hock
+- 150 g pork-ribs | 1 ham hock
+- 1 cup white-wine | 1 cup white wine
+- 1 cup stock | 1 cup chicken stock
+- 0.5 each fennel | 1/2 small fennel bulb, chopped
+- 0.5 each onions | 1/2 small onion, chopped
+- 2 clove garlic | 2 cloves garlic, pressed
+- 0.5 tsp black-pepper | 1/2 tsp black peppercorns
+- 15 g marinara | Pasta Sauce
+- 2 tbsp butter | 2 tbsp butter, divided, plus extra if necessary
+- 1 each shallots | 1 large shallot, diced
+- 226.8 g oyster-mushrooms | 1/2 pound oyster mushrooms, chopped
+- 0.25 cup white-wine | 1/4 cup white wine
+- 0.5 cup stock | 1/2 cup reserved braising stock
+- 0.5 cup heavy-cream | 1/2 cup heavy cream (or milk or half and half), divided
+- 0.5 cup pork-ribs | 1/2 cup reserved braised ham hock meat
+- 0.25 cup peas | 1/4 cup frozen peas
+- 30 g goat-cheese | 1 – 2 oz goat cheese
+- 0.25 cup parmesan | 1/4 cup parmesan cheese, grated
+- 226.8 g pasta | 8 oz fresh pasta
+
+## langdoncook-saffron-milk-caps | Saffron Milk Caps | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2015/11/12/saffron-milk-caps/
+- 150 g cooked-chicken | Pan-fried Chicken with Saffron Milk Cap Ragout
+- 3 each chicken-thigh | 3 – 4 chicken thighs, skin on
+- 226.8 g saffron | 1/2 lb saffron milk caps, cut up
+- 2 each shallots | 2 shallots, diced
+- 1 each garlic | 1 – 2 cloves garlic, crushed
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 2 tbsp butter | 2 tbsp butter
+- 1 cup white-wine | 1 cup white wine
+- 1 cup stock | 1 cup chicken stock
+- 0.5 cup heavy-cream | 1/2 cup heavy cream
+- 2 g thyme | 2 – 3 fresh sprigs fresh thyme
+- 0.25 tsp salt | salt and pepper
+
+## langdoncook-wild-mushroom-strudel | Wild Mushroom Strudel | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2015/10/29/wild-mushroom-strudel/
+- 3 cup white-mushrooms | 3 cups diced wild mushrooms
+- 28.35 g porcini | 1 oz dried porcini (optional)
+- 1 each shallots | 1 large shallot, diced
+- 2 tbsp butter | 2 tbsp butter
+- 1 tsp olive-oil | olive oil
+- 2 g thyme | 2 – 3 springs fresh thyme, de-stemmed
+- 0.25 cup white-wine | 1/4 cup white wine
+- 1 g parsley | 1 handful parsley, chopped
+- 0.25 tsp salt | salt and pepper
+- 1 each pie-crust | 1 sheet puff pastry
+- 1 each eggs | 1 egg, beaten
+
+## langdoncook-halibut-with-cauliflower-mushroom-and-root-vegetables | Halibut with Cauliflower Mushroom & Root Vegetables | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2015/10/02/halibut-with-cauliflower-mushroom-root-vegetables/
+- 2 fillet halibut | 2 portions halibut fillet
+- 226.8 g cauliflower | 1/2 lb cauliflower mushroom, cut into pieces
+- 4 tbsp butter | 4 tbsp butter, plus extra
+- 1 each shallots | 1 shallot, diced
+- 0.25 cup white-wine | 1/4 cup white wine
+- 2 cup stock | 2 cups chicken stock
+- 0.25 each lemon | 1/4 lemon
+- 120 g mixed-vegetables | root vegetable medley, julienned
+- 1 tsp olive-oil | olive oil
+- 0.25 tsp salt | salt and pepper
+- 0.25 tsp parsley | parsley garnish
+
+## langdoncook-oyster-mushroom-udon | Oyster Mushroom Udon | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2014/04/21/oyster-mushroom-udon/
+- 4 cup veg-stock | 4 cups dashi *
+- 2 tbsp soy-sauce | 2 tbsp soy sauce
+- 2 tbsp white-wine | 2 tbsp mirin
+- 1 tsp sugar | 1 tsp sugar
+- 0.25 tsp salt | 1/4 tsp salt
+- 340.2 g pasta | 12 oz udon noodles
+- 1 each scallions | 1 green onion, thinly sliced
+- 1 each oyster-mushrooms | 1 handful oyster mushrooms, sautéed
+- 1 tsp vegetable-oil | cooking oil
+- 10 g cookies | fish cake (optional)
+- 0.25 tsp spice-blend | Shichimi tōgarashi (optional)
+
+## langdoncook-scallop-and-wild-mushroom-marsala | Scallop and Wild Mushroom Marsala | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2014/02/24/scallop-and-wild-mushroom-marsala/
+- 255.15 g pasta | 9 oz fettuccine
+- 226.8 g scallops | 1/2 lb scallops (or more, to taste)*
+- 226.8 g white-mushrooms | 1/2 lb wild mushroom, chopped
+- 0.25 cup shallots | 1/4 cup diced shallot
+- 3 tbsp butter | 3 tbsp butter
+- 0.5 cup white-wine | 1/2 cup Marsala wine
+- 1 cup beef-broth | 1 cup beef stock
+- 1 cup heavy-cream | 1 cup heavy cream (or less)
+- 0.5 cup parmesan | 1/2 cup grated parmesan (optional)
+- 0.25 tsp parsley | chopped parsley for garnish
+- 0.25 tsp salt | salt and pepper
+
+## langdoncook-porcini-lasagna-per-marcella | Porcini Lasagna per Marcella | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2013/10/14/porcini-lasagna-per-marcella/
+- 360 g pasta | 12 lasagna noodles, boiled and drained
+- 4 cup milk | 4 cups milk
+- 8 tbsp butter | 8 tbsp butter (1 stick)
+- 6 tbsp flour | 6 tbsp flour
+- 1 tsp salt | 1 tsp salt
+- 0.25 tsp black-pepper | 1/4 tsp white pepper
+- 0.125 tsp nutmeg | 1/8 tsp nutmeg
+- 3 clove garlic | 3 cloves garlic, minced
+- 0.25 cup parsley | 1/4 cup parsley, chopped
+- 1 tbsp thyme | 1 tbsp thyme, chopped
+- 1 tbsp sage | 1 tbsp sage, chopped
+- 3 tbsp olive-oil | 3 tbsp olive oil
+- 1 each onions | 1 medium yellow onion, diced
+- 907.2 g white-mushrooms | 2 lbs mushrooms, sliced
+- 1 cup parmesan | 1 cup Parmesan
+- 1 cup parmesan | 1 cup Asiago cheese
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-black-truffle-pear-crostata | Black Truffle Pear Crostata | 6 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2013/02/04/black-truffle-pear-crostata/
+- 3 each pears | 3 – 4 pears, peeled, cored, and sliced into chunks
+- 0.25 tsp lemon | 1/4 tsp lemon zest
+- 0.25 cup flour | 1/4 cup flour
+- 0.25 cup sugar | 1/4 cup granulated sugar
+- 0.25 tsp salt | 1/4 tsp kosher salt
+- 0.25 tsp cinnamon | 1/4 tsp cinnamon
+- 4 tbsp butter | 4 tbsp cold butter (1/2 stick), diced
+- 1 cup flour | 1 cup flour
+- 2 tbsp sugar | 2 tbsp granulated sugar
+- 0.25 tsp salt | 1/4 tsp kosher salt
+- 113.4 g butter | 1/4 pound (1 stick) cold butter, diced
+- 2 tbsp water | 2 tbsp ice water
+
+## langdoncook-wild-mushroom-and-root-vegetable-gratin | Wild Mushroom and Root Vegetable Gratin | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/11/09/wild-mushroom-and-root-vegetable-gratin/
+- 1 cup celeriac | 1 cup celery root, cut into 1/2-inch cubes
+- 1 cup parsnips | 1 cup parsnip, cut into rounds and half-rounds
+- 150 g pork-belly | 1 loose cup salt pork, cut into 1/2-inch cubes
+- 1 each leeks | 1 leek, white part only, diced
+- 453.6 g white-mushrooms | 1 lb wild mushrooms, roughly chopped
+- 1 cup veg-stock | 1 cup vegetable stock
+- 0.5 cup mascarpone | 1/2 cup mascarpone
+- 1 tbsp butter | 1 tbsp butter
+- 1 cup chard | 1 cup shredded chard
+- 1 tbsp thyme | 1 tbsp fresh thyme
+- 0.25 tsp nutmeg | fresh nutmeg
+- 1 tsp olive-oil | olive oil for sauté
+
+## langdoncook-matsutake-and-shellfish-soup | Matsutake and Shellfish Soup | 2 | 0 | lunch | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/10/28/matsutake-and-shellfish-soup/
+- 226.8 g matsutake | 1/2 lb matsutake mushrooms (or more), sliced
+- 453.6 g clams | 1 lb littleneck clams in the shell, scrubbed
+- 453.6 g mussels | 1 lb mussels, scrubbed and de-bearded
+- 2 each leeks | 2 leeks, white part only, sliced
+- 1 tbsp vegetable-oil | 1 tbsp peanut oil
+- 1 cup sake | 1 cup sake
+- 1 cup stock | 1 cup chicken stock
+- 1 each scallions | 1 scallion, thinly sliced for garnish
+- 15 g vegetable-oil | 1. Saute sliced leeks in peanut oil in heavy-bottomed pot over medium heat, 2 minutes.
+
+## langdoncook-steak-and-chanterelle-stroganoff | Steak and Chanterelle Stroganoff | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/09/22/steak-and-chanterelle-stroganoff/
+- 6 tbsp butter | 6 tbsp butter, divided
+- 453.6 g steak | 1 lb top sirloin, thinly sliced
+- 0.333 cup shallots | 1/3 cup shallots, chopped
+- 453.6 g chanterelles | 1 lb chanterelles, sliced
+- 1 cup sour-cream | 1 cup sour cream
+- 1 tbsp dijon | 1 tbsp Dijon mustard
+- 0.5 cup white-wine | 1/2 cup white wine
+- 15 g spirits | splash cognac
+- 0.25 tsp salt | salt and pepper
+- 0.25 tsp tarragon | tarragon
+- 0.25 tsp paprika | paprika
+- 0.25 tsp parsley | fresh parsley, chopped
+
+## langdoncook-dried-morel-cream-sauce | Dried Morel Cream Sauce | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/02/27/holy-steer/
+- 2 each steak | 2 steaks
+- 56.7 g morels | 2 oz dried morels (about 2 dozen)
+- 1 each shallots | 1 shallot, finely diced
+- 2.5 tbsp butter | 2-3 tbsp butter
+- 0.5 cup red-wine | 1/2 cup red wine
+- 1 cup beef-broth | 1 cup beef stock
+- 1 tsp thyme | 1 tsp fresh thyme, chopped
+- 56.7 g heavy-cream | 2 oz heavy cream
+- 0.25 tsp salt | salt and pepper
+
+## langdoncook-candy-cap-cookies | Candy Cap Cookies | 4 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/01/06/candy-cap-cookies/
+- 1 cup white-mushrooms | 1 cup dried candy cap mushrooms
+- 1 cup butter | 1 cup butter, softened, plus extra for sauté
+- 1 cup sugar | 1 cup sugar
+- 1 each eggs | 1 egg
+- 0.5 tsp vanilla | 1/2 tsp vanilla
+- 2.5 cup flour | 2 1/2 cups flour, sifted
+- 0.5 cup pecans | 1/2 cup toasted pecans, chopped
+
+## langdoncook-wok-fried-shrooms | Wok-fried Shrooms | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/10/16/wok-fried-shrooms/
+- 453.6 g white-mushrooms | 1 lb mixed mushrooms, sliced
+- 3 tbsp butter | 3 tbsp butter
+- 1 tbsp garlic | 1 heaping tbsp garlic, minced
+- 0.333 cup stock | 1/3 cup chicken stock
+- 1 tsp cornstarch | 1 tsp corn starch
+- 2 tsp soy-sauce | 2 tsp soy sauce
+- 0.25 tsp salt | salt, to taste
+- 15 g soy-sauce | 1. Combine soy sauce and starch in a small bowl.
+
+## langdoncook-veal-shank-with-saffron-cream-and-chanterelles | Veal Shank with Saffron Cream & Chanterelles | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/09/28/veal-shank-with-saffron-cream-chanterelles/
+- 150 g beef-chuck | 1 veal shank section, about 1 1/2 lbs
+- 0.25 tsp salt | salt and pepper
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 1 tbsp butter | 1 tbsp butter, divided
+- 0.5 each onions | 1/2 onion, chopped
+- 1 each carrots | 1 carrot, chopped
+- 1 each celery | 1 stalk celery, chopped
+- 2 clove garlic | 2 cloves garlic, peeled and crushed
+- 0.2 g bay-leaves | 1 bay leaf
+- 1 tsp dried-thyme | 1 tsp dried thyme
+- 0.25 tsp saffron | 1/4 tsp saffron threads
+- 1 tsp tomato-paste | 1 heaping tsp tomato paste
+- 0.5 cup white-wine | 1/2 cup white wine
+- 1 cup beef-broth | 1 cup veal stock
+- 0.25 cup heavy-cream | 1/4 cup heavy cream
+- 226.8 g chanterelles | 1/2 lb chanterelle buttons, halved
+- 0.25 tsp parsley | parsley for garnish
+
+## langdoncook-salmon-with-pinot-noir-sauce-and-morels | Salmon with Pinot Noir Sauce & Morels | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/06/18/salmon-with-pinot-noir-sauce-morels/
+- 2 tbsp shallots | 2 tbsp shallot, minced
+- 0.2 g anise-seed | 1/2 star anise
+- 0.5 tsp fennel-seed | 1/2 tsp fennel seeds, lightly crushed
+- 1 tsp honey | 1 tsp honey
+- 2 cup stock | 2 cups chicken stock
+- 2 cup red-wine | 2 cups Pinot Noir
+- 4 tbsp butter | 4 tbsp cold unsalted butter
+- 226.8 g salmon | 1/2 lb wild salmon fillet
+- 1 tsp olive-oil | olive oil
+- 0.25 tsp salt | salt & pepper
+- 113.4 g morels | 1/4 lb morels, halved
+- 1 tsp butter | butter
+
+## langdoncook-game-hen-with-chanterelles-and-madeira-over-parsnip-puree | Game Hen with Chanterelles & Madeira over Parsnip Puree | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/09/28/game-hen-with-chanterelles-madeira-over-parsnip-puree/
+- 150 g whole-chicken | 1 game hen
+- 2 tbsp butter | 2 tbsp butter
+- 1 each shallots | 1 shallot, chopped
+- 113.4 g chanterelles | 1/4 lb chanterelle buttons
+- 15 g white-wine | splash Madeira
+- 2 tbsp mascarpone | 2 tbsp mascarpone
+- 2 each parsnips | 2 medium parsnips, peeled
+- 30 g heavy-cream | heavy cream
+- 0.25 tsp salt | salt and pepper
+- 0.25 tsp basil | basil, chopped for garnish
+
+## langdoncook-wild-surf-n-turf-kung-pao-geoduck | Wild Surf ‘n’ Turf: Kung Pao Geoduck | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/08/29/wild-surf-n-turf/
+- 18 g white-mushrooms | Kung Pao Geoduck with Wild Mushrooms
+- 226.8 g geoduck | 1/2 lb geoduck, thinly sliced
+- 226.8 g chicken-of-the-woods | 1/2 lb chicken of the woods (or shitake)
+- 2 tbsp soy-sauce | 2 tbsp soy sauce
+- 2 tbsp sesame-oil | 2 tbsp sesame oil
+- 2 tbsp white-wine | 2 tbsp Chinese cooking wine (Shaoxing)
+- 2 tbsp cornstarch | 2 tbsp corn starch dissolved in 2 tbsp water
+- 1 tsp rice-vinegar | 1 tsp rice vinegar
+- 2 tsp brown-sugar | 2 tsp brown sugar
+- 200 g peanuts | 2 handfuls cocktail peanuts
+- 3 clove garlic | 3 cloves garlic, minced
+- 15 g ginger | 1 thumb ginger, cut into slivers
+- 9 each chiles | 8-10 dried chile peppers, halved and de-seeded
+- 240 g snow-peas | 2 handfuls snap peas
+- 2.5 each scallions | 2-3 green onions, chopped
+- 1 tbsp vegetable-oil | 1 tbsp peanut oil
+
+## langdoncook-x-country-double-lobster-risotto | X-Country Double Lobster Risotto | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/10/25/x-country-double-lobster-risotto/
+- 300 g lobster | 2 Maine lobsters (each about 1 1/4 lbs)*
+- 4 tbsp butter | 4 tbsp butter
+- 226.8 g lobster-mushroom | 1/2 lb lobster mushrooms, diced
+- 1 each shallots | 1 large shallot, diced
+- 1 each celery | 1 celery rib, diced
+- 1 clove garlic | 1 clove garlic, minced
+- 0.25 cup white-wine | 1/4 cup sherry
+- 2 cup rice | 2 cups Arborio rice
+- 8 cup stock | 8 cups stock**
+- 0.25 cup parmesan | 1/4 cup grated Parmesan
+- 2 tbsp parsley | 2 tbsp chopped parsley and/or chives
+
+## langdoncook-farro-with-porcini-chanterelles-and-mascarpone | Farro with Porcini, Chanterelles & Mascarpone | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/11/26/farro-with-porcini-chanterelles-mascarpone/
+- 1 cup farro | 1 cup farro
+- 3 cup water | 3 cups warm water
+- 42.525 g porcini | 1-2 oz dried porcini, pulverized (optional)
+- 113.4 g mascarpone | 4 oz mascarpone
+- 226.8 g chanterelles | 1/2 lb chanterelles, chopped
+- 2 tbsp butter | 2 tbsp butter
+- 1 clove garlic | 1 clove garlic, minced
+- 0.25 tsp salt | salt & pepper
+- 18 g porcini | 1. Reconstitute the porcini in 3 cups of warm water. Set aside for 10 minutes.
+
+## langdoncook-pickled-porcini | Pickled Porcini | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/09/14/putting-up-porcini/
+- 453.6 g porcini | 1 pound fresh porcini buttons, halved or quartered
+- 1 cup white-vinegar | 1 cup white vinegar
+- 1 cup water | 1 cup water
+- 0.25 tsp salt | salt
+- 1 tsp olive-oil | olive oil
+- 2 each lemon | 2 lemon peels per jar
+- 2 each chiles | 2 dried red chili peppers per jar
+- 0.5 tsp black-pepper | 1/2 tsp peppercorns per jar
+- 0.25 tsp parsley | (optional) other fresh herbs and spices such as thyme or oregano
+
+## langdoncook-spring-porcini-salad | Spring Porcini Salad | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/06/17/spring-porcini-salad/
+- 18 g white-mushrooms | Mushrooms & Marinade
+- 226.8 g porcini | 1/2 lb fresh medium-sized porcini buttons, sliced 1/4 inch thick
+- 3 tbsp olive-oil | 3 tbsp olive oil
+- 1 tbsp thyme | 1 tbsp fresh thyme, chopped
+- 1 tbsp oregano | 1 tbsp fresh oregano, chopped
+- 1 tbsp parsley | 1 tbsp fresh parsley choped
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-wild-mushroom-stuffed-brook-trout | Wild Mushroom Stuffed Brook Trout | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/07/15/wild-mushroom-stuffed-brook-trout/
+- 2 fillet rainbow-trout | 2 pan-sized trouts, butterflied
+- 2 slice bacon | 2 pieces bacon
+- 0.25 cup onions | 1/4 cup onion, diced
+- 0.5 cup white-mushrooms | 1/2 cup mushrooms, chopped
+- 1 tbsp thyme | 1 tbsp fresh thyme, chopped
+- 1 tbsp parsley | 1 heaping tbsp parsley, chopped
+- 1 slice white-bread | 1 slice bread, toasted and crumbled
+- 1 each lemon | lemon for juice and garnish
+- 0.25 tsp salt | salt and pepper to taste
+
+## langdoncook-spring-lamb-with-morel-wine-and-herb-sauce | Spring Lamb with Morel Wine & Herb Sauce | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/06/20/spring-lamb-with-morel-wine-herb-sauce/
+- 18 g morels | Morel Wine & Herb Sauce
+- 453.6 g morels | 1 lb morels, halved (or quartered if large)
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 2 tbsp butter | 2 tbsp butter, divided
+- 1 each shallots | 1 large shallot, diced
+- 1 cup red-wine | 1 cup red wine
+- 28.35 g porcini | 1 oz porcini, pulverized
+- 1.5 cup water | 1 1/2 cups warm water
+- 1 tbsp mascarpone | 1 heaping tbsp mascarpone (or 1/4 cup heavy cream)
+- 15 g white-wine | splash Madeira, to taste (optional)
+- 0.25 tsp salt | salt and pepper
+
+## langdoncook-forager-walks-into-a-bar | Forager walks into a bar… | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/05/14/forager-walks-into-a-bar/
+- 1 block tofu | Sliced, cubed, and pan-fried, fresh puffball is a dead ringer for tofu…
+- 15 g miso | Puffball Miso Soup
+- 1 cup white-mushrooms | 1 cup cubed puffball mushroom
+- 3 cup water | 3 cups water
+- 2 each carrots | 2 small carrots, peeled and sliced
+- 2 each scallions | 2 green onions, thinly sliced
+- 2 tbsp miso | 2 heaping tbsp miso
+- 1 tbsp vegetable-oil | 1 tbsp peanut oil
+- 1 tbsp sesame-oil | 1 tbsp sesame oil
+- 50 g kelp | pinch wakame flakes
+- 15 g soy-sauce | soy sauce to taste
+- 1 each carrots | 1. Bring water to boil in pot and add carrots. Continue to simmer, covered.
+
+## langdoncook-nettle-and-porcini-lasagna | Nettle and Porcini Lasagna | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/04/06/nettle-and-porcini-lasagna/
+- 315 g pasta | 9-12 lasagna noodles
+- 907.2 g ricotta | 32 oz ricotta
+- 4 cup nettles | 4 cups boiled stinging nettles
+- 1 can canned-tomatoes | 1 28 oz can diced tomatoes
+- 1 each onions | 1 medium onion, diced
+- 3.5 clove garlic | 3-4 cloves garlic, minced
+- 226.8 g porcini | 1/2 pound fresh porcini (or button) mushrooms, sliced
+- 42.525 g porcini | 1-2 oz dried porcini mushrooms, rehydrated in a cup of warm water
+- 1 each mozzarella | 1 16 oz mozzarella
+- 0.125 tsp nutmeg | 1/8 tsp nutmeg
+- 1 tsp olive-oil | olive oil
+
+## langdoncook-the-gnostic-nuances-of-oxtail-gnocchi | The Gnostic Nuances of Oxtail Gnocchi | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/02/17/the-gnostic-nuances-of-oxtail-gnocchi/
+- 18 g porcini | Oxtail Ragu with Porcini
+- 907.2 g beef-chuck | 2 lbs oxtails
+- 70.875 g porcini | 2-3 oz dried porcini, pulverized
+- 1 each onions | 1 medium onion, finely chopped
+- 1 each carrots | 1 carrot, finely chopped
+- 1 each celery | 1 celery rib, finely chopped
+- 2 clove garlic | 2 cloves garlic, minced
+- 177.5 g white-wine | 1/2 bottle white wine
+- 2 tbsp tomato-paste | 2 tbsp tomato paste
+- 0.25 tsp thyme | several sprigs fresh thyme
+- 0.5 g bay-leaves | 2-3 dried bay leaves
+- 1 tsp olive-oil | olive oil
+- 0.25 tsp basil | basil for garnish
+
+## langdoncook-matsutake-gohan | Matsutake Gohan | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/11/15/matsutake-gohan/
+- 2 cup rice | 2 cups Japanese short-grain rice, thoroughly washed
+- 2.5 cup veg-stock | 2 1/2 cups seasoned dashi broth*
+- 27 g matsutake | 1-2 matsutake mushrooms, thinly sliced or shredded
+- 112.5 g tofu | 1/2 package tofu puff, thinly sliced (or regular tofu)
+
+## langdoncook-cauliflower-of-the-woods | Cauliflower of the Woods | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/10/20/cauliflower-of-the-woods/
+- 680.4 g beef-chuck | 1-2 lbs. stew beef, cubed
+- 2.5 tbsp vegetable-oil | 2-3 tbsp vegetable oil
+- 2.5 each onions | 2-3 large yellow onions, cut up
+- 2.5 tbsp flour | 2-3 tbsp flour
+- 2.5 cup steak | 2-3 cups beef or chicken stock
+- 5.5 each carrots | 5-6 large carrots, cut up
+- 3.5 each potatoes | 3-4 russet potatoes, peeled and cubed
+- 3.5 each celery | 3-4 stalks of celery, cut up
+- 0.3 g bay-leaves | 1-2 bay leaves
+- 0.5 tsp dried-thyme | 1/2 tsp dried thyme
+- 453.6 g cauliflower | 1 lb cauliflower mushroom, cleaned and cut into smaller clumps
+
+## langdoncook-chicken-and-chanterelles-in-tomato-madeira-sauce | Chicken and Chanterelles in Tomato Madeira Sauce | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/08/27/silver-gold/
+- 4 each chicken-breast | 4 thin chicken cutlets
+- 30 g flour | flour
+- 1 tsp butter | butter
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 1 each shallots | 1 shallot, finely diced
+- 2 clove garlic | 2 cloves garlic, finely diced
+- 226.8 g chanterelles | 1/2 pound chanterelles, sliced
+- 2 tbsp tomato-paste | 2 tbsp tomato paste
+- 15 g white-wine | madeira wine
+- 226.8 g pasta | 8 oz shaped pasta like penne
+- 0.25 tsp parsley | parsley, chopped
+
+## langdoncook-turkey-and-chanterelle-meatloaf | Turkey & Chanterelle Meatloaf | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/04/18/honest-comfort-food/
+- 1 each onions | 1 large onion, finely chopped
+- 1 tbsp garlic | 1 tbsp garlic, minced
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 1 each carrots | 1 medium carrot, diced
+- 453.6 g chanterelles | 1 lb fresh chanterelle mushrooms (or 1/2 lb of previously cooked and frozen), chopped
+- 1 tsp salt | 1 tsp salt
+- 0.5 tsp black-pepper | 1/2 tsp black pepper
+- 2 tsp worcestershire | 2 tsp Worcestershire sauce
+- 0.333 cup parsley | 1/3 cup fresh parsley, finely chopped
+- 5 tbsp ketchup | 5 tbsp tablespoon ketchup
+- 1 cup bread-crumbs | 1 cup fine fresh bread crumbs (two bread slices)
+- 0.333 cup milk | 1/3 cup milk
+- 2 each eggs | 2 eggs, lightly beaten
+- 453.6 g turkey | 1 lb ground turkey
+
+## langdoncook-backyard-udon-stir-fry | Backyard Udon Stir-fry | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2013/02/27/backyard-udon-stir-fry/
+- 225 g ramen-noodles | 1 package fresh udon
+- 1 tbsp vegetable-oil | 1 tbsp peanut oil
+- 2 each scallions | 2 green onions, thinly sliced (reserve sliced tops for garnish)
+- 1 tbsp garlic | 1 tbsp garlic, chopped
+- 1 tbsp ginger | 1 tbsp ginger, peeled and chopped
+- 1 each carrots | 1 carrot, thinly sliced julienne
+- 2 cup lettuce | 2 cups wild greens, torn (or bok choy, cabbage, etc.)
+- 15 g white-wine | aji-mirin
+- 15 g soy-sauce | soy sauce
+- 1 tsp sesame-oil | 1 tsp sesame oil (optional)
+- 30 g ramen-noodles | 1. Boil udon according to directions. Drain, rinse, pat dry, and set aside.
+
+## langdoncook-backyard-spaetzle | Backyard Spaetzle | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/04/22/backyard-spaetzle/
+- 1.5 cup flour | 1 1/2 cups flour
+- 1 tsp salt | 1 tsp salt
+- 2 each eggs | 2 eggs
+- 0.5 cup milk | 1/2 cup milk
+- 0.5 cup parsley | 1/2 cup finely chopped weeds or herbs
+- 30 g parmesan | parmesan at table
+
+## langdoncook-licorice-fern-beurre-blanc | Licorice Fern Beurre Blanc | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/03/27/licorice-fern-beurre-blanc/
+- 1 each candy | 1 four-inch licorice fern root, peeled & chopped
+- 1 tbsp shallots | 1 heaping tbsp shallot, finely diced
+- 0.25 cup red-wine-vinegar | 1/4 cup champagne (or white wine) vinegar
+- 0.25 cup white-wine | 1/4 cup white wine
+- 0.5 cup stock | 1/2 cup stock, divided (chicken, vegetable, lobster)
+- 113 g butter | 1 stick cold butter, cut into 8 – 10 sections
+- 2 tsp lemon | 2 tsp lemon juice
+- 0.25 tsp salt | salt & white pepper
+
+## langdoncook-stinging-nettle-gnudi-with-sage-butter-and-white-truffles | Stinging Nettle Gnudi with Sage Butter & White Truffles | 4 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/02/15/stinging-nettle-gnudi-with-sage-butter-white-truffles/
+- 2 cup ricotta | 2 cups ricotta
+- 0.75 cup parmesan | 3/4 cup grated parmesan
+- 2 each eggs | 2 eggs
+- 1 cup nettles | 1 cup boiled and chopped nettles
+- 0.5 cup flour | 1/2 cup flour, plus more for rolling
+- 0.125 tsp nutmeg | 1/8 tsp nutmeg
+- 0.25 tsp salt | salt and pepper
+- 1 tsp olive-oil | olive oil
+- 1 tsp butter | butter
+- 0.25 tsp sage | fresh sage, chopped
+
+## langdoncook-pickled-kelp | Pickled Kelp | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/09/15/pickled-kelp/
+- 2 cup kelp | 2 cups kelp rings
+- 1.5 cup white-vinegar | 1 1/2 cups white vinegar
+- 1 clove garlic | 1 clove garlic, diced
+- 1.5 tbsp spice-blend | 1 1/2 tbsp pickling spice
+- 2 tsp turmeric | 2 tsp turmeric
+- 1.5 cup sugar | 1 1/2 cups white sugar
+- 60 g red-onion | 1/2 red onion, cut in crescents
+
+## langdoncook-chinese-ramps | Chinese Ramps | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/06/05/chinese-ramps/
+- 1 each scallions | Slippery Chicken and Ramps
+- 453.6 g chicken-breast | 1 lb chicken breast or thighs, cut into thin 2-inch strips
+- 1 tbsp cornstarch | 1 tbsp corn starch
+- 1 tbsp sesame-oil | 1 tbsp sesame oil
+- 1 tsp soy-sauce | 1 tsp dark soy sauce
+- 2 tsp soy-sauce | 2 tsp soy sauce
+- 2.5 tbsp vegetable-oil | 2-3 tbsp peanut oil
+- 1 tbsp garlic | 1 heaping tbsp diced garlic
+- 1 tbsp ginger | 1 heaping tbsp diced ginger
+- 1 tbsp black-beans | 1 tbsp fermented black beans
+- 1 each scallions | 1 thick handful fresh ramps
+- 15 g white-wine | splash Chinese cooking wine
+
+## langdoncook-elderflower-syrup | Elderflower Syrup | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/06/30/elderflower-syrup/
+- 300 g liqueur | 20 large elderflower clusters
+- 946 ml water | 1 quart water
+- 4 cup sugar | 4 cups sugar
+- 1 each lemon | Juice of 2 lemons
+- 1 each lemon | Zest of 2 lemons
+
+## langdoncook-salmon-with-wild-sorrel-sauce | Salmon with Wild Sorrel Sauce | 2 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/05/18/salmon-with-wild-sorrel-sauce/
+- 2 fillet salmon | 2 half-pound wild salmon fillets, skinless
+- 2 tbsp butter | 2 tbsp cold unsalted butter, divided
+- 1 each shallots | 1 small shallot, diced
+- 0.25 cup red-wine-vinegar | 1/4 cup champagne vinegar
+- 0.125 cup heavy-cream | 1/8 cup heavy cream
+- 0.25 tsp cayenne | small pinch cayenne pepper
+- 0.25 cup sorrel | 1/4 cup packed wood-sorrel leaves, de-stemmed
+- 0.25 tsp salt | salt and pepper
+- 1 tsp olive-oil | olive oil
+
+## langdoncook-fiddlehead-frittata | Fiddlehead Frittata | 4 | 0 | breakfast | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/04/13/fiddlehead-frittata/
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 1 cup fiddleheads | 1 cup fiddleheads, cleaned and blanched in boiling water for a few minutes
+- 1 each onions | 1 onion, chopped
+- 6 each eggs | 6 eggs
+- 3 tbsp heavy-cream | 3 tbsp heavy cream
+- 1 g parsley | 1 handful fresh herbs, chopped
+- 0.5 cup mozzarella | 1/2 cup mozzarella, grated
+- 0.25 cup parmesan | 1/4 cup parmesan, grated
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-fiddlehead-pasta-with-lemon-and-butter | Fiddlehead Pasta with Lemon & Butter | 3 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/04/11/fiddlehead-fandango/
+- 50 g fiddleheads | Fiddlehead Pasta with Lemon Butter Sauce
+- 453.6 g pasta | 1 lb pasta
+- 3 cup fiddleheads | 3 cups fiddleheads, cleaned
+- 4 tbsp butter | 4 tbsp butter
+- 2.5 each garlic | 2-3 garlic cloves, minced
+- 2.5 tbsp lemon | 2-3 tbsp lemon juice
+- 1 tsp lemon | 1 tsp lemon zest
+- 1 cup parmesan | 1 cup parmesan cheese, grated
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-wilted-dandy-salad | Wilted Dandy Salad | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/04/09/wilted-dandy-salad/
+- 1 head lettuce | Kathy’s Wilted Salad
+- 6 cup dandelion-greens | 6 cups dandelion greens (or spinach)
+- 2 cup basil | 2 cups basil leaves
+- 99.225 g prosciutto | 3-4 oz prosciutto, diced
+- 0.5 cup pine-nuts | 1/2 cup pine nuts
+- 3.5 clove garlic | 3-4 cloves garlic, minced
+- 0.75 cup parmesan | 3/4 cup parmesan cheese, grated
+- 0.25 cup olive-oil | 1/4 cup olive oil
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-stinging-nettle-pesto | Stinging Nettle Pesto | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/03/12/stinging-nettle-pesto/
+- 2 cup nettles | 2 cups stinging nettles, blanched and chopped (figure 6 cups raw)
+- 0.5 cup parmesan | 1/2 cup Parmesan
+- 0.5 cup pine-nuts | 1/2 cup pine nuts, roasted
+- 4.5 each garlic | 4-5 large garlic cloves, peeled
+- 0.5 cup olive-oil | 1/2 cup olive oil, plus more to taste
+- 1 tbsp lemon | 1 tbsp lemon juice, plus more to taste
+- 0.25 tsp salt | salt and pepper, to taste
+
+## langdoncook-gnocchi-with-tomatoes-pancetta-and-wilted-watercress | Gnocchi with Tomatoes, Pancetta & Wilted Watercress | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/03/17/superfood-2-watercress/
+- 56.7 g bacon | 2 oz. pancetta, chopped
+- 3 clove garlic | 3 cloves garlic, minced
+- 2 each tomatoes | 2 large tomatoes, chopped
+- 0.5 tsp sugar | 1/2 tsp sugar
+- 0.25 tsp chili-flakes | 1/4 tsp crushed red pepper
+- 2 tsp red-wine-vinegar | 2 tsp red wine vinegar
+- 0.25 tsp salt | 1/4 tsp salt
+- 453.6 g filled-pasta | 1 lb gnocchi
+
+## langdoncook-a-nettlesome-paradox-stinging-nettle-soup | A Nettlesome Paradox: Stinging Nettle Soup | 4 | 0 | lunch | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/03/10/a-nettlesome-paradox-stinging-nettle-soup/
+- 4 tbsp butter | 4 tbsp butter
+- 120 g sweet-onions | 1 medium Walla Walla Sweet, or yellow onion, diced
+- 2 clove garlic | 2 cloves garlic, minced
+- 3 each potatoes | 3 medium potatoes, peeled and cut up
+- 2 cup stock | 2 cups chicken stock
+- 2 cup water | 2 cups water
+- 150 g nettles | 1 large bunch stinging nettles
+- 0.25 tsp nutmeg | nutmeg or other spices
+- 0.25 tsp salt | salt and pepper to taste
+- 30 g heavy-cream | heavy cream
+
+## langdoncook-saskatoon-berry-sauce | Saskatoon Berry Sauce | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2013/06/25/saskatoon-berry-sauce/
+- 2 cup mixed-berries | 2 cups Saskatoon berries
+- 1 cup water | 1 cup water
+- 0.25 cup sugar | 1/4 cup sugar, or to taste
+- 2 tbsp lemon | 2 tbsp lemon juice
+- 1 each lemon | lemon zest, to taste
+
+## langdoncook-elderflower-panna-cotta-with-elderberry-syrup | Elderflower Panna Cotta with Elderberry Syrup | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/10/06/elderflower-panna-cotta-with-elderberry-syrup/
+- 473 ml heavy-cream | 1 pint heavy cream
+- 0.25 cup sugar | 1/4 cup sugar*
+- 7.088 g granulated | 1/4 oz granulated, unsweetened gelatine**
+- 0.5 cup liqueur | 1/2 cup elderflower cordial
+- 120 g elderberries | elderberry syrup (optional)
+
+## langdoncook-huckleberry-egg-custard | Huckleberry Egg Custard | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/11/11/huckleberry-egg-custard/
+- 1 cup evaporated-milk | 1 cup evaporated milk
+- 1 cup water | 1 cup water
+- 4 each eggs | 4 egg yolks
+- 0.333 cup sugar | 1/3 cup sugar
+- 0.25 tsp salt | 1/4 tsp salt
+- 0.5 tsp vanilla | 1/2 tsp vanilla extract
+- 0.5 cup huckleberries | 1/2 cup huckleberries
+- 0.25 tsp nutmeg | fresh nutmeg or cinnamon, grated to taste
+
+## langdoncook-salal-preserves | Salal Preserves | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/10/10/salal-preserves/
+- 8 cup mixed-berries | 8 cups salal berries
+- 2 cup water | 2 cups water
+- 4 tbsp lemon | 4 tbsp lemon juice, divided
+- 1 cup sugar | 1 cup sugar
+- 7.5 g cornstarch | 1/2 pouch liquid pectin
+
+## langdoncook-rose-hip-jelly | Rose Hip Jelly | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/11/17/rose-hip-jelly/
+- 6 cup rose-hips | 6 cups rose hips
+- 4 cup water | 4 cups water
+- 2.5 cup sugar | 2 1/2 cups sugar
+- 14 g cornstarch | 1/2 packet pectin
+- 0.333 cup lemon | 1/3 cup lemon juice (1 lemon)
+
+## langdoncook-wild-berry-tartlets | Wild Berry Tartlets | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/07/31/wild-berry-tartlets/
+- 30 g sweet-cheese | Sweet Cheese
+- 225 g cream-cheese | 1 8-oz package cream cheese, cut into 8 pieces.
+- 6 tbsp sugar | 6 tbsp sugar
+- 1 each eggs | 1 large egg yolk
+- 1.5 tbsp flour | 1 1/2 tbsp flour
+- 0.5 tsp vanilla | 1/2 tsp vanilla extract
+- 1 each lemon | lemon zest of half a small lemon
+
+## langdoncook-huckleberry-buckle | Huckleberry Buckle | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/02/08/the-great-fotl-huckle-buckle-contest/
+- 0.5 cup shortening | 1/2 cup shortening
+- 0.75 cup sugar | 3/4 cup sugar
+- 1 each eggs | 1 egg
+- 2 cup flour | 2 cups sifted all-purpose flour
+- 2.5 tsp baking-powder | 2 1/2 tsp baking powder
+- 0.25 tsp salt | 1/4 tsp salt
+- 0.5 cup milk | 1/2 cup milk
+- 2 cup huckleberries | 2 cups huckleberries or blueberries *
+- 0.5 cup sugar | 1/2 cup sugar
+- 0.5 cup flour | 1/2 cup sifted all-purpose flour
+- 0.5 tsp cinnamon | 1/2 tsp ground cinnamon
+- 0.25 cup butter | 1/4 cup butter
+
+## langdoncook-broiled-halibut-with-red-huckleberry-compote | Broiled Halibut with Red Huckleberry Compote | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/08/06/broiled-halibut-with-red-huckleberry-compote/
+- 1.5 cup huckleberries | 1 1/2 cups red huckleberries
+- 0.25 cup white-wine | 1/4 cup port
+- 0.5 cup sugar | 1/2 cup sugar
+- 1 tbsp balsamic | 1 tbsp balsamic
+- 0.125 tsp cinnamon | 1/8 tsp cinnamon
+- 0.125 tsp nutmeg | 1/8 tsp nutmeg
+- 1 tbsp lemon | 1 tbsp lemon juice
+- 4 fillet halibut | 4 6-8 oz halibut fillets (or other white flakey fish)
+
+## langdoncook-blackberry-crumble | Blackberry Crumble | 4 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/07/29/good-n-plenty-n-free/
+- 4.5 cup blackberries | 4-5 cups fresh blackberries, rinsed
+- 6 tbsp butter | 6 tbsp cold butter, cut into 1/2 inch chunks
+- 0.75 cup brown-sugar | 3/4 cup brown sugar
+- 0.667 cup flour | 2/3 cup flour
+- 0.5 cup oats | 1/2 cup rolled oats
+- 0.25 tsp salt | 1/4 tsp salt
+- 0.5 tsp nutmeg | 1/2 tsp nutmeg
+- 1 tsp cinnamon | 1 tsp cinnamon
+- 120 g mixed-berries | 1. Grease an 8×8-inch baking dish. Layer bottom evenly with berries.
+
+## langdoncook-huckleberry-jelly | Huckleberry Jelly | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/09/20/huckleberry-jelly/
+- 4 cup mixed-berries | 4 cups berries
+- 3 cup sugar | 3 cups sugar
+- 2 tbsp lemon | 2 tbsp lemon juice
+- 112.5 g cornstarch | 1/2 package of pectin (whole for jam)
+- 0.5 tsp butter | 1/2 tsp butter
+
+## langdoncook-rock-n-roll | Rock ‘n’ Roll | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2015/07/06/rock-n-roll/
+- 450 g crab | 3 large rock crabs, shelled
+- 4 slice white-bread | 4 soft French rolls or buns
+- 1 cup lettuce | 1 cup shredded lettuce
+- 1 each tomatoes | 1 thinly sliced tomato
+- 15 g mayonnaise | 1 dollop mayonnaise
+- 0.25 cup celery | 1/4 cup diced celery tops (the leafy parts)
+- 1 each scallions | 1 green onion, thinly sliced
+- 1 tbsp parsley | 1 heaping tbsp chopped parsley
+- 1 each lemon | squeeze of lemon
+
+## langdoncook-tempura-spot-shrimp | Tempura Spot Shrimp | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2014/06/02/wild-tempura-udon/
+- 1 cup flour | 1 cup flour, sifted
+- 1 each eggs | 1 egg, beaten
+- 1 cup water | 1 cup water, ice cold
+- 15 g oil-deep-frying | oil for deep-frying
+- 120 g mixed-vegetables | spot shrimp and vegetables (e.g., zucchini, sweet potato, onion, mushroom, etc.)
+
+## langdoncook-razor-clam-ceviche | Razor Clam Ceviche | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2014/04/04/razor-clam-ceviche/
+- 1 each razor-clams | 1 dozen razor clam siphons, cleaned and diced
+- 2.5 clove garlic | 2-3 cloves garlic, diced
+- 1 each chiles | 1 small red pepper, diced
+- 2.5 each chiles | 2-3 jalapeño peppers, diced
+- 60 g red-onion | 1/2 small red onion, diced
+- 0.25 tsp cilantro | large handful cilantro, chopped
+- 2 each lime | 2 limes
+- 15 g white-wine | aji-mirin
+- 15 g rice-vinegar | rice vinegar
+- 1 each flour-tortillas | tortillas, warmed
+- 1 each avocado | avocado, sliced
+- 0.25 tsp salt | salt and pepper
+
+## langdoncook-thick-and-creamy-new-england-clam-chowder | Thick and Creamy New England Clam Chowder | 4 | 0 | lunch | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/06/18/thick-and-creamy-new-england-clam-chowder/
+- 1200 g clams | 80 manila clams
+- 1 cup white-wine | 1 cup white wine
+- 3 each garlic | 3 – 4 cloves garlic, smashed
+- 0.25 tsp parsley | several sprigs parsley
+- 1.5 cup clams | 1 1/2 cups clam meat
+- 30 g stock | 2 – 3 cups clam broth
+- 2 cup potatoes | 2 cups peeled and diced potatoes
+- 1 cup onions | 1 cup diced onion
+- 1 cup celery | 1 cup diced celery
+- 0.75 cup butter | 3/4 cup butter
+- 0.75 cup flour | 3/4 cup flour
+- 4 cup half-and-half | 4 cups half and half, warmed
+- 0.25 tsp salt | salt and pepper
+- 0.25 tsp chili-flakes | dash red pepper flakes
+
+## langdoncook-razor-clam-linguini | Razor Clam Linguini | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/03/20/razor-clam-linguini/
+- 1.5 cup razor-clams | 1 1/2 cups razor clams, cut into 1/2-inch pieces
+- 283.5 g pasta | 10 oz linguini
+- 0.25 cup butter | 1/4 cup butter
+- 0.25 cup olive-oil | 1/4 cup olive oil
+- 1 cup onions | 1 cup onion, diced
+- 4.5 clove garlic | 4-5 cloves garlic, minced
+- 1 cup white-wine | 1 cup white wine
+- 2 cup tomatoes | 2 cups tomatoes, diced
+- 1 tbsp oregano | 1 tbsp oregano, chopped (optional)
+- 1 cup parsley | 1 cup parsley, chopped
+- 2 tbsp basil | 2 tbsp basil, chopped (optional)
+- 0 g saffron | saffron or red pepper flakes (optional)
+- 0.333 cup parmesan | 1/3 cup parmesan, grated
+
+## langdoncook-horsing-around-clam-and-corn-chowder | Horsing Around: Clam and Corn Chowder | 4 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/07/06/horsing-around-clam-and-corn-chowder/
+- 15 g clams | Clam and Corn Chowder
+- 30 g clams | 2 horse clams, cleaned and sliced (or 2 cups chopped clams)
+- 2 cup sweet-corn | 2 cups corn (about 4 ears)
+- 3 slice bacon | 3 slices slab bacon, diced
+- 1 each onions | 1 onion
+- 1 bunch scallions | 1 bunch scallions, thinly sliced (reserve sliced green tops)
+- 0.5 each bell-pepper | 1/2 red bell pepper, diced
+- 2 cup potatoes | 2 cups peeled and diced potatoes
+- 2 cup stock | 2 cups stock (chicken or clam broth, or both)
+- 2 cup milk | 2 cups milk
+- 1 cup heavy-cream | 1 cup heavy cream or half and half
+- 1 tsp butter | butter
+- 0.25 tsp salt | salt and white pepper
+
+## langdoncook-hangtown-fry | Hangtown Fry | 1 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/05/10/hangtown-fry/
+- 4 each eggs | 4 eggs, beaten
+- 3 each oysters | 3 oysters, shucked
+- 54 g morels | 3 morels, halved
+- 2 slice bacon | 2 slices slab bacon, cut into thirds
+- 1 each scallions | 1 scallion, bulb sliced, green tops cut into thirds
+- 1 each chiles | 1 small jalapeño, sliced
+- 30 g flour | flour
+- 30 g bread-crumbs | cracker crumbs
+- 30 g oil-butter | oil/butter
+- 15 g hot-sauce | hot sauce
+
+## langdoncook-steamed-shellfish-with-wine-tomato-sausage-and-herbs | Steamed Shellfish with Wine, Tomato, Sausage & Herbs | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/05/04/drunken-midgets-loose-on-the-flats/
+- 45 g clams | 3 dozen littleneck clams, scrubbed
+- 20 g mussels | 1 dozen mussels, de- bearded and scrubbed
+- 2.5 tbsp olive-oil | 2-3 tbsp olive oil
+- 226.8 g italian-sausage | 1/2 pound Italian sausage, crumbled
+- 1 each onions | 1 yellow onion, chopped
+- 3.5 clove garlic | 3-4 cloves garlic, chopped
+- 0.5 cup white-wine | 1/2 cup white wine
+- 1 can canned-tomatoes | 1 14-oz can diced tomatoes
+- 1 g parsley | 1 handful mixed fresh herbs, chopped (e.g. thyme, oregano, parsley)
+- 1.5 pinch chili-flakes | 1-2 pinches red pepper flakes
+- 15 g olive-oil | 1. Heat olive oil in deep saute pan or heavy-bottomed pot and brown sausage.
+- 2 each garlic | 2. Add onions and garlic; cook until soft.
+
+## langdoncook-laksa-one-word-one-pot-one-heckuva-meal | Laksa: One Word, One Pot, One Heckuva Meal | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/04/21/laksa-one-word-one-pot-one-heckuva-meal/
+- 3 each shallots | 3 shallots, peeled
+- 45 g lemongrass | 3 hearts of lemon grass (the lower white part)
+- 5 each chiles | 5 hot red chilies, stemmed and seeded to taste
+- 60 g ginger | 4 slices of galangal
+- 15 g ginger | 1 thumb ginger, peeled
+- 5 clove garlic | 5 cloves garlic
+- 0.25 cup cilantro | 1/4 cup fresh cilantro
+- 0.5 each bell-pepper | 1/2 red bell pepper
+- 2 tsp shrimp | 2 tsp shrimp paste
+- 1 tbsp brown-sugar | 1 tbsp brown sugar
+- 1 tsp turmeric | 1 tsp ground turmeric
+- 1 tsp paprika | 1 tsp paprika
+- 4 tbsp vegetable-oil | 4 tbsp peanut oil
+
+## langdoncook-steamed-clams-in-herbed-wine-sauce | Steamed Clams in Herbed Wine Sauce | 2 | 0 | side | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2010/04/17/steamed-clams-in-herbed-wine-sauce/
+- 45 g clams | 3 dozen littleneck clams, in the shell
+- 1.5 tbsp butter | 1-2 tbsp butter
+- 0.5 cup onions | 1/2 cup yellow onion, chopped
+- 1.5 clove garlic | 1-2 cloves garlic, chopped
+- 1 each fennel | scant 1/4 cup thinly sliced fennel
+- 0.2 g bay-leaves | 1 bay leaf
+- 0.5 cup white-wine | 1/2 cup white wine
+- 0.25 tsp parsley | handful mixed fresh herbs, chopped (e.g. thyme, oregano, parsley, chives, tarragon)
+- 0.25 cup heavy-cream | 1/4 cup cream
+- 15 g clams | 1. Scrub clams thoroughly.
+
+## langdoncook-geoduck-ceviche | Geoduck Ceviche | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/08/24/duck-hunting/
+- 15 g clams | 1 geoduck neck (siphon), about 1 lb, thinly sliced
+- 0.25 cup red-onion | 1/4 cup red onion, diced
+- 0.25 cup chiles | 1/4 cup sweet red pepper
+- 0.5 cup cucumber | 1/2 cup cucumber, peeled & chopped
+- 0.5 cup papaya | 1/2 cup papaya, peeled, seeded & chopped
+- 1 each chiles | 1 serrano pepper, seeded and finely diced
+- 1 clove garlic | 1 clove garlic, minced
+- 1 g cilantro | 1 handful cilantro, stemmed & chopped
+- 1 tbsp fish-sauce | 1 tbsp fish sauce
+- 1 tbsp brown-sugar | 1 tbsp brown sugar
+- 1 tbsp sesame-seeds | 1 tbsp toasted sesame seeds
+- 1.5 each lime | 1-2 limes
+- 0.25 tsp salt | salt
+
+## langdoncook-cioppino | Cioppino | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/03/06/cioppino/
+- 30 g clams | 2 dozen littleneck clams
+- 40 g mussels | 2 dozen (or more) mussels
+- 453.6 g shrimp | 1 lb shrimp, shelled
+- 453.6 g scallops | 1 lb bay scallops
+- 75 g crab | 1/2 cooked Dungeness crab, broken into leg segments
+- 453.6 g cod | 1 lb rockfish fillets, cut into 3-inch pieces
+- 1.5 cup white-wine | 1-2 cups white wine (or red)
+- 1 can canned-tomatoes | 1 28 oz can whole plum tomatoes with liquid
+- 2 cup stock | 2 cups fish stock (or clam juice, shrimp stock, etc.)
+- 0.25 cup olive-oil | 1/4 cup olive oil
+- 2 tbsp tomato-paste | 2 tbsp tomato paste
+- 4 clove garlic | 4 cloves garlic, minced
+- 2 each onions | 2 medium onions (or 1 large), chopped
+- 2 each celery | 2 ribs celery, diced
+- 1 each carrots | 1 carrot, diced
+- 0.2 g bay-leaves | 1 bay leaf
+- 1.5 tsp chili-flakes | 1-2 tsp red pepper flakes
+- 0.25 cup parsley | 1/4 cup fresh parsley, chopped
+- 0.25 tsp basil | fresh basil for garnish
+- 1 slice white-bread | good bread
+
+## langdoncook-oyster-stew | Oyster Stew | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/03/10/oyster-stew/
+- 1 cup celery | 1 cup celery, minced (about 3 ribs)
+- 1 each shallots | 1 shallot, minced (3 tbsp)
+- 1 each potatoes | 1 large potato, chopped
+- 4 tbsp butter | 4 tbsp butter
+- 3 cup milk | 3 cups milk
+- 1 cup heavy-cream | 1 cup heavy cream
+- 1 each oysters | 1 limit large oysters (or 2 12 oz jars)
+- 0.25 tsp salt | salt and white pepper
+- 0.25 tsp parsley | fresh parsley, chopped for garnish
+- 15 g hot-sauce | hot sauce
+
+## langdoncook-spicy-black-bean-clams | Spicy Black Bean Clams | 1 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/02/08/spicy-black-bean-clams/
+- 45 g clams | 3 dozen littleneck clams, washed and scrubbed
+- 2 tbsp vegetable-oil | 2 tbsp cooking oil
+- 1 tbsp sesame-oil | 1 tbsp sesame oil
+- 2 tbsp ginger | 2 tbsp fresh ginger, chopped
+- 2 tbsp garlic | 2 tbsp garlic, chopped
+- 2 each scallions | 2 scallions, thinly sliced and divided between green top and whitish bulb
+- 1 each chiles | 1 red chili pepper, cut into thin strips
+- 2 tbsp black-beans | 2 tbsp fermented black beans
+- 0.25 cup stock | 1/4 cup chicken stock
+- 2 tbsp white-wine | 2 tbsp Chinese cooking wine
+- 1 tbsp soy-sauce | 1 tbsp soy sauce
+- 1 tbsp white-wine | 1 tbsp aji-mirin (or 1 tsp sugar)
+- 0.5 tsp hot-sauce | 1/2 tsp chili paste
+- 15 g stock | 1. Combine in a bowl the stock, wine, soy, aji-mirin, and chili paste.
+
+## langdoncook-clams-with-pancetta-wine-and-cream | Clams with Pancetta, Wine & Cream | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/01/21/inauguration-day-clambake/
+- 30 g clams | 2 dozen steamer clams, scrubbed
+- 70.875 g bacon | 2-3 oz pancetta, or 2 thick slices of quality bacon, diced
+- 1 each shallots | 1 large shallot, chopped
+- 2 clove garlic | 2 cloves garlic, minced
+- 1 tbsp thyme | 1 tbsp fresh thyme, chopped
+- 1 tbsp parsley | 1 tbsp parsley, chopped
+- 0.5 cup white-wine | 1/2 cup white wine
+- 0.5 cup heavy-cream | 1/2 cup cream
+- 1 tbsp butter | 1 tbsp butter
+- 0.25 tsp thyme | thyme sprigs for garnish
+
+## langdoncook-warm-my-cockles | Warm My Cockles | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/01/23/warm-my-cockles/
+- 300 g clams | 20 medium-sized cockles in the shell (or 2 cups of meat)
+- 0.5 cup white-wine | 1/2 cup white wine
+- 0.5 cup water | 1/2 cup water
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 3 slice bacon | 3 thick slices bacon, diced
+- 1 each onions | 1 large onion, sliced into half-moons
+- 2 clove garlic | 2 cloves garlic, minced
+- 3 each carrots | 3 carrots, sliced into rounds
+- 3 each celery | 3 ribs celery, split and sliced
+- 2 each chiles | 2 hot peppers, diced
+- 3 each potatoes | 3 large red potatoes, peeled and cubed
+- 2 each tomatoes | 2 28 oz cans whole plum tomatoes, with juice
+- 2 tbsp thyme | 2 tbsp fresh thyme, chopped
+- 2 tbsp parsley | 2 tbsp fresh parsley, chopped
+- 15 g white-wine | sherry
+- 0.25 tsp parsley | parsley for garnish
+
+## langdoncook-thai-red-curry-clams | Thai Red Curry Clams | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/05/09/thai-clams/
+- 1360.8 g clams | 3 lbs littleneck clams
+- 3.5 clove garlic | 3-4 cloves garlic, minced
+- 15 g lemongrass | 1 stick lemongrass, cut into several 3-inch segments and crushed
+- 1 tbsp vegetable-oil | 1 tbsp peanut oil
+- 425 g coconut-milk | 1 can (14 oz) coconut milk
+- 1 tbsp spice-blend | 1 tbsp red curry paste
+- 2 tbsp fish-sauce | 2 tbsp fish sauce
+- 1 tbsp sugar | 1 tbsp sugar
+- 0.25 cup basil | 1/4 cup basil, rough cut
+
+## langdoncook-les-moules | Les Moules | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/05/07/les-moules/
+- 20 g mussels | Mussels with Wine, Cream & Fresh Thyme
+- 453.6 g mussels | 1 lb mussels, scrubbed and de-bearded
+- 4.5 each shallots | 4-5 shallots, thinly sliced
+- 2 clove garlic | 2 cloves garlic, minced
+- 1.5 cup white-wine | 1 1/2 cup white wine
+- 0.25 tsp thyme | several sprigs fresh thyme
+- 0.25 cup heavy-cream | 1/4 cup cream
+- 3 tbsp butter | 3 tbsp butter
+- 1 tbsp olive-oil | 1 tbsp olive oil
+
+## langdoncook-clams-in-wine-and-chorizo | Clams in Wine & Chorizo | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/04/07/dig-it/
+- 1 each chorizo | Steamed Clams in Wine and Chorizo
+- 1 each onions | 1 onion, diced
+- 1 each bell-pepper | 1 yellow pepper, diced
+- 2 clove garlic | 2 cloves garlic, minced
+- 226.8 g chorizo | 1/2 pound chorizo
+- 0.5 tsp cumin | 1/2 tsp cumin seeds
+- 0.25 tsp salt | 1/4 tsp salt
+- 30 g olive-oil | 2 (or more) tbsp olive oil
+- 0.5 cup white-wine | 1/2 cup white wine
+- 0.25 cup white-wine | 1/4 cup vermouth
+- 2 tbsp cilantro | 2 heaping tbsp fresh chopped cilantro
+- 907.2 g clams | 2 lbs live littlenecks, scrubbed
+
+## langdoncook-pasta-alle-vongole | Pasta alle Vongole | 2 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2008/02/27/pasta-alle-vongole/
+- 45 g clams | 3 dozen steamer clams
+- 0.25 cup olive-oil | 1/4 cup olive oil
+- 1 each shallots | 1 shallot, diced
+- 4.5 clove garlic | 4-5 cloves garlic, diced (or more)
+- 0.25 cup canned-tomatoes | 1/4 cup diced tomatoes
+- 0.5 cup white-wine | 1/2 cup white wine
+- 0.25 tsp chili-flakes | red pepper flakes, to taste
+- 0.5 cup parsley | 1/2 cup chopped Italian parsley
+- 30 g pasta | 1. Add a pound of linguini to boiling salted water.
+
+## langdoncook-ikura | Ikura | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2015/09/01/ikura/
+- 0.75 cup veg-stock | 3/4 cup dashi *
+- 1 tbsp soy-sauce | 1 tbsp soy sauce
+- 1 tbsp chiles | 1 tbsp aji-mirrin
+- 2 tsp salt | 2 tsp kosher salt
+- 2 fillet salmon | 2 small skeins salmon roe
+
+## langdoncook-trout-cakes | Trout Cakes | 4 | 0 | dessert | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2012/08/29/trout-cakes/
+- 1 fillet rainbow-trout | 1 trout, cleaned
+- 0.5 each onions | 1/2 onion, diced
+- 0.5 each bell-pepper | 1/2 red bell pepper, diced
+- 1 each eggs | 1 egg
+- 15 g mayonnaise | 1 dollop mayo
+- 15 g yellow-mustard | 1 dollop mustard
+- 1 g parsley | 1 handful fresh parsley, chopped
+- 30 g bread-crumbs | breadcrumbs
+- 1 each lemon | lemon juice
+- 1 tsp olive-oil | olive oil
+- 1 tsp butter | butter
+
+## langdoncook-fettuccine-alfredo-with-smoked-salmon-and-asparagus | Fettuccine Alfredo with Smoked Salmon & Asparagus | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2011/10/02/campers-fettuccine-alfredo-with-smoked-salmon-asparagus/
+- 255.15 g pasta | 9oz fresh fettuccine
+- 113.4 g smoked-salmon | 1/4 lb (or more) smoked salmon, cut into bite-size pieces
+- 113.4 g asparagus | 1/4 lb asparagus, cut into 3-inch segments
+- 4 tbsp butter | 4 tbsp butter
+- 1 cup heavy-cream | 1 cup heavy cream
+- 0.333 cup parmesan | 1/3 cup grated parmesan
+- 0.25 tsp black-pepper | fresh-ground black pepper
+- 0.25 tsp nutmeg | grated nutmeg to taste
+
+## langdoncook-smoked-salmon | Smoked Salmon | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/09/28/the-herding-of-the-pinks/
+- 907.2 g salmon | 2 lb salmon fillet(s)
+- 0.75 cup salt | 3/4 cup pickling salt
+- 1 cup brown-sugar | 1 cup brown sugar
+- 1 each lemon | 1 each zest of a lemon, lime & orange
+- 1 tsp black-pepper | 1 teaspoon peppercorns
+- 1 g thyme | 1 sprig thyme
+- 0.2 g bay-leaves | 1 bay leaf
+- 1 cup blackberries | 1 cup blackberry must*
+
+## langdoncook-truant-ice-fishing-and-bourbon-trout | Truant Ice Fishing & Bourbon Trout | 4 | 0 | dinner | | From Langdon Cook.
+citation: Langdon Cook | https://langdoncook.com/2009/02/20/truant-ice-fishing/
+- 15 g spirits | Bourbon & Pecan-Encrusted Trout
+- 453.6 g rainbow-trout | 1 lb trout fillets
+- 170.1 g pecans | 6 oz pecans, chopped
+- 2 tbsp butter | 2 tbsp butter
+- 0.25 cup spirits | 1/4 cup bourbon
+- 0.5 cup coffee | 1/2 cup coffee
+- 6 tbsp brown-sugar | 6 tbsp brown sugar
+

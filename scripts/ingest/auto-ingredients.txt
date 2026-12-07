@@ -16,3 +16,10 @@ carob-powder|Carob powder|pantry|all|0|1|0|||^Beverages, Carob-flavor beverage m
 lamb-breast|Lamb breast|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, breast, separable lean only, raw$|Added by the recipe importer; nutrition from USDA SR28.
 vegetable-chicken|Vegetable chicken|pantry|all|0|1|0|||^Soup, chicken vegetable, canned, condensed$|Added by the recipe importer; nutrition from USDA SR28.
 pepper-sauce|Pepper sauce|pantry|all|0|1|0|||^Sauce, ready-to-serve, pepper or hot$|Added by the recipe importer; nutrition from USDA SR28.
+burdock-root|Burdock root|vegetable|all|0|0|0|||^Burdock root, raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
+granulated|Granulated|pantry|all|0|1|0|sugar;sweetener||^Sugars, granulated$|Added by the recipe importer; nutrition from USDA SR28.
+sweet-cheese|Sweet cheese|grain|all|0|1|0|grain;gluten||^Sweet rolls, cheese$|Added by the recipe importer; nutrition from USDA SR28.
+oil-deep-frying|Oil deep-frying|pantry|all|0|1|0|||^Oil, industrial, canola \(partially hydrogenated\) oil for deep fat frying$|Added by the recipe importer; nutrition from USDA SR28.
+oil-butter|Oil butter|dairy|all|0|1|0|dairy||^Butter oil, anhydrous$|Added by the recipe importer; nutrition from USDA SR28.
+batter|Batter|protein|all|0|0|0|poultry||^Chicken, broilers or fryers, skin only, cooked, fried, batter$|Added by the recipe importer; nutrition from USDA SR28.
+sauce|Sauce|pantry|all|0|1|0|||^Sauce, barbecue$|Added by the recipe importer; nutrition from USDA SR28.
