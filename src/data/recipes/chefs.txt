@@ -1738,3 +1738,106 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-crun
 - 1 tsp dijon | 1 tsp dijon mustard
 - 1 tsp dijon | 1 tsp wholegrain mustard
 - 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-cheesy-broccoli-gratin | Cheesy Broccoli Gratin | 6 | 40 | side | | Long-stem broccoli baked in an anchovy and crème fraîche custard under parmesan crumbs.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-cheesy-broccoli-gratin
+- 600 g broccoli | 600g long-stemmed broccoli, blanched
+- 300 ml sour-cream | 300ml crème fraiche
+- 200 ml heavy-cream | 200ml double cream
+- 2 each eggs | 2 large free-range eggs
+- 1 each lemon | Zest of 1 lemon
+- 1 clove garlic | 1 garlic clove, finely grated
+- 12.0 g anchovies | 3 salted anchovies, finely chopped
+- 2 tsp dijon | 2 tsp Dijon mustard
+- 20 g butter | 20g softened butter, for greasing
+- 100 g panko | 100g fresh breadcrumbs
+- 60 g parmesan | 60g parmesan, grated
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-ultimate-gravy | Ultimate Gravy | 8 | 145 | side | | A make-ahead gravy built on roasted chicken wings, bacon and vegetables, finished with sherry.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-ultimate-gravy
+- 2 each onions | 2 onions, peeled and cut into large chunks
+- 1 each leeks | 1 leek, washed and cut into 2.5cm rounds
+- 3 each carrots | 3 large carrots, washed and cut into 8cm pieces
+- 3 each celery | 3 sticks celery, washed and cut into 5cm pieces
+- 150 g bacon | 6 thick rashers smoked streaky bacon
+- 250 g chicken-wings | 12 large chicken wings, jointed and bashed with a rolling pin (strained out; counted at a quarter)
+- 1 g bay-leaves | 3 bay leaves
+- 3 g thyme | 6 thyme sprigs
+- 4 g rosemary | 4 rosemary sprigs
+- 3 tbsp flour | 3 heaped tbsp plain flour
+- 400 ml white-wine | 400ml white wine
+- 2000 ml stock | 2 litres good quality chicken stock
+- 2 tbsp white-wine | 2 tbsp dry sherry
+- 1 tbsp olive-oil | Olive oil
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-perfect-roast-turkey | Perfect Roast Turkey | 8 | 135 | dinner | | Roast turkey rubbed with garlic butter and rosemary, rested before carving.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-perfect-roast-turkey
+- 3900 g turkey | 6.5kg free range turkey (edible meat estimated at 60%)
+- 100 g butter | 100g butter, softened
+- 2 clove garlic | 2 garlic cloves, finely grated
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 0.25 tsp salt | Sea salt flakes and freshly ground black pepper
+- 1 each onions | 1 large onion, peeled
+- 4 g rosemary | 4 sprigs rosemary
+
+## tom-kerridge-blackberry-and-almond-tart | Blackberry and Almond Tart | 8 | 80 | dessert | | An almond frangipane tart over blackberry jam, topped with fresh blackberries.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-blackberry-almond-tart
+- 350 g butter | 150g softened butter; 200g softened butter
+- 280 g sugar | 80g golden caster sugar; 200g golden caster sugar
+- 6 each eggs | 2 medium free-range eggs; 4 large free-range eggs
+- 280 g almond-flour | 80g ground almonds; 200g ground almonds
+- 274 g flour | 250g plain flour; Extra flour for dusting; 3 tbsp plain flour
+- 1 each lemon | Zest of 1 small lemon
+- 0.5 tsp vanilla | ½ tsp almond extract
+- 4 tbsp jam | 4 tbsp blackberry jam
+- 180 g blackberries | 180g fresh blackberries
+- 30 g almonds | 30g flaked almonds
+
+## tom-kerridge-sausage-and-sage-stuffing-balls | Sausage & Sage Stuffing Balls | 8 | 20 | side | | Sausage and black pudding stuffing balls with sage and lemon, baked until crisp.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-sausage-sage-stuffing-balls
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 3 each onions | 3 large onions, finely diced
+- 2 g sage | 12 sage leaves, finely chopped
+- 750 g italian-sausage | 750g good quality sausage meat
+- 250 g italian-sausage | 250g black pudding
+- 120 g panko | 120g fresh breadcrumbs
+- 1 tsp dried-thyme | 1 tsp dried mixed herbs
+- 1 g nutmeg | ½ nutmeg, finely grated
+- 1 each lemon | Zest of 1 lemon
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-brussels-sprouts | Brussels Sprouts | 6 | 10 | side | | Butter-glazed sprouts with pancetta and chestnuts, topped with crispy kale.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-brussels-sprouts
+- 750 g brussels-sprouts | 750g Brussels sprouts, trimmed
+- 250 g kale | 250g kale, torn into bite-sized pieces
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 200 g bacon | 200g diced pancetta
+- 250 g chestnuts | 250g ready-to-eat chestnuts, vacuum packed
+- 100 ml stock | 100ml chicken stock
+- 30 g butter | 30g butter
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-honey-roast-carrots-and-parsnips | Honey Roast Carrots and Parsnips | 6 | 45 | side | | Carrots and parsnips roasted on one tray with a honey and wholegrain mustard glaze.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-honey-roast-carrots-and-parsnips
+- 700 g carrots | 700g large carrots
+- 700 g parsnips | 700g large parsnips
+- 3 tbsp olive-oil | 3 tbsp extra virgin olive oil
+- 4 tbsp honey | 4 tbsp runny honey
+- 1 tbsp dijon | 1 tbsp wholegrain mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-pigs-in-blankets-with-maple-glaze | Pigs in Blankets with Maple Glaze | 8 | 40 | snack,side | | Bacon-wrapped chipolatas roasted with a maple syrup glaze.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pigs-in-blankets-with-maple-glaze
+- 480 g italian-sausage | 16 chipolata sausages
+- 400 g bacon | 16 rashers smoked streaky bacon
+- 80 ml maple-syrup | 80ml maple syrup

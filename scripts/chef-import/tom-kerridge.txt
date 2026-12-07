@@ -1947,3 +1947,122 @@ desc: Blanched asparagus, broad beans and peas with little gem, radish and a mus
 - 1 tsp dijon mustard | 1 tsp dijon mustard
 - 1 tsp wholegrain mustard | 1 tsp wholegrain mustard
 - 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-cheesy-broccoli-gratin
+servings: 6
+minutes: 40
+meal: side
+desc: Long-stem broccoli baked in an anchovy and crème fraîche custard under parmesan crumbs.
+- 600 g broccoli | 600g long-stemmed broccoli, blanched
+- 300 ml creme fraiche | 300ml crème fraiche
+- 200 ml heavy cream | 200ml double cream
+- 2 each egg | 2 large free-range eggs
+- 1 each lemon | Zest of 1 lemon
+- 1 clove garlic | 1 garlic clove, finely grated
+- 3 each anchovy | 3 salted anchovies, finely chopped
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 20 g butter | 20g softened butter, for greasing
+- 100 g breadcrumb | 100g fresh breadcrumbs
+- 60 g parmesan | 60g parmesan, grated
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-ultimate-gravy
+servings: 8
+minutes: 145
+meal: side
+desc: A make-ahead gravy built on roasted chicken wings, bacon and vegetables, finished with sherry.
+- 2 each onion | 2 onions, peeled and cut into large chunks
+- 1 each leek | 1 leek, washed and cut into 2.5cm rounds
+- 3 each carrot | 3 large carrots, washed and cut into 8cm pieces
+- 3 each celery | 3 sticks celery, washed and cut into 5cm pieces
+- 150 g bacon | 6 thick rashers smoked streaky bacon
+- 250 g chicken wing | 12 large chicken wings, jointed and bashed with a rolling pin (strained out; counted at a quarter)
+- 1 g bay leaf | 3 bay leaves
+- 3 g thyme | 6 thyme sprigs
+- 4 g rosemary | 4 rosemary sprigs
+- 3 tbsp all-purpose flour | 3 heaped tbsp plain flour
+- 400 ml white wine | 400ml white wine
+- 2000 ml chicken stock | 2 litres good quality chicken stock
+- 2 tbsp sherry | 2 tbsp dry sherry
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-perfect-roast-turkey
+servings: 8
+minutes: 135
+meal: dinner
+desc: Roast turkey rubbed with garlic butter and rosemary, rested before carving.
+- 3900 g turkey | 6.5kg free range turkey (edible meat estimated at 60%)
+- 100 g butter | 100g butter, softened
+- 2 clove garlic | 2 garlic cloves, finely grated
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 0.25 tsp salt | Sea salt flakes and freshly ground black pepper
+- 1 each onion | 1 large onion, peeled
+- 4 g rosemary | 4 sprigs rosemary
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-blackberry-almond-tart
+servings: 8
+minutes: 80
+meal: dessert
+desc: An almond frangipane tart over blackberry jam, topped with fresh blackberries.
+- 350 g butter | 150g softened butter; 200g softened butter
+- 280 g sugar | 80g golden caster sugar; 200g golden caster sugar
+- 6 each egg | 2 medium free-range eggs; 4 large free-range eggs
+- 280 g ground almond | 80g ground almonds; 200g ground almonds
+- 274 g all-purpose flour | 250g plain flour; Extra flour for dusting; 3 tbsp plain flour
+- 1 each lemon | Zest of 1 small lemon
+- 0.5 tsp almond extract | ½ tsp almond extract
+- 4 tbsp jam | 4 tbsp blackberry jam
+- 180 g blackberry | 180g fresh blackberries
+- 30 g flaked almond | 30g flaked almonds
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-sausage-sage-stuffing-balls
+servings: 8
+minutes: 20
+meal: side
+desc: Sausage and black pudding stuffing balls with sage and lemon, baked until crisp.
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 3 each onion | 3 large onions, finely diced
+- 2 g sage | 12 sage leaves, finely chopped
+- 750 g sausage | 750g good quality sausage meat
+- 250 g black pudding | 250g black pudding
+- 120 g breadcrumb | 120g fresh breadcrumbs
+- 1 tsp dried thyme | 1 tsp dried mixed herbs
+- 1 g nutmeg | ½ nutmeg, finely grated
+- 1 each lemon | Zest of 1 lemon
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-brussels-sprouts
+servings: 6
+minutes: 10
+meal: side
+desc: Butter-glazed sprouts with pancetta and chestnuts, topped with crispy kale.
+- 750 g brussels sprout | 750g Brussels sprouts, trimmed
+- 250 g kale | 250g kale, torn into bite-sized pieces
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 200 g pancetta | 200g diced pancetta
+- 250 g chestnut | 250g ready-to-eat chestnuts, vacuum packed
+- 100 ml chicken stock | 100ml chicken stock
+- 30 g butter | 30g butter
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-honey-roast-carrots-and-parsnips
+servings: 6
+minutes: 45
+meal: side
+desc: Carrots and parsnips roasted on one tray with a honey and wholegrain mustard glaze.
+- 700 g carrot | 700g large carrots
+- 700 g parsnip | 700g large parsnips
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 4 tbsp honey | 4 tbsp runny honey
+- 1 tbsp wholegrain mustard | 1 tbsp wholegrain mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pigs-in-blankets-with-maple-glaze
+servings: 8
+minutes: 40
+meal: snack,side
+desc: Bacon-wrapped chipolatas roasted with a maple syrup glaze.
+- 480 g sausage | 16 chipolata sausages
+- 400 g bacon | 16 rashers smoked streaky bacon
+- 80 ml maple syrup | 80ml maple syrup
