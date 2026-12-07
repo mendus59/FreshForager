@@ -2543,3 +2543,77 @@ desc: Fresh rice paper rolls packed with king prawns, rice noodles, carrot and h
 - 60 ml fish sauce | 180ml fish sauce (dipping sauce; mostly not eaten)
 - 2 each jalapeno | 2 red chillies, deseeded and finely chopped
 - 2 clove garlic | 2 garlic cloves, peeled and finely chopped
+
+### https://www.gordonramsay.com/gr/recipes/steak-sandwiches/
+servings: 4
+minutes: 60
+meal: lunch,dinner
+desc: Roast beef fillet sliced into toasted ciabatta with a spicy cherry tomato relish and mustard mayonnaise.
+- 700 g beef tenderloin | 700g fillet of beef
+- 10 clove garlic | 1 whole head of garlic, cut in half horizontally
+- 1 g thyme | 3–4 thyme sprigs
+- 2 tbsp butter | Butter
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 100 g lettuce | 1 baby gem lettuce, to serve
+- 2 tbsp olive oil | Olive oil, for frying
+- 0.5 each red onion | ½ red onion, peeled and finely chopped
+- 2 each jalapeno | 2 red chillies, deseeded and chopped
+- 250 g cherry tomato | 250g mixed red and yellow cherry tomatoes, halved
+- 1.5 tsp sherry vinegar | 1–2 tsp sherry vinegar, to taste
+- 3 g basil | Small handful of shredded basil leaves
+- 3 tbsp mayonnaise | 3 tbsp good-quality mayonnaise
+- 3 tsp mustard | 3 tsp wholegrain mustard
+- 360 g ciabatta | 12 slices of ciabatta, about 1.5cm thick
+
+### https://www.gordonramsay.com/gr/recipes/sea-bass-with-fennel-lemon-and-capers/
+servings: 4
+minutes: 20
+meal: dinner
+desc: Whole sea bass baked in foil parcels with fennel, lemon, capers, dill, butter and white wine.
+- 625 g sea bass | 2 sea bass, 1.25kg in total (or use 4 small ones, about 300g each), scaled and cleaned (edible fillet estimated at half)
+- 400 g fennel | 2 small fennel bulbs, fronds reserved
+- 3 tbsp caper | 3 tbsp small capers, drained and rinsed
+- 1 each lemon | 1 lemon, sliced
+- 2 g dill | 2 dill sprigs
+- 25 g butter | 25g butter
+- 1 tbsp olive oil | Olive oil
+- 100 ml white wine | 100ml white wine
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/bacon-pea-and-goats-cheese-frittata/
+servings: 4
+minutes: 20
+meal: breakfast,lunch
+desc: A frittata packed with crispy smoked bacon, peas, red pepper, basil and goat cheese.
+- 1 tbsp olive oil | Olive oil, for frying
+- 8 each bacon | 8 rashers of smoked streaky bacon, chopped into bite-sized pieces
+- 1 each red bell pepper | 1 red pepper, deseeded and sliced
+- 3 each scallion | 3 spring onions, trimmed and sliced diagonally
+- 150 g pea | 150g frozen peas
+- 5 g basil | Handful of basil, leaves roughly chopped
+- 120 g goat cheese | 2 goat’s cheese crottins (about 120g in total)
+- 8 each egg | 8 eggs, beaten
+- 3.5 tbsp parmesan | 3–4 tbsp grated Parmesan cheese
+- 0.25 tsp black pepper | Freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/grilled-seafood-with-sweet-pepper-sauce/
+servings: 4
+minutes: 40
+meal: dinner
+desc: Charred squid and king prawns with a smoky roasted red pepper, tomato and almond sauce.
+- 400 g squid | 4 medium to large squid, prepared and cleaned
+- 200 g shrimp | 12 king prawns, shell on (peeled weight estimated)
+- 2 tbsp parsley | 2 tbsp chopped parsley, to garnish
+- 2 each red bell pepper | 2 red peppers
+- 40 g sourdough | 1 thick slice of ciabatta or farmhouse white bread, crusts removed, torn into chunks
+- 4 tbsp olive oil | Olive oil
+- 3 clove garlic | 3 garlic cloves, peeled and roughly chopped
+- 3 each tomato | 3 ripe tomatoes, e.g. plum, on the vine
+- 1 tsp smoked paprika | 1 tsp smoked paprika
+- 1 tsp red pepper flakes | 1 tsp dried chilli flakes
+- 60 g almond | 60g blanched almonds, toasted and roughly chopped
+- 0.5 each lemon | Juice of ½ lemon
+- 1 tbsp sherry vinegar | 1–2 tbsp sherry vinegar
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
