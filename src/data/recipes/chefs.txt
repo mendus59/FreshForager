@@ -2690,6 +2690,77 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/north-afric
 - 1 tbsp cilantro | 1 tbsp chopped coriander leaves
 - 1 each scallions | 1 spring onion, trimmed and finely chopped
 
+## gordon-ramsay-apple-crumble | Apple Crumble | 4 | 35 | dessert | | Baked apple and cranberry crumble with vanilla and lemon, under a crunchy granola topping.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/apple-crumble/
+- 6 tbsp sugar | 6 tbsp caster sugar
+- 2 tbsp brown-sugar | 2 tbsp demerara sugar
+- 0.25 tsp cinnamon | Pinch of ground cinnamon (fruit and topping)
+- 1 tsp vanilla | 1 vanilla pod, seeds only
+- 6 each apples | 6 apples, cored but not peeled, 3 of them grated, 3 cut into chunks
+- 3 tbsp dried-cranberries | 3 tbsp dried cranberries
+- 1 each lemon | Zest of 1 lemon, juice of ½
+- 100 g flour | 100g plain flour
+- 50 g butter | 50g butter, chilled and cubed
+- 30 g granola | 4 tbsp nutty granola or muesli
+
+## gordon-ramsay-olive-tomato-and-rosemary-focaccia | Olive, Tomato & Rosemary Focaccia | 6 | 95 | side,snack | | Chewy olive-oil focaccia studded with black olives, sunblush tomatoes and rosemary.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/olive-tomato-and-rosemary-focaccia/
+- 500 g bread-flour | 500g strong bread flour
+- 1 tbsp flour | 1 heaped tbsp coarse semolina
+- 50 ml olive-oil | 50ml olive oil, plus a little extra
+- 75 g olives | 75g pitted black olives, sliced
+- 150 g tomatoes | 150g sunblush tomatoes
+- 1 g rosemary | 2–3 rosemary sprigs, leaves only
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-fish-pie | Fish Pie | 5 | 75 | dinner | | Salmon, cod, scallops and prawns baked in a creamy vermouth sauce under cheesy mashed potato.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/fish-pie/
+- 2 each shallots | 2 large shallots or 1 onion, peeled and chopped
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 115 g butter | 40g butter; 75g butter, cubed
+- 1 g thyme | 1 large thyme sprig, leaves only
+- 4 tbsp white-wine | 4 tbsp Noilly Prat or dry vermouth
+- 2 tsp sake | 2 tsp Pernod (optional)
+- 4 tbsp flour | 4 tbsp plain flour
+- 250 ml stock | 250ml fish, chicken or vegetable stock (a stock cube is fine)
+- 250 ml milk | 200 ml milk; 50ml hot milk
+- 4 tbsp heavy-cream | 4 tbsp double cream
+- 3 tbsp parsley | 3 tbsp chopped fresh parsley
+- 180 g salmon | 180g skinless salmon fillets
+- 250 g cod | 250g skinless cod or haddock fillets
+- 200 g scallops | 200g queen scallops
+- 150 g shrimp | 150g king prawns
+- 1 tbsp lemon | 1 tbsp fresh lemon juice
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 750 g potatoes | 750g Desirée potatoes, peeled
+- 2 each eggs | 2 large egg yolks
+- 75 g cheddar | 75g medium Cheddar cheese, grated
+
+## gordon-ramsay-slam-dunk-meatball-subs | Slam Dunk Meatball Subs | 6 | 60 | lunch,dinner | | Baked beef meatballs simmered in a herby tomato sauce, served in sub rolls under melted cheddar.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/slam-dunk-meatball-subs/
+- 700 g ground-beef | 700g beef mince
+- 2 each onions | 1 small onion; 1 small onion
+- 3 clove garlic | 2 garlic cloves; 1 garlic clove
+- 3 tbsp parsley | 2 tbsp flat-leaf parsley leaves; 1 tbsp flat-leaf parsley leaves
+- 60 g sourdough | 2 slices of stale white bread
+- 75 ml milk | 75ml milk
+- 1 each eggs | 1 egg
+- 1 tsp worcestershire | Worcestershire sauce
+- 1.5 tsp oregano | 1 tsp dried oregano; 1/2 tsp dried oregano
+- 0.25 tsp salt | Salt and pepper; Salt and pepper
+- 3 tbsp vegetable-oil | A drizzle of vegetable oil, for frying
+- 1 tbsp olive-oil | 1 tbsp olive oil
+- 400 g canned-tomatoes | 1 x 400g tin of chopped tomatoes
+- 1 tbsp basil | 1 tbsp basil leaves
+- 150 g cheddar | 150g Cheddar cheese
+- 6 each english-muffins | 6 sub rolls
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

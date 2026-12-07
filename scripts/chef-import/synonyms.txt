@@ -573,3 +573,5 @@ corn = sweet-corn
 lamb's lettuce = arugula
 sea bream = cod
 pimm's = sake
+pernod = sake
+vermouth = white-wine

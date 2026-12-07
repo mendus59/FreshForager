@@ -3020,3 +3020,83 @@ desc: Eggs baked in a cumin-spiced tomato, pepper and chili sauce, finished with
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 - 1 tbsp cilantro | 1 tbsp chopped coriander leaves
 - 1 each scallion | 1 spring onion, trimmed and finely chopped
+
+### https://www.gordonramsay.com/gr/recipes/apple-crumble/
+servings: 4
+minutes: 35
+meal: dessert
+desc: Baked apple and cranberry crumble with vanilla and lemon, under a crunchy granola topping.
+- 6 tbsp sugar | 6 tbsp caster sugar
+- 2 tbsp brown sugar | 2 tbsp demerara sugar
+- 0.25 tsp cinnamon | Pinch of ground cinnamon (fruit and topping)
+- 1 tsp vanilla extract | 1 vanilla pod, seeds only
+- 6 each apple | 6 apples, cored but not peeled, 3 of them grated, 3 cut into chunks
+- 3 tbsp dried cranberry | 3 tbsp dried cranberries
+- 1 each lemon | Zest of 1 lemon, juice of ½
+- 100 g flour | 100g plain flour
+- 50 g butter | 50g butter, chilled and cubed
+- 30 g granola | 4 tbsp nutty granola or muesli
+
+### https://www.gordonramsay.com/gr/recipes/olive-tomato-and-rosemary-focaccia/
+servings: 6
+minutes: 95
+meal: side,snack
+desc: Chewy olive-oil focaccia studded with black olives, sunblush tomatoes and rosemary.
+- 500 g bread flour | 500g strong bread flour
+- 1 tbsp semolina | 1 heaped tbsp coarse semolina
+- 14 g yeast | 2 x 7g sachets dried yeast
+- 50 ml olive oil | 50ml olive oil, plus a little extra
+- 75 g olive | 75g pitted black olives, sliced
+- 150 g sun-dried tomato | 150g sunblush tomatoes
+- 1 g rosemary | 2–3 rosemary sprigs, leaves only
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/fish-pie/
+servings: 5
+minutes: 75
+meal: dinner
+desc: Salmon, cod, scallops and prawns baked in a creamy vermouth sauce under cheesy mashed potato.
+- 2 each shallot | 2 large shallots or 1 onion, peeled and chopped
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 115 g butter | 40g butter; 75g butter, cubed
+- 1 g thyme | 1 large thyme sprig, leaves only
+- 4 tbsp vermouth | 4 tbsp Noilly Prat or dry vermouth
+- 2 tsp pernod | 2 tsp Pernod (optional)
+- 4 tbsp flour | 4 tbsp plain flour
+- 250 ml fish stock | 250ml fish, chicken or vegetable stock (a stock cube is fine)
+- 250 ml milk | 200 ml milk; 50ml hot milk
+- 4 tbsp heavy cream | 4 tbsp double cream
+- 3 tbsp parsley | 3 tbsp chopped fresh parsley
+- 180 g salmon | 180g skinless salmon fillets
+- 250 g cod | 250g skinless cod or haddock fillets
+- 200 g scallops | 200g queen scallops
+- 150 g shrimp | 150g king prawns
+- 1 tbsp lemon juice | 1 tbsp fresh lemon juice
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 750 g potato | 750g Desirée potatoes, peeled
+- 2 each egg yolk | 2 large egg yolks
+- 75 g cheddar | 75g medium Cheddar cheese, grated
+
+### https://www.gordonramsay.com/gr/recipes/slam-dunk-meatball-subs/
+servings: 6
+minutes: 60
+meal: lunch,dinner
+desc: Baked beef meatballs simmered in a herby tomato sauce, served in sub rolls under melted cheddar.
+- 700 g ground beef | 700g beef mince
+- 2 each onion | 1 small onion; 1 small onion
+- 3 clove garlic | 2 garlic cloves; 1 garlic clove
+- 3 tbsp parsley | 2 tbsp flat-leaf parsley leaves; 1 tbsp flat-leaf parsley leaves
+- 60 g sourdough | 2 slices of stale white bread
+- 75 ml milk | 75ml milk
+- 1 each egg | 1 egg
+- 1 tsp worcestershire sauce | Worcestershire sauce
+- 1.5 tsp oregano | 1 tsp dried oregano; 1/2 tsp dried oregano
+- 0.25 tsp salt | Salt and pepper; Salt and pepper
+- 1 tbsp vegetable oil | A drizzle of vegetable oil, for frying
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 400 g canned tomato | 1 x 400g tin of chopped tomatoes
+- 1 tbsp basil | 1 tbsp basil leaves
+- 150 g cheddar | 150g Cheddar cheese
+- 6 each sub roll | 6 sub rolls
