@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-07T19:35:16+00:00",
+ "updatedAt": "2026-12-07T19:59:48+00:00",
  "unmatched": [
+  {
+   "name": "pinch of salt",
+   "recipes": 7,
+   "examples": [
+    "https://langdoncook.com/2008/08/18/blackberry-cobbler/",
+    "https://foragerchef.com/sweet-and-sour-wild-cherry-berry-or-grape-syrup/",
+    "https://foragerchef.com/rowan-berry-apple-jam/"
+   ]
+  },
+  {
+   "name": "dried",
+   "recipes": 5,
+   "examples": [
+    "https://www.allrecipes.com/recipe/231419/emilys-marinated-venison-steaks/",
+    "https://www.allrecipes.com/recipe/61913/authentic-chinese-egg-rolls-from-a-chinese-person/",
+    "https://foragerchef.com/cordyceps-militaris/"
+   ]
+  },
   {
    "name": "turkey carcass",
    "recipes": 5,
@@ -8,6 +26,15 @@
     "https://www.allrecipes.com/recipe/216529/day-after-thanksgiving-turkey-pho/",
     "https://www.allrecipes.com/recipe/218804/turkey-carcass-soup/",
     "https://www.allrecipes.com/recipe/230904/hearty-barley-turkey-soup/"
+   ]
+  },
+  {
+   "name": "pinch of kosher salt",
+   "recipes": 4,
+   "examples": [
+    "https://foragerchef.com/ground-cherry-tart/",
+    "https://foragerchef.com/angelica-seed-pound-cake/",
+    "https://foragerchef.com/watercress-omelet-with-herbs-green-eggs-and-ham/"
    ]
   },
   {
@@ -38,6 +65,51 @@
    ]
   },
   {
+   "name": "chopped",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/catalan-saffron-milkcaps/",
+    "https://foragerchef.com/the-black-staining-polypore-meripilus-sumstinei/",
+    "https://foragerchef.com/ischnoderma-resinosum-broth/"
+   ]
+  },
+  {
+   "name": "flavorful oil",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/resinous-polypore-ischnoderma-resinosum/",
+    "https://foragerchef.com/marinated-cattail-hearts/",
+    "https://foragerchef.com/morel-mushrooms-and-ramps-preserved-in-oil/"
+   ]
+  },
+  {
+   "name": "fresh",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/dried-puffball-powder/",
+    "https://foragerchef.com/peacock-thigh-confit-with-chanterelles-and-leeks/",
+    "https://foragerchef.com/puffball-hummus/"
+   ]
+  },
+  {
+   "name": "fresh ramp leaves",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-pasta-doughs/",
+    "https://foragerchef.com/ramp-leaf-salsa-verde/",
+    "https://foragerchef.com/ramp-leaf-burgers/"
+   ]
+  },
+  {
+   "name": "ramp leaves",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-sausage/",
+    "https://foragerchef.com/spring-venison-terrine-with-ramp-leaves/",
+    "https://foragerchef.com/ramp-leaf-spaetzle/"
+   ]
+  },
+  {
    "name": "sichuan peppercorns",
    "recipes": 3,
    "examples": [
@@ -65,11 +137,53 @@
    ]
   },
   {
+   "name": "worchesterchire",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/dried-ramp-leaf-venison-jerky/",
+    "https://foragerchef.com/wild-mushroom-ketchup/",
+    "https://foragerchef.com/blue-chanterelle-jerky/"
+   ]
+  },
+  {
+   "name": "young",
+   "recipes": 3,
+   "examples": [
+    "https://foragerchef.com/milkweed-shoots/",
+    "https://foragerchef.com/dryad-saddle-ramen/",
+    "https://foragerchef.com/lacto-fiddlehead-pickles/"
+   ]
+  },
+  {
    "name": "1 (9 inch) pie crust, baked",
    "recipes": 2,
    "examples": [
     "https://www.allrecipes.com/recipe/12657/topless-blueberry-pie/",
     "https://www.allrecipes.com/recipe/15568/hawaiian-millionaire-pie/"
+   ]
+  },
+  {
+   "name": "1 stick unsalted butter",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/braised-halibut-with-chanterelles-and-acorn-oil/",
+    "https://foragerchef.com/candy-cap-caramels/"
+   ]
+  },
+  {
+   "name": "a few small",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/roasted-white-chanterelles-with-thyme/",
+    "https://foragerchef.com/white-chanterelles/"
+   ]
+  },
+  {
+   "name": "birch syrup",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/unborn-venison/",
+    "https://foragerchef.com/smoked-venison-shanks-glazed-with-birch-syrup/"
    ]
   },
   {
@@ -97,6 +211,30 @@
    ]
   },
   {
+   "name": "chopped fresh ramp bulbs",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/hop-shoots/",
+    "https://foragerchef.com/morels-and-brick-cheese-on-rye-with-ramp-leaf-aioli/"
+   ]
+  },
+  {
+   "name": "cold",
+   "recipes": 2,
+   "examples": [
+    "https://www.allrecipes.com/recipe/125394/day-before-pay-day-fried-rice/",
+    "https://foragerchef.com/roger-verges-morel-quiche/"
+   ]
+  },
+  {
+   "name": "cracks of the pepper mill",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/beefsteak-mushroom-relish/",
+    "https://foragerchef.com/simple-roasted-hen-of-the-woods/"
+   ]
+  },
+  {
    "name": "dandelion petals",
    "recipes": 2,
    "examples": [
@@ -105,11 +243,11 @@
    ]
   },
   {
-   "name": "dried",
+   "name": "fat",
    "recipes": 2,
    "examples": [
-    "https://www.allrecipes.com/recipe/231419/emilys-marinated-venison-steaks/",
-    "https://www.allrecipes.com/recipe/61913/authentic-chinese-egg-rolls-from-a-chinese-person/"
+    "https://www.allrecipes.com/recipe/177781/campbells-easy-chicken-and-cheese-enchiladas/",
+    "https://foragerchef.com/cooking-wild-mushrooms-with-the-wet-saute/"
    ]
   },
   {
@@ -121,6 +259,14 @@
    ]
   },
   {
+   "name": "fresh black truffle",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/truffle-cured-duck-egg-yolks/",
+    "https://foragerchef.com/morels-a-la-normande-with-fresh-black-spring-truffle/"
+   ]
+  },
+  {
    "name": "fresh fettucini",
    "recipes": 2,
    "examples": [
@@ -129,11 +275,27 @@
    ]
   },
   {
+   "name": "gal water",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/corned-venison-heart/",
+    "https://foragerchef.com/bread-and-butter-fiddlehead-pickles/"
+   ]
+  },
+  {
    "name": "goya adobo with pepper",
    "recipes": 2,
    "examples": [
     "https://www.allrecipes.com/recipe/215224/shredded-chicken-tacos/",
     "https://www.allrecipes.com/recipe/215236/sizzling-steak-fajitas/"
+   ]
+  },
+  {
+   "name": "mild tasting oil",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-oil/",
+    "https://foragerchef.com/toasted-porcini-aioli/"
    ]
   },
   {
@@ -153,11 +315,27 @@
    ]
   },
   {
+   "name": "purslane tips",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/green-butternut-squash/",
+    "https://foragerchef.com/wild-mushroom-tartine-with-purslane-and-pickled-vegetables/"
+   ]
+  },
+  {
    "name": "slow cooker liner",
    "recipes": 2,
    "examples": [
     "https://www.allrecipes.com/recipe/238411/slow-cooker-chicken-gumbo-with-shrimp/",
     "https://www.allrecipes.com/recipe/238412/slow-cooker-mexican-beef-stew/"
+   ]
+  },
+  {
+   "name": "soft",
+   "recipes": 2,
+   "examples": [
+    "https://www.allrecipes.com/recipe/217816/heinz-classic-meatloaf/",
+    "https://foragerchef.com/french-morel-mushroom-salad/"
    ]
   },
   {
@@ -169,11 +347,43 @@
    ]
   },
   {
+   "name": "strong",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/rabbit-braised-in-milk-with-black-trumpets-and-carrots/",
+    "https://foragerchef.com/bison-tenderloin-with-wintercress-buds-and-anchovy-ramp-sauce/"
+   ]
+  },
+  {
+   "name": "sunchokes",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/sunchoke-puree/",
+    "https://foragerchef.com/glazed-sunchokes/"
+   ]
+  },
+  {
    "name": "sweetened",
    "recipes": 2,
    "examples": [
     "https://www.allrecipes.com/recipe/220926/perfect-coconut-macaroons/",
     "https://www.allrecipes.com/recipe/84857/ono-butter-mochi/"
+   ]
+  },
+  {
+   "name": "thick",
+   "recipes": 2,
+   "examples": [
+    "https://langdoncook.com/2008/03/12/hey-chowdah/",
+    "https://foragerchef.com/candied-angelica/"
+   ]
+  },
+  {
+   "name": "tobasco",
+   "recipes": 2,
+   "examples": [
+    "https://foragerchef.com/a-groundhog-stew/",
+    "https://foragerchef.com/roasted-maitake-steaks-with-anchovy-sauce/"
    ]
   },
   {
@@ -213,6 +423,48 @@
    ]
   },
   {
+   "name": "1 2 cup hot water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-mushroom-ravioli/"
+   ]
+  },
+  {
+   "name": "1 2 cup ramp bulbs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-ketchup/"
+   ]
+  },
+  {
+   "name": "1 2 cup ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-ketchup/"
+   ]
+  },
+  {
+   "name": "1 2 cup warm water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-sourdough/"
+   ]
+  },
+  {
+   "name": "1 4 teaspoon salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/beefsteak-mushrooms-with-sorrel/"
+   ]
+  },
+  {
+   "name": "1 5 sticks cold unsalted butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chanterelle-torte/"
+   ]
+  },
+  {
    "name": "1 8 cups water",
    "recipes": 1,
    "examples": [
@@ -224,6 +476,13 @@
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/lobster-mushroom-tikka-masala/"
+   ]
+  },
+  {
+   "name": "1 cup good (strong meat stock)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/unborn-venison/"
    ]
   },
   {
@@ -248,10 +507,66 @@
    ]
   },
   {
+   "name": "1 cup sheep",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/blood-bread/"
+   ]
+  },
+  {
+   "name": "1 cup warm water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-sourdough/"
+   ]
+  },
+  {
    "name": "1 lb or more vegetables, such as string beans, slice carrot, daikon radish, etc.",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2014/04/29/sichuan-pickled-fiddleheads-with-ground-pork/"
+   ]
+  },
+  {
+   "name": "1 medium ripe",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/purslane-salad-with-tomatoes-and-feta/"
+   ]
+  },
+  {
+   "name": "1 stick (4 oz unsalted butter)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ground-cherry-tart/"
+   ]
+  },
+  {
+   "name": "1 tablespoon crushed dried wild onion bulbs or ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/desert-stew/"
+   ]
+  },
+  {
+   "name": "1 tablespoon kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braunschweiger/"
+   ]
+  },
+  {
+   "name": "1 teaspoon kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/classic-fried-puffballs/"
+   ]
+  },
+  {
+   "name": "1 teaspoon pink curing salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braunschweiger/"
    ]
   },
   {
@@ -262,10 +577,45 @@
    ]
   },
   {
+   "name": "1/2 lb small (firm chanterelles)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chanterelle-torte/"
+   ]
+  },
+  {
+   "name": "1/2 lb small (young butterball potatoes, halved fingerling potatoes could be substituted)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/the-california-chanterelle-cantharellus-californicus/"
+   ]
+  },
+  {
    "name": "1/4 cup or more chicken or vegetable stock",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2014/04/15/halibut-with-nettle-sauce-peas-miners-lettuce/"
+   ]
+  },
+  {
+   "name": "10 oz chunk of bone with meat attached",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/scrapple/"
+   ]
+  },
+  {
+   "name": "10 whole cloves (toasted)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-ketchup/"
+   ]
+  },
+  {
+   "name": "10g kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-venison-kidneys/"
    ]
   },
   {
@@ -283,10 +633,31 @@
    ]
   },
   {
+   "name": "2 2lbs lean meat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/meat-garum/"
+   ]
+  },
+  {
+   "name": "2 3 cup frozen or fresh paw paw puree",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/paw-paw-panna-cotta/"
+   ]
+  },
+  {
    "name": "2 cups or more, chicken stock",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/06/04/lamb-ragu-with-morels-fava-beans/"
+   ]
+  },
+  {
+   "name": "2 heaping tablespoons",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cactus-seed-flatbread/"
    ]
   },
   {
@@ -297,10 +668,59 @@
    ]
   },
   {
+   "name": "2 lbs small (whole young dryad saddle mushrooms)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dryad-saddle-relish/"
+   ]
+  },
+  {
+   "name": "2 sticks salted butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-butter/"
+   ]
+  },
+  {
+   "name": "2 tablespoons kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/corned-venison-heart/"
+   ]
+  },
+  {
+   "name": "2-4 grams finely ground",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/candy-cap-ice-cream/"
+   ]
+  },
+  {
    "name": "2-inch sausages",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/33620/breakfast-kolaches/"
+   ]
+  },
+  {
+   "name": "20 grams kosher salt or fine salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/venison-pancetta/"
+   ]
+  },
+  {
+   "name": "250 grams filtered water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/brine-fermented-ramps/"
+   ]
+  },
+  {
+   "name": "2g pink salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-venison-kidneys/"
    ]
   },
   {
@@ -318,10 +738,24 @@
    ]
   },
   {
+   "name": "3 lbs small (young ischnoderma resinosum, tender ends only, cleaned and rinsed if needed.)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/resinous-polypore-ischnoderma-resinosum/"
+   ]
+  },
+  {
    "name": "3 tbsp butter",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/01/30/puree-of-parsnip-watercress-soup/"
+   ]
+  },
+  {
+   "name": "32 oz can whole",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spicy-tomato-sauce-with-wild-herbs/"
    ]
   },
   {
@@ -332,10 +766,136 @@
    ]
   },
   {
+   "name": "4 large (skin on duck breasts)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-juniper-duck-breast-with-blackcap-berry-sauce-2/"
+   ]
+  },
+  {
+   "name": "4 ounces small (golden chanterelle mushroooms, cleaned)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braised-halibut-with-chanterelles-and-acorn-oil/"
+   ]
+  },
+  {
+   "name": "4 thick (roughly six inch sections of burdock flower shoot, outer skin removed, then peeled)",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/burdock-flower-stalk-noodles/"
+   ]
+  },
+  {
+   "name": "5oz barnsley chops",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/the-barnsley-chop/"
+   ]
+  },
+  {
+   "name": "9 grams kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/arabic-confit-qawarma/"
+   ]
+  },
+  {
    "name": "9-inch unbaked pasty shell",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/12577/chocolate-pecan-pie-iii/"
+   ]
+  },
+  {
+   "name": "For serving (wilted greens, wood sorrel and sprigs of purslane (optional))",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chicken-of-the-woods-piccata/"
+   ]
+  },
+  {
+   "name": "a couple good cracks of the pepper mill",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/hen-of-the-woods-fritters/"
+   ]
+  },
+  {
+   "name": "a couple handfuls of lily bulbs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/lily-bulbs/"
+   ]
+  },
+  {
+   "name": "a few cracks of the peppermill",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-butter/"
+   ]
+  },
+  {
+   "name": "a fresh",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/a-raw-porcini-affetatti/"
+   ]
+  },
+  {
+   "name": "a good pinch of flaked salt gently crumbled to break up large flakes",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/kale-tart-pickled-chanterelle-salad/"
+   ]
+  },
+  {
+   "name": "a large handful of yarrow",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cooking-with-yarrow/"
+   ]
+  },
+  {
+   "name": "a melting cheese of your choice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cheese-stuffed-puffball-mushrooms-with-ramp-ketchup/"
+   ]
+  },
+  {
+   "name": "a pig foot",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/beef-neck-terrine/"
+   ]
+  },
+  {
+   "name": "a small handful fresh ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/roman-nettle-patina/"
+   ]
+  },
+  {
+   "name": "a teaspoon or so of water to help the dough come together",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/19977-2/"
+   ]
+  },
+  {
+   "name": "about 7 loosely packed cups of unopened dandelion buds",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dandelion-capers-with-ramps-and-lemon/"
+   ]
+  },
+  {
+   "name": "acorn oil",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braised-halibut-with-chanterelles-and-acorn-oil/"
    ]
   },
   {
@@ -360,6 +920,13 @@
    ]
   },
   {
+   "name": "additional aromatics for finishing",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cooking-wild-mushrooms-with-the-wet-saute/"
+   ]
+  },
+  {
    "name": "after dicing chicken",
    "recipes": 1,
    "examples": [
@@ -381,6 +948,27 @@
    ]
   },
   {
+   "name": "amount of water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cooking-wild-mushrooms-with-the-wet-saute/"
+   ]
+  },
+  {
+   "name": "an oven and a few cookie sheets",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-puffball-powder/"
+   ]
+  },
+  {
+   "name": "aromatics",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-venison-kidneys/"
+   ]
+  },
+  {
    "name": "asafoetida powder",
    "recipes": 1,
    "examples": [
@@ -392,6 +980,13 @@
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2013/04/05/razors-edge/"
+   ]
+  },
+  {
+   "name": "bactoferm culture",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-lamb-goat-or-venison-country-ham/"
    ]
   },
   {
@@ -423,6 +1018,34 @@
    ]
   },
   {
+   "name": "black or white pepper",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braunschweiger/"
+   ]
+  },
+  {
+   "name": "black truffle",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/truffle-deviled-eggs/"
+   ]
+  },
+  {
+   "name": "blewits",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/sauteed-blewits-shallots-and-tarragon/"
+   ]
+  },
+  {
+   "name": "blood",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-rice-blood-sausage/"
+   ]
+  },
+  {
    "name": "bouillabaisse",
    "recipes": 1,
    "examples": [
@@ -437,6 +1060,48 @@
    ]
   },
   {
+   "name": "bsp kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-szechuan-peppercorn-jerky/"
+   ]
+  },
+  {
+   "name": "bsp whole black peppecorns",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-szechuan-peppercorn-jerky/"
+   ]
+  },
+  {
+   "name": "burbot filets",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/lobster-mushroom-crusted-burbot-with-crayfish-drawn-butter/"
+   ]
+  },
+  {
+   "name": "burdock",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/pork-short-rib-and-burdock-soup/"
+   ]
+  },
+  {
+   "name": "burdock flower stalks",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/burdock-flower-stalks/"
+   ]
+  },
+  {
+   "name": "burger garnishes of your choice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-burgers/"
+   ]
+  },
+  {
    "name": "butter flavored spread",
    "recipes": 1,
    "examples": [
@@ -444,10 +1109,38 @@
    ]
   },
   {
+   "name": "candied angelica",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/frozen-crabapple-mousse/"
+   ]
+  },
+  {
+   "name": "cattail hearts",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/marinated-cattail-hearts/"
+   ]
+  },
+  {
    "name": "check blossoms for insects usually they ll evacuate after their hiding place has been plucked",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/04/30/maple-blossom-fritters/"
+   ]
+  },
+  {
+   "name": "chicken blood",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chicken-blood-sausage/"
+   ]
+  },
+  {
+   "name": "chicken thigs or legs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chicken-terrine/"
    ]
   },
   {
@@ -479,10 +1172,38 @@
    ]
   },
   {
+   "name": "chokeberries",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/aronia_berry_vinaigrette/"
+   ]
+  },
+  {
+   "name": "chokecherries",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/sweet-and-sour-wild-cherry-berry-or-grape-syrup/"
+   ]
+  },
+  {
    "name": "chokecherry juice",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2016/08/09/chokecherry-jelly/"
+   ]
+  },
+  {
+   "name": "chopped meat trim from cleaning a roast",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/how-to-make-mousselineforcemeatfarce/"
+   ]
+  },
+  {
+   "name": "chopped ramp bulbs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-sausage/"
    ]
   },
   {
@@ -514,10 +1235,17 @@
    ]
   },
   {
-   "name": "cold",
+   "name": "cold leached acorn flour",
    "recipes": 1,
    "examples": [
-    "https://www.allrecipes.com/recipe/125394/day-before-pay-day-fried-rice/"
+    "https://foragerchef.com/acorn-flour-crepes/"
+   ]
+  },
+  {
+   "name": "cold-leached acorn flour",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/acorn-grits/"
    ]
   },
   {
@@ -563,10 +1291,52 @@
    ]
   },
   {
+   "name": "crown tipped coral clusters",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/crown-tipped-coral-croutons/"
+   ]
+  },
+  {
+   "name": "crushed dried bergamot leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-herb-brioche/"
+   ]
+  },
+  {
+   "name": "crushed dried ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-herb-brioche/"
+   ]
+  },
+  {
+   "name": "dark",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bison-stew-with-dried-bolete-mushrooms-and-coffee/"
+   ]
+  },
+  {
+   "name": "dash gran marnier or tuaca",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/nannyberry-pudding/"
+   ]
+  },
+  {
    "name": "diced and chilled",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/8565/beckys-chicken-salad/"
+   ]
+  },
+  {
+   "name": "diced meat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braunschweiger/"
    ]
   },
   {
@@ -605,6 +1375,55 @@
    ]
   },
   {
+   "name": "dried bergamot leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spicy-tomato-sauce-with-wild-herbs/"
+   ]
+  },
+  {
+   "name": "dried crumbled ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spring-venison-terrine-with-ramp-leaves/"
+   ]
+  },
+  {
+   "name": "dried lactarius volemus or similar milkcaps",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-lactarius-broth/"
+   ]
+  },
+  {
+   "name": "dried or fresh sweet fern nutlets",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-blueberry-sauce-with-sweetfern/"
+   ]
+  },
+  {
+   "name": "dried ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spicy-tomato-sauce-with-wild-herbs/"
+   ]
+  },
+  {
+   "name": "dried tepary beans",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/unborn-venison/"
+   ]
+  },
+  {
+   "name": "dried tepary beans or 3 4 cup cooked beans",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/desert-stew/"
+   ]
+  },
+  {
    "name": "dry bearnaise sauce mix",
    "recipes": 1,
    "examples": [
@@ -626,10 +1445,31 @@
    ]
   },
   {
+   "name": "each",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/corned-venison-heart/"
+   ]
+  },
+  {
+   "name": "elderbrry juice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/elderberry-jelly/"
+   ]
+  },
+  {
    "name": "escargots",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/159391/easy-garlic-escargots/"
+   ]
+  },
+  {
+   "name": "evoo",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/indigo-milkcaps-preserved-in-herb-oil/"
    ]
   },
   {
@@ -640,10 +1480,17 @@
    ]
   },
   {
-   "name": "fat",
+   "name": "fat diced 1 2 inch",
    "recipes": 1,
    "examples": [
-    "https://www.allrecipes.com/recipe/177781/campbells-easy-chicken-and-cheese-enchiladas/"
+    "https://foragerchef.com/venison-fat-shmaltz/"
+   ]
+  },
+  {
+   "name": "final dough",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-herb-brioche/"
    ]
   },
   {
@@ -651,6 +1498,41 @@
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/239428/crispy-panko-chicken-breasts/"
+   ]
+  },
+  {
+   "name": "fine mesh strainer",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/how-to-make-beef-tallow/"
+   ]
+  },
+  {
+   "name": "finely ground salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cactus-seed-flatbread/"
+   ]
+  },
+  {
+   "name": "finely minced",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/venison-trotter-cakes-cromesquis/"
+   ]
+  },
+  {
+   "name": "firewood",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-caps-cooked-in-embers/"
+   ]
+  },
+  {
+   "name": "firm",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/last-chance-cream-of-chanterelle-soup/"
    ]
   },
   {
@@ -675,10 +1557,38 @@
    ]
   },
   {
+   "name": "flaky finishing salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/steamed-nettles/"
+   ]
+  },
+  {
+   "name": "flowers",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dottys-wild-green-salad/"
+   ]
+  },
+  {
+   "name": "for finishing the dish",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dryad-saddle-ramen/"
+   ]
+  },
+  {
    "name": "fresh barberries",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/214016/uzbek-plov-lamb-and-rice-pilaf/"
+   ]
+  },
+  {
+   "name": "fresh brains",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/moroccan-brains-with-eggs-tomato-and-harissa/"
    ]
   },
   {
@@ -689,10 +1599,73 @@
    ]
   },
   {
+   "name": "fresh day lily shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/japanese-style-day-lily-shoots-gomae/"
+   ]
+  },
+  {
+   "name": "fresh ground black pepepr",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/roger-verges-morel-quiche/"
+   ]
+  },
+  {
+   "name": "fresh herb of your choice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/sweet-and-sour-venison-honey-mushroom-soup/"
+   ]
+  },
+  {
+   "name": "fresh hop shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/hop-shoots/"
+   ]
+  },
+  {
+   "name": "fresh hosta shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/eating-hosta-shoots/"
+   ]
+  },
+  {
+   "name": "fresh kinome leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/kinome-leaves/"
+   ]
+  },
+  {
+   "name": "fresh lactarius volemus",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/lactifluus-volemus-with-shrimp-smoked-paprika-garlic-and-parsley/"
+   ]
+  },
+  {
    "name": "fresh serviceberries",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/78138/saskatoon-serviceberry-rhubarb-pie/"
+   ]
+  },
+  {
+   "name": "fresh toasted",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-ramp-leaf-venison-jerky/"
+   ]
+  },
+  {
+   "name": "fresh young amaranth leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wilted-amaranth-with-garlic-chili-and-summer-wild-mushrooms/"
    ]
   },
   {
@@ -731,10 +1704,24 @@
    ]
   },
   {
+   "name": "frozen or fresh chokeberries",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/sweet-and-sour-chokeberry-or-elderberry-syrup/"
+   ]
+  },
+  {
    "name": "frozen soy burger-style crumbles",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/76429/vegetarian-burrito-casserole/"
+   ]
+  },
+  {
+   "name": "ft natural hog casings",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fennel-sausage/"
    ]
   },
   {
@@ -745,10 +1732,31 @@
    ]
   },
   {
+   "name": "gently wilted lambs quarters",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/the-mangalitsa-bacon/"
+   ]
+  },
+  {
    "name": "glycerin",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/7930/rolled-fondant/"
+   ]
+  },
+  {
+   "name": "goat leg or shoulder",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/desert-stew/"
+   ]
+  },
+  {
+   "name": "gobo root",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/burdock-kinpira/"
    ]
   },
   {
@@ -780,6 +1788,13 @@
    ]
   },
   {
+   "name": "grated fresh black summer truffle",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/goat-milk-black-truffle-custard-royale/"
+   ]
+  },
+  {
    "name": "grated parm",
    "recipes": 1,
    "examples": [
@@ -787,10 +1802,38 @@
    ]
   },
   {
+   "name": "grated sheep cheese",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/roman-nettle-patina/"
+   ]
+  },
+  {
+   "name": "grating cheese of your choice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/hop-shoots/"
+   ]
+  },
+  {
+   "name": "green",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/morel-broth-with-wild-caraway-leaves/"
+   ]
+  },
+  {
    "name": "green decorator sugar",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/231602/shamrock-shakes/"
+   ]
+  },
+  {
+   "name": "ground or finely chopped poultry",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chanterelle-torte/"
    ]
   },
   {
@@ -808,10 +1851,38 @@
    ]
   },
   {
+   "name": "h20",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-herb-brioche/"
+   ]
+  },
+  {
+   "name": "hackberries",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/hackberry/"
+   ]
+  },
+  {
    "name": "half-pint jars",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/05/08/quick-asian-pickled-fiddleheads/"
+   ]
+  },
+  {
+   "name": "handful",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fresh-tortillas-stuffed-with-huitlacoche-and-cheese/"
+   ]
+  },
+  {
+   "name": "heart",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/anticuchos-peruanos/"
    ]
   },
   {
@@ -822,10 +1893,59 @@
    ]
   },
   {
+   "name": "hickory nut oil",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/japanese-style-waterpepper-sauce-tade-su-with-hickory-nut-oil/"
+   ]
+  },
+  {
+   "name": "high heat cooking fat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bison-tenderloin-with-wintercress-buds-and-anchovy-ramp-sauce/"
+   ]
+  },
+  {
+   "name": "high smoke point oil for searing",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/basic-steak-and-morel-sauce/"
+   ]
+  },
+  {
+   "name": "high smokepoint oil",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/parmesan-crusted-shaggy-manes/"
+   ]
+  },
+  {
+   "name": "highest quality coarse salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/how-to-cook-hashbrowns-like-a-restaurant/"
+   ]
+  },
+  {
+   "name": "highest quality salted butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/steamed-nettles/"
+   ]
+  },
+  {
    "name": "hollandaise sauce mix",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/221988/eggs-benedict-casserole/"
+   ]
+  },
+  {
+   "name": "huitlacoche kernals",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fresh-tortillas-stuffed-with-huitlacoche-and-cheese/"
    ]
   },
   {
@@ -857,6 +1977,13 @@
    ]
   },
   {
+   "name": "inch piece of cinnamon stick",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/18727-2/"
+   ]
+  },
+  {
    "name": "inch piece yellow rock sugar",
    "recipes": 1,
    "examples": [
@@ -871,10 +1998,31 @@
    ]
   },
   {
+   "name": "inlay something small",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spring-venison-terrine-with-ramp-leaves/"
+   ]
+  },
+  {
+   "name": "instacure no2",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-lamb-goat-or-venison-country-ham/"
+   ]
+  },
+  {
    "name": "irish cheese",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/220519/irish-shepherds-pie/"
+   ]
+  },
+  {
+   "name": "italian salmoriglio sauce",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/cornmeal-catfish-bergamot-salmoriglio-sauce-tomato-corn-salad/"
    ]
   },
   {
@@ -885,10 +2033,38 @@
    ]
   },
   {
+   "name": "japanese knotweed",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/knotweed-fruit-leather/"
+   ]
+  },
+  {
+   "name": "japanese knotweed shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/japanese-knotweed-sorbet/"
+   ]
+  },
+  {
    "name": "juice reserved",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/76429/vegetarian-burrito-casserole/"
+   ]
+  },
+  {
+   "name": "julienned celtuce",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/celtuce/"
+   ]
+  },
+  {
+   "name": "juniper",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/liver-ketchup/"
    ]
   },
   {
@@ -903,6 +2079,20 @@
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/263750/flaming-greek-cheese-saganaki/"
+   ]
+  },
+  {
+   "name": "kernza",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/blood-bread/"
+   ]
+  },
+  {
+   "name": "kidneys",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-venison-kidneys/"
    ]
   },
   {
@@ -927,10 +2117,38 @@
    ]
   },
   {
+   "name": "knob or two of unsalted butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-venison-ribs-with-spicy-wild-plum-glaze/"
+   ]
+  },
+  {
    "name": "korean pepper paste",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2013/05/20/soondubu-jjigae-with-spot-shrimp-2/"
+   ]
+  },
+  {
+   "name": "kosher",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/morel-mushrooms-and-ramps-preserved-in-oil/"
+   ]
+  },
+  {
+   "name": "kosher slat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/meatballs-with-ischnoderma-gravy/"
+   ]
+  },
+  {
+   "name": "lamb garum",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/puffball-mushroom-brats/"
    ]
   },
   {
@@ -941,10 +2159,45 @@
    ]
   },
   {
+   "name": "lb indigo milkcaps",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/indigo-milkcaps-preserved-in-herb-oil/"
+   ]
+  },
+  {
+   "name": "lean red meat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-szechuan-peppercorn-jerky/"
+   ]
+  },
+  {
+   "name": "light olive oll",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wildfed-the-pigeon-hunt/"
+   ]
+  },
+  {
    "name": "lightly packed dandelion petals",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/246823/dandelion-jelly/"
+   ]
+  },
+  {
+   "name": "lightly packed ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-leaf-butter/"
+   ]
+  },
+  {
+   "name": "lily bulb",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/salmon-with-6-lilies-and-saffron/"
    ]
   },
   {
@@ -969,10 +2222,24 @@
    ]
   },
   {
+   "name": "maple sap",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/maple-sap-vinegar/"
+   ]
+  },
+  {
    "name": "marinated bulgogi",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2015/04/13/clay-pot-bulgogi-with-wild-greens/"
+   ]
+  },
+  {
+   "name": "marinated milkcaps",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bleeding-milkcaps/"
    ]
   },
   {
@@ -983,10 +2250,59 @@
    ]
   },
   {
+   "name": "mild tasting",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/pheasant-mousseline-with-morels-and-spring-vegetables/"
+   ]
+  },
+  {
+   "name": "milkweed unopened flower buds",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/milkweed-capers/"
+   ]
+  },
+  {
+   "name": "minced fresh black truffle",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/black-truffle-honey/"
+   ]
+  },
+  {
+   "name": "mitsuba",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/coral-mushrooms-in-broth-with-hominy-and-mitsuba/"
+   ]
+  },
+  {
    "name": "mix the sauce in a small bowl",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2011/11/05/sichuan-chicken-matsutake-with-vinegar/"
+   ]
+  },
+  {
+   "name": "mixed hedgehog",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bavette-steak-with-5-chanterelles/"
+   ]
+  },
+  {
+   "name": "mixed spring vegetables of your choice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dryad-saddle-ramen/"
+   ]
+  },
+  {
+   "name": "mixed young lettuces of your choice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bleeding-milkcaps/"
    ]
   },
   {
@@ -997,10 +2313,31 @@
    ]
   },
   {
+   "name": "natural hog casings",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-rice-blood-sausage/"
+   ]
+  },
+  {
    "name": "neck giblets",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/13650/awesome-turkey-giblet-stock/"
+   ]
+  },
+  {
+   "name": "nutmeg crushed",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/pickled-young-crabapples/"
+   ]
+  },
+  {
+   "name": "nutmeg freshly grated",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/puffball-mushroom-brats/"
    ]
   },
   {
@@ -1025,10 +2362,80 @@
    ]
   },
   {
+   "name": "one roughly 2-3 lb groundhog",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/a-groundhog-stew/"
+   ]
+  },
+  {
+   "name": "onion diced 1 4 inch",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fresh-pasta-with-grass-fed-beef-morel-ragout/"
+   ]
+  },
+  {
+   "name": "onion finely chopped",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/braunschweiger/"
+   ]
+  },
+  {
+   "name": "onion large dice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/venison-fat-shmaltz/"
+   ]
+  },
+  {
+   "name": "oo flour",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/19977-2/"
+   ]
+  },
+  {
+   "name": "or 1 2 tablespoon whole peppercorns",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/venison-pancetta/"
+   ]
+  },
+  {
+   "name": "or 1 5 teaspoons pink salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/english-bacon/"
+   ]
+  },
+  {
    "name": "or 2",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/235494/easy-savoury-crepes/"
+   ]
+  },
+  {
+   "name": "or roughly 2 5 teaspoons pink curing salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/corned-venison-heart/"
+   ]
+  },
+  {
+   "name": "or so cracks of the peppermill",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-caps-cooked-in-embers/"
+   ]
+  },
+  {
+   "name": "ounces",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/french-morel-mushroom-salad/"
    ]
   },
   {
@@ -1053,10 +2460,38 @@
    ]
   },
   {
+   "name": "paw paw pulp",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/paw-paw-pudding/"
+   ]
+  },
+  {
+   "name": "peacock neck",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/peacock-sausage/"
+   ]
+  },
+  {
+   "name": "peacock thighs or whole legs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/peacock-thigh-confit-with-chanterelles-and-leeks/"
+   ]
+  },
+  {
    "name": "peel and cut squash",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2011/02/24/winter-pick/"
+   ]
+  },
+  {
+   "name": "picada",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fricando-of-veal-with-saffron-milk-caps/"
    ]
   },
   {
@@ -1081,6 +2516,20 @@
    ]
   },
   {
+   "name": "pigeon breasts",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wildfed-the-pigeon-hunt/"
+   ]
+  },
+  {
+   "name": "pigeons",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/unborn-venison/"
+   ]
+  },
+  {
    "name": "pinch coriander seeds per jar",
    "recipes": 1,
    "examples": [
@@ -1088,10 +2537,24 @@
    ]
   },
   {
-   "name": "pinch of salt",
+   "name": "pinch of fine salt",
    "recipes": 1,
    "examples": [
-    "https://langdoncook.com/2008/08/18/blackberry-cobbler/"
+    "https://foragerchef.com/candy-cap-caramels/"
+   ]
+  },
+  {
+   "name": "pinch of fresh ground white pepper",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chanterelle-torte/"
+   ]
+  },
+  {
+   "name": "pinch of kosher salt and pepper",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/lobster-mushroom-breadcrumbs/"
    ]
   },
   {
@@ -1137,6 +2600,48 @@
    ]
   },
   {
+   "name": "plus 2 tablespoons caramelized spruce syrup",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spruce-chocolate-mousse/"
+   ]
+  },
+  {
+   "name": "plus 2 tablespoons milk or water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/acorn-flour-crepes/"
+   ]
+  },
+  {
+   "name": "plus two tablespoons white a p flour",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/puffball-parisienne-gnocchi/"
+   ]
+  },
+  {
+   "name": "poaching liquid",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/18727-2/"
+   ]
+  },
+  {
+   "name": "pork back fat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/pheasant-mousseline-with-morels-and-spring-vegetables/"
+   ]
+  },
+  {
+   "name": "poultry carcasses or meat scraps",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dryad-saddle-ramen/"
+   ]
+  },
+  {
    "name": "pound chicken",
    "recipes": 1,
    "examples": [
@@ -1151,10 +2656,45 @@
    ]
   },
   {
+   "name": "powdered dried ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-ramp-leaf-venison-jerky/"
+   ]
+  },
+  {
+   "name": "powdered ramp leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/venison-breakfast-sausage-with-wild-blueberries/"
+   ]
+  },
+  {
+   "name": "pre-ferment",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-herb-brioche/"
+   ]
+  },
+  {
    "name": "pre-heat oven to 375 degrees",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2014/07/30/wild-berry-scones/"
+   ]
+  },
+  {
+   "name": "puffball powder",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-puffball-mushroom-gravy/"
+   ]
+  },
+  {
+   "name": "pureed",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/pork-short-rib-and-burdock-soup/"
    ]
   },
   {
@@ -1165,10 +2705,73 @@
    ]
   },
   {
+   "name": "quatre epice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chicken-terrine/"
+   ]
+  },
+  {
+   "name": "quiche crust",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/roger-verges-morel-quiche/"
+   ]
+  },
+  {
+   "name": "ramp bulbs and stems sliced 1 4 inch",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-jam/"
+   ]
+  },
+  {
+   "name": "ramp bulbs sliced 1 4 inch to yield 1 3 4 cups",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/brine-fermented-ramps/"
+   ]
+  },
+  {
+   "name": "ramp butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/eating-hosta-shoots/"
+   ]
+  },
+  {
+   "name": "ramp leaf butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/garlic-mustard-shoots-with-ramp-butter/"
+   ]
+  },
+  {
+   "name": "raw",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/celtuce/"
+   ]
+  },
+  {
+   "name": "really good oil",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-caps-cooked-in-embers/"
+   ]
+  },
+  {
    "name": "recao stems",
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/52491/sofrito/"
+   ]
+  },
+  {
+   "name": "recipe spruce brine",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spruce-poussin-with-apple-mustard-sauce/"
    ]
   },
   {
@@ -1193,10 +2796,24 @@
    ]
   },
   {
+   "name": "rendered animal fat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/unborn-venison/"
+   ]
+  },
+  {
    "name": "rice to accompany",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2018/01/11/matsutake-sukiyaki-hotpot/"
+   ]
+  },
+  {
+   "name": "rice type of your choice for true risotto",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/how-to-precook-risotto-like-a-restaurant/"
    ]
   },
   {
@@ -1214,6 +2831,55 @@
    ]
   },
   {
+   "name": "rosa rugosa hips",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/rugosa-rosehip-crabapple-jam/"
+   ]
+  },
+  {
+   "name": "roughly 1 2 tablespoon of kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/resinous-polypore-ischnoderma-resinosum/"
+   ]
+  },
+  {
+   "name": "roughly 1 cup ramp trim",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/ramp-scrap-vinegar/"
+   ]
+  },
+  {
+   "name": "roughly 1 lb peacock breast meat and trim",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/peacock-sausage/"
+   ]
+  },
+  {
+   "name": "roughly 12 day lily buds",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/salmon-with-6-lilies-and-saffron/"
+   ]
+  },
+  {
+   "name": "roughly 2 teaspoons pink curing salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-rocky-mountain-oysters/"
+   ]
+  },
+  {
+   "name": "roughly 6 tablespoons kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-ketchup/"
+   ]
+  },
+  {
    "name": "round dumpling skins",
    "recipes": 1,
    "examples": [
@@ -1221,10 +2887,38 @@
    ]
   },
   {
+   "name": "rowanberries",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/rowanberries-in-syrup/"
+   ]
+  },
+  {
    "name": "rub",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/01/16/candy-cap-braised-pork/"
+   ]
+  },
+  {
+   "name": "rue ram leaves",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/18727-2/"
+   ]
+  },
+  {
+   "name": "rustic french boule",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/french-morel-mushroom-salad/"
+   ]
+  },
+  {
+   "name": "sap",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/maple-sap-soda/"
    ]
   },
   {
@@ -1239,6 +2933,13 @@
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/215442/fast-and-easy-turkey-pot-pie/"
+   ]
+  },
+  {
+   "name": "shaved dryad saddles",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dryad-saddles-with-ginger-soy-and-onion-greens/"
    ]
   },
   {
@@ -1284,6 +2985,34 @@
    ]
   },
   {
+   "name": "sliced",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/desert-stew/"
+   ]
+  },
+  {
+   "name": "sliced fresh ramp bulbs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bison-tenderloin-with-wintercress-buds-and-anchovy-ramp-sauce/"
+   ]
+  },
+  {
+   "name": "slices of proscuitto",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/chicken-of-the-woods-piccata/"
+   ]
+  },
+  {
+   "name": "slivers of candied angelica",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/winter-pavlova/"
+   ]
+  },
+  {
    "name": "smoked pig jowl",
    "recipes": 1,
    "examples": [
@@ -1291,10 +3020,17 @@
    ]
   },
   {
-   "name": "soft",
+   "name": "soaked woodchips",
    "recipes": 1,
    "examples": [
-    "https://www.allrecipes.com/recipe/217816/heinz-classic-meatloaf/"
+    "https://foragerchef.com/maple-sugar-venison-bacon/"
+   ]
+  },
+  {
+   "name": "sodium nitrite or pink curing salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/dried-ramp-leaf-venison-jerky/"
    ]
   },
   {
@@ -1305,10 +3041,45 @@
    ]
   },
   {
+   "name": "sprig of a hard herb",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/resinous-polypore-ischnoderma-resinosum/"
+   ]
+  },
+  {
+   "name": "spruce needles from a non bitter species",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spruce-ham/"
+   ]
+  },
+  {
+   "name": "squash shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/green-butternut-squash/"
+   ]
+  },
+  {
+   "name": "steaks of your choosing",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/basic-steak-and-morel-sauce/"
+   ]
+  },
+  {
    "name": "stir in ice water",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/04/30/maple-blossom-fritters/"
+   ]
+  },
+  {
+   "name": "stone fruit pits",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/how-to-make-almond-extract/"
    ]
   },
   {
@@ -1354,6 +3125,13 @@
    ]
   },
   {
+   "name": "tasteless oil for cooking",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fricando-of-veal-with-saffron-milk-caps/"
+   ]
+  },
+  {
    "name": "teaspoon salt",
    "recipes": 1,
    "examples": [
@@ -1368,10 +3146,45 @@
    ]
   },
   {
+   "name": "tellicherry black peppercorns",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/fennel-sausage/"
+   ]
+  },
+  {
    "name": "tempura batter",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2010/03/05/go-for-the-gold/"
+   ]
+  },
+  {
+   "name": "ten black peppercorns",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/northern-pike-dumplings-in-yellowfoot-chanterelle-consomme/"
+   ]
+  },
+  {
+   "name": "tender leftover cooked meat or leftover braised meat",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/coral-mushrooms-in-broth-with-hominy-and-mitsuba/"
+   ]
+  },
+  {
+   "name": "terrine spice",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/spring-venison-terrine-with-ramp-leaves/"
+   ]
+  },
+  {
+   "name": "testicles",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/smoked-rocky-mountain-oysters/"
    ]
   },
   {
@@ -1389,10 +3202,45 @@
    ]
   },
   {
-   "name": "thick",
+   "name": "tiny pinch",
    "recipes": 1,
    "examples": [
-    "https://langdoncook.com/2008/03/12/hey-chowdah/"
+    "https://foragerchef.com/paw-paw-pudding/"
+   ]
+  },
+  {
+   "name": "tiny pinch kosher salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/japanese-knotweed-mousse-with-wild-mint/"
+   ]
+  },
+  {
+   "name": "tiny pinch of salt",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-peppermint-ice-cream-with-espresso-fudge-sauce/"
+   ]
+  },
+  {
+   "name": "toasted",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/angelica-seed-pound-cake/"
+   ]
+  },
+  {
+   "name": "toasted puffball powder",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/puffball-mushroom-brats/"
+   ]
+  },
+  {
+   "name": "toasted pumpkinseeds",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/green-butternut-squash/"
    ]
   },
   {
@@ -1424,6 +3272,13 @@
    ]
   },
   {
+   "name": "unopened flower buds",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/how-to-make-wild-capers/"
+   ]
+  },
+  {
    "name": "unpeeled",
    "recipes": 1,
    "examples": [
@@ -1435,6 +3290,13 @@
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/109297/cedar-planked-salmon/"
+   ]
+  },
+  {
+   "name": "up to 2 qts water",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-mushroom-ketchup/"
    ]
   },
   {
@@ -1452,6 +3314,20 @@
    ]
   },
   {
+   "name": "very small slippery jack buttons",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/slippery-jack-escargot-with-garlic-butter-parsley-and-breadcrumbs/"
+   ]
+  },
+  {
+   "name": "very thick nannyberry butter",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/nannyberry-pudding/"
+   ]
+  },
+  {
    "name": "warm stock in a pot",
    "recipes": 1,
    "examples": [
@@ -1463,6 +3339,13 @@
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2010/09/11/porcini-101-porcini-risotto/"
+   ]
+  },
+  {
+   "name": "waterpepper leaves and seeds",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/japanese-style-waterpepper-sauce-tade-su-with-hickory-nut-oil/"
    ]
   },
   {
@@ -1480,10 +3363,24 @@
    ]
   },
   {
+   "name": "white peppercorns",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bread-and-butter-fiddlehead-pickles/"
+   ]
+  },
+  {
    "name": "white truffles",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/02/09/celery-root-soup-with-shaved-white-truffles/"
+   ]
+  },
+  {
+   "name": "wild flowers",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/meatball-stew-with-pheasant-backs-and-campion/"
    ]
   },
   {
@@ -1501,6 +3398,20 @@
    ]
   },
   {
+   "name": "worcesterchire",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/wild-grape-aronia-or-elderberry-bbq/"
+   ]
+  },
+  {
+   "name": "worcesterchire or similar",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/hericium-crabcakes/"
+   ]
+  },
+  {
    "name": "yards of large sausage casing",
    "recipes": 1,
    "examples": [
@@ -1508,10 +3419,52 @@
    ]
   },
   {
+   "name": "yield about 3 4 cup",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/blackened-shrimp-of-the-woods/"
+   ]
+  },
+  {
    "name": "yields 1 tall smoothie",
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2012/05/28/miners-lettuce-smoothie/"
+   ]
+  },
+  {
+   "name": "young japanese knotweed shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/japanese-knotweed-mousse-with-wild-mint/"
+   ]
+  },
+  {
+   "name": "young knotweed shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/lacto-knotweed-pickles/"
+   ]
+  },
+  {
+   "name": "young mustard raabs",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/bison-tenderloin-with-wintercress-buds-and-anchovy-ramp-sauce/"
+   ]
+  },
+  {
+   "name": "young shoots of silphium",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/silphium-cup-plant/"
+   ]
+  },
+  {
+   "name": "young squash shoots",
+   "recipes": 1,
+   "examples": [
+    "https://foragerchef.com/squash-and-pumpkin-shoots/"
    ]
   },
   {
@@ -1527,6 +3480,26 @@
    "id": "burdock-root",
    "name": "Burdock root",
    "usda": "Burdock root, raw"
+  },
+  {
+   "id": "fireweed",
+   "name": "Fireweed",
+   "usda": "Fireweed, leaves, raw"
+  },
+  {
+   "id": "cardoon",
+   "name": "Cardoon",
+   "usda": "Cardoon, raw"
+  },
+  {
+   "id": "onion",
+   "name": "Onion",
+   "usda": "Onions, raw"
+  },
+  {
+   "id": "vegetable",
+   "name": "Vegetable",
+   "usda": "Vegetables, mixed, frozen, unprepared"
   }
  ]
 }

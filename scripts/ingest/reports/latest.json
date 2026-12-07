@@ -1,206 +1,217 @@
 {
- "finishedAt": "2026-12-07T18:29:18+00:00",
- "minutes": 3.2,
+ "finishedAt": "2026-12-07T19:59:48+00:00",
+ "minutes": 20.6,
  "dryRun": false,
- "target": 300,
- "added": 85,
- "fetched": 192,
- "totalImported": 5107,
+ "target": 400,
+ "added": 156,
+ "fetched": 529,
+ "totalImported": 5261,
  "outcomes": {
-  "accepted": 85,
-  "unmapped": 72,
-  "no-recipe-data": 31,
-  "duplicate": 1,
-  "http-404": 1
+  "host-skipped": 596,
+  "unmapped": 199,
+  "accepted": 156,
+  "no-recipe-data": 140,
+  "http-429": 8,
+  "implausible-calories": 2,
+  "no-ingredients": 1
  },
  "sites": {
-  "langdoncook": {
-   "tried": 190,
-   "accepted": 85,
-   "unmapped": 72,
-   "no-recipe-data": 31,
-   "duplicate": 1,
-   "http-404": 1
+  "foragerchef": {
+   "host-skipped": 596,
+   "tried": 506,
+   "unmapped": 199,
+   "accepted": 156,
+   "no-recipe-data": 140,
+   "http-429": 8,
+   "implausible-calories": 2,
+   "no-ingredients": 1
   }
  },
  "addedBySite": {
-  "langdoncook": 85
+  "foragerchef": 156
  },
  "newIngredients": [
-  "burdock-root",
-  "granulated",
-  "sweet-cheese",
-  "oil-deep-frying",
-  "oil-butter",
-  "batter",
-  "sauce"
+  "beef-fat",
+  "fireweed",
+  "cardoon",
+  "white-pepper",
+  "onion",
+  "lamb-hearts",
+  "vegetable",
+  "fruit-syrup",
+  "brick-cheese",
+  "cooked-beans",
+  "spices",
+  "lamb-sweetbreads"
  ],
  "topUnmapped": [
   [
-   "sichuan peppercorns",
+   "pinch of salt",
+   6
+  ],
+  [
+   "pinch of kosher salt",
+   5
+  ],
+  [
+   "dried",
    3
   ],
   [
-   "chili bean paste",
+   "flavorful oil",
+   3
+  ],
+  [
+   "chopped",
+   3
+  ],
+  [
+   "fresh",
+   3
+  ],
+  [
+   "young",
+   3
+  ],
+  [
+   "worchesterchire",
+   3
+  ],
+  [
+   "ramp leaves",
+   3
+  ],
+  [
+   "fresh ramp leaves",
+   3
+  ],
+  [
+   "sunchokes",
    2
   ],
   [
-   "soy",
+   "chopped fresh ramp bulbs",
    2
   ],
   [
-   "chili bean sauce",
+   "purslane tips",
    2
   ],
   [
-   "fresh fettucini",
+   "gal water",
    2
   ],
   [
-   "dandelion petals",
+   "birch syrup",
    2
   ],
   [
-   "1 cup (plus more, to taste) heavy cream",
+   "mild tasting oil",
+   2
+  ],
+  [
+   "tobasco",
+   2
+  ],
+  [
+   "cracks of the pepper mill",
+   2
+  ],
+  [
+   "a few small",
+   2
+  ],
+  [
+   "1 stick unsalted butter",
+   2
+  ],
+  [
+   "strong",
+   2
+  ],
+  [
+   "fresh black truffle",
+   2
+  ],
+  [
+   "heart",
    1
   ],
   [
-   "sauce ingredients",
+   "fine mesh strainer",
    1
   ],
   [
-   "gochujiang",
+   "10 oz chunk of bone with meat attached",
    1
   ],
   [
-   "loose cups bear s head fungus",
+   "diced meat",
    1
   ],
   [
-   "worcester sauce",
+   "onion finely chopped",
    1
   ],
   [
-   "yuzu",
+   "1 teaspoon pink curing salt",
    1
   ],
   [
-   "rice to accompany",
+   "1 tablespoon kosher salt",
    1
   ],
   [
-   "pickling spices",
+   "black or white pepper",
    1
   ],
   [
-   "2 cups or more, chicken stock",
+   "elderbrry juice",
    1
   ],
   [
-   "chinese leafy green",
+   "tellicherry black peppercorns",
    1
   ],
   [
-   "rub",
+   "ft natural hog casings",
    1
   ],
   [
-   "after dicing chicken",
+   "waterpepper leaves and seeds",
    1
   ],
   [
-   "mix the sauce in a small bowl",
+   "hickory nut oil",
    1
   ],
   [
-   "add batter ingredients to marinated chicken and stir well in one direction",
+   "poaching liquid",
    1
   ],
   [
-   "peel and cut squash",
+   "inch piece of cinnamon stick",
    1
   ],
   [
-   "warm stock in a pot",
+   "rue ram leaves",
    1
   ],
   [
-   "1 cup or more heavy cream",
+   "unopened flower buds",
    1
   ],
   [
-   "warm stock just below simmer in a pot on stovetop",
-   1
-  ],
-  [
-   "1 cup or more chicken stock (or vegetable)",
-   1
-  ],
-  [
-   "parm",
-   1
-  ],
-  [
-   "maple blossoms",
-   1
-  ],
-  [
-   "szechuan peppercorns",
-   1
-  ],
-  [
-   "splash madiera",
-   1
-  ],
-  [
-   "white truffles",
-   1
-  ],
-  [
-   "knob butter",
-   1
-  ],
-  [
-   "***",
-   1
-  ],
-  [
-   "inch piece yellow rock sugar",
-   1
-  ],
-  [
-   "place food processor bowl and blade in freezer for 15 minutes if possible",
-   1
-  ],
-  [
-   "marinated bulgogi",
-   1
-  ],
-  [
-   "sized jar with lid",
-   1
-  ],
-  [
-   "rock or sea salt",
-   1
-  ],
-  [
-   "1 lb or more vegetables, such as string beans, slice carrot, daikon radish, etc.",
-   1
-  ],
-  [
-   "dissolve salt in boiling water and set aside to cool",
-   1
-  ],
-  [
-   "add pickling spices to jar and add cooled water cover and shake to mix",
+   "powdered ramp leaves",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 404": 1
+  "HTTP 429": 24
  },
- "hostsSkipped": [],
+ "hostsSkipped": [
+  "foragerchef.com"
+ ],
  "settings": {
   "minRating": 4.5,
   "minRatingCount": 25,
