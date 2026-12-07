@@ -3442,6 +3442,64 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salte
 - 330 g dark-chocolate | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
 - 8 each eggs | 8 free-range eggs, separated
 
+## michel-roux-jr-truffade | Truffade | 6 | 50 | dinner,side | | A rustic Auvergne potato and melted cheese cake, browned in the pan and flipped like a pancake.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-truffade
+- 1200 g potatoes | 1.2kg good roasting potatoes
+- 4 tbsp ghee | 4 tbsp lard or oil
+- 50 g bacon | 50g lardons, optional
+- 400 g swiss-cheese | 400g cheese, such as Emmental, Comte, Spenwood, Ongleshield, or Cheddar
+- 1 clove garlic | 1 garlic clove
+
+## michel-roux-jr-prawn-toast-with-walnut-chilli-and-coriander-pesto | Prawn Toast with Walnut, Chilli and Coriander Pesto | 2 | 30 | lunch,dinner | | Crisp fried sourdough prawn toasts served with a walnut, chili and cilantro pesto.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-prawn-toast-with-walnut-chilli-and-coriander-pesto
+- 30 g walnuts | 30g walnuts
+- 50 g cilantro | 50g coriander, roughly chopped
+- 1 clove garlic | 1 small garlic clove, roughly chopped
+- 1 tbsp parmesan | 1 tbsp grated Parmesan
+- 0.5 each chiles | 1/2 green chilli, seeds removed & roughly chopped
+- 3 tbsp olive-oil | 3 tbsp olive oil
+- 225 g shrimp | 225g peeled raw prawns
+- 3 tbsp vegetable-oil | 1 tbsp vegetable oil; Vegetable oil, for frying
+- 1 each egg-whites | 1 free-range egg white
+- 1 each eggs | 1 free-range egg
+- 2 tbsp milk | 2 tbsp whole milk
+- 0.1 tsp nutmeg | Grating of nutmeg
+- 160 g sourdough | 4 slices of sourdough bread
+- 0.5 tsp chili-flakes | 1/2 tsp red chilli flakes, optional
+
+## michel-roux-jr-cauliflower-curry-with-scallops | Cauliflower Curry with Scallops | 4 | 45 | dinner | | A red lentil, chickpea and cauliflower curry finished with spinach and topped with seared scallops.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-cauliflower-curry-with-scallops
+- 500 g cauliflower | 1 small cauliflower, approx. 500g
+- 2 clove garlic | 2 garlic cloves
+- 15 g ginger | 1 thumb ginger, peeled
+- 2 each chiles | 2 green chillies, de-seeded
+- 1 each onions | 1 medium onion, chopped
+- 2 tsp turmeric | 2 tsp turmeric
+- 1 tsp cumin | 1 tsp cumin seeds
+- 2 tsp curry-powder | 2/3 tbsp curry powder
+- 80 g chickpeas | 80g chickpeas
+- 160 g lentils | 160g red lentils
+- 250 g canned-tomatoes | 250g tinned chopped tomatoes
+- 500 ml veg-stock | 500ml vegetable stock
+- 75 g spinach | 75g baby spinach
+- 25 g cilantro | 25g coriander
+- 15 g butter | Large knob of butter
+- 360 g scallops | 12 scallops
+
+## michel-roux-jr-roast-spatchcock-chicken-in-a-pan | Roast Spatchcock Chicken in a Pan | 2 | 45 | dinner | | Flattened roast chicken with garlic rosemary butter and crisp rosemary pan-fried potatoes.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-roast-spatchcock-chicken-in-a-pan
+- 720 g chicken-thigh | Small whole chicken- approx 1.2kg (meat estimated at 60%)
+- 1 tbsp butter | 1 tablespoon butter, softened
+- 1 clove garlic | 1 clove garlic, finely chopped
+- 3 tsp rosemary | 1 tsp chopped rosemary; 2 tsp chopped rosemary
+- 3 tbsp olive-oil | 1 tablespoon olive oil; 2 tbsp olive oil
+- 700 g potatoes | 6 even-sized medium potatoes (about 700g)
+- 2 tbsp canola-oil | 2 tbsp rapeseed oil
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

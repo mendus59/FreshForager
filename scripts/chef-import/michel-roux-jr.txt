@@ -655,3 +655,69 @@ desc: Airy dark chocolate mousse layered over a buttery salted caramel, served c
 - 0.5 tsp salt | ½ tsp sea salt
 - 330 g dark chocolate | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
 - 8 each egg | 8 free-range eggs, separated
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-truffade
+servings: 6
+minutes: 50
+meal: dinner,side
+desc: A rustic Auvergne potato and melted cheese cake, browned in the pan and flipped like a pancake.
+- 1200 g potato | 1.2kg good roasting potatoes
+- 4 tbsp lard | 4 tbsp lard or oil
+- 50 g bacon | 50g lardons, optional
+- 400 g swiss cheese | 400g cheese, such as Emmental, Comte, Spenwood, Ongleshield, or Cheddar
+- 1 clove garlic | 1 garlic clove
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-prawn-toast-with-walnut-chilli-and-coriander-pesto
+servings: 2
+minutes: 30
+meal: lunch,dinner
+desc: Crisp fried sourdough prawn toasts served with a walnut, chili and cilantro pesto.
+- 30 g walnut | 30g walnuts
+- 50 g cilantro | 50g coriander, roughly chopped
+- 1 clove garlic | 1 small garlic clove, roughly chopped
+- 1 tbsp parmesan | 1 tbsp grated Parmesan
+- 0.5 each jalapeno | 1/2 green chilli, seeds removed & roughly chopped
+- 3 tbsp olive oil | 3 tbsp olive oil
+- 225 g shrimp | 225g peeled raw prawns
+- 1 each vegetable oil | 1 tbsp vegetable oil; Vegetable oil, for frying
+- 1 each egg white | 1 free-range egg white
+- 1 each egg | 1 free-range egg
+- 2 tbsp milk | 2 tbsp whole milk
+- 0.1 tsp nutmeg | Grating of nutmeg
+- 160 g sourdough | 4 slices of sourdough bread
+- 0.5 tsp red pepper flakes | 1/2 tsp red chilli flakes, optional
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-cauliflower-curry-with-scallops
+servings: 4
+minutes: 45
+meal: dinner
+desc: A red lentil, chickpea and cauliflower curry finished with spinach and topped with seared scallops.
+- 500 g cauliflower | 1 small cauliflower, approx. 500g
+- 2 clove garlic | 2 garlic cloves
+- 15 g ginger | 1 thumb ginger, peeled
+- 2 each jalapeno | 2 green chillies, de-seeded
+- 1 each onion | 1 medium onion, chopped
+- 2 tsp turmeric | 2 tsp turmeric
+- 1 tsp cumin | 1 tsp cumin seeds
+- 2 tsp curry powder | 2/3 tbsp curry powder
+- 80 g chickpea | 80g chickpeas
+- 160 g lentil | 160g red lentils
+- 250 g canned tomato | 250g tinned chopped tomatoes
+- 500 ml vegetable stock | 500ml vegetable stock
+- 75 g spinach | 75g baby spinach
+- 25 g cilantro | 25g coriander
+- 15 g butter | Large knob of butter
+- 360 g scallops | 12 scallops
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-roast-spatchcock-chicken-in-a-pan
+servings: 2
+minutes: 45
+meal: dinner
+desc: Flattened roast chicken with garlic rosemary butter and crisp rosemary pan-fried potatoes.
+- 720 g chicken thigh | Small whole chicken- approx 1.2kg (meat estimated at 60%)
+- 1 tbsp butter | 1 tablespoon butter, softened
+- 1 clove garlic | 1 clove garlic, finely chopped
+- 3 tsp rosemary | 1 tsp chopped rosemary; 2 tsp chopped rosemary
+- 3 tbsp olive oil | 1 tablespoon olive oil; 2 tbsp olive oil
+- 700 g potato | 6 even-sized medium potatoes (about 700g)
+- 2 tbsp canola oil | 2 tbsp rapeseed oil
