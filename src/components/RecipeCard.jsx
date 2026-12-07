@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { analyze, seasonality, usesForaged } from '../lib/recipes.js'
+import { analyze, pnwIngredients, seasonality, usesForaged } from '../lib/recipes.js'
 import { INGREDIENT_BY_ID } from '../data/ingredients.js'
 import DietTags from './DietTags.jsx'
 import { useData } from '../state/DataContext.jsx'
@@ -24,6 +24,7 @@ export default function RecipeCard({ recipe, month, required = [], matched = [],
         <span>{Math.round(perServing.protein)} g protein</span>
         <span>{recipe.minutes} min</span>
         <span>serves {recipe.servings}</span>
+        {pnwIngredients(recipe).length > 0 && <span className="badge badge-pnw" title={`PNW: ${pnwIngredients(recipe).map((i) => i.name).join(', ')}`}>PNW</span>}
         {usesForaged(recipe) && <span className="badge badge-forage">foraged</span>}
         {recipe.source === 'user' && <span className="badge">mine</span>}
         {recipe.source === 'friend' && <span className="badge">from {recipe.ownerName || 'a friend'}</span>}

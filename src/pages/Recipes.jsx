@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { analyze, seasonality, usesForaged } from '../lib/recipes.js'
+import { analyze, pnwIngredients, seasonality, usesForaged } from '../lib/recipes.js'
 import { matchesDiets } from '../lib/diets.js'
 import { INGREDIENT_BY_ID } from '../data/ingredients.js'
 import { currentMonth } from '../lib/season.js'
@@ -18,6 +18,7 @@ export default function Recipes() {
   const [source, setSource] = useState('all')
   const [seasonalOnly, setSeasonalOnly] = useState(false)
   const [forageOnly, setForageOnly] = useState(false)
+  const [pnwOnly, setPnwOnly] = useState(false)
   const [sort, setSort] = useState('season')
   const month = currentMonth()
 
@@ -30,6 +31,7 @@ export default function Recipes() {
         if (source === 'friends' && r.source !== 'friend') return false
         if (meal && !(r.meal || []).includes(meal)) return false
         if (forageOnly && !usesForaged(r)) return false
+        if (pnwOnly && !pnwIngredients(r).length) return false
         if (seasonalOnly && seasonality(r, month).score < 0.75) return false
         if (term) {
           const hay = [r.title, r.description, ...r.ingredients.map((i) => INGREDIENT_BY_ID[i.ingredientId]?.name || '')].join(' ').toLowerCase()
@@ -43,7 +45,7 @@ export default function Recipes() {
         if (sort === 'time') return a.minutes - b.minutes
         return seasonality(b, month).score - seasonality(a, month).score
       })
-  }, [allRecipes, saved, q, meal, source, seasonalOnly, forageOnly, sort, month, dietFilter.required])
+  }, [allRecipes, saved, q, meal, source, seasonalOnly, forageOnly, pnwOnly, sort, month, dietFilter.required])
 
   return (
     <div>
@@ -70,6 +72,7 @@ export default function Recipes() {
           <option value="protein">Most protein</option>
         </select>
         <label className="check small"><input type="checkbox" checked={seasonalOnly} onChange={(e) => setSeasonalOnly(e.target.checked)} /> In season now</label>
+        <label className="check small"><input type="checkbox" checked={pnwOnly} onChange={(e) => setPnwOnly(e.target.checked)} /> PNW ingredients</label>
         <label className="check small"><input type="checkbox" checked={forageOnly} onChange={(e) => setForageOnly(e.target.checked)} /> Uses foraged foods</label>
       </div>
       <DietFilter filter={dietFilter} />

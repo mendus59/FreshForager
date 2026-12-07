@@ -121,6 +121,7 @@ function RecipeInner() {
                   <li key={row.index} className={row.substituted ? 'subbed' : ''}>
                     <div className="ing-line">
                       <span><strong>{formatAmount(row.qty, row.unit)}</strong> <Link to={`/ingredient/${ing.id}`}>{ing.name.toLowerCase()}</Link>{row.prep ? <span className="muted">, {row.prep}</span> : null}
+                        {ing.pnw && <span className="badge badge-pnw">PNW</span>}
                         {ing.months.includes(month) && !ing.staple && <span className="badge badge-season">in season</span>}
                         {row.substituted && <span className="badge">swap for {INGREDIENT_BY_ID[row.originalId].name.toLowerCase()}</span>}
                       </span>

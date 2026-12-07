@@ -21,6 +21,7 @@ export default function Ingredient() {
       <h1>{ing.name}</h1>
       <p className="muted">
         {CATEGORIES[ing.cat]}
+        {ing.pnw && <span className="badge badge-pnw">Pacific Northwest</span>}
         {ing.forage && <span className="badge badge-forage">foraged / wild harvest</span>}
         {ing.staple && <span className="badge">pantry staple</span>}
       </p>

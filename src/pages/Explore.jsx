@@ -21,6 +21,7 @@ export default function Explore() {
   const { allRecipes } = useData()
   const [month, setMonth] = useSessionState('ff:month', currentMonth())
   const [mode, setMode] = useSessionState('ff:mode', 'all')
+  const [region, setRegion] = useSessionState('ff:region', 'all')
   const [category, setCategory] = useState('')
   const [search, setSearch] = useState('')
   const [showStaples, setShowStaples] = useState(false)
@@ -32,6 +33,7 @@ export default function Explore() {
     const q = search.trim().toLowerCase()
     return INGREDIENTS.filter((i) => {
       if (q) return i.name.toLowerCase().includes(q)
+      if (region === 'pnw' && !i.pnw) return false
       if (i.staple) return showStaples && mode !== 'forage'
       if (!i.months.includes(month)) return false
       if (mode === 'forage' && !i.forage) return false
@@ -39,7 +41,7 @@ export default function Explore() {
       if (category && i.cat !== category) return false
       return true
     })
-  }, [month, mode, category, search, showStaples])
+  }, [month, mode, region, category, search, showStaples])
 
   const grouped = useMemo(() => {
     const g = {}
@@ -66,16 +68,19 @@ export default function Explore() {
   }, [allRecipes, selected, extras, month, dietFilter.required])
 
   const categoriesInView = useMemo(() => {
-    const cats = new Set(INGREDIENTS.filter((i) => !i.staple && i.months.includes(month) && (mode !== 'forage' || i.forage) && (mode !== 'grown' || !i.forage)).map((i) => i.cat))
+    const cats = new Set(INGREDIENTS.filter((i) => !i.staple && i.months.includes(month) && (region !== 'pnw' || i.pnw) && (mode !== 'forage' || i.forage) && (mode !== 'grown' || !i.forage)).map((i) => i.cat))
     return Object.entries(CATEGORIES).filter(([c]) => cats.has(c))
-  }, [month, mode])
+  }, [month, mode, region])
 
   return (
     <div className="explore">
       <section className="hero">
         <div>
           <h1>What's fresh in {MONTHS[month - 1]}</h1>
-          <p className="muted">Pacific Northwest produce, seafood and wild foods in season. Pick a few ingredients to see what goes with them and what to cook.</p>
+          <p className="muted">
+            {region === 'pnw' ? 'Pacific Northwest produce, seafood and wild foods in season.' : 'Seasonal produce and seafood, with Pacific Northwest specialties tagged.'}{' '}
+            Pick a few ingredients to see what goes with them and what to cook.
+          </p>
         </div>
         <MonthPicker month={month} onChange={setMonth} />
       </section>
@@ -86,6 +91,10 @@ export default function Explore() {
             <button key={m.id} type="button" role="tab" aria-selected={mode === m.id} className={mode === m.id ? 'on' : ''} onClick={() => { setMode(m.id); setCategory('') }}>{m.label}</button>
           ))}
         </div>
+        <select value={region} onChange={(e) => { setRegion(e.target.value); setCategory('') }} aria-label="Region">
+          <option value="all">All ingredients</option>
+          <option value="pnw">Pacific Northwest only</option>
+        </select>
         <select value={category} onChange={(e) => setCategory(e.target.value)} aria-label="Category">
           <option value="">All categories</option>
           {categoriesInView.map(([c, label]) => <option key={c} value={c}>{label}</option>)}
@@ -95,6 +104,8 @@ export default function Explore() {
           <label className="check small"><input type="checkbox" checked={showStaples} onChange={(e) => setShowStaples(e.target.checked)} /> Pantry staples</label>
         )}
       </div>
+
+      <p className="tiny muted legend"><span className="forage-dot" /> foraged or wild-harvested (all PNW) · <span className="pnw-tag">PNW</span> Pacific Northwest specialty</p>
 
       {mode === 'forage' && (
         <p className="notice small">Only eat wild foods you have positively identified. Check WDFW / ODFW shellfish biotoxin closures before harvesting, and follow land-manager rules and permits.</p>
@@ -112,6 +123,7 @@ export default function Explore() {
                     <button type="button" onClick={() => toggleSelected(i.id)} aria-pressed={selected.includes(i.id)}>
                       {i.forage && <span className="forage-dot" title="Foraged / wild harvested" />}
                       {i.name}
+                      {i.pnw && !i.forage && region !== 'pnw' && <span className="pnw-tag" title="Pacific Northwest specialty">PNW</span>}
                       {!i.months.includes(month) && !i.staple && <span className="tiny muted"> (out of season)</span>}
                     </button>
                     <Link to={`/ingredient/${i.id}`} className="ing-info" aria-label={`About ${i.name}`}>i</Link>
@@ -144,6 +156,7 @@ export default function Explore() {
                       <span className="pair-name">
                         {p.ingredient.forage && <span className="forage-dot" />}
                         {p.ingredient.name}
+                        {p.ingredient.pnw && <span className="badge badge-pnw">PNW</span>}
                         {p.inSeason && !p.ingredient.staple && <span className="badge badge-season">in season</span>}
                       </span>
                       <span className="tiny muted">with {p.with.map((id) => INGREDIENT_BY_ID[id].name.toLowerCase()).join(', ')}</span>

@@ -11,7 +11,7 @@ export const DIETS = [
   { id: 'paleo', label: 'Paleo', desc: 'No grains, legumes, dairy, soy or refined sugar.' },
   { id: 'gluten-free', label: 'Gluten-free', desc: 'No wheat, barley or rye.' },
   { id: 'dairy-free', label: 'Dairy-free', desc: 'No milk, butter, cream, yogurt or cheese.' },
-  { id: 'nut-free', label: 'Nut-free', desc: 'No tree nuts.' },
+  { id: 'nut-free', label: 'Nut-free', desc: 'No tree nuts or peanuts.' },
   { id: 'high-protein', label: 'High-protein', desc: '≥ 25 g protein per serving.' },
 ]
 
@@ -36,7 +36,7 @@ export function dietTags(rows, perServing, styles = []) {
   if (!has(flags, 'grain', 'legume', 'dairy', 'soy', 'sugar')) tags.push('paleo')
   if (!flags.has('gluten')) tags.push('gluten-free')
   if (!flags.has('dairy')) tags.push('dairy-free')
-  if (!flags.has('nut')) tags.push('nut-free')
+  if (!has(flags, 'nut', 'peanut')) tags.push('nut-free')
   if ((perServing.protein || 0) >= 25) tags.push('high-protein')
   return tags
 }
