@@ -1,11 +1,10 @@
-import { HashRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { DataProvider } from './state/DataContext.jsx'
 import Layout from './components/Layout.jsx'
 import Explore from './pages/Explore.jsx'
 import Ingredient from './pages/Ingredient.jsx'
 import Recipes from './pages/Recipes.jsx'
 import Recipe from './pages/Recipe.jsx'
-import ChefRecipes from './pages/ChefRecipes.jsx'
 import RecipeEditor from './pages/RecipeEditor.jsx'
 import MyRecipes from './pages/MyRecipes.jsx'
 import Planner from './pages/Planner.jsx'
@@ -24,7 +23,7 @@ export default function App() {
             <Route path="ingredient/:id" element={<Ingredient />} />
             <Route path="recipes" element={<Recipes />} />
             <Route path="recipe/:id" element={<Recipe />} />
-            <Route path="chef-recipes" element={<ChefRecipes />} />
+            <Route path="chef-recipes" element={<Navigate to="/recipes" replace />} />
             <Route path="my-recipes" element={<MyRecipes />} />
             <Route path="my-recipes/new" element={<RecipeEditor />} />
             <Route path="my-recipes/:id/edit" element={<RecipeEditor />} />

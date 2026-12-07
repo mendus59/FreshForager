@@ -15,12 +15,12 @@ plural forms or scripts/chef-import/synonyms.txt (`name = id`, or `name = skip`)
 
 Only ingredient lists are imported (mapped to catalog ids, with the published
 line kept as the preparation note). Methods stay on the source site, which the
-recipe links to. Chef, title and source come from src/data/chef-recipes.psv.
+recipe links to. Chef, title and source come from scripts/chef-import/index.psv.
 """
 import glob, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-INDEX = os.path.join(ROOT, 'src/data/chef-recipes.psv')
+INDEX = os.path.join(ROOT, 'scripts/chef-import/index.psv')
 OUT = os.path.join(ROOT, 'src/data/recipes/chefs.txt')
 
 # Small herbs and spices often given as sprigs or leaves: grams per item.
@@ -77,7 +77,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'scripts/chef-import/*.txt'))):
         lines = [l.strip() for l in b.strip().split('\n') if l.strip()]
         url = lines[0]
         if url not in index:
-            errors.append(f'{os.path.basename(path)}: {url} is not in chef-recipes.psv')
+            errors.append(f'{os.path.basename(path)}: {url} is not in index.psv')
             continue
         chef, title, source = index[url]
         meta = {k: '' for k in ('servings', 'minutes', 'meal', 'desc')}

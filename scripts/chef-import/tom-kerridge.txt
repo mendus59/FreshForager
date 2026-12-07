@@ -3000,3 +3000,28 @@ desc: Chargrilled côte de boeuf finished in brown butter, with new potatoes, as
 - 300 g new potato | 300g large new potatoes (approx 8 new potatoes)
 - 8 each asparagus | 8 spears grilled asparagus
 - 60 g watercress | 1 bunch of washed watercress
+
+### https://www.itv.com/thismorning/articles/tom-kerridges-pork-medallions-in-an-apple-and-mustard-sauce
+servings: 2
+minutes: 50
+meal: dinner
+desc: Flattened pork tenderloin medallions in a Calvados, cider and two-mustard cream sauce with apple, mash and green beans.
+- 360 g pork | 360g pork tenderloin, cut into 6 x 60g medallions
+- 50 g flour | 50g plain flour
+- 2 tbsp olive oil | 1 tbsp olive oil (pork); 1 tbsp olive oil (sauce)
+- 60 g butter | 30g butter (pork); 30g butter (mash)
+- 1 each apple | 1 Granny Smith apple, peeled and quartered
+- 1 tbsp honey | 1 tbsp runny honey
+- 2 each shallot | 2 banana shallots, finely diced
+- 30 ml calvados | 30ml Calvados
+- 100 ml dry cider | 100ml dry cider
+- 100 ml stock | 100ml chicken stock
+- 6 each thyme | 6 sprigs of thyme
+- 1 tsp wholegrain mustard | 1 tsp wholegrain mustard
+- 1 tsp dijon mustard | 1 tsp Dijon mustard
+- 100 ml heavy cream | 100ml double cream
+- 400 g potato | 400g Maris Piper potatoes
+- 150 ml single cream | 150ml single cream
+- 150 g green bean | 150g green beans, steamed
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 0.25 tsp black pepper | Salt and freshly ground black pepper

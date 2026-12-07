@@ -5409,6 +5409,49 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/bergam
 - 28 g flour | 28g of plain flour
 - 10 g sorrel | red vein sorrel leaves, 1 small punnet
 
+## daniel-boulud-chicken-consomme | Chicken Consommé | 6 | 240 | dinner,lunch | | A crystal-clear chicken consommé, clarified with an egg-white raft and finished with sherry, mushrooms and chives.
+chef: Daniel Boulud
+citation: Saveur | https://www.saveur.com/gallery/how-to-make-consomme/
+- 1700 g whole-chicken | one 3½–4-lb. chicken
+- 1 each onions | 1 small white onion
+- 0.4 g cloves | 4 whole cloves
+- 1.5 tsp coriander-seed | 1 tsp. toasted coriander seeds; ½ tsp. more for the raft
+- 1.5 tsp black-pepper | 1 tsp. cracked whole black peppercorns; ½ tsp. more for the raft
+- 12.0 g parsley | 6 sprigs parsley; 6 more sprigs for the raft
+- 8.0 g thyme | 6 sprigs thyme; 2 more sprigs for the raft
+- 0.4 g bay-leaves | 1 bay leaf; 1 more for the raft
+- 6 clove garlic | 4 halved garlic cloves; 2 more for the raft
+- 162.0 g white-mushrooms | 4 white button mushrooms; 3 chopped for the raft; 2 for garnish
+- 5 each carrots | 3 peeled carrots; 2 chopped for the raft
+- 2 each celery | 1 halved celery heart; 1 chopped for the raft
+- 2 each leeks | 1 halved leek; 1 chopped for the raft
+- 8 cup stock | 8 cups chicken stock
+- 7 each egg-whites | 4 egg whites; 3 more egg whites
+- 2 tbsp white-wine | 2 tbsp. dry sherry
+- 1 tbsp chives | minced chives, chervil to garnish
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## daniel-boulud-slow-baked-sea-bass-fennel-royale-and-caramelized-figs | Slow-Baked Sea Bass, Fennel Royale & Caramelized Figs | 6 | 180 | dinner | | Slow-baked black sea bass with a fennel custard royale, fennel confit, caramelized figs and a syrah and fig butter sauce.
+chef: Daniel Boulud
+citation: FOUR Magazine | https://www.four-magazine.com/recipes/20fourteen-your-favourite-daniel-boulud-2014-recipe/
+- 6 fillet sea-bass | 6 (200g) boneless black sea bass fillets, skin on
+- 750 ml red-wine | 1 bottle (750 ml) syrah wine
+- 240 ml red-wine | 240ml port wine
+- 3 each shallots | 3 sliced shallots
+- 2 g black-pepper | 2g cracked black pepper
+- 0.2 g bay-leaves | 1 small bay leaf
+- 2.0 g thyme | 2 sprigs thyme
+- 3 each fennel | 2 heads (800g) fennel, with stems; 1 small fennel head
+- 495 ml heavy-cream | 480ml heavy cream; 15ml heavy cream
+- 4 each eggs | 4 eggs
+- 2 g fennel-seed | 1g fennel pollen; 1g fennel pollen
+- 243 g butter | 14g butter; 27g butter, melted; 175g cold butter; 27g butter
+- 220 g olive-oil | 220g olive oil (confit)
+- 12 g salt | 12g salt
+- 44 ml balsamic | 30ml fig balsamic vinegar; 14ml fig balsamic vinegar
+- 5 each figs | 2 ripe figs in brunoise; 3 figs, halved
+- 0.25 tsp black-pepper | Freshly ground white pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
@@ -8089,3 +8132,26 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-ulti
 - 300 g potatoes | 300g large new potatoes (approx 8 new potatoes)
 - 8 each asparagus | 8 spears grilled asparagus
 - 60 g watercress | 1 bunch of washed watercress
+
+## tom-kerridge-pork-medallions-with-mustard-apples-and-calvados | Pork Medallions with Mustard, Apples and Calvados | 2 | 50 | dinner | | Flattened pork tenderloin medallions in a Calvados, cider and two-mustard cream sauce with apple, mash and green beans.
+chef: Tom Kerridge
+citation: ITV This Morning | https://www.itv.com/thismorning/articles/tom-kerridges-pork-medallions-in-an-apple-and-mustard-sauce
+- 360 g pork | 360g pork tenderloin, cut into 6 x 60g medallions
+- 50 g flour | 50g plain flour
+- 2 tbsp olive-oil | 1 tbsp olive oil (pork); 1 tbsp olive oil (sauce)
+- 60 g butter | 30g butter (pork); 30g butter (mash)
+- 1 each apples | 1 Granny Smith apple, peeled and quartered
+- 1 tbsp honey | 1 tbsp runny honey
+- 2 each shallots | 2 banana shallots, finely diced
+- 30 ml sake | 30ml Calvados
+- 100 ml white-wine | 100ml dry cider
+- 100 ml stock | 100ml chicken stock
+- 6.0 g thyme | 6 sprigs of thyme
+- 1 tsp dijon | 1 tsp wholegrain mustard
+- 1 tsp dijon | 1 tsp Dijon mustard
+- 100 ml heavy-cream | 100ml double cream
+- 400 g potatoes | 400g Maris Piper potatoes
+- 150 ml half-and-half | 150ml single cream
+- 150 g green-beans | 150g green beans, steamed
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Salt and freshly ground black pepper
