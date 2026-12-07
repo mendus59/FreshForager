@@ -3955,6 +3955,61 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-poach
 - 1 tbsp white-vinegar | 1 tbsp white wine vinegar
 - 150 ml vegetable-oil | 250ml vegetable oil (sauce makes extra)
 
+## michel-roux-jr-scallops-with-vermouth | Scallops with Vermouth | 6 | 20 | dinner | | Scallops grilled in their shells under a soft herb butter with lemon and a splash of vermouth.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-scallops-with-vermouth
+- 180 g scallops | 6 scallops, cleaned and left in their shells
+- 120 g butter | 120g butter
+- 1 tbsp chives | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 1 tbsp parsley | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 0.5 tbsp tarragon | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 1 tbsp lemon | A squeeze of lemon juice
+- 2 tbsp white-wine | 2 tbsp vermouth
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+
+## michel-roux-jr-salad-lyonnaise-with-saucisson | Salad Lyonnaise with Saucisson | 2 | 30 | lunch | | A Lyon bistro salad of frisée with garlic croutons, crisp saucisson lardons and a poached egg.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salad-lyonnaise-with-sauccison
+- 90 g endive | 3 large handfuls of frisee leaves, washed and dried
+- 3 tbsp olive-oil | 3 tbsp extra virgin olive oil
+- 2 clove garlic | 2 cloves garlic, skin on lightly smashed with the back of a knife
+- 80 g sourdough | 1/3rd stale baguette, cut into large dice
+- 100 g salami | 100g sauccison, cut into lardons
+- 1 tbsp red-wine-vinegar | 1 tbsp red wine vinegar
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black-pepper | Salt and freshly ground pepper
+- 2 each eggs | 2 large free range eggs (fresh as can be)
+
+## michel-roux-jr-bombe-alaska | Bombe Alaska | 8 | 60 | dessert | | A frozen dome of vanilla ice cream and brandy-soaked sponge with strawberries, covered in torched meringue.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-bombe-alaska
+- 1600 g ice-cream | 3L vanilla ice cream
+- 300 g flour | 1 shop bought genoise sponge
+- 3 tbsp sake | 3 tbsp brandy
+- 400 g strawberries | 400g fresh strawberries, hulled and thickly sliced
+- 275 g sugar | 100g caster sugar; 175g caster sugar
+- 1 tsp vanilla | 1 vanilla pod
+- 0.5 each lemon | juice of ½ lemon
+- 3 each eggs | 3 large free range eggs
+
+## michel-roux-jr-prawn-thermidor-tartlets | Prawn Thermidor Tartlets | 2 | 30 | lunch,dinner | | Shop-bought pastry tarts filled with prawns in a creamy mustard and tarragon thermidor sauce, glazed with Parmesan.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-prawn-thermidor-tarlets
+- 120 g flour | 2 X 12cm shop bought shortcrust pastry tarts
+- 120 g shrimp | 120g peeled & deveined prawns, cut into a large dice
+- 1 each shallots | 1 shallot, peeled and finely diced
+- 30 g butter | 30g butter
+- 0.5 tbsp dijon | ½ tbsp dijon mustard
+- 50 ml white-wine | 100ml dry white wine (reduced; counted at half)
+- 100 ml stock | 100ml prawn or fish stock
+- 2 each eggs | 2 egg yolks
+- 1 tbsp tarragon | 1 tbs tarragon leaves, finely chopped
+- 120 ml heavy-cream | 120ml whipping cream
+- 2 tbsp parmesan | 2 tbsp grated parmesan
+- 0.25 tsp salt | Salt and pepper to season
+- 0.25 tsp black-pepper | Salt and pepper to season
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

@@ -1232,3 +1232,66 @@ desc: Poached chicken dressed with sauce mousquetaire, a mustardy mayonnaise sha
 - 1 tbsp dijon mustard | 1 tbsp dijon mustard
 - 1 tbsp white wine vinegar | 1 tbsp white wine vinegar
 - 150 ml vegetable oil | 250ml vegetable oil (sauce makes extra)
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-scallops-with-vermouth
+servings: 6
+minutes: 20
+meal: dinner
+desc: Scallops grilled in their shells under a soft herb butter with lemon and a splash of vermouth.
+- 180 g scallops | 6 scallops, cleaned and left in their shells
+- 120 g butter | 120g butter
+- 1 tbsp chives | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 1 tbsp parsley | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 0.5 tbsp tarragon | 2-3 tbsp fresh herbs, finely chopped (we used chives, parsley, dill & tarragon)
+- 1 tbsp lemon juice | A squeeze of lemon juice
+- 2 tbsp vermouth | 2 tbsp vermouth
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black pepper | Salt and freshly ground pepper
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-salad-lyonnaise-with-sauccison
+servings: 2
+minutes: 30
+meal: lunch
+desc: A Lyon bistro salad of frisée with garlic croutons, crisp saucisson lardons and a poached egg.
+- 90 g frisee | 3 large handfuls of frisee leaves, washed and dried
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 2 clove garlic | 2 cloves garlic, skin on lightly smashed with the back of a knife
+- 80 g baguette | 1/3rd stale baguette, cut into large dice
+- 100 g salami | 100g sauccison, cut into lardons
+- 1 tbsp red wine vinegar | 1 tbsp red wine vinegar
+- 0.25 tsp salt | Salt and freshly ground pepper
+- 0.25 tsp black pepper | Salt and freshly ground pepper
+- 2 each egg | 2 large free range eggs (fresh as can be)
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-bombe-alaska
+servings: 8
+minutes: 60
+meal: dessert
+desc: A frozen dome of vanilla ice cream and brandy-soaked sponge with strawberries, covered in torched meringue.
+- 1600 g ice cream | 3L vanilla ice cream
+- 300 g swiss roll | 1 shop bought genoise sponge
+- 3 tbsp brandy | 3 tbsp brandy
+- 400 g strawberry | 400g fresh strawberries, hulled and thickly sliced
+- 275 g sugar | 100g caster sugar; 175g caster sugar
+- 1 tsp vanilla extract | 1 vanilla pod
+- 0.5 each lemon | juice of ½ lemon
+- 3 each egg | 3 large free range eggs
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-prawn-thermidor-tarlets
+servings: 2
+minutes: 30
+meal: lunch,dinner
+desc: Shop-bought pastry tarts filled with prawns in a creamy mustard and tarragon thermidor sauce, glazed with Parmesan.
+- 120 g shortcrust pastry | 2 X 12cm shop bought shortcrust pastry tarts
+- 120 g shrimp | 120g peeled & deveined prawns, cut into a large dice
+- 1 each shallot | 1 shallot, peeled and finely diced
+- 30 g butter | 30g butter
+- 0.5 tbsp dijon mustard | ½ tbsp dijon mustard
+- 50 ml white wine | 100ml dry white wine (reduced; counted at half)
+- 100 ml fish stock | 100ml prawn or fish stock
+- 2 each egg yolk | 2 egg yolks
+- 1 tbsp tarragon | 1 tbs tarragon leaves, finely chopped
+- 120 ml heavy cream | 120ml whipping cream
+- 2 tbsp parmesan | 2 tbsp grated parmesan
+- 0.25 tsp salt | Salt and pepper to season
+- 0.25 tsp black pepper | Salt and pepper to season
