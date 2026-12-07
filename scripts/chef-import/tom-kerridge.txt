@@ -1306,3 +1306,361 @@ desc: Crisp five-spice roast duck with a jammy plum sauce, pancakes, cucumber an
 - 0.5 each cucumber | 1/2 cucumber, sliced into thin strips
 - 6 each spring onion | 6 spring onions, sliced into thin strips
 - 12 each chinese pancake | 12 shop-bought Chinese pancakes
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-red-spicy-rice
+servings: 6
+minutes: 40
+meal: side
+desc: One-pan rice with chorizo, saffron, tomato and oregano.
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 100 g chorizo | 2 chorizo cooking sausages, approx. 100g diced
+- 1 each red onion | 1 large red onion, diced
+- 3 clove garlic | 3 cloves garlic, finely chopped
+- 400 g rice | 400g long grain rice
+- 1 g cumin | 1/2 tsp ground cumin
+- 1 g dried oregano | 1 tsp dried oregano
+- 1 tbsp tomato paste | 1 tbsp tomato puree
+- 0.1 g saffron | A pinch of saffron
+- 850 ml chicken stock | 850ml chicken stock
+- 3 each tomato | 3 tomatoes, diced
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pear-and-chocolate-frangipane-tart
+servings: 8
+minutes: 175
+meal: dessert
+desc: A chocolate pastry tart of pears set in chocolate frangipane, with vanilla cream.
+- 315 g butter | 165g butter, softened ; 150g butter
+- 105 g sugar | 80g golden caster sugar ; 2 tbsp golden caster sugar
+- 315 g all-purpose flour | 265g plain flour, plus extra to dust ; 50g plain flour
+- 30 g cocoa powder | 30g good quality cocoa powder, plus extra to dust
+- 3 each egg | 1 large free-range egg yolk, beaten with 1 tbsp cold water ; 2 large free-range eggs
+- 2 tsp vanilla extract | 2 tsp vanilla bean paste
+- 1 each vanilla bean | 1 vanilla pod, halved lengthways and seeds scraped out
+- 150 g ground almond | 150g ground almonds
+- 100 g dark chocolate | 100g dark chocolate
+- 3 each pear | 3 ripe pears, peeled, cored and cut into wedges
+- 50 g flaked almond | 50g flaked almonds
+- 2 tbsp maple syrup | 2 tbsp maple syrup
+- 250 ml heavy cream | 250ml double cream
+- 150 g brown sugar | 150g light brown muscovado sugar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-orange-and-pistachio-cake
+servings: 12
+minutes: 90
+meal: dessert
+desc: A pistachio sponge soaked in orange syrup, served with honeyed yoghurt.
+- 4 each egg | 4 large free-range eggs
+- 200 g butter | 200g butter, softened
+- 312 g sugar | 200g golden caster sugar, plus 1 extra tbsp; 100g golden caster sugar
+- 1 each vanilla bean | 1 vanilla pod
+- 3 tbsp milk | 3 tbsp whole milk
+- 230 g pistachio | 200g pistachios; 30g pistachios, finely chopped
+- 100 g self-rising flour | 100g self-raising flour
+- 1 tsp baking powder | 1 tsp baking powder
+- 6 each orange | Zest of 2 large oranges; Juice from 3 oranges; 1 small orange, thinly sliced
+- 0.5 tsp orange blossom water | 1/2 tsp orange blossom water
+- 3 tbsp orange liqueur | 3 tbsp orange liqueur
+- 300 g greek yogurt | 300g greek yoghurt
+- 2 tbsp honey | 2 tbsp honey
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-individual-venison-pies
+servings: 4
+minutes: 200
+meal: dinner
+desc: Red wine braised venison with prunes and chestnuts under a suet pastry lid.
+- 1000 g venison | 1kg venison haunch, cut into 2.5cm cubes
+- 350 g all-purpose flour | 50g plain flour; 300g self-raising flour
+- 1.25 tsp salt | Salt and freshly ground black pepper; 1 tsp sea salt
+- 4 tbsp olive oil | 4 tbsp light olive oil
+- 3 each shallot | 3 banana shallots, diced
+- 2 each carrot | 2 carrots, peeled and diced
+- 2 each celery | 2 sticks of celery
+- 1 tbsp tomato paste | 1 tbsp tomato puree
+- 300 ml red wine | 300ml red wine
+- 2 g rosemary | 2 sprigs rosemary
+- 3 g thyme | 4 sprigs thyme; 1 tsp thyme leaves, chopped
+- 1 g bay leaf | 2 bay leaves
+- 2 g juniper berry | 6 juniper berries, roughly chopped
+- 750 ml stock | 750ml beef or chicken stock
+- 8 each prune | 8 pitted prunes, halved
+- 12 each chestnut | 12 cooked chestnuts, halved
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, finely chopped
+- 150 g suet | 150g shredded beef suet
+- 2 each egg | 2 free-range eggs, lightly beaten but kept separate
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-herby-new-potatoes
+servings: 4
+minutes: 15
+meal: side
+desc: New potatoes tossed in butter and olive oil with mint, dill and chives.
+- 1200 g new potato | 1.2kg new potatoes (Jersey Royal or similar)
+- 10 g mint | 8 sprigs fresh mint
+- 60 g butter | 60g salted butter, softened
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 4 g dill | 4 sprigs dill, roughly chopped
+- 2 tbsp chive | 2 tbsp chives, finely chopped
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-baby-courgettes-and-peas
+servings: 4
+minutes: 15
+meal: side
+desc: Charred baby courgettes with warm peas, lemon, herbs and pea shoots.
+- 600 g zucchini | 12 baby courgettes, halved lengthways
+- 3 tbsp olive oil | 3 tbsp extra virgin olive oil
+- 1 each lemon | Zest and juice of 1 lemon
+- 300 g pea | 300g frozen peas
+- 2 tbsp dill | 2 tbsp dill, roughly chopped
+- 2 tbsp basil | 2 tbsp basil, roughly chopped
+- 60 g pea shoot | 60g pea shoots
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-green-beans-with-lemons-almonds-and-olives
+servings: 4
+minutes: 15
+meal: side
+desc: Blanched green beans with caramelised lemon, Marcona almonds and green olives.
+- 400 g green bean | 400g green beans, trimmed
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 2 each lemon | 2 small unwaxed lemons
+- 50 g almond | 50g Marcona almonds, roughly chopped
+- 100 g green olive | 100g green olives, thinly sliced
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-creamed-kale-and-spinach
+servings: 4
+minutes: 20
+meal: side
+desc: Kale and baby spinach simmered in a garlic, shallot and nutmeg cream.
+- 200 g kale | 200g kale leaves, shredded
+- 40 g butter | 40g butter
+- 2 each shallot | 2 banana shallots, peeled and finely diced
+- 3 clove garlic | 3 cloves of garlic, finely sliced
+- 200 ml heavy cream | 200ml double cream
+- 200 g spinach | 200g baby spinach, roughly chopped
+- 1.5 g nutmeg | 1/4 of a nutmeg, finely grated
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-giant-yorkshire-puddings
+servings: 4
+minutes: 270
+meal: side
+desc: Tall, crisp Yorkshire puddings baked in hot beef dripping with rosemary.
+- 4 each egg | 4 large free-range eggs
+- 250 ml milk | 250ml whole milk
+- 225 g all-purpose flour | 225g plain flour
+- 60 ml beef dripping | 60ml beef dripping, melted
+- 4 g rosemary | 2 sprigs rosemary, leaves picked and finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-cheesy-leeks
+servings: 4
+minutes: 45
+meal: side
+desc: Leeks baked in a mustardy cheddar and parmesan sauce.
+- 550 g leek | 3 large leeks, cut into 2cm rounds (approx 550g)
+- 1 tbsp thyme | 1 tbsp thyme, leaves picked
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 50 g butter | 50g butter
+- 50 g all-purpose flour | 50g plain flour
+- 450 ml milk | 450ml whole milk
+- 100 ml cream | 100ml single cream
+- 1.5 tsp dijon mustard | 1 tsp Dijon mustard; 1/2 tsp English mustard
+- 100 g cheddar | 100g mild cheddar, grated
+- 40 g parmesan | 40g parmesan, grated
+- 1.5 g nutmeg | 1/4 of a nutmeg, finely grated
+- 1 tsp parsley | 1 tsp flat leaf parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-catalan-custard-flan
+servings: 8
+minutes: 495
+meal: dessert
+desc: A chilled caramel flan made with cream cheese and condensed milk, served with raspberries.
+- 238 g sugar | 200g caster sugar; 3 tbsp caster sugar
+- 250 g cream cheese | 250g cream cheese
+- 4 each egg | 4 large free-range eggs
+- 2 each egg yolk | 2 large free-range egg yolks
+- 0.5 tsp cinnamon | 1/2 tsp ground cinnamon
+- 2 tsp vanilla extract | 2 tsp vanilla paste
+- 397 g condensed milk | 1 x 397g can of condensed milk
+- 340 ml evaporated milk | 340ml evaporated milk
+- 150 g raspberry | 150g raspberries
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-butternut-squash-mash
+servings: 4
+minutes: 100
+meal: side
+desc: Roasted butternut squash folded into creamy potato mash with rosemary.
+- 750 g butternut squash | 750g butternut squash, peeled and cut into 2.5cm cubes
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 4 g rosemary | 2 sprigs rosemary, leaves finely chopped
+- 750 g potato | 750g Maris Piper potatoes, peeled and cut into quarters
+- 150 ml heavy cream | 150ml double cream
+- 40 g butter | 40g butter
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-braised-pig-cheek-stew-with-butterbeans-and-chorizo
+servings: 6
+minutes: 135
+meal: dinner
+desc: Pig cheeks braised with chorizo, butterbeans, smoked paprika and red wine.
+- 1500 g pork cheek | 1.5kg pig cheeks, trimmed but kept whole
+- 80 g all-purpose flour | 80g plain flour
+- 4 tbsp olive oil | 4 tbsp olive oil
+- 6 each chorizo | 6 cooking chorizo sausages, cut into 1 inch rounds
+- 3 each shallot | 3 banana shallots, diced
+- 1 each carrot | 1 large carrot, diced
+- 3 each celery | 3 sticks celery, diced
+- 4 clove garlic | 4 cloves garlic, thinly sliced
+- 2 tbsp smoked paprika | 2 tbsp sweet smoked paprika
+- 2 tbsp tomato paste | 2 tbsp tomato puree
+- 300 ml red wine | 300ml red wine
+- 800 ml chicken stock | 800ml chicken stock
+- 400 g chopped tomato | 400g tinned chopped tomatoes
+- 1 g bay leaf | 2 bay leaves
+- 2 g thyme | 6 sprigs thyme
+- 2 g rosemary | 4 sprigs rosemary
+- 450 g bell pepper | 3 Romano peppers, deseeded and thickly sliced
+- 1200 g butter bean | 1.2kg tinned or jarred butterbeans, drained
+- 2 tbsp sherry vinegar | 2 tbsp sherry vinegar
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, roughly chopped
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-halloumi-with-chilli-and-honey
+servings: 4
+minutes: 20
+meal: snack,side
+desc: Barbecued halloumi drizzled with chilli, Aleppo pepper, lemon and honey.
+- 500 g halloumi | 500g Halloumi
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 4 tbsp honey | 4 tbsp honey
+- 0.25 tsp chili flake | Pinch of chilli flakes
+- 0.5 tsp chili flake | 1/2 tsp Aleppo pepper
+- 1 each lemon | Zest of 1 lemon
+- 1 each red chili | 1 red chilli, thickly sliced
+- 2 each spring onion | 2 spring onions, thickly sliced
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-banana-fritters-with-coconut-ice-cream
+servings: 4
+minutes: 195
+meal: dessert
+desc: Battered fried bananas with cinnamon sugar and homemade coconut ice cream.
+- 400 ml coconut milk | 400ml tinned coconut milk
+- 300 ml heavy cream | 300ml double cream
+- 1 each vanilla bean | 1 vanilla pod, seeds scraped
+- 1 each lime | Zest of 1 lime, peeled into strips
+- 6 each egg yolk | 6 large free range egg yolks
+- 175 g sugar | 100g golden caster sugar; 3 tbsp golden caster sugar; 3 tbsp golden caster sugar
+- 100 g cornstarch | 100g cornflour
+- 100 g self-rising flour | 100g self-raising flour
+- 1 tsp baking powder | 1 tsp baking powder
+- 1.25 tsp cinnamon | 1/4 tsp ground cinnamon; 1 tsp ground cinnamon
+- 250 ml milk | 250ml whole milk
+- 4 each banana | 4 large ripe bananas, cut into quarters
+- 1 each vegetable oil | Vegetable oil, for frying
+- 80 g coconut flake | 80g toasted coconut flakes
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-vegetarian-gravy
+servings: 8
+minutes: 105
+meal: side
+desc: A make-ahead vegetarian gravy of roasted vegetables, dried mushrooms, red wine and miso.
+- 2 each onion | 2 onions, peeled and cut into large chunks
+- 1 each leek | 1 leek, washed and cut into 2.5cm rounds
+- 4 each carrot | 4 large carrots, washed and cut into 8cm pieces
+- 4 each celery | 4 sticks celery, washed and cut into 5cm pieces
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 30 g dried porcini | 30g mixed dried mushrooms
+- 2 g bay leaf | 3 bay leaves
+- 3 g thyme | 6 thyme sprigs
+- 4 g rosemary | 4 rosemary sprigs
+- 3 tbsp tomato paste | 3 tbsp tomato puree
+- 3 tbsp all-purpose flour | 3 heaped tbsp plain flour
+- 300 ml red wine | 300ml red wine
+- 500 ml vegetable stock | 500ml vegetable stock
+- 2 tsp miso | 2 tsp white miso paste
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-cheesemas-parcel
+servings: 8
+minutes: 155
+meal: dinner
+desc: A vegetarian centrepiece of dill rice, mushrooms, chestnuts, Stilton and Brie wrapped in puff pastry.
+- 5 tbsp olive oil | 1 tbsp olive oil; 3 tbsp extra virgin olive oil; 1 tbsp extra virgin olive oil
+- 1 each red onion | 1 red onion, finely chopped
+- 200 g rice | 200g long grain rice
+- 100 ml white wine | 100ml white wine
+- 350 ml vegetable stock | 350ml vegetable stock
+- 100 ml creme fraiche | 100ml crème fraiche
+- 2 tbsp dill | 2 tbsp dill, roughly chopped
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 1000 g portobello mushroom | 12 portobello mushrooms
+- 6 clove garlic | 6 garlic cloves, thinly sliced
+- 3 g rosemary | 3 sprigs rosemary, leaves finely chopped
+- 110 g butter | 80g butter; 30g butter
+- 3 g thyme | 6 sprigs thyme, leaves chopped
+- 4 each shallot | 4 banana shallots, peeled, halved and thickly sliced
+- 250 g chestnut | 250g cooked chestnuts, roughly chopped
+- 200 g stilton | 200g Stilton
+- 200 g brie | 200g Brie, sliced
+- 1050 g puff pastry | 3 x 350g sheets of ready rolled, all-butter puff pastry
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crispy-potato-cakes
+servings: 8
+minutes: 135
+meal: side
+desc: Herb and garlic potato layers, baked, pressed, cut and fried until crisp.
+- 2500 g potato | 2.5kg Maris Piper potatoes, peeled
+- 75 ml olive oil | 75ml extra virgin olive oil
+- 100 g butter | 100g butter
+- 6 clove garlic | 6 garlic cloves, peeled and lightly crushed
+- 4 g rosemary | 4 sprigs each of thyme, rosemary and oregano, tied in a bouquet garni; 1 sprig rosemary, leaves finely chopped
+- 2 g thyme | 4 sprigs thyme (bouquet garni)
+- 2 g oregano | 4 sprigs oregano (bouquet garni)
+- 1 g bay leaf | 2 bay leaves
+- 1 g white pepper | ½ tsp ground white pepper
+- 1 tbsp salt | 1 tsp sea salt flakes; 2 tbsp sea salt flakes
+- 70 g parmesan | 70g vegetarian parmesan, finely grated
+- 1 each vegetable oil | Vegetable oil for frying
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-christmas-cheese-fondue
+servings: 6
+minutes: 45
+meal: dinner,snack
+desc: A Comté, Gruyère and cheddar fondue with garlic bread, pickles and chicory for dipping.
+- 300 g baguette | 2 small baguettes
+- 100 g butter | 100g butter, softened
+- 4 clove garlic | 2 garlic cloves, grated; 2 garlic cloves, finely chopped
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+- 300 ml white wine | 300ml white wine
+- 350 g comte | 350g Comte, grated
+- 200 g gruyere | 200g Gruyere, grated
+- 150 g cheddar | 100g mature Cheddar, grated; 50g smoked Cheddar, grated
+- 1.5 g nutmeg | ¼ of a nutmeg, finely grated
+- 2 tsp cornstarch | 2 tsp cornflour
+- 1 tbsp kirsch | 1 tbsp kirsch
+- 150 g cornichon | 1 jar cornichons, drained
+- 250 g pickled onion | 1 jar pickled onions, drained
+- 300 g chicory | 3 heads of chicory, leaves separated
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-white-chocolate-raspberry-and-cranberry-trifle
+servings: 8
+minutes: 480
+meal: dessert
+desc: A layered trifle of raspberry-cranberry jelly, Swiss roll, white chocolate custard and cream.
+- 650 ml cranberry juice | 650ml cranberry juice
+- 150 g cranberry | 150g frozen cranberries
+- 500 g raspberry | 150g frozen raspberries; 200g fresh raspberries; 150g raspberries, halved
+- 350 g sugar | 200g golden caster sugar; 125g golden caster sugar; 2 tbsp golden caster sugar
+- 19.5 g gelatin | 3 x 6.5g Dr Oetker Vege-Gel sachets
+- 300 ml milk | 300ml whole milk
+- 200 ml cream | 200ml single cream
+- 2 tbsp vanilla extract | 1 vanilla pod (or 1 tbsp vanilla paste); 1 tbsp vanilla paste
+- 6 each egg yolk | 6 egg yolks
+- 45 g cornstarch | 45g cornflour
+- 300 g white chocolate | 200g white chocolate chips; 100g white chocolate, melted and reset
+- 250 ml heavy cream | 250ml double cream
+- 500 g swiss roll | 2 raspberry Swiss rolls, cut into 1cm thick slices
+- 3 tbsp sherry | 3 tbsp sherry
+- 3 tbsp raspberry liqueur | 3 tbsp raspberry liquor
+- 600 ml heavy cream | 600ml whipping cream
+- 20 g flaked almond | 20g flaked almonds, toasted
