@@ -3271,6 +3271,67 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/cho
 - 140 g dark-chocolate | 140g roughly chopped dark chocolate
 - 150 g pecans | 150g pecan nuts halves
 
+## michel-roux-jr-bucatini-and-watercress-pesto | Bucatini and Watercress Pesto | 2 | 20 | dinner | | Bucatini tossed in a peppery watercress and hazelnut pesto with spiralized zucchini and samphire.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/bucatini-and-watercress-pesto-with-wines-to-match-by-michel-roux-jr-300517/
+- 200 g pasta | 200g Bucatini
+- 1 each zucchini | 1 Courgette
+- 15 g sea-beans | 15g samphire
+- 0.5 g thyme | 1 sprig of thyme
+- 5 tbsp olive-oil | 5 tbsps olive oil
+- 1 tbsp lemon | 1 tbsp lemon juice
+- 100 g watercress | 100g baby watercress
+- 30 g parmesan | 30g grated Parmesan
+- 30 g hazelnuts | 30g toasted hazelnuts
+- 1 clove garlic | 1 peeled garlic clove
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## michel-roux-jr-best-shepherds-pie | Best Shepherd's Pie | 4 | 30 | dinner | | A leftover-friendly shepherd's pie of chopped roast lamb and gravy under a forked mashed potato top.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-best-shepherds-pie
+- 500 g lamb | 500g leftover roast lamb
+- 1 each carrots | 1 carrot
+- 2 each celery | 2 sticks celery
+- 3 g parsley | 3 sprigs fresh parsley
+- 1 each shallots | 1 shallot, chopped
+- 5 clove garlic | 5 cloves leftover roast garlic (or 2 cloves fresh garlic, crushed)
+- 4 tbsp ketchup | 4 tbsp ketchup
+- 200 ml beef-broth | 200ml leftover gravy
+- 1000 g potatoes | 1kg peeled, cooked floury potatoes (such as Kind Edward, Desiree, or Maris Piper)
+- 25 g butter | 25g butter
+- 1 tbsp milk | Splash of milk
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## michel-roux-jr-warm-goats-cheese-tart-with-figs | Warm Goats Cheese Tart with Figs | 4 | 30 | lunch,dinner | | A warm yeasted tart topped with soft red onions, ripe figs, honey and goat cheese.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-warm-goats-cheese-tart-with-figs
+- 25 ml milk | 25ml milk
+- 250 g bread-flour | 250g bread flour, plus extra for dusting
+- 1 tsp salt | 5g salt
+- 0.5 tsp sugar | ½ teaspoon of sugar
+- 1 each eggs | 1 x small free range egg, beaten
+- 35 g butter | 35g melted butter
+- 300.0 g red-onion | 2 x large red onions, peeled
+- 3 clove garlic | 3 x garlic cloves, peeled
+- 1 tbsp olive-oil | Olive oil
+- 7 each figs | 6-8 ripe figs, thickly sliced
+- 4 tbsp honey | 4 x tablespoons of honey
+- 300 g goat-cheese | 250g of fresh soft goats cheese + 50g of hard goats cheese
+- 1 g thyme | Fresh lemon thyme
+- 0.1 tsp black-pepper | Pepper
+
+## michel-roux-jr-summer-pudding | Summer Pudding | 8 | 420 | dessert | | A chilled pudding of poached summer berries wrapped in syrup-soaked brioche, with a raspberry sauce and cream.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-summer-pudding
+- 700 g raspberries | 700g mixed soft fruit (ideally equal quantities of strawberries, raspberries, blackberries, blueberries, and blackcurrants or redcurrants
+- 350 g sugar | 350g caster sugar
+- 30 g butter | 30g butter, melted
+- 300 g whole-wheat-bread | 10 slices of brioche
+- 250 g raspberries | 250g raspberries, for the sauce
+- 300 ml heavy-cream | 300ml thick double or clotted cream, to serve
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

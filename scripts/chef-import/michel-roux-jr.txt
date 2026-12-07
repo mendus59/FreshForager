@@ -458,3 +458,73 @@ desc: A cocoa pastry tart with a soft salted caramel layer, dark chocolate ganac
 - 0.5 tsp salt | ½ teaspoon of sea salt
 - 140 g dark chocolate | 140g roughly chopped dark chocolate
 - 150 g pecan | 150g pecan nuts halves
+
+### https://www.decanter.com/learn/bucatini-and-watercress-pesto-with-wines-to-match-by-michel-roux-jr-300517/
+servings: 2
+minutes: 20
+meal: dinner
+desc: Bucatini tossed in a peppery watercress and hazelnut pesto with spiralized zucchini and samphire.
+- 200 g pasta | 200g Bucatini
+- 1 each zucchini | 1 Courgette
+- 15 g samphire | 15g samphire
+- 0.5 g thyme | 1 sprig of thyme
+- 5 tbsp olive oil | 5 tbsps olive oil
+- 1 tbsp lemon juice | 1 tbsp lemon juice
+- 100 g watercress | 100g baby watercress
+- 30 g parmesan | 30g grated Parmesan
+- 30 g hazelnut | 30g toasted hazelnuts
+- 1 clove garlic | 1 peeled garlic clove
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-best-shepherds-pie
+servings: 4
+minutes: 30
+meal: dinner
+desc: A leftover-friendly shepherd's pie of chopped roast lamb and gravy under a forked mashed potato top.
+- 500 g lamb | 500g leftover roast lamb
+- 1 each carrot | 1 carrot
+- 2 each celery | 2 sticks celery
+- 3 g parsley | 3 sprigs fresh parsley
+- 1 each shallot | 1 shallot, chopped
+- 5 clove garlic | 5 cloves leftover roast garlic (or 2 cloves fresh garlic, crushed)
+- 4 tbsp ketchup | 4 tbsp ketchup
+- 200 ml beef stock | 200ml leftover gravy
+- 1000 g potato | 1kg peeled, cooked floury potatoes (such as Kind Edward, Desiree, or Maris Piper)
+- 25 g butter | 25g butter
+- 1 tbsp milk | Splash of milk
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-warm-goats-cheese-tart-with-figs
+servings: 4
+minutes: 30
+meal: lunch,dinner
+desc: A warm yeasted tart topped with soft red onions, ripe figs, honey and goat cheese.
+- 7 g yeast | 1 x 7g sachet of fast action yeast
+- 25 ml milk | 25ml milk
+- 250 g bread flour | 250g bread flour, plus extra for dusting
+- 1 tsp salt | 5g salt
+- 0.5 tsp sugar | ½ teaspoon of sugar
+- 1 each egg | 1 x small free range egg, beaten
+- 35 g butter | 35g melted butter
+- 2 each red onion | 2 x large red onions, peeled
+- 3 clove garlic | 3 x garlic cloves, peeled
+- 1 tbsp olive oil | Olive oil
+- 7 each fig | 6-8 ripe figs, thickly sliced
+- 4 tbsp honey | 4 x tablespoons of honey
+- 300 g goat cheese | 250g of fresh soft goats cheese + 50g of hard goats cheese
+- 1 g thyme | Fresh lemon thyme
+- 0.1 tsp black pepper | Pepper
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-summer-pudding
+servings: 8
+minutes: 420
+meal: dessert
+desc: A chilled pudding of poached summer berries wrapped in syrup-soaked brioche, with a raspberry sauce and cream.
+- 700 g mixed berry | 700g mixed soft fruit (ideally equal quantities of strawberries, raspberries, blackberries, blueberries, and blackcurrants or redcurrants
+- 350 g sugar | 350g caster sugar
+- 30 g butter | 30g butter, melted
+- 300 g brioche | 10 slices of brioche
+- 250 g raspberry | 250g raspberries, for the sauce
+- 300 ml heavy cream | 300ml thick double or clotted cream, to serve
