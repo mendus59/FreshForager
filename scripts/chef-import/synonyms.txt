@@ -568,3 +568,4 @@ cheshire cheese = cheddar
 yeast = skip
 apricot jam = jam
 mincemeat = raisins
+arborio rice = rice

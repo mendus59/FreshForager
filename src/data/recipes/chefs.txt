@@ -2134,6 +2134,80 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/griddled-pi
 - 20 g butter | 20g butter, cut in half
 - 150 ml heavy-cream | 150ml double cream
 
+## gordon-ramsay-beef-meatball-sandwich-with-melting-mozzarella-and-tomat | Beef Meatball Sandwich with Melting Mozzarella and Tomato Salsa | 4 | 50 | lunch | | Chili-spiked beef meatballs in toasted rolls with melting mozzarella and a fresh tomato salsa.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/beef-meatball-sandwich-with-melting-mozzarella-and-tomato-salsa/
+- 1 each onions | 1 small onion, peeled and finely diced
+- 2 clove garlic | 2 garlic cloves, peeled and finely sliced
+- 3 tbsp olive-oil | Olive oil, for frying
+- 1 tsp chili-flakes | 1 tsp dried chilli flakes
+- 500 g ground-beef | 500g minced beef
+- 75 g panko | 75g fresh breadcrumbs
+- 3.5 tbsp milk | 3–4 tbsp milk
+- 4 each english-muffins | 4 submarine or hot dog rolls
+- 250 g mozzarella | 2 balls of mozzarella cheese, torn
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 3 each tomatoes | 3 tomatoes, finely chopped
+- 75.0 g red-onion | ½ red onion, peeled and finely chopped
+- 1 tbsp cilantro | 1 tbsp chopped coriander
+- 1 tsp white-vinegar | 1 tsp white wine vinegar
+- 0.1 tsp sugar | Pinch of sugar
+
+## gordon-ramsay-easy-arancini | Easy Arancini | 6 | 90 | snack,side | | Wild mushroom risotto balls with a molten mozzarella center, breadcrumbed and fried until crisp.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/easy-arancini/
+- 25 g porcini | 25g mixed dried wild mushrooms
+- 2 tbsp butter | Butter
+- 3 tbsp vegetable-oil | Flavourless oil, e.g. groundnut, for frying
+- 1 each onions | 1 small onion or banana shallot, peeled and finely diced
+- 1 clove garlic | 1 garlic clove, peeled and crushed
+- 250 g rice | 250g risotto rice
+- 125 ml white-wine | 125ml dry white wine
+- 500 ml stock | 500ml vegetable or chicken stock
+- 25 g parmesan | 25g Parmesan cheese, grated
+- 125 g mozzarella | 9 mini mozzarella cheese balls or ½ a large ball
+- 1.5 each eggs | 1–2 eggs, beaten
+- 50 g flour | About 100g plain flour (for coating; about half used)
+- 125 g panko | 125g panko breadcrumbs or ordinary breadcrumbs
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-home-made-gnocchi | Home-Made Gnocchi | 4 | 95 | dinner | | Potato and ricotta gnocchi pan-fried until golden, then tossed with peas, thyme and lemon zest.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/home-made-gnocchi/
+- 600 g potatoes | 2 large floury potatoes
+- 50 g ricotta | 50g ricotta cheese
+- 90 g flour | 90g plain flour
+- 1 each eggs | 1 free-range egg, beaten
+- 1 g thyme | 1 thyme sprig, leaves only / 1 thyme sprig, leaves only
+- 0.25 tsp salt | Sea salt and freshly ground white pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground white pepper; Freshly ground black pepper
+- 3 tbsp olive-oil | Olive oil, for frying
+- 150 g peas | 150g peas, podded if fresh, defrosted if frozen
+- 1 tbsp butter | Butter
+- 1 each lemon | Zest of 1 lemon
+
+## gordon-ramsay-chilli-beef-lettuce-wraps | Chilli Beef Lettuce Wraps | 4 | 20 | dinner | | Crispy spiced beef and pork mince spooned into little gem lettuce cups with a lime, soy and fish sauce dressing.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/chilli-beef-lettuce-wraps/
+- 200 g ground-beef | 200g lean minced beef
+- 200 g ground-pork | 200g minced pork
+- 3 tbsp olive-oil | Olive oil, for frying; 1 tbsp olive oil
+- 3 tbsp sesame-oil | Toasted sesame oil, for frying; 1 tsp sesame oil
+- 2 clove garlic | 2 garlic cloves, peeled and finely chopped
+- 10 g ginger | 5cm piece of fresh root ginger, peeled and finely chopped
+- 2 each chiles | 1–2 red chillies, deseeded and chopped; ½ red chilli, thinly sliced
+- 4 tsp brown-sugar | 1 tbsp light brown sugar; 1 tsp light brown sugar
+- 1.5 tbsp fish-sauce | 1 tbsp fish sauce; 1–2 tsp fish sauce, to taste
+- 1 each lime | Zest of 1 lime, juice of ¹/³; Juice of ½ lime
+- 3 each scallions | 3 spring onions, trimmed and chopped
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 1 tbsp soy-sauce | 1 tbsp soy sauce
+- 10 g cilantro | Small bunch of coriander leaves, chopped
+- 200 g lettuce | 2 little gem lettuces, separated into leaves, to serve
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
