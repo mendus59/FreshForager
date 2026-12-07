@@ -1,0 +1,278 @@
+# Extended ingredient catalog. Nutrition and unit weights come from USDA SR28 via build_usda.py.
+# id|name|category|months|pnw|staple|forage|diet flags (;)|pairs (,)|USDA regex|note
+# --- Vegetables ---
+romaine|Romaine lettuce|vegetable|4-10|0|0|0||parmesan,lemon,anchovies,eggs,chicken-breast|^Lettuce, cos or romaine, raw|
+iceberg|Iceberg lettuce|vegetable|5-10|0|0|0||blue-cheese,bacon,tomatoes,ranch-less|^Lettuce, iceberg \(includes crisphead types\), raw|
+butter-lettuce|Butter lettuce|vegetable|4-10|0|0|0||radishes,chives,dijon,avocado,shallots|^Lettuce, butterhead \(includes boston and bibb types\), raw|
+radicchio|Radicchio|vegetable|10-12,1-3|0|0|0||balsamic,parmesan,walnuts,pears,orange|^Radicchio, raw|
+endive|Belgian endive|vegetable|10-12,1-4|0|0|0||blue-cheese,walnuts,pears,apples,orange|^Endive, raw|
+escarole|Escarole|vegetable|10-12,1-3|0|0|0||white-beans,garlic,parmesan,sausage|^Escarole|
+mustard-greens|Mustard greens|vegetable|10-12,1-4|0|0|0||garlic,bacon,ginger,soy-sauce,chiles|^Mustard greens, raw|
+turnip-greens|Turnip greens|vegetable|10-12,1-4|0|0|0||bacon,garlic,apple-cider-vinegar,chiles|^Turnip greens, raw|
+beet-greens|Beet greens|vegetable|6-10|0|0|0||garlic,lemon,olive-oil,beets|^Beet greens, raw|
+napa-cabbage|Napa cabbage|vegetable|9-12,1-3|0|0|0||ginger,scallions,soy-sauce,pork,sesame-oil,rice-vinegar|^Cabbage, chinese \(pe-tsai\), raw|
+red-cabbage|Red cabbage|vegetable|8-12,1-3|0|0|0||apples,apple-cider-vinegar,caraway,pork,onions|^Cabbage, red, raw|
+savoy-cabbage|Savoy cabbage|vegetable|9-12,1-3|0|0|0||bacon,butter,potatoes,caraway|^Cabbage, savoy, raw|
+broccoli-rabe|Broccoli rabe|vegetable|9-12,3-5|0|0|0||garlic,chili-flakes,sausage,pasta,olive-oil|^Broccoli raab, raw|
+gai-lan|Chinese broccoli (gai lan)|vegetable|all|0|1|0||oyster-sauce,garlic,ginger,soy-sauce|^Broccoli, chinese, cooked|Values are for cooked gai lan.
+kohlrabi|Kohlrabi|vegetable|6-11|0|0|0||apples,carrots,dill,butter|^Kohlrabi, raw|
+turnips|Turnips|vegetable|10-12,1-4|0|0|0||butter,thyme,carrots,potatoes,honey|^Turnips, raw|
+rutabaga|Rutabaga|vegetable|10-12,1-3|0|0|0||butter,potatoes,carrots,nutmeg|^Rutabagas, raw|
+daikon|Daikon radish|vegetable|10-12,1-3|0|0|0||rice-vinegar,carrots,soy-sauce,miso,ginger|^Radishes, oriental, raw|
+jicama|Jicama|vegetable|all|0|1|0||lime,chiles,mango,cilantro,cucumber|^Yambean \(jicama\), raw|
+taro|Taro|vegetable|all|0|1|0||coconut-milk,ginger,pork|^Taro, raw|
+yuca|Yuca (cassava)|vegetable|all|0|1|0||garlic,lime,olive-oil,pork-shoulder|^Cassava, raw|
+plantains|Plantains|fruit|all|0|1|0||black-beans,rice,lime,pork-shoulder|^Plantains, raw$|
+chayote|Chayote|vegetable|10-12,1-3|0|0|0||tomatoes,onions,chiles,cilantro|^Chayote, fruit, raw|
+tomatillos|Tomatillos|vegetable|7-10|0|0|0||chiles,cilantro,lime,onions,pork-shoulder|^Tomatillos, raw|
+cherry-tomatoes|Cherry tomatoes|vegetable|7-10|0|0|0||basil,mozzarella,olive-oil,garlic,pasta|^Tomatoes, red, ripe, raw, year round average|
+snow-peas|Snow peas|vegetable|5-7|0|0|0||ginger,garlic,soy-sauce,sesame-oil,shrimp|^Peas, edible-podded, raw|
+fava-beans|Fava beans (fresh)|vegetable|5-6|0|0|0|legume|mint,pecorino,lemon,olive-oil,peas|^Broadbeans, immature seeds, raw|
+lima-beans|Lima beans|legume|all|0|1|0|legume|sweet-corn,butter,bacon|^Lima beans, immature seeds, frozen, baby, unprepared|
+bean-sprouts|Mung bean sprouts|vegetable|all|0|1|0|legume|rice-noodles,soy-sauce,scallions,eggs|^Mung beans, mature seeds, sprouted, raw|
+water-chestnuts|Water chestnuts|vegetable|all|0|1|0||soy-sauce,ginger,shrimp,scallions|^Waterchestnuts, chinese, canned, solids and liquids|
+bamboo-shoots|Bamboo shoots|vegetable|all|0|1|0||soy-sauce,shiitake,pork,chiles|^Bamboo shoots, canned, drained solids|
+lotus-root|Lotus root|vegetable|9-12|0|0|0||soy-sauce,rice-vinegar,sesame-oil|^Lotus root, raw|
+horseradish|Horseradish (prepared)|pantry|all|0|1|0||steak,beets,sour-cream,oysters|^Horseradish, prepared|
+hearts-of-palm|Hearts of palm|vegetable|all|0|1|0||avocado,lime,tomatoes|^Hearts of palm, canned|
+olives|Olives|pantry|all|0|1|0||feta,tomatoes,oregano,lemon,cod,chicken-thigh|^Olives, ripe, canned \(small-extra large\)|
+capers|Capers|pantry|all|0|1|0||lemon,butter,salmon,parsley,tomatoes|^Capers, canned|
+pickles|Dill pickles|pantry|all|0|1|0||dill,mustard-less,cheddar|^Pickles, cucumber, dill or kosher dill|
+sauerkraut|Sauerkraut|pantry|all|0|1|0||pork,sausage,potatoes,caraway,apples|^Sauerkraut, canned, solids and liquids|
+acorn-squash|Acorn squash|vegetable|9-12,1-2|0|0|0||maple-syrup,butter,sage,cinnamon|^Squash, winter, acorn, raw|
+yellow-squash|Yellow summer squash|vegetable|6-9|0|0|0||basil,onions,parmesan,tomatoes|^Squash, summer, crookneck and straightneck, raw|
+red-onion|Red onions|vegetable|7-12,1-3|0|1|0||tomatoes,cucumber,avocado,feta,lime|^Onions, raw|
+sweet-onions|Walla Walla sweet onions|vegetable|6-8|1|0|0||tomatoes,steak,sweet-corn,butter|^Onions, sweet, raw|Washington's state vegetable, in season June through August.
+garlic-scapes|Garlic scapes|vegetable|5-6|0|0|0||olive-oil,parmesan,eggs,pasta|^Garlic, raw|Approximated with garlic.
+poblano|Poblano peppers|vegetable|7-10|0|0|0||cheddar,sweet-corn,black-beans,cilantro,onions|^Peppers, hot chili, green, raw|
+anaheim|Anaheim & green chiles|vegetable|7-10|0|0|0||pork-shoulder,cheddar,eggs,tomatillos|^Peppers, hot chili, green, raw|
+habanero|Habanero & hot chiles|vegetable|7-10|0|0|0||mango,pineapple,lime,pork|^Peppers, hot chili, red, raw|
+green-bell-pepper|Green bell peppers|vegetable|7-10|0|0|0||onions,tomatoes,sausage,rice|^Peppers, sweet, green, raw|
+portobello|Portobello mushrooms|mushroom|all|0|1|0||balsamic,garlic,thyme,goat-cheese,steak|^Mushrooms, portabella, raw|
+white-mushrooms|White button mushrooms|mushroom|all|0|1|0||butter,garlic,thyme,eggs,steak|^Mushrooms, white, raw|
+enoki|Enoki mushrooms|mushroom|all|0|1|0||soy-sauce,miso,scallions,rice-noodles|^Mushrooms, enoki, raw|
+maitake|Maitake (hen of the woods)|mushroom|9-11|1|0|1||butter,thyme,garlic,soy-sauce|^Mushrooms, maitake, raw|Grows at the base of oaks; less common in the PNW than east of the Rockies.
+# --- Fruit ---
+mandarins|Mandarins & tangerines|fruit|11-3|0|0|0||ginger,chocolate-less,dark-chocolate,salads-less,arugula,fennel|^Tangerines, \(mandarin oranges\), raw|
+kumquats|Kumquats|fruit|12-3|0|0|0||honey,duck,cranberries|^Kumquats, raw|
+papaya|Papaya|fruit|all|0|1|0||lime,chiles,mango,shrimp|^Papayas, raw|
+guava|Guava|fruit|9-12|0|0|0||lime,cream-cheese,chiles|^Guavas, common, raw|
+passion-fruit|Passion fruit|fruit|all|0|1|0||mango,coconut-milk,greek-yogurt|^Passion-fruit, \(granadilla\), purple, raw|
+lychee|Lychee|fruit|5-7|0|0|0||coconut-milk,lime,mint|^Litchis, raw|
+kiwi|Kiwifruit|fruit|10-5|0|0|0||strawberries,greek-yogurt,mint|^Kiwifruit, green, raw|
+persimmons|Persimmons|fruit|10-12|0|0|0||pomegranate,arugula,walnuts,goat-cheese,cinnamon|^Persimmons, japanese, raw|
+quince|Quince|fruit|10-12|0|0|0||cheddar,apples,honey,cinnamon|^Quinces, raw|
+nectarines|Nectarines|fruit|7-9|0|0|0||basil,mozzarella,greek-yogurt,honey|^Nectarines, raw|
+sour-cherries|Sour (pie) cherries|fruit|6-7|0|0|0||almonds,sugar,butter,duck|^Cherries, sour, red, raw|
+gooseberries|Gooseberries|fruit|6-8|1|0|0||sugar,greek-yogurt,mackerel|^Gooseberries, raw|Grow well in PNW gardens; wild gooseberries are foraged too.
+currants|Red & black currants|fruit|7|1|0|0||sugar,duck,raspberries|^Currants, red and white, raw|
+mulberries|Mulberries|fruit|6-7|0|0|1||greek-yogurt,honey,oats|^Mulberries, raw|
+boysenberries|Boysenberries|fruit|7|1|0|0||greek-yogurt,vanilla,butter|^Boysenberries, frozen, unsweetened|The Willamette Valley grows most of the world's boysenberries.
+coconut|Coconut (fresh meat)|fruit|all|0|1|0||lime,mango,pineapple,curry-powder|^Nuts, coconut meat, raw|
+star-fruit|Star fruit|fruit|9-1|0|0|0||lime,shrimp,mango|^Carambola, \(starfruit\), raw|
+jackfruit|Jackfruit|fruit|all|0|1|0||coconut-milk,curry-powder,lime,corn-tortillas|^Jackfruit, raw|
+honeydew|Honeydew melon|fruit|7-9|0|0|0||mint,lime,prosciutto-less,cucumber|^Melons, honeydew, raw|
+raisins|Raisins|fruit|all|0|1|0||oats,cinnamon,carrots,walnuts,couscous|^Raisins, seedless|
+prunes|Prunes (dried plums)|fruit|all|0|1|0||pork,oats,walnuts,chicken-thigh|^Plums, dried \(prunes\), uncooked|
+dried-apricots|Dried apricots|fruit|all|0|1|0||couscous,lamb,almonds,oats|^Apricots, dried, sulfured, uncooked|
+dried-cranberries|Dried cranberries|fruit|all|0|1|0|sugar;sweetener|kale,walnuts,oats,goat-cheese|^Cranberries, dried, sweetened|
+dried-figs|Dried figs|fruit|all|0|1|0||walnuts,goat-cheese,oats,honey|^Figs, dried, uncooked|
+dried-cherries|Dried cherries|fruit|all|1|1|0|sugar;sweetener|oats,dark-chocolate,duck,arugula|^Cherries, sour, red, frozen, unsweetened|Approximated from tart cherries; check sweetened labels.
+# --- Herbs & spices ---
+tarragon|Tarragon|herb|5-9|0|0|0||chicken-breast,eggs,mustard-less,dijon,shallots|^Spices, tarragon, dried|Dried values.
+marjoram|Marjoram|herb|6-9|0|0|0||tomatoes,lamb,potatoes|^Spices, marjoram, dried|Dried values.
+bay-leaves|Bay leaves|pantry|all|0|1|0||white-beans,stock,potatoes,tomatoes|^Spices, bay leaf|
+lemongrass|Lemongrass|herb|7-10|0|0|0||coconut-milk,ginger,chiles,chicken-thigh,shrimp|^Lemon grass \(citronella\), raw|
+savory|Savory|herb|6-9|0|0|0||white-beans,lentils,thyme|^Spices, savory, ground|
+fennel-seed|Fennel seed|pantry|all|0|1|0||pork,sausage,tomatoes|^Spices, fennel seed|
+coriander-seed|Coriander seed|pantry|all|0|1|0||cumin,carrots,lentils|^Spices, coriander seed|
+cardamom|Cardamom|pantry|all|0|1|0||coffee-less,oats,rice,chicken-thigh|^Spices, cardamom|
+cloves|Ground cloves|pantry|all|0|1|0||cinnamon,apples,pumpkin|^Spices, cloves, ground|
+nutmeg|Ground nutmeg|pantry|all|0|1|0||spinach,butter,pumpkin,milk|^Spices, nutmeg, ground|
+allspice|Allspice|pantry|all|0|1|0||pork,chicken-thigh,pumpkin|^Spices, allspice, ground|
+ground-ginger|Ground ginger|pantry|all|0|1|0||cinnamon,pumpkin,carrots|^Spices, ginger, ground|
+turmeric|Ground turmeric|pantry|all|0|1|0||cauliflower,lentils,rice,coconut-milk,black-pepper|^Spices, turmeric, ground|
+mustard-seed|Mustard seed|pantry|all|0|1|0||cauliflower,pickles,potatoes|^Spices, mustard seed, ground|
+caraway|Caraway seed|pantry|all|0|1|0||cabbage,rye-flour,sauerkraut,pork|^Spices, caraway seed|
+celery-seed|Celery seed|pantry|all|0|1|0||cabbage,potatoes,tomatoes|^Spices, celery seed|
+saffron|Saffron|pantry|all|0|1|0||rice,mussels,shrimp,tomatoes|^Spices, saffron|
+chili-powder|Chili powder|pantry|all|0|1|0||black-beans,ground-beef,tomatoes,cumin|^Spices, chili powder|
+cayenne|Cayenne pepper|pantry|all|0|1|0||chicken-thigh,shrimp,eggs|^Spices, pepper, red or cayenne|
+onion-powder|Onion powder|pantry|all|0|1|0||potatoes,chicken-breast,ground-beef|^Spices, onion powder|
+garlic-powder|Garlic powder|pantry|all|0|1|0||potatoes,chicken-breast,butter|^Spices, garlic powder|
+poppy-seeds|Poppy seeds|pantry|all|0|1|0||lemon,flour,oats|^Spices, poppy seed|
+dill-seed|Dill seed|pantry|all|0|1|0||pickles,cucumber,potatoes|^Spices, dill seed|
+anise-seed|Anise seed|pantry|all|0|1|0||flour,pork,figs|^Spices, anise seed|
+dried-basil|Dried basil|pantry|all|0|1|0||tomatoes,pasta,olive-oil|^Spices, basil, dried|
+dried-thyme|Dried thyme|pantry|all|0|1|0||chicken-thigh,potatoes,lentils|^Spices, thyme, dried|
+dried-rosemary|Dried rosemary|pantry|all|0|1|0||lamb,potatoes,chicken-thigh|^Spices, rosemary, dried|
+dried-parsley|Dried parsley|pantry|all|0|1|0||potatoes,butter,rice|^Spices, parsley, dried|
+dried-dill|Dried dill|pantry|all|0|1|0||salmon,greek-yogurt,potatoes|^Spices, dill weed, dried|
+# --- Nuts & seeds ---
+macadamias|Macadamia nuts|nut|all|0|1|0|nut|coconut,white-chocolate-less,pineapple,mahi-mahi|^Nuts, macadamia nuts, raw|
+brazil-nuts|Brazil nuts|nut|all|0|1|0|nut|dark-chocolate,oats,banana|^Nuts, brazilnuts, dried, unblanched|
+pine-nuts|Pine nuts|nut|all|0|1|0|nut|basil,parmesan,spinach,raisins|^Nuts, pine nuts, dried|
+chestnuts|Chestnuts|nut|10-12|0|0|0|nut|brussels-sprouts,mushrooms-cremini,butter,sage|^Nuts, chestnuts, european, roasted|Roasted values.
+sunflower-seeds|Sunflower seeds|pantry|all|0|1|0||kale,oats,carrots,broccoli|^Seeds, sunflower seed kernels, dried|
+pumpkin-seeds|Pumpkin seeds (pepitas)|pantry|all|0|1|0||chiles,winter-squash,kale,lime|^Seeds, pumpkin and squash seed kernels, dried|
+flaxseed|Ground flaxseed|pantry|all|0|1|0||oats,banana,blueberries|^Seeds, flaxseed|
+hemp-seeds|Hemp seeds|pantry|all|0|1|0||oats,kale,blueberries|^Seeds, hemp seed, hulled|
+sesame-seeds|Sesame seeds|pantry|all|0|1|0||soy-sauce,tofu,salmon,bok-choy|^Seeds, sesame seeds, whole, dried|
+coconut-flakes|Unsweetened coconut flakes|pantry|all|0|1|0||oats,banana,mango,curry-powder|^Nuts, coconut meat, dried \(desiccated\), not sweetened|
+almond-butter|Almond butter|nut|all|0|1|0|nut|banana,apples,oats,celery|^Nuts, almond butter, plain, without salt added|
+# --- Legumes ---
+kidney-beans|Kidney beans (cooked)|legume|all|0|1|0|legume|ground-beef,rice,chili-powder,onions|^Beans, kidney, all types, mature seeds, cooked, boiled, without salt|
+pinto-beans|Pinto beans (cooked)|legume|all|0|1|0|legume|cumin,chiles,rice,corn-tortillas,cheddar|^Beans, pinto, mature seeds, cooked, boiled, without salt|
+navy-beans|Navy beans (cooked)|legume|all|0|1|0|legume|bacon,maple-syrup,ham,onions|^Beans, navy, mature seeds, cooked, boiled, without salt|
+black-eyed-peas|Black-eyed peas (cooked)|legume|all|0|1|0|legume|collard-greens,ham,rice,chiles|^Cowpeas, common \(blackeyes, crowder, southern\), mature seeds, cooked, boiled, without salt|
+split-peas|Split peas (cooked)|legume|all|1|1|0|legume|ham,carrots,onions,thyme|^Peas, split, mature seeds, cooked, boiled, without salt|The Palouse grows much of the US dry pea crop.
+mung-beans|Mung beans (dry)|legume|all|0|1|0|legume|rice,ginger,turmeric,coconut-milk|^Mung beans, mature seeds, raw|
+adzuki-beans|Adzuki beans (cooked)|legume|all|0|1|0|legume|rice,sesame-seeds,miso|^Beans, adzuki, mature seeds, cooked, boiled, without salt|
+red-lentils|Red lentils (dry)|legume|all|1|1|0|legume|turmeric,cumin,coconut-milk,ginger,tomatoes|^Lentils, pink or red, raw|
+soybeans|Soybeans (cooked)|legume|all|0|1|0|legume;soy|rice,soy-sauce,ginger|^Soybeans, mature cooked, boiled, without salt|
+peanuts|Peanuts|legume|all|0|1|0|legume;peanut|rice-noodles,chiles,lime,dark-chocolate|^Peanuts, all types, raw|
+chickpea-flour|Chickpea flour|legume|all|0|1|0|legume|cumin,onions,olive-oil|^Chickpea flour \(besan\)|
+hummus|Hummus|legume|all|0|1|0|legume|cucumber,carrots,pita,olive-oil|^Hummus, commercial|
+silken-tofu|Silken tofu|protein|all|0|1|0|soy|miso,scallions,soy-sauce,dark-chocolate|^Tofu, soft, prepared with calcium sulfate and magnesium chloride \(nigari\)|
+soy-milk|Soy milk (unsweetened)|pantry|all|0|1|0|soy|oats,banana,coffee-less|^Soymilk \(all flavors\), unsweetened|
+# --- Grains & bread ---
+bulgur|Bulgur (dry)|grain|all|0|1|0|grain;gluten|parsley,mint,tomatoes,lemon,cucumber|^Bulgur, dry|
+millet|Millet (dry)|grain|all|0|1|0|grain|butter,onions,mushrooms-cremini|^Millet, raw|
+amaranth|Amaranth (dry)|grain|all|0|1|0|grain|honey,cinnamon,oats|^Amaranth grain, uncooked|
+buckwheat|Buckwheat groats (dry)|grain|all|0|1|0|grain|mushrooms-cremini,onions,butter,eggs|^Buckwheat groats, roasted, dry|
+wild-rice|Wild rice (dry)|grain|all|0|1|0|grain|mushrooms-cremini,cranberries,hazelnuts,chicken-thigh|^Wild rice, raw|
+sorghum|Sorghum (dry)|grain|all|0|1|0|grain|tomatoes,feta,kale|^Sorghum grain|
+teff|Teff (dry)|grain|all|0|1|0|grain|lentils,berbere-less,honey|^Teff, uncooked|
+rye-flour|Rye flour|grain|all|0|1|0|grain;gluten|caraway,butter,honey|^Rye flour, medium|
+spelt|Spelt (dry)|grain|all|0|1|0|grain;gluten|mushrooms-cremini,kale,parmesan|^Spelt, uncooked|
+wheat-berries|Wheat berries (dry)|grain|all|1|1|0|grain;gluten|apples,walnuts,kale,feta|^Wheat, hard red winter|Washington is a top US wheat grower.
+whole-wheat-flour|Whole wheat flour|grain|all|0|1|0|grain;gluten|honey,butter,oats|^Wheat flour, whole-grain, soft wheat|
+bread-flour|Bread flour|grain|all|0|1|0|grain;gluten|butter,yeast,salt|^Wheat flour, white, bread, enriched|
+cornstarch|Cornstarch|pantry|all|0|1|0||soy-sauce,sugar,milk|^Cornstarch|
+rice-flour|Rice flour|grain|all|0|1|0|grain|eggs,sugar,coconut-milk|^Rice flour, white, unenriched|
+egg-noodles|Egg noodles (dry)|grain|all|0|1|0|grain;gluten;egg|butter,chicken-thigh,mushrooms-cremini,sour-cream|^Noodles, egg, dry, enriched|
+soba|Soba noodles (dry)|grain|all|0|1|0|grain;gluten|soy-sauce,scallions,sesame-oil,tofu|^Noodles, japanese, soba, dry|Most soba contains wheat.
+whole-wheat-pasta|Whole wheat pasta (dry)|grain|all|0|1|0|grain;gluten|tomatoes,kale,parmesan,olive-oil|^Pasta, whole-wheat, dry|
+ramen-noodles|Ramen noodles (dry)|grain|all|0|1|0|grain;gluten|eggs,scallions,miso,pork|^Noodles, chinese, chow mein|Values for fresh Chinese wheat noodles.
+bagels|Bagels|grain|all|0|1|0|grain;gluten|cream-cheese,smoked-salmon,capers,red-onion|^Bagels, plain, enriched, with calcium propionate \(includes onion, poppy, sesame\)$|
+pita|Pita bread|grain|all|0|1|0|grain;gluten|hummus,cucumber,lamb,feta|^Bread, pita, white, enriched|
+whole-wheat-bread|Whole wheat bread|grain|all|0|1|0|grain;gluten|peanut-butter,eggs,avocado,cheddar|^Bread, whole-wheat, commercially prepared$|
+english-muffins|English muffins|grain|all|0|1|0|grain;gluten|eggs,butter,ham|^English muffins, plain, enriched, with ca prop|
+crackers|Saltine crackers|grain|all|0|1|0|grain;gluten|cheddar,soup-less,peanut-butter|^Crackers, saltines \(includes|
+granola|Granola|grain|all|0|1|0|grain;nut;sweetener|greek-yogurt,blueberries,milk|^Cereals ready-to-eat, granola, homemade|
+grits|Grits (dry)|grain|all|0|1|0|grain|shrimp,cheddar,butter,bacon|^Cereals, corn grits, white, regular and quick, enriched, dry|
+# --- Meat & poultry ---
+beef-chuck|Beef chuck roast|protein|all|0|1|0|meat|carrots,potatoes,onions,red-wine,thyme|^Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8" fat, all grades, raw|
+brisket|Beef brisket|protein|all|0|1|0|meat|onions,paprika,chili-powder,cabbage|^Beef, brisket, whole, separable lean and fat, trimmed to 1/8" fat, all grades, raw|
+short-ribs|Beef short ribs|protein|all|0|1|0|meat|red-wine,carrots,soy-sauce,ginger,polenta|^Beef, chuck, short ribs, boneless, separable lean only, trimmed to 0" fat, all grades, raw|Lean-only values; real short ribs are fattier.
+flank-steak|Flank steak|protein|all|0|1|0|meat|chiles,lime,soy-sauce,garlic,corn-tortillas|^Beef, flank, steak, separable lean and fat, trimmed to 0" fat, choice, raw|
+ribeye|Ribeye steak|protein|all|0|1|0|meat|butter,rosemary,garlic,potatoes|^Beef, rib eye steak, boneless, lip off, separable lean and fat, trimmed to 0" fat, all grades, raw|
+beef-liver|Beef liver|protein|all|0|1|0|meat|onions,bacon,butter|^Beef, variety meats and by-products, liver, raw|
+lean-ground-beef|Lean ground beef (93%)|protein|all|0|1|0|meat|onions,tomatoes,black-beans,mushrooms-cremini|^Beef, ground, 93% lean meat / 7% fat, raw|
+veal|Veal cutlets|protein|all|0|1|0|meat|lemon,capers,butter,sage|^Veal, leg \(top round\), separable lean only, raw|
+lamb-chops|Lamb chops|protein|all|1|1|0|meat|rosemary,garlic,mint,lemon|^Lamb, domestic, loin, separable lean and fat, trimmed to 1/8" fat, choice, raw|
+lamb-leg|Leg of lamb|protein|all|0|1|0|meat|rosemary,garlic,lemon,potatoes|^Lamb, domestic, leg, whole \(shank and sirloin\), separable lean and fat, trimmed to 1/8" fat, choice, raw|
+pork-chops|Pork chops|protein|all|0|1|0|meat|apples,sage,dijon,cabbage|^Pork, fresh, loin, center loin \(chops\), bone-in, separable lean and fat, raw|
+pork-belly|Pork belly|protein|all|0|1|0|meat|soy-sauce,ginger,honey,cabbage|^Pork, fresh, belly, raw|
+ground-pork|Ground pork|protein|all|0|1|0|meat|ginger,garlic,scallions,cabbage|^Pork, fresh, ground, raw|
+ham|Ham|protein|all|0|1|0|meat|split-peas,dijon,eggs,swiss-cheese|^Ham, sliced, regular \(approximately 11% fat\)|
+prosciutto|Prosciutto|protein|all|0|1|0|meat|melon,figs,arugula,parmesan|^Ham, sliced, regular \(approximately 11% fat\)|Approximated with sliced ham.
+italian-sausage|Italian sausage|protein|all|0|1|0|meat|broccoli-rabe,pasta,bell-pepper,onions,fennel-seed|^Sausage, Italian, pork, raw|
+chorizo|Chorizo|protein|all|0|1|0|meat|eggs,potatoes,corn-tortillas,black-beans|^Chorizo, pork and beef|
+salami|Salami|protein|all|0|1|0|meat|cheddar,olives,crackers|^Salami, Italian, pork$|
+pepperoni|Pepperoni|protein|all|0|1|0|meat|mozzarella,tomatoes,bread-flour|^Pepperoni, beef and pork, sliced|
+whole-chicken|Whole chicken|protein|all|0|1|0|poultry|lemon,thyme,garlic,potatoes,carrots|^Chicken, broilers or fryers, meat and skin, raw|
+chicken-wings|Chicken wings|protein|all|0|1|0|poultry|hot-sauce,butter,soy-sauce,honey|^Chicken, broilers or fryers, wing, meat and skin, raw|
+chicken-drumsticks|Chicken drumsticks|protein|all|0|1|0|poultry|paprika,honey,garlic,lemon|^Chicken, broilers or fryers, drumstick, meat and skin, raw|
+turkey-breast|Turkey breast|protein|all|0|1|0|poultry|sage,cranberries,butter,thyme|^Turkey, retail parts, breast, meat only, raw|
+venison|Venison (deer)|protein|9-12|1|0|0|meat|juniper-less,red-wine,mushrooms-cremini,blackberries|^Game meat, deer, raw|Hunted across Washington and Oregon in fall.
+elk|Elk|protein|9-12|1|0|0|meat|red-wine,mushrooms-cremini,huckleberries,rosemary|^Game meat, elk, raw|Roosevelt elk on the coast, Rocky Mountain elk inland.
+bison|Bison|protein|all|0|1|0|meat|onions,mushrooms-cremini,cheddar|^Bison, ground, grass-fed, raw|
+rabbit|Rabbit|protein|all|0|1|0|meat|dijon,thyme,white-wine,mushrooms-cremini|^Game meat, rabbit, domesticated, composite of cuts, raw|
+goose|Goose|protein|11-12|0|0|0|poultry|apples,prunes,red-cabbage|^Goose, domesticated, meat only, raw|
+quail|Quail|protein|all|0|1|0|poultry|grapes,honey,thyme|^Quail, meat only, raw|
+duck-eggs|Duck eggs|protein|all|0|1|0|egg|asparagus,chives,butter|^Egg, duck, whole, fresh, raw|
+egg-whites|Egg whites|protein|all|0|1|0|egg|spinach,chives,mushrooms-cremini|^Egg, white, raw, fresh|
+# --- Seafood ---
+steelhead|Steelhead trout|seafood|all|1|0|0|fish|dill,lemon,butter,fennel,potatoes|^Fish, trout, rainbow, farmed, raw|Farmed steelhead from the Columbia; wild runs are mostly catch-and-release.
+rainbow-trout|Rainbow trout|seafood|4-10|1|0|0|fish|butter,almonds,lemon,dill|^Fish, trout, rainbow, wild, raw|
+lingcod|Lingcod|seafood|5-10|1|0|0|fish|butter,lemon,potatoes,capers|^Fish, ling, raw|Approximated with ling.
+petrale-sole|Petrale sole|seafood|all|1|0|0|fish|butter,lemon,capers,parsley|^Fish, flatfish \(flounder and sole species\), raw|
+sturgeon|White sturgeon|seafood|all|1|0|0|fish|butter,dill,potatoes|^Fish, sturgeon, mixed species, raw|Columbia River sturgeon; strict seasons and slot limits.
+smelt|Smelt|seafood|1-3|1|0|0|fish|lemon,flour,parsley|^Fish, smelt, rainbow, raw|Columbia and Cowlitz smelt runs, when open.
+pacific-cod|Pacific cod|seafood|all|1|0|0|fish|potatoes,butter,lemon,panko|^Fish, cod, Pacific, raw \(may have been previously frozen\)|
+pacific-herring|Pacific herring|seafood|1-4|1|0|0|fish|dill,onions,sour-cream|^Fish, herring, Pacific, raw|
+sockeye|Sockeye salmon|seafood|6-8|1|0|0|fish|lemon,dill,soy-sauce,cedar-less|^Fish, salmon, sockeye, raw|
+coho|Coho salmon|seafood|8-10|1|0|0|fish|maple-syrup,dill,lemon,fennel|^Fish, salmon, coho, wild, raw|
+smoked-salmon|Smoked salmon|seafood|all|1|1|0|fish|cream-cheese,capers,bagels,dill,red-onion|^Fish, salmon, chinook, smoked$|
+canned-salmon|Canned salmon|seafood|all|1|1|0|fish|mayonnaise,dill,lemon,panko|^Fish, salmon, pink, canned, drained solids$|
+canned-tuna|Canned tuna (in water)|seafood|all|0|1|0|fish|mayonnaise,celery,lemon,bread-less|^Fish, tuna, light, canned in water, drained solids|
+tilapia|Tilapia|seafood|all|0|1|0|fish|lemon,paprika,corn-tortillas|^Fish, tilapia, raw|
+catfish|Catfish|seafood|all|0|1|0|fish|cornmeal-less,polenta,lemon,paprika|^Fish, catfish, channel, farmed, raw|
+sardines|Sardines (canned)|seafood|all|0|1|0|fish|lemon,sourdough,tomatoes|^Fish, sardine, Atlantic, canned in oil, drained solids with bone|
+anchovies|Anchovies (canned)|seafood|all|0|1|0|fish|romaine,parmesan,tomatoes,garlic|^Fish, anchovy, european, canned in oil, drained solids|
+mackerel|Mackerel|seafood|all|0|1|0|fish|lemon,mustard-less,potatoes|^Fish, mackerel, Atlantic, raw|
+yellowfin-tuna|Yellowfin (ahi) tuna|seafood|all|0|1|0|fish|soy-sauce,sesame-seeds,avocado,ginger|^Fish, tuna, fresh, yellowfin, raw|
+swordfish|Swordfish|seafood|all|0|1|0|fish|lemon,olive-oil,capers,oregano|^Fish, swordfish, raw|
+mahi-mahi|Mahi-mahi|seafood|all|0|1|0|fish|mango,lime,corn-tortillas,pineapple|^Fish, mahimahi, raw|
+sea-bass|Sea bass|seafood|all|0|1|0|fish|ginger,soy-sauce,lemon|^Fish, sea bass, mixed species, raw|
+snapper|Red snapper|seafood|all|0|1|0|fish|lime,chiles,cilantro|^Fish, snapper, mixed species, raw|
+squid|Squid (calamari)|seafood|all|0|1|0|shellfish|lemon,garlic,chili-flakes,flour|^Mollusks, squid, mixed species, raw|
+octopus|Octopus|seafood|all|0|1|0|shellfish|olive-oil,lemon,potatoes,paprika|^Mollusks, octopus, common, raw|
+lobster|Lobster|seafood|all|0|1|0|shellfish|butter,lemon,sweet-corn|^Crustaceans, lobster, northern, raw|
+crawfish|Crawfish|seafood|all|0|1|0|shellfish|sweet-corn,potatoes,paprika,butter|^Crustaceans, crayfish, mixed species, wild, raw|
+king-crab|King crab|seafood|all|0|1|0|shellfish|butter,lemon|^Crustaceans, crab, alaska king, raw|
+geoduck|Geoduck|seafood|all|1|0|0|shellfish|soy-sauce,lime,ginger,butter|^Mollusks, clam, mixed species, raw|Puget Sound's giant clam. Approximated with clam nutrition.
+salmon-roe|Salmon roe|seafood|6-10|1|0|0|fish|sour-cream,chives,rice|^Fish, roe, mixed species, raw|
+# --- Dairy ---
+skim-milk|Skim milk|dairy|all|0|1|0|dairy|oats,banana|^Milk, nonfat, fluid, with added vitamin A and vitamin D \(fat free or skim\)|
+buttermilk|Buttermilk|dairy|all|0|1|0|dairy|flour,chicken-thigh,dill|^Milk, buttermilk, fluid, cultured, lowfat|
+half-and-half|Half and half|dairy|all|0|1|0|dairy|eggs,potatoes,oats|^Cream, fluid, half and half|
+plain-yogurt|Plain yogurt|dairy|all|0|1|0|dairy|honey,berries-less,cucumber,mint|^Yogurt, plain, whole milk|
+kefir|Kefir|dairy|all|0|1|0|dairy|banana,blueberries,oats|^Kefir, lowfat, plain|
+cottage-cheese|Cottage cheese|dairy|all|0|1|0|dairy|peaches,pineapple,chives|^Cheese, cottage, lowfat, 2% milkfat|
+brie|Brie|dairy|all|0|1|0|dairy|apples,pears,honey,walnuts|^Cheese, brie|
+camembert|Camembert|dairy|all|0|1|0|dairy|apples,sourdough,honey|^Cheese, camembert|
+gouda|Gouda|dairy|all|0|1|0|dairy|apples,crackers,mushrooms-cremini|^Cheese, gouda|
+gruyere|Gruyère|dairy|all|0|1|0|dairy|onions,potatoes,ham,eggs|^Cheese, gruyere|
+swiss-cheese|Swiss cheese|dairy|all|0|1|0|dairy|ham,rye-flour,mushrooms-cremini|^Cheese, swiss$|
+provolone|Provolone|dairy|all|0|1|0|dairy|steak,bell-pepper,salami|^Cheese, provolone$|
+monterey-jack|Monterey Jack|dairy|all|0|1|0|dairy|chiles,black-beans,corn-tortillas|^Cheese, monterey$|
+pecorino|Pecorino Romano|dairy|all|0|1|0|dairy|pasta,black-pepper,fava-beans|^Cheese, romano|
+mascarpone|Mascarpone|dairy|all|0|1|0|dairy|figs,strawberries,honey|^Cheese, cream$|Approximated with cream cheese.
+blue-cheese|Blue cheese|dairy|all|1|1|0|dairy|pears,walnuts,steak,iceberg|^Cheese, blue|Oregon's Rogue Creamery makes award-winning blues.
+ghee|Ghee|dairy|all|0|1|0|dairy|lentils,rice,turmeric|^Butter oil, anhydrous|
+ice-cream|Vanilla ice cream|dairy|all|0|1|0|dairy;sugar;sweetener|blackberries,apples,dark-chocolate|^Ice creams, vanilla$|
+# --- Pantry ---
+canola-oil|Canola oil|pantry|all|0|1|0||flour,eggs|^Oil, canola|
+avocado-oil|Avocado oil|pantry|all|0|1|0||steak,salmon,kale|^Oil, avocado|
+vegetable-oil|Vegetable oil|pantry|all|0|1|0||flour,chicken-thigh|^Oil, soybean, salad or cooking$|
+rice-vinegar|Rice vinegar|pantry|all|0|1|0||soy-sauce,cucumber,ginger,sesame-oil|^Vinegar, distilled|Approximated with distilled vinegar.
+white-vinegar|Distilled white vinegar|pantry|all|0|1|0||cucumber,cabbage|^Vinegar, distilled|
+brown-sugar|Brown sugar|pantry|all|0|1|0|sugar;sweetener|butter,oats,cinnamon,bacon|^Sugars, brown|
+powdered-sugar|Powdered sugar|pantry|all|0|1|0|sugar;sweetener|butter,cream-cheese,lemon|^Sugars, powdered|
+molasses|Molasses|pantry|all|0|1|0|sugar;sweetener|ginger,navy-beans,oats|^Molasses|
+agave|Agave syrup|pantry|all|0|1|0|sweetener|lime,tequila-less,oats|^Sweetener, syrup, agave|
+jam|Fruit jam|pantry|all|0|1|0|sugar;sweetener|peanut-butter,butter,sourdough|^Jams and preserves$|
+ketchup|Ketchup|pantry|all|0|1|0|sugar;sweetener|potatoes,ground-beef,eggs|^Catsup$|
+yellow-mustard|Yellow mustard|pantry|all|0|1|0||sausage-less,italian-sausage,pickles,ham|^Mustard, prepared, yellow|
+hot-sauce|Hot sauce|pantry|all|0|1|0||eggs,chicken-wings,butter,black-beans|^Sauce, hot chile, sriracha$|
+worcestershire|Worcestershire sauce|pantry|all|0|1|0|fish|steak,ground-beef,tomatoes|^Sauce, worcestershire|
+hoisin|Hoisin sauce|pantry|all|0|1|0|soy;sugar;sweetener|pork,duck,scallions|^Sauce, hoisin, ready-to-serve|
+oyster-sauce|Oyster sauce|pantry|all|0|1|0|shellfish|gai-lan,bok-choy,steak|^Sauce, oyster, ready-to-serve|
+teriyaki|Teriyaki sauce|pantry|all|0|1|0|soy;gluten;sugar;sweetener|salmon,chicken-thigh,rice|^Sauce, teriyaki, ready-to-serve$|
+salsa|Tomato salsa|pantry|all|0|1|0||corn-tortillas,eggs,black-beans,avocado|^Sauce, salsa, ready-to-serve|
+tomato-sauce|Tomato sauce|pantry|all|0|1|0||pasta,mozzarella,ground-beef|^Tomato products, canned, sauce$|
+beef-broth|Beef broth|pantry|all|0|1|0|meat|onions,mushrooms-cremini,barley|^Soup, beef broth or bouillon canned, ready-to-serve|
+coconut-water|Coconut water|pantry|all|0|1|0||mango,pineapple|^Nuts, coconut water \(liquid from coconuts\)|
+cocoa-powder|Cocoa powder|pantry|all|0|1|0||banana,oats,chiles,coffee-less|^Cocoa, dry powder, unsweetened$|
+chocolate-chips|Semisweet chocolate chips|pantry|all|0|1|0|dairy;sugar;sweetener|flour,butter,oats,banana|^Candies, semisweet chocolate$|Most chips contain milk.
+baking-powder|Baking powder|pantry|all|0|1|0||flour,buttermilk|^Leavening agents, baking powder, double-acting, sodium aluminum sulfate|
+baking-soda|Baking soda|pantry|all|0|1|0||flour,buttermilk|^Leavening agents, baking soda|
+yeast|Active dry yeast|pantry|all|0|1|0||bread-flour,flour|^Leavening agents, yeast, baker's, active dry|
+gelatin|Unflavored gelatin|pantry|all|0|1|0|meat|cream-less,heavy-cream,berries-less|^Gelatins, dry powder, unsweetened|
+red-wine|Dry red wine|pantry|all|0|1|0|alcohol|beef-chuck,mushrooms-cremini,onions|^Alcoholic beverage, wine, table, red$|Oregon Pinot Noir or Washington Cabernet.
+beer|Beer|pantry|all|0|1|0|alcohol;gluten|brisket,mussels,cheddar|^Alcoholic beverage, beer, regular, all|
+sake|Sake|pantry|all|0|1|0|alcohol|salmon,soy-sauce,miso|^Alcoholic beverage, rice \(sake\)|
+coffee|Brewed coffee|pantry|all|0|1|0||dark-chocolate,cinnamon,milk|^Beverages, coffee, brewed, prepared with tap water$|
+green-tea|Brewed green tea|pantry|all|0|1|0||honey,ginger,lemon|^Beverages, tea, green, brewed, regular|

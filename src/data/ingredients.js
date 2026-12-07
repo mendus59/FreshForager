@@ -14,6 +14,7 @@
 //   note: tips, and safety notes for wild foods
 import { nutritionFromArray } from './nutrients.js'
 import { RAW_GENERAL, PNW_IDS } from './ingredientsGeneral.js'
+import { USDA, EXTENDED_ROWS } from './generated/usda.js'
 
 function months(spec) {
   if (spec === 'all') return [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
@@ -204,18 +205,21 @@ export const CATEGORIES = {
 
 const PNW = new Set(PNW_IDS)
 
-export const INGREDIENTS = [...RAW, ...RAW_GENERAL].map(([id, name, cat, m, forage, f, n, p, u, note, staple]) => ({
+// Nutrition comes from USDA SR28 where an ingredient is mapped (scripts/usda-map.txt);
+// the hand-entered values are used for wild foods USDA does not cover.
+export const INGREDIENTS = [...RAW, ...RAW_GENERAL, ...EXTENDED_ROWS].map(([id, name, cat, m, forage, f, n, p, u, note, staple, pnw]) => ({
   id,
   name,
   cat,
   months: months(m),
   forage: !!forage,
-  pnw: !!forage || PNW.has(id),
+  pnw: !!forage || !!pnw || PNW.has(id),
+  usda: USDA[id] ? { ndb: USDA[id].ndb, desc: USDA[id].desc } : null,
   staple: !!staple,
   flags: f,
-  nutrition: nutritionFromArray(n),
+  nutrition: nutritionFromArray(USDA[id]?.n || n),
   pairs: p,
-  units: u || {},
+  units: { ...(USDA[id]?.units || {}), ...(u || {}) },
   note: note || null,
 }))
 

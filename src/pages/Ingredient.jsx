@@ -42,7 +42,12 @@ export default function Ingredient() {
             </>
           )}
         </div>
-        <NutritionPanel nutrition={ing.nutrition} title="Nutrition per 100 g" compact />
+        <div>
+          <NutritionPanel nutrition={ing.nutrition} title="Nutrition per 100 g" compact />
+          <p className="tiny muted">
+            {ing.usda ? <>Source: USDA SR28 #{ing.usda.ndb}, “{ing.usda.desc}”.</> : 'Estimated values; this food is not in the USDA database.'}
+          </p>
+        </div>
       </div>
       {recipes.length > 0 && (
         <>

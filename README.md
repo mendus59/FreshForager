@@ -30,7 +30,9 @@ npm run build    # production build in dist/
 
 ### Data
 
-- `src/data/ingredients.js`: ingredient catalog with PNW months, forage flag, diet flags, pairings and nutrition per 100 g (approximated from USDA FoodData Central; wild foods are best-effort estimates).
+- `src/data/ingredients.js` and `src/data/ingredientsGeneral.js`: core ingredients with months, PNW and forage tags, diet flags and pairings.
+- `scripts/ingredients-extended.txt`: the rest of the catalog (one ingredient per line).
+- Nutrition per 100 g and household unit weights come from the USDA National Nutrient Database for Standard Reference, Release 28 (public domain), copied in `scripts/usda-sr28/`. `scripts/usda-map.txt` maps core ingredients to USDA foods. After editing either file, run `python3 scripts/build_usda.py` to regenerate `src/data/generated/usda.js`. Wild foods USDA doesn't cover (some mushrooms, spruce tips, sea beans and similar) use estimated values.
 - `src/data/recipes.js`: seed recipes.
 - `src/data/substitutions.js`: substitution options and ratios.
 

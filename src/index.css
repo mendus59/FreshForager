@@ -254,3 +254,4 @@ legend { font-size: 0.9rem; margin-bottom: 0.25rem; }
   h1 { font-size: 1.5rem; }
 }
 .legend { margin: 0 0 0.5rem; } .legend .pnw-tag { margin-left: 0; }
+input.invalid { border-color: var(--red); }
