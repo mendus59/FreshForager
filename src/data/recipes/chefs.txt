@@ -2859,6 +2859,73 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crazy-stick
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
 
+## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
+- 600 g veal | 2 T-bone veal steak (400g each) (bone weight excluded)
+- 3 tbsp vegetable-oil | Neutral oil for frying (rapeseed or sunflower)
+- 0.25 tsp black-pepper | Salt and pepper
+- 1 each onions | 1 large white onion
+- 100 ml buttermilk | 450ml buttermilk (soaking; mostly discarded)
+- 50 ml milk | 50ml whole milk
+- 75 g flour | 75g white flour
+- 25 g cornstarch | 25g corn flour
+- 1 tsp paprika | 1 tsp paprika
+- 1 tsp salt | 1 tsp fine salt
+- 150 g beets | 450g quartered cooked red beets (ketchup makes extra; a third counted)
+- 70 ml apple-cider-vinegar | 200ml cider vinegar
+- 20 g brown-sugar | 55g brown sugar
+- 37.5 g red-onion | ½ a chopped red onion
+- 30 g mushrooms-cremini | 80g chopped button mushrooms
+- 0.1 tsp paprika | A pinch of smoked paprika
+- 0.1 tsp chili-powder | A pinch of chilli powder
+- 1 tbsp olive-oil | 1 tbsp olive oil
+
+## michel-roux-jr-thai-green-curry | Thai Green Curry | 4 | 45 | dinner | | A fresh chicken thigh green curry with coconut milk, lemongrass, ginger and plenty of cilantro.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/thai-green-curry-recipe-by-michel-roux-jr-285928/
+- 500 g chicken-thigh | 500g chicken thighs
+- 600 ml coconut-milk | 600 ml coconut milk
+- 0.5 cup stock | ½ cup chicken stock or water
+- 60 g cilantro | 2 bunches coriander (keep a few leaves behind for decoration)
+- 1 each lemon | 1 juice of a lemon
+- 1 each onions | 1 chopped white onion
+- 1 each carrots | 1 chopped carrot
+- 1 tsp curry-powder | 1 tsp. of green curry paste
+- 30.0 g lemongrass | 2 sticks of lemongrass
+- 2 tbsp coconut-oil | 2 tbsp. coconut oil
+- 1 each chiles | 1 green chilli (or small green pepper)
+- 5 g ginger | 5g ginger (fresh)
+- 1 each scallions | 1 finely chopped spring onion
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## michel-roux-jr-leek-terrine-with-goats-cheese | Leek Terrine with Goat's Cheese | 8 | 60 | side | | A pressed terrine of tender leeks served with a goat cheese and crème fraîche cream and a light vinaigrette.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/leek-terrine-with-goats-cheese-recipe-277115/
+- 20 each leeks | 20 medium leeks
+- 180 g goat-cheese | 180g soft goat's cheese
+- 100 g sour-cream | 100g crème fraiche
+- 2 tbsp olive-oil | Olive oil, red wine vinegar
+- 1 tbsp red-wine-vinegar | Olive oil, red wine vinegar
+- 0.25 tsp salt | Salt, pepper, sugar
+- 0.25 tsp black-pepper | Salt, pepper, sugar
+- 0.25 tsp sugar | Salt, pepper, sugar
+- 1 tbsp chives | 1 Tbsp chop chives
+
+## michel-roux-jr-cannele | Cannelé | 16 | 73 | dessert,snack | | Little Bordeaux cannelés with a soft vanilla-rum custard center and a dark caramelized crust.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/canele-recipe-by-michel-roux-jr-287770/
+- 500 ml milk | ½ litre milk (whole preferred)
+- 2 each eggs | 2 eggs
+- 2 each eggs | 2 egg yolks
+- 100 g flour | 100g plain white flour
+- 200 g sugar | 200g caster sugar
+- 50 g butter | 50g butter
+- 1 tbsp sake | 1 tbsp rum
+- 1 tsp vanilla | 1 vanilla pod
+- 0.1 tsp salt | A pinch of salt
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

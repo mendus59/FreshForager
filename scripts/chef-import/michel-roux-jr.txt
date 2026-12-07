@@ -1,0 +1,75 @@
+### https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
+servings: 4
+minutes: 90
+meal: dinner
+desc: T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
+- 600 g veal | 2 T-bone veal steak (400g each) (bone weight excluded)
+- 1 each vegetable oil | Neutral oil for frying (rapeseed or sunflower)
+- 0.25 tsp black pepper | Salt and pepper
+- 1 each onion | 1 large white onion
+- 100 ml buttermilk | 450ml buttermilk (soaking; mostly discarded)
+- 50 ml milk | 50ml whole milk
+- 75 g flour | 75g white flour
+- 25 g cornstarch | 25g corn flour
+- 1 tsp paprika | 1 tsp paprika
+- 1 tsp salt | 1 tsp fine salt
+- 150 g beet | 450g quartered cooked red beets (ketchup makes extra; a third counted)
+- 70 ml apple cider vinegar | 200ml cider vinegar
+- 20 g brown sugar | 55g brown sugar
+- 0.25 each red onion | ½ a chopped red onion
+- 30 g mushroom | 80g chopped button mushrooms
+- 0.1 tsp smoked paprika | A pinch of smoked paprika
+- 0.1 tsp chili powder | A pinch of chilli powder
+- 1 tbsp olive oil | 1 tbsp olive oil
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/thai-green-curry-recipe-by-michel-roux-jr-285928/
+servings: 4
+minutes: 45
+meal: dinner
+desc: A fresh chicken thigh green curry with coconut milk, lemongrass, ginger and plenty of cilantro.
+- 500 g chicken thigh | 500g chicken thighs
+- 600 ml coconut milk | 600 ml coconut milk
+- 0.5 cup chicken stock | ½ cup chicken stock or water
+- 60 g cilantro | 2 bunches coriander (keep a few leaves behind for decoration)
+- 1 each lemon | 1 juice of a lemon
+- 1 each onion | 1 chopped white onion
+- 1 each carrot | 1 chopped carrot
+- 1 tsp curry paste | 1 tsp. of green curry paste
+- 0.5 g lime leaf | 1 kaffir lime leaf
+- 2 each lemongrass | 2 sticks of lemongrass
+- 2 tbsp coconut oil | 2 tbsp. coconut oil
+- 1 each jalapeno | 1 green chilli (or small green pepper)
+- 5 g ginger | 5g ginger (fresh)
+- 1 each scallion | 1 finely chopped spring onion
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://www.decanter.com/learn/food/recipes/leek-terrine-with-goats-cheese-recipe-277115/
+servings: 8
+minutes: 60
+meal: side
+desc: A pressed terrine of tender leeks served with a goat cheese and crème fraîche cream and a light vinaigrette.
+- 20 each leek | 20 medium leeks
+- 180 g goat cheese | 180g soft goat's cheese
+- 100 g creme fraiche | 100g crème fraiche
+- 2 tbsp olive oil | Olive oil, red wine vinegar
+- 1 tbsp red wine vinegar | Olive oil, red wine vinegar
+- 0.25 tsp salt | Salt, pepper, sugar
+- 0.25 tsp black pepper | Salt, pepper, sugar
+- 0.25 tsp sugar | Salt, pepper, sugar
+- 1 tbsp chives | 1 Tbsp chop chives
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/canele-recipe-by-michel-roux-jr-287770/
+servings: 16
+minutes: 73
+meal: dessert,snack
+desc: Little Bordeaux cannelés with a soft vanilla-rum custard center and a dark caramelized crust.
+- 500 ml milk | ½ litre milk (whole preferred)
+- 2 each egg | 2 eggs
+- 2 each egg yolk | 2 egg yolks
+- 100 g flour | 100g plain white flour
+- 200 g sugar | 200g caster sugar
+- 50 g butter | 50g butter
+- 1 tbsp rum | 1 tbsp rum
+- 1 tsp vanilla extract | 1 vanilla pod
+- 0.1 tsp salt | A pinch of salt
