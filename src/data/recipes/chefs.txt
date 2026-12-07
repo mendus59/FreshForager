@@ -168,6 +168,68 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/prsteaksand
 - 0.33 cup cilantro | ⅓ cup chopped cilantro
 - 4 each scallions | 4 scallions, green parts sliced
 
+## gordon-ramsay-smoky-mountain-cheesy-crawfish-omelette | Smoky Mountain Cheesy Crawfish Omelette | 2 | 20 | breakfast | | A cheesy omelette of crawfish, caramelised shallot and hen of the woods mushrooms with scallions.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crawfishomelette/
+- 1 each shallots | 1 shallot, sliced into rings
+- 1 clove garlic | 1 clove garlic, sliced thin
+- 150 g maitake | 2 hen of the woods mushrooms
+- 0.25 tsp chili-flakes | Red pepper flakes
+- 2 tbsp butter | Unsalted butter
+- 4 each eggs | 4 eggs
+- 1 cup shrimp | 1 cup lightly blanched crawfish meat
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 4 each scallions | 4 scallions, white and light green parts sliced
+- 1 cup cheddar | Yellow Branch Tomato Basil Cheese
+- 2 tsp canola-oil | a couple of teaspoons of oil
+
+## gordon-ramsay-roast-turkey-with-lemon-parsley-and-garlic | Roast Turkey with Lemon, Parsley & Garlic | 8 | 240 | dinner | | Roast turkey under a lemon, parsley and garlic butter with a bacon-covered breast.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/roast-turkey-with-lemon-parsley-and-garlic/
+- 3150 g turkey | 1 free-range turkey (ideally Norfolk Black or Bronze), about 5–5.5kg (meat estimated at 60%)
+- 0.25 tsp salt | sea salt and freshly ground black pepper
+- 2 each onions | 2 onions, peeled and halved
+- 3 each lemon | 1 lemon, halved; finely grated zest and juice of 2 small lemons
+- 13 clove garlic | 1 head of garlic, halved horizontally; 3 garlic cloves, peeled and crushed
+- 1 g bay-leaves | 6 bay leaves
+- 2 tbsp olive-oil | olive oil, to drizzle; 1 tbsp olive oil
+- 200 g bacon | 8 rashers of smoked streaky bacon
+- 375 g butter | 375g butter, at room temperature
+- 15 g parsley | small bunch of flat leaf parsley, leaves only, chopped
+
+## gordon-ramsay-mexican-tlayuda | Mexican Tlayuda | 2 | 15 | lunch,dinner | | A crisp baked tortilla layered with refried black beans, Oaxacan cheese, avocado, tomato and crema.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mexicantlayuda/
+- 2 tbsp canola-oil | Canola or blend oil
+- 1 tbsp ghee | Unrefined pork fat
+- 1 each flour-tortillas | 1 large flour tortilla, baked until crispy and firm
+- 0.5 cup black-beans | ½ cup refried black beans
+- 1 cup mozzarella | 1 cup Oaxacan cheese, pulled into thin strings
+- 2 each avocado | 2 small avocados, sliced thickly and seasoned with salt and pepper
+- 1 each tomatoes | 1 medium heirloom tomato, sliced
+- 1.5 tbsp sour-cream | 1-2 tablespoons Mexican crema
+
+## gordon-ramsay-sheet-pan-focaccia-pizza-with-crushed-san-marzanos-and-m | Sheet Pan Focaccia Pizza with Crushed San Marzanos & Mozzarella | 8 | 265 | lunch,dinner | | A sheet-pan focaccia pizza with crushed San Marzano tomatoes, mozzarella, burrata pearls and grated cheeses.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/sheetpanfocacciapizza/
+- 250 g bread-flour | 1 cup (250g) bread flour
+- 250 g flour | 1 cup (250g) all-purpose flour
+- 1 tbsp flour | 1 tablespoon coarse semolina (optional)
+- 4.25 tsp salt | 3½ teaspoons kosher salt; ¾ teaspoon kosher sea salt; flaky maldon sea salt
+- 14 g yeast | 1 tablespoon (14g or 2 packages) active dry yeast
+- 2 tsp honey | 2 teaspoons honey
+- 80 ml olive-oil | 3 tablespoons (50ml) extra-virgin olive oil; 2 tablespoons extra-virgin olive oil
+- 3 g rosemary | Fresh chopped rosemary or thyme, optional
+- 6 tbsp butter | 6 tablespoons salted butter
+- 10 clove garlic | 4 garlic cloves, minced or grated fine; 2 tablespoons roasted garlic paste
+- 800 g canned-tomatoes | 28-ounce can of whole San Marzano tomatoes, drained
+- 1 cup cherry-tomatoes | 1 cup cherry tomatoes
+- 0.5 cup basil | ½ cup fresh basil leaves (½-ounce clamshell)
+- 2 tsp balsamic | 2 teaspoons balsamic vinegar
+- 226 g mozzarella | 1 cup grated mozzarella (low-moisture); 4 ounces fresh mozzarella ciliegine or burrata pearls, torn in half
+- 1 cup pecorino | 1 cup grated Asiago or Romano cheese
+- 0.33 cup parmesan | ⅓ cup Parmigiano Reggiano
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

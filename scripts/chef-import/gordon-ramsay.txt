@@ -187,3 +187,73 @@ desc: Grilled New York strip in a crusty loaf with mojo rojo, charred peppers an
 - 200 g sourdough | 1 soft sandwich loaf, about 6-8 inches long, sliced in half lengthwise
 - 0.33 cup cilantro | ⅓ cup chopped cilantro
 - 4 each scallion | 4 scallions, green parts sliced
+
+### https://www.gordonramsay.com/gr/recipes/crawfishomelette/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: A cheesy omelette of crawfish, caramelised shallot and hen of the woods mushrooms with scallions.
+- 1 each shallot | 1 shallot, sliced into rings
+- 1 clove garlic | 1 clove garlic, sliced thin
+- 150 g maitake | 2 hen of the woods mushrooms
+- 0.25 tsp chili flake | Red pepper flakes
+- 2 tbsp butter | Unsalted butter
+- 4 each egg | 4 eggs
+- 1 cup crawfish | 1 cup lightly blanched crawfish meat
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 4 each scallion | 4 scallions, white and light green parts sliced
+- 1 cup cheddar | Yellow Branch Tomato Basil Cheese
+- 2 tsp canola oil | a couple of teaspoons of oil
+
+### https://www.gordonramsay.com/gr/recipes/roast-turkey-with-lemon-parsley-and-garlic/
+servings: 8
+minutes: 240
+meal: dinner
+desc: Roast turkey under a lemon, parsley and garlic butter with a bacon-covered breast.
+- 3150 g turkey | 1 free-range turkey (ideally Norfolk Black or Bronze), about 5–5.5kg (meat estimated at 60%)
+- 0.25 tsp salt | sea salt and freshly ground black pepper
+- 2 each onion | 2 onions, peeled and halved
+- 3 each lemon | 1 lemon, halved; finely grated zest and juice of 2 small lemons
+- 13 clove garlic | 1 head of garlic, halved horizontally; 3 garlic cloves, peeled and crushed
+- 1 g bay leaf | 6 bay leaves
+- 2 tbsp olive oil | olive oil, to drizzle; 1 tbsp olive oil
+- 200 g bacon | 8 rashers of smoked streaky bacon
+- 375 g butter | 375g butter, at room temperature
+- 15 g parsley | small bunch of flat leaf parsley, leaves only, chopped
+
+### https://www.gordonramsay.com/gr/recipes/mexicantlayuda/
+servings: 2
+minutes: 15
+meal: lunch,dinner
+desc: A crisp baked tortilla layered with refried black beans, Oaxacan cheese, avocado, tomato and crema.
+- 2 tbsp canola oil | Canola or blend oil
+- 1 tbsp ghee | Unrefined pork fat
+- 1 each flour tortilla | 1 large flour tortilla, baked until crispy and firm
+- 0.5 cup black bean | ½ cup refried black beans
+- 1 cup mozzarella | 1 cup Oaxacan cheese, pulled into thin strings
+- 2 each avocado | 2 small avocados, sliced thickly and seasoned with salt and pepper
+- 1 each tomato | 1 medium heirloom tomato, sliced
+- 1.5 tbsp sour cream | 1-2 tablespoons Mexican crema
+
+### https://www.gordonramsay.com/gr/recipes/sheetpanfocacciapizza/
+servings: 8
+minutes: 265
+meal: lunch,dinner
+desc: A sheet-pan focaccia pizza with crushed San Marzano tomatoes, mozzarella, burrata pearls and grated cheeses.
+- 250 g bread flour | 1 cup (250g) bread flour
+- 250 g all-purpose flour | 1 cup (250g) all-purpose flour
+- 1 tbsp semolina | 1 tablespoon coarse semolina (optional)
+- 4.25 tsp salt | 3½ teaspoons kosher salt; ¾ teaspoon kosher sea salt; flaky maldon sea salt
+- 14 g yeast | 1 tablespoon (14g or 2 packages) active dry yeast
+- 2 tsp honey | 2 teaspoons honey
+- 80 ml olive oil | 3 tablespoons (50ml) extra-virgin olive oil; 2 tablespoons extra-virgin olive oil
+- 3 g rosemary | Fresh chopped rosemary or thyme, optional
+- 6 tbsp butter | 6 tablespoons salted butter
+- 10 clove garlic | 4 garlic cloves, minced or grated fine; 2 tablespoons roasted garlic paste
+- 800 g canned tomatoes | 28-ounce can of whole San Marzano tomatoes, drained
+- 1 cup cherry tomato | 1 cup cherry tomatoes
+- 0.5 cup basil | ½ cup fresh basil leaves (½-ounce clamshell)
+- 2 tsp balsamic vinegar | 2 teaspoons balsamic vinegar
+- 226 g mozzarella | 1 cup grated mozzarella (low-moisture); 4 ounces fresh mozzarella ciliegine or burrata pearls, torn in half
+- 1 cup pecorino | 1 cup grated Asiago or Romano cheese
+- 0.33 cup parmesan | ⅓ cup Parmigiano Reggiano
