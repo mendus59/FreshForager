@@ -5260,6 +5260,75 @@ citation: Saveur | https://www.saveur.com/article/recipes/thomas-kellers-coconut
 - 2 tsp vanilla | 2 tsp. vanilla extract
 - 3 cup coconut-flakes | 3 cups sweetened shredded coconut
 
+## nuno-mendes-soaked-portuguese-rice-cake | Soaked Portuguese Rice Cake | 8 | 120 | dessert | | A Portuguese rice-flour cake soaked in port and whisky syrup, served with a port caramel custard ice cream.
+chef: Nuno Mendes
+citation: FOUR Magazine | https://www.four-magazine.com/recipes/nuno-mendess-soaked-portuguese-rice-cake/
+- 200 g rice-flour | 200g rice flour
+- 150 g flour | 150g flour
+- 650 g sugar | 200g, 175g, 600g and 150g caster sugar (soaking syrup and ice cream make extra; counted at about half)
+- 75 g butter | 75g butter; butter to coat the moulds
+- 300 ml milk | 150ml milk; 150g whole milk
+- 2 each eggs | 2 eggs
+- 0.5 each orange | zest of ½ an orange
+- 1 each lemon | zest of ½ a lemon; zest of ½ a lemon
+- 10 ml sake | 10ml orange liqueur such as Licor Beirão
+- 1 g paprika | 1g smoked paprika
+- 2 tsp baking-powder | 2 tsp baking powder
+- 190 ml red-wine | 375g ruby Port wine (soaking syrup; counted at half)
+- 2 g cinnamon | 1 cinnamon stick; 2 cinnamon sticks
+- 160 g eggs | 540g pasteurised egg yolks; 4 egg yolks (ice cream makes extra; counted at a quarter)
+- 125 ml heavy-cream | 500g double cream (ice cream; counted at a quarter)
+- 0.25 tsp salt | sea salt
+- 25 ml sake | 25g Old Pulteney Port whisky
+
+## nuno-mendes-slow-baked-scallops-with-a-smokey-broth | Slow-Baked Scallops with a Smokey Broth | 4 | 70 | dinner | | Scallops slow-baked in the shell over a smoky seaweed and port dashi, finished with whisky at the table.
+chef: Nuno Mendes
+citation: FOUR Magazine | https://www.four-magazine.com/recipes/nuno-mendess-slow-baked-scallops-with-a-smokey-broth/
+- 150 g scallops | 150g scallops' skirts (for the dashi)
+- 15 g kelp | 15g dried seaweed
+- 5 g kelp | 5g hijiki
+- 15 g kelp | 15g dried kombu
+- 200 ml red-wine | 200g port wine
+- 10 g orange | 10g orange peel
+- 40 ml sake | 40g Old Pulteney Port Whisky
+- 0.25 tsp salt | pinch of salt
+- 10 g cilantro | 10g coriander
+- 160 g scallops | 4 large hand dived scallops on the shell
+
+## simon-rogan-hake-fillet-with-golden-beet-and-radish-salad | Hake Fillet with Golden Beet and Radish Salad | 4 | 60 | lunch,dinner | | Pan-fried hake on a tangy salad of golden beetroot, radish and herbs with peppery watercress.
+chef: Simon Rogan
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/hake-recipe-beetroot-salad-watercress
+- 400 g cod | 4 hake escalopes, each weighing 100g
+- 1 tbsp canola-oil | 1 tbsp of rapeseed oil
+- 0.25 tsp salt | salt
+- 0.25 tsp black-pepper | pepper
+- 300 g beets | 300g of golden beetroot
+- 1 tbsp apple-cider-vinegar | 1 tbsp of cider vinegar
+- 150 g radishes | 1 bunch of radishes, trimmed and sliced
+- 2 tbsp plain-yogurt | 2 tbsp of plain yoghurt
+- 3 tbsp mayonnaise | 3 tbsp of mayonnaise
+- 10 g parsley | 10g of parsley
+- 5 g mint | 5g of fresh mint, chopped
+- 5 g chives | 5g of chives, chopped
+- 50 g watercress | 50g of watercress
+
+## simon-rogan-fresh-curds-and-watercress-pickled-kohlrabi-tantan-lettuce | Fresh Curds and Watercress, Pickled Kohlrabi, Tantan Lettuce and Cobnuts | 8 | 150 | lunch,side | | Fresh milk curds with watercress purée, pickled kohlrabi, lettuce, radishes and fried cobnuts.
+chef: Simon Rogan
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/curds-with-watercress-recipe
+- 400 ml milk | 400g of whole milk
+- 309 g watercress | 309g of watercress, large stalks removed
+- 113 g spinach | 113g of baby spinach, picked
+- 78 ml heavy-cream | 78g of whipping cream
+- 1 tsp salt | 5g of salt
+- 300 g kohlrabi | 1 kohlrabi
+- 40 ml white-vinegar | 150g of chardonnay vinegar (pickling liquid; counted at a quarter)
+- 25 g sugar | 100g of sugar (pickling liquid; counted at a quarter)
+- 3 tbsp vegetable-oil | vegetable oil, for deep frying
+- 30 g hazelnuts | 6 cobnuts; 4 cobnuts, cracked and peeled
+- 100 g radishes | 10 Cherry Belle radishes, washed
+- 150 g lettuce | 1 tantan lettuce, freshly harvested
+- 10 g watercress | 1 handful of watercress shoots
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
