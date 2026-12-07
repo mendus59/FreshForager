@@ -1011,3 +1011,86 @@ desc: A sweet pastry tart filled with salted caramel and walnuts, served with ci
 - 300 g creme fraiche | 300g crème fraiche
 - 0.5 each orange | Zest of ½ an orange
 - 0.25 each grapefruit | Zest of ¼ pink grapefruit
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-buche-de-noel
+servings: 8
+minutes: 30
+meal: dessert
+desc: A chocolate sponge roll filled with caramel chocolate ganache and decorated with caramelized hazelnut twigs.
+- 6 each egg | 6 large free range eggs, separated
+- 250 g sugar | 150g caster sugar; sugar for the hazelnut caramel (estimated)
+- 70 g flour | 70g plain flour
+- 30 g cocoa powder | 30g pure cocoa powder
+- 0.1 tsp salt | Pinch of salt
+- 30 g butter | 30g butter, melted and cooled
+- 250 ml heavy cream | 250ml cream
+- 250 g milk chocolate | 250g Valrhona Caramelia chocolate buttons
+- 80 g hazelnut | 80g whole peeled hazelnuts, toasted
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-bouillabaisse-terrine
+servings: 12
+minutes: 120
+meal: dinner
+desc: A jellied saffron terrine of red mullet, John Dory, langoustines and vegetables, with a sharp arugula and anchovy condiment.
+- 2.5 tbsp vegetable oil | 2-3 Tbsp vegetable oil
+- 1 each onion | 1 white onion, thinly sliced
+- 4 each celery | 2 sticks celery, sliced / 2 celery sticks, peeled and cut into 3 inch lengths
+- 320 g red mullet | 4 fillets red mullet, bones kept for the stock
+- 300 g john dory | 2 filets john dory, skinned and bones kept for the stock
+- 180 g shrimp | 6 medium sized langoustines, peeled and deveined (keep the legs from 2 to add to stock)
+- 1 g thyme | 1 bouquet garni
+- 3 clove garlic | 3 large garlic cloves, peeled, halved and stem removed
+- 2 each carrot | 2 small carrots, peeled and cut in half lengthways
+- 300 g potato | 2 medium potatoes, peeled and edges cut off to create and rectangle. Then cut in half lengthways
+- 0.1 g saffron | 1 pinch saffron
+- 1 tsp tomato paste | 1 tsp tomato paste
+- 1.5 each lemon | 6 slices very thin lemon / 1 lemon zest and juice
+- 0.5 tsp fennel seed | ½ tsp fennel seeds
+- 150 ml white wine | 150ml dry white wine
+- 16 g gelatin | 8 leaves platinum grade gelatin, softened in cold water
+- 160 g arugula | 160g roquette
+- 2 each anchovy | 2 anchovy fillets (salted)
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 0.25 tsp salt | Salt, pepper
+- 0.25 tsp black pepper | Salt, pepper
+- 80 ml olive oil | 80ml olive oil
+- 10 each olive | 10 pitted green olives
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-sacristain-with-roasted-apricots
+servings: 10
+minutes: 20
+meal: dessert
+desc: Crisp flaked-almond puff pastry twists served with honey and lemon roasted apricots.
+- 200 g puff pastry | 200g Puff Pastry, ready rolled
+- 2 each egg yolk | 2 egg yolks
+- 100 g almond | 100g flaked almonds
+- 100 g powdered sugar | 100g icing sugar
+- 15 each apricot | 15 ripe apricots
+- 100 g butter | 100g butter
+- 0.5 each lemon | Zest from ½ lemon
+- 3.5 tbsp honey | 3-4 Tbsp local floral honey
+
+### https://foodnetwork.co.uk/recipes/bbqd-butterflied-leg-of-lamb
+servings: 6
+minutes: 30
+meal: dinner
+desc: Herb-marinated butterflied leg of lamb, barbecued and served with roast fennel, turnips, baby carrots and a green herb sauce.
+- 1200 g lamb | 1 leg of lamb, butterflied (boned weight estimated)
+- 0.5 g bay leaf | 2 Bay leaves
+- 1 tbsp thyme | 1 Tbsp Thyme leaves
+- 1 tbsp oregano | 1 Tbsp marjoram leaves
+- 1 g rosemary | 2 sprigs Rosemary, finely chopped
+- 3 clove garlic | 3 cloves new season Garlic
+- 150 ml olive oil | 150ml Extra virgin olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 500 g fennel | 2 fennel bulb, trimmed, cored and cut into wedges
+- 4 each turnip | 4 new season turnips, peeled and quartered
+- 300 g carrot | 24 baby carrots, peeled and trimmed
+- 3 tbsp chives | 3 Tbsp Chives, finely chopped
+- 3 tbsp mint | 3 Tbsp Mint leaves, finely chopped
+- 15 g parsley | 1 handful parsley leaves, finely chopped
+- 10 g basil | Large handful Basil leaves, finely chopped
+- 2 tbsp tarragon | 2 Tbsp Tarragon, finely chopped
+- 2 tsp red wine vinegar | 2 tsp Red wine vinegar
+- 1 tsp dijon mustard | 1 heaped tsp Dijon mustard

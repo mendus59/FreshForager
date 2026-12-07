@@ -3758,6 +3758,81 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salte
 - 0.5 each orange | Zest of ½ an orange
 - 0.25 each grapefruit | Zest of ¼ pink grapefruit
 
+## michel-roux-jr-buche-de-noel | Buche de Noel | 8 | 30 | dessert | | A chocolate sponge roll filled with caramel chocolate ganache and decorated with caramelized hazelnut twigs.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-buche-de-noel
+- 6 each eggs | 6 large free range eggs, separated
+- 250 g sugar | 150g caster sugar; sugar for the hazelnut caramel (estimated)
+- 70 g flour | 70g plain flour
+- 30 g cocoa-powder | 30g pure cocoa powder
+- 0.1 tsp salt | Pinch of salt
+- 30 g butter | 30g butter, melted and cooled
+- 250 ml heavy-cream | 250ml cream
+- 250 g chocolate-chips | 250g Valrhona Caramelia chocolate buttons
+- 80 g hazelnuts | 80g whole peeled hazelnuts, toasted
+
+## michel-roux-jr-bouillabaisse-terrine | Bouillabaisse Terrine | 12 | 120 | dinner | | A jellied saffron terrine of red mullet, John Dory, langoustines and vegetables, with a sharp arugula and anchovy condiment.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-bouillabaisse-terrine
+- 2.5 tbsp vegetable-oil | 2-3 Tbsp vegetable oil
+- 1 each onions | 1 white onion, thinly sliced
+- 4 each celery | 2 sticks celery, sliced / 2 celery sticks, peeled and cut into 3 inch lengths
+- 320 g cod | 4 fillets red mullet, bones kept for the stock
+- 300 g cod | 2 filets john dory, skinned and bones kept for the stock
+- 180 g shrimp | 6 medium sized langoustines, peeled and deveined (keep the legs from 2 to add to stock)
+- 1 g thyme | 1 bouquet garni
+- 3 clove garlic | 3 large garlic cloves, peeled, halved and stem removed
+- 2 each carrots | 2 small carrots, peeled and cut in half lengthways
+- 300 g potatoes | 2 medium potatoes, peeled and edges cut off to create and rectangle. Then cut in half lengthways
+- 0.1 g saffron | 1 pinch saffron
+- 1 tsp tomato-paste | 1 tsp tomato paste
+- 1.5 each lemon | 6 slices very thin lemon / 1 lemon zest and juice
+- 0.5 tsp fennel-seed | ½ tsp fennel seeds
+- 150 ml white-wine | 150ml dry white wine
+- 16 g gelatin | 8 leaves platinum grade gelatin, softened in cold water
+- 160 g arugula | 160g roquette
+- 8.0 g anchovies | 2 anchovy fillets (salted)
+- 2 tsp dijon | 2 tsp Dijon mustard
+- 0.25 tsp salt | Salt, pepper
+- 0.25 tsp black-pepper | Salt, pepper
+- 80 ml olive-oil | 80ml olive oil
+- 10 each olives | 10 pitted green olives
+
+## michel-roux-jr-sacristain-with-roasted-apricots | Sacristain With Roasted Apricots | 10 | 20 | dessert | | Crisp flaked-almond puff pastry twists served with honey and lemon roasted apricots.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-sacristain-with-roasted-apricots
+- 200 g flour | 200g Puff Pastry, ready rolled
+- 2 each eggs | 2 egg yolks
+- 100 g almonds | 100g flaked almonds
+- 100 g powdered-sugar | 100g icing sugar
+- 15 each apricots | 15 ripe apricots
+- 100 g butter | 100g butter
+- 0.5 each lemon | Zest from ½ lemon
+- 3.5 tbsp honey | 3-4 Tbsp local floral honey
+
+## michel-roux-jr-bbqd-butterflied-leg-of-lamb | BBQ'd Butterflied Leg Of Lamb | 6 | 30 | dinner | | Herb-marinated butterflied leg of lamb, barbecued and served with roast fennel, turnips, baby carrots and a green herb sauce.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/bbqd-butterflied-leg-of-lamb
+- 1200 g lamb | 1 leg of lamb, butterflied (boned weight estimated)
+- 0.5 g bay-leaves | 2 Bay leaves
+- 1 tbsp thyme | 1 Tbsp Thyme leaves
+- 1 tbsp oregano | 1 Tbsp marjoram leaves
+- 1 g rosemary | 2 sprigs Rosemary, finely chopped
+- 3 clove garlic | 3 cloves new season Garlic
+- 150 ml olive-oil | 150ml Extra virgin olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 500 g fennel | 2 fennel bulb, trimmed, cored and cut into wedges
+- 4 each turnips | 4 new season turnips, peeled and quartered
+- 300 g carrots | 24 baby carrots, peeled and trimmed
+- 3 tbsp chives | 3 Tbsp Chives, finely chopped
+- 3 tbsp mint | 3 Tbsp Mint leaves, finely chopped
+- 15 g parsley | 1 handful parsley leaves, finely chopped
+- 10 g basil | Large handful Basil leaves, finely chopped
+- 2 tbsp tarragon | 2 Tbsp Tarragon, finely chopped
+- 2 tsp red-wine-vinegar | 2 tsp Red wine vinegar
+- 1 tsp dijon | 1 heaped tsp Dijon mustard
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
