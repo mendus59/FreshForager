@@ -559,3 +559,4 @@ oaxaca = mozzarella
 salsa verde = tomatillos
 vegetable broth = veg-stock
 turkey bacon = turkey
+puffed rice = rice

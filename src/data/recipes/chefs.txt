@@ -1694,6 +1694,62 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gordons-bre
 - 1 tbsp sour-cream | Crème fraîche
 - 1 tbsp butter | Butter
 
+## gordon-ramsay-southern-indian-fish-curry | Southern Indian Fish Curry | 4 | 35 | dinner | | A South Indian-style white fish curry with coconut milk, tamarind, mustard seeds and vegetables.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/southern-indian-fish-curry/
+- 3 tbsp vegetable-oil | ½ tbsp flavourless oil, e.g. groundnut, for frying
+- 2 each onions | 2 onions, peeled and finely sliced
+- 2 tsp mustard-seed | 2 tsp mustard seeds
+- 1 tsp turmeric | 1 tsp ground turmeric
+- 2 tsp cumin | 2 tsp ground cumin
+- 15 g ginger | 3cm piece of fresh root ginger, peeled and grated
+- 1.5 each chiles | 1–2 long red chillies, deseeded and finely chopped, to taste
+- 400 ml coconut-milk | 1 x 400ml tin reduced fat coconut milk
+- 1.5 tbsp lime | 1–2 tbsp tamarind paste or watered-down tamarind block
+- 250 g eggplant | 1 small aubergine, cut into bite-sized pieces
+- 2 each carrots | 2 carrots, chopped into bite-sized rounds
+- 200 g green-beans | 200g green beans, topped and tailed and cut in half
+- 600 g cod | 600g meaty white fish (e.g. cod, pollock, haddock or coley), cut into bite-sized pieces
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 2 tbsp coconut | 2 tbsp desiccated coconut, toasted (optional)
+
+## gordon-ramsay-raspberry-chia-seed-jam | Raspberry Chia Seed Jam | 8 | 65 | breakfast,snack | | A no-cook raspberry spread sweetened with honey and set with chia seeds.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/raspberry-chia-seed-jam/
+- 250 g raspberries | 250g fresh raspberries (see below)
+- 0.5 each lemon | Juice of ½ lemon
+- 2 tbsp honey | 2–3 tbsp runny honey, to taste
+- 3 tbsp chia-seeds | 3 tbsp chia seeds
+
+## gordon-ramsay-chocolate-and-avocado-mousse | Chocolate and Avocado Mousse | 8 | 70 | dessert | | A chilled chocolate mousse made by blending ripe avocado with honey, vanilla and raw cacao.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/chocolate-and-avocado-mousse/
+- 2 each avocado | 2 large ripe avocados, peeled and stoned
+- 3 tbsp honey | 3–4 tbsp runny honey, to taste
+- 1 tsp vanilla | 1 tsp vanilla extract
+- 50 g cocoa-powder | 50g raw cacao powder
+
+## gordon-ramsay-california-fried-chicken-sandwich | California 'Fried' Chicken Sandwich | 4 | 40 | lunch | | Oven-crisped chicken in a puffed rice crust, served in wholemeal buns with avocado, lettuce and garlic yogurt.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/california-fried-chicken-sandwich/
+- 50 g whole-wheat-flour | 50g wholemeal flour
+- 200 ml buttermilk | 200ml buttermilk (or 2 eggs, beaten)
+- 150 g rice | 150g puffed rice
+- 2 tsp garlic-powder | 2 tsp garlic powder
+- 2 tsp onion-powder | 2 tsp onion powder or granules
+- 4 tsp paprika | 4 tsp paprika
+- 1 tsp sage | 1 tsp dried sage
+- 500 g chicken-breast | 8 mini chicken breast fillets
+- 4 each english-muffins | 4 wholemeal buns
+- 1 each avocado | 1 ripe avocado, peeled, stoned and sliced
+- 200 g iceberg | ½ iceberg lettuce, shredded
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 75 ml greek-yogurt | 75ml Greek yoghurt
+- 0.5 clove garlic | ½ garlic clove, crushed
+- 1 tsp apple-cider-vinegar | 1 tsp cider vinegar
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
