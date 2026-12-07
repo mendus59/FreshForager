@@ -3833,6 +3833,62 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/bbqd-butterflied-l
 - 2 tsp red-wine-vinegar | 2 tsp Red wine vinegar
 - 1 tsp dijon | 1 heaped tsp Dijon mustard
 
+## michel-roux-jr-rare-beef-with-blue-cheese-and-wild-asparagus | Rare Beef With Blue Cheese & Wild Asparagus | 4 | 20 | dinner | | Seared rare beef fillet with a tangy blue cheese and crème fraîche sauce, tomatoes, radishes and arugula.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-rare-beef-with-blue-cheese-wild-asparagus
+- 600 g steak | 600g beef fillet, trimmed
+- 1 tbsp olive-oil | 1 Tbsp Olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 100 g blue-cheese | 100g Local soft blue cheese, lightly crumbled
+- 3.5 tbsp sour-cream | 3-4 heaped Tbsp Crème fraiche
+- 1 tsp dijon | 1 tsp Dijon mustard
+- 0.75 each lemon | Zest from ¼ lemon; Juice from ½ lemon
+- 3 tbsp olive-oil | 2 Tbsp extra virgin olive oil; 1 Tbsp extra virgin olive oil
+- 1 tbsp chives | 1 Tbsp Fresh chives, finely sliced
+- 8 each radishes | 8 radishes, quartered
+- 10 each tomatoes | 10 tomatoes, quartered
+- 1 tsp white-vinegar | 1 tsp white wine vinegar
+- 75 g arugula | 3 large handfuls of rocket leaves
+
+## michel-roux-jr-floating-islands-with-berry-compote | Floating Islands with Berry Compote | 4 | 90 | dessert | | Poached meringue islands on vanilla custard with a warm raspberry and blueberry compote and caramel.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-floating-islands-with-berry-compote
+- 400 g raspberries | 400g, washed raspberries and blueberries
+- 6 each egg-whites | 6 free-range egg whites
+- 300 g sugar | 350g caster sugar; 120g caster sugar (caramel drizzle partly used)
+- 500 ml milk | 500ml milk
+- 1 tsp vanilla | 1 vanilla pod, split
+- 6 each eggs | 6 free-range egg yolks
+
+## michel-roux-jr-strawberry-souffle-with-pistachios | Strawberry Soufflé with Pistachios | 8 | 45 | dessert | | A light baked strawberry soufflé made with cooked strawberries, kirsch and whipped egg whites.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-strawberry-souffle-with-pistachios
+- 600 g strawberries | 600g strawberries
+- 4 tbsp brown-sugar | 4tbs demerara sugar
+- 80 g sugar | 80g sugar
+- 0.5 each lemon | Juice of ½ lemon
+- 2 tbsp cornstarch | 2tbs corn flour
+- 2 tbsp sake | 2tbs kirsch
+- 10 each egg-whites | 10 egg whites
+
+## michel-roux-jr-poulet-au-vinaigre | Poulet au Vinaigre | 4 | 60 | dinner | | Chicken pieces braised in a sharp rosé vinegar and tomato sauce with soft vegetables and garlic.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-poulet-au-vinaigre
+- 900 g chicken-thigh | 1 whole chicken, cut into 10 pieces (meat estimated at 60%)
+- 4 tbsp flour | 4 tbsp flour, for dusting
+- 3 tbsp olive-oil | 3 tbsp olive oil
+- 40 g butter | 40g butter
+- 1 each onions | 1 large white onion, finely diced
+- 1 each carrots | 1 carrot, peeled and finely diced
+- 2 each celery | 2 stalks celery, diced
+- 4 clove garlic | 4 cloves new season garlic, peeled & halved
+- 100 ml red-wine-vinegar | 100ml good quality rosè vinegar
+- 4 each tomatoes | 4 large tomatoes peeled, deseeded and diced
+- 150 ml stock | 150ml chicken stock
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
