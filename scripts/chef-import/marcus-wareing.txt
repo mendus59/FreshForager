@@ -377,3 +377,93 @@ desc: Whole John Dory cooked over fire with fennel and lemon, served with a tang
 - 40 g pickle | Handful of gherkins, chopped
 - 2 tsp caper | 2 tsp capers
 - 3 tbsp mayonnaise | 2-4 tbsp mayonnaise (to taste)
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-pan-fried-hake-with-capers-chargrilled-artichokes-and-brown-butter-sauce
+servings: 1
+minutes: 15
+meal: dinner
+desc: Crisp-skinned pan-fried hake with chargrilled artichokes, capers and a nutty brown butter sauce.
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 170 g hake | 1 boneless hake fillet, skin on
+- 50 g butter | 50g butter, diced
+- 0.5 each lemon | Grated zest and juice of ½ lemon
+- 200 g artichoke | 8 artichoke hearts in oil, drained and quartered
+- 2 tbsp caper | 2 tbsp capers, chopped
+- 1 tbsp parsley | 1 tbsp chopped flat-leaf parsley
+- 0.25 tsp salt | Sea salt
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-honey-glazed-poussin-with-mallorca-inspired-salad
+servings: 2
+minutes: 50
+meal: dinner
+desc: Honey-glazed spiced barbecued poussin with a crisp Mallorcan-style salad and mustard vinaigrette.
+- 540 g poussin | 2 poussins (meat estimated at 60%)
+- 75 g honey | 75g honey
+- 1 tbsp black peppercorn | Mixed peppercorns
+- 0.5 tsp salt | Orange and chilli salt; Pinch of orange and chilli salt
+- 0.25 tsp chili flake | Orange and chilli salt (chilli part)
+- 2 tsp oregano | Dried mixed herbs; Mixed herbs
+- 1 tbsp paprika | Paprika
+- 300 g romaine lettuce | 1 Romaine lettuce, shredded
+- 300 g cucumber | 1 Cucumber, roughly chopped
+- 300 g green bell pepper | 2 Green Peppers, roughly chopped
+- 0.5 each fennel | ½ fennel, finely sliced
+- 1 each onion | 1 small onion, sliced
+- 150 g tomato | 1 large tomato
+- 5 g chive | ½ bunch of chives, finely chopped
+- 2 tsp wholegrain mustard | 2 tsp wholegrain mustard
+- 1 tbsp white wine vinegar | 1 tbsp white wine vinegar
+- 75 ml olive oil | 75ml extra virgin olive oil
+- 0.25 tsp black pepper | Salt and Pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-bbqd-pork-chops-with-spring-onions-and-salsa-verde
+servings: 2
+minutes: 30
+meal: dinner
+desc: Barbecued pork chops on a wine broth with charred spring onions, chickpeas, artichokes and salsa verde.
+- 400 g pork chop | 2 large pork chops (meat estimated at 400g)
+- 7 each green onion | 6-8 spring onions, whole
+- 150 g artichoke | Artichokes (cooked), sliced in half
+- 240 g chickpea | Chickpeas, tinned or bottled
+- 10 g anchovy | Some sliced anchovies to garnish
+- 4 tbsp olive oil | Olive oil (marinade, stock, salsa verde and garnish)
+- 2 tbsp dijon mustard | 2 tbsp dijon mustard
+- 1.5 each lemon | Juice of 1 lemon; Juice of ½ lemon
+- 0.5 tsp salt | Salt and pepper; Generous pinch of sea salt
+- 0.25 tsp black pepper | Salt and pepper; a twist of pepper
+- 0.25 tsp fennel seed | Pinch fennel seeds
+- 1 each onion | 1 small white onion, or 1/2 large white onion, sliced
+- 3 clove garlic | 3 cloves garlic, sliced
+- 2 g rosemary | 2 sprigs fresh rosemary
+- 140 ml white wine | 125ml white wine; Splash white wine
+- 125 ml chicken stock | 125ml chicken stock
+- 10 g mint | Mint
+- 5 g oregano | Oregano
+- 10 g parsley | Parsley
+- 10 g basil | Basil
+- 1 tbsp caper | 1 tbsp capers in brine
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-chilled-tomato-soup-with-crab-and-quick-pickled-cucumber
+servings: 8
+minutes: 30
+meal: lunch
+desc: A chilled tomato and almond soup topped with crab and a quick pickled cucumber salad.
+- 900 g tomato | 2 ripe plum tomatoes, chopped; 4 large heritage tomatoes, chopped
+- 100 ml tomato juice | 100ml tomato juice
+- 1 tbsp tomato puree | 1 tbsp tomato puree
+- 1 tsp paprika | 1 tsp smoked paprika
+- 30 g almond | 30g toasted flaked almonds
+- 1 tbsp sherry vinegar | 1 tbsp sherry vinegar
+- 160 g sourdough | 4 thick slices white bread, sliced and crusts removed
+- 10 g basil | Small bunch basil, chopped
+- 105 ml olive oil | 75ml olive oil; 1 tbsp olive oil; Glug of extra virgin olive oil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 300 g cucumber | 1 cucumber, finely sliced
+- 2 each shallot | 2 shallots, peeled and finely sliced (or 1 red onion)
+- 2 clove garlic | 2 garlic cloves, finely sliced
+- 1 tbsp white wine vinegar | Glug white wine vinegar
+- 10 g cilantro | Small bunch of coriander, chopped
+- 100 g crab meat | 100g white crab meat
+- 10 g chiles | Few slices of red chilli
+- 0.25 tsp chili flake | Pinch of chilli flakes

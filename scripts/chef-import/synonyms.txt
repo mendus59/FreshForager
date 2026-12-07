@@ -603,3 +603,5 @@ pink peppercorn = black-pepper
 white peppercorn = black-pepper
 candied fruit = raisins
 glace cherry = cherries
+hake = cod
+poussin = chicken-thigh
