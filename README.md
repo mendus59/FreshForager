@@ -10,7 +10,7 @@ What's in season and what to forage in the Pacific Northwest each month, what go
 - Pick ingredients to get ranked pairings and recipe ideas that use your basket.
 - Over 5,000 top-rated, diet-tagged recipes from recipe sites and Michelin-starred chefs, each linked to its source.
 - See calories, macros and vitamins per serving from USDA data, and compare substitutions side by side.
-- Plan a week of meals with daily nutrition totals and an aisle-sorted grocery list.
+- Plan a week of meals with daily nutrition totals and an aisle-sorted grocery list, in metric or US cups.
 - Works without an account; sign in with Google to sync recipes and plans and share them with friends.
 <!-- site-summary:end -->
 

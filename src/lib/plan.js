@@ -1,7 +1,7 @@
 import { INGREDIENT_BY_ID, CATEGORIES } from '../data/ingredients.js'
 import { emptyNutrition } from '../data/nutrients.js'
 import { addNutrition, recipeNutrition } from './nutrition.js'
-import { formatAmount } from './units.js'
+import { displayAmount } from './units.js'
 
 export function entryNutrition(entry, recipe) {
   return recipeNutrition(recipe, { servings: entry.servings || recipe.servings, subs: entry.subs || {} })
@@ -23,7 +23,7 @@ export function weekNutrition(entries, recipeById) {
 }
 
 // Aggregated shopping list for the given plan entries.
-export function groceryList(entries, recipeById) {
+export function groceryList(entries, recipeById, system = 'recipe') {
   const items = new Map()
   for (const e of entries) {
     const recipe = recipeById[e.recipeId]
@@ -40,7 +40,9 @@ export function groceryList(entries, recipeById) {
   const list = [...items.values()].map((it) => {
     const ing = INGREDIENT_BY_ID[it.id]
     const unitKeys = Object.keys(it.units)
-    const amount = unitKeys.length === 1 ? formatAmount(it.units[unitKeys[0]], unitKeys[0]) : formatGrams(it.grams)
+    const amount = unitKeys.length === 1
+      ? displayAmount(it.id, it.units[unitKeys[0]], unitKeys[0], system)
+      : system === 'recipe' ? formatGrams(it.grams) : displayAmount(it.id, it.grams, 'g', system)
     return { id: it.id, name: ing.name, cat: ing.cat, amount, grams: it.grams, recipes: [...it.recipes] }
   })
   const groups = Object.entries(CATEGORIES)

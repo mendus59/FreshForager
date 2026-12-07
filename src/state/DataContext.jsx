@@ -9,7 +9,7 @@ import { SEED_RECIPES, loadImportedRecipes } from '../data/recipes.js'
 import { friendCode as makeFriendCode, newId } from '../lib/id.js'
 
 const LOCAL_KEY = 'freshforager:v1'
-const EMPTY_LOCAL = { diets: [], displayName: '', saved: [], myRecipes: [], plans: {}, grocery: {} }
+const EMPTY_LOCAL = { diets: [], units: 'recipe', displayName: '', saved: [], myRecipes: [], plans: {}, grocery: {} }
 
 function loadLocal() {
   try {
@@ -63,7 +63,7 @@ export function DataProvider({ children }) {
       if (cancelled || snap.exists()) return
       const l = loadLocal()
       const batch = writeBatch(db)
-      batch.set(userRef, { saved: l.saved, friends: [], grocery: l.grocery, createdAt: serverTimestamp() })
+      batch.set(userRef, { saved: l.saved, friends: [], grocery: l.grocery, units: l.units || 'recipe', createdAt: serverTimestamp() })
       batch.set(doc(db, 'profiles', uid), {
         displayName: l.displayName || authUser.displayName || 'Forager',
         photoURL: authUser.photoURL || '',
@@ -138,6 +138,7 @@ export function DataProvider({ children }) {
   const myRecipes = cloud ? cloudRecipes : local.myRecipes
   const plans = cloud ? cloudPlans : local.plans
   const grocery = cloud ? userDoc?.grocery || {} : local.grocery
+  const unitSystem = (cloud ? userDoc?.units : local.units) || 'recipe'
 
   const run = useCallback((p) => Promise.resolve(p).catch((e) => setError(e.message)), [])
 
@@ -148,6 +149,9 @@ export function DataProvider({ children }) {
     setDisplayName: (name) => cloud
       ? run(updateDoc(doc(db, 'profiles', uid), { displayName: name }))
       : setLocal((l) => ({ ...l, displayName: name })),
+    setUnitSystem: (next) => cloud
+      ? run(updateDoc(doc(db, 'users', uid), { units: next }))
+      : setLocal((l) => ({ ...l, units: next })),
     toggleSaved: (recipeId) => {
       const isSaved = saved.includes(recipeId)
       if (cloud) return run(updateDoc(doc(db, 'users', uid), { saved: isSaved ? arrayRemove(recipeId) : arrayUnion(recipeId) }))
@@ -211,6 +215,7 @@ export function DataProvider({ children }) {
     myRecipes,
     plans,
     grocery,
+    unitSystem,
     friends,
     activeFriends: activeFriends.filter((f) => friends.some((x) => x.uid === f)),
     allRecipes,

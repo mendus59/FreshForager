@@ -5,7 +5,7 @@ import { groceryList } from '../lib/plan.js'
 import { useData } from '../state/DataContext.jsx'
 
 export default function Grocery() {
-  const { plans, recipeById, grocery, setGroceryChecked } = useData()
+  const { plans, recipeById, grocery, setGroceryChecked, unitSystem } = useData()
   const [params, setParams] = useSearchParams()
   const week = params.get('week') || weekKeyFor()
   const entries = useMemo(() => plans[week]?.entries || [], [plans, week])
@@ -15,7 +15,7 @@ export default function Grocery() {
   const checked = grocery[week] || []
 
   const included = entries.filter((e) => !excluded.includes(e.id))
-  const groups = useMemo(() => groceryList(included, recipeById), [included, recipeById])
+  const groups = useMemo(() => groceryList(included, recipeById, unitSystem), [included, recipeById, unitSystem])
   const visibleGroups = hideStaples ? groups.filter((g) => g.cat !== 'pantry') : groups
 
   const toggle = (id) => setGroceryChecked(week, checked.includes(id) ? checked.filter((x) => x !== id) : [...checked, id])
