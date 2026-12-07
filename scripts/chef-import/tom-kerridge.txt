@@ -2476,3 +2476,96 @@ desc: Beef and sausage meatballs in smoky barbecue tomato sauce, in rolls with m
 - 4 each sub roll | 4 sub rolls
 - 2 tbsp butter | 2 tbsp butter, softened
 - 200 g scamorza | 200g sliced scarmoza
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-spring-cabbage-caesar-salad
+servings: 4
+minutes: 50
+meal: lunch,side
+desc: Charred spring cabbage with an anchovy-parmesan Caesar dressing and garlic sourdough croutons.
+- 1000 g cabbage | 2 x Spring cabbage (or pointed cabbage)
+- 200 g mayonnaise | 200g good quality mayonnaise
+- 0.5 tsp salt | pinch of salt; Pinch of salt
+- 20 g dijon mustard | 20g Dijon mustard
+- 11 each anchovy | 3 x salted anchovies, chopped; 8 x Ortiz salted anchovies
+- 4 clove garlic | 3 cloves of garlic, grated; 1 clove garlic, finely grated
+- 80 g parmesan | 60g fine grated parmesan; 20g parmesan for grating
+- 1 each lemon | juice of 1 lemon
+- 1.5 tbsp milk | 1-2 tbsp milk
+- 150 g sourdough | 150g sour dough, torn into bite size pieces
+- 40 g butter | 40g melted butter
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 1 tbsp parsley | 1 tbsp flat leaf parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-spanish-style-chorizo-burger
+servings: 4
+minutes: 60
+meal: lunch,dinner
+desc: Pork and chorizo burgers with romesco, pickled red onions, manchego and serrano ham.
+- 400 g ground pork | 400g minced pork shoulder
+- 175 g chorizo | 175g soft cooking chorizo sausages, skin removed
+- 25 g polenta | 25g polenta uncooked
+- 1 tsp thyme | 1 tsp picked thyme
+- 1 each onion | 1 large onion, diced and fried till brown like a hot dog onion
+- 3 clove garlic | 3 cloves of garlic, grated
+- 0.5 tsp cumin | ½ tsp toasted cumin, ground to a powder
+- 0.5 tsp ground coriander | ½ tsp coriander powder
+- 1 tsp smoked paprika | 1 tsp smoked paprika
+- 1 each red chili | 1 red chilli, deseeded and finely diced
+- 0.5 tsp baking soda | ½ tsp bicarbonate of soda
+- 70 g almond | 70g blanched almonds, roasted lightly
+- 3 each red bell pepper | 3 red peppers
+- 30 g breadcrumb | 30g dried bread crumbs, toasted
+- 2 each tomato | 2 tomatoes skinned and deseeded
+- 0.5 tsp chili flake | ½ tsp chilli flakes
+- 1 tbsp parsley | 1 tbsp chopped parsley
+- 1 each lemon | 1 lemon zest
+- 100 ml olive oil | 100ml extra virgin olive oil
+- 2 each red onion | 2 x medium red onions peeled and sliced into ½ cm rings
+- 50 ml cider vinegar | 200ml cider vinegar (pickling liquid; mostly not eaten)
+- 60 g brown sugar | 60g demerara sugar
+- 1 g star anise | 1 star anise
+- 1 tbsp mustard seed | 1 tbsp toasted mustard seeds
+- 1 tbsp dill | 1 tbsp picked dill
+- 4 each brioche bun | 4 brioche buns, lightly toasted
+- 80 g manchego | 4 x slices of manchego cheese
+- 120 g serrano ham | 8 slices of serrano ham
+- 80 g padron pepper | 8 x padron peppers
+- 0.25 tsp salt | pinch on Maldon salt
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-cucumber-salad
+servings: 4
+minutes: 60
+meal: lunch,side
+desc: Charred cucumber and halloumi with crispy spiced chickpeas, herbs and lime.
+- 3 each cucumber | 3 x cucumbers
+- 2 tsp salt | 2 tsp flaky salt
+- 3 tbsp canola oil | 3 tbsp rapeseed oil
+- 3 each lime | juice of 1 lime; 2 limes cut into wedges
+- 1 tsp chili flake | 1 tsp chilli flakes
+- 225 g halloumi | 1 packet of halloumi, sliced into 6
+- 240 g chickpea | 1 tin of chickpeas, drained
+- 3 tbsp olive oil | 3 tbsp olive oil
+- 0.25 tsp cumin | ¼ tsp cumin
+- 0.5 tsp cayenne pepper | ½ tsp cayenne pepper
+- 0.5 tsp dried thyme | ½ tsp herbs de Provence
+- 10 g cilantro | ¼ bunch coriander, roughly chopped
+- 10 g parsley | ¼ bunch flat leaf parsley, roughly chopped
+- 30 g chiles | 3 pickled green chillies, sliced
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-lobster-thermidor
+servings: 2
+minutes: 30
+meal: dinner
+desc: Split lobsters spread with a herby, cheesy mustard butter and cooked over hot coals.
+- 420 g lobster | 2 x native lobsters (weighing around 700g each) split in half (meat estimated at 30%)
+- 150 g butter | 150g soft butter room temperature, slightly soft.
+- 1 each shallot | 1 x large banana shallots, finely diced
+- 1 tbsp chive | 1 tbsp chopped chives
+- 1 tbsp chervil | 1 tbsp chopped chervil
+- 1 tbsp parsley | 1 tbsp chopped parsley
+- 1 tbsp dijon mustard | 1 tbsp Dijon mustard
+- 1 each lemon | zest of 1 lemon
+- 70 g parmesan | 70g grated parmesan
+- 1 each egg yolk | 1 x egg yolk
+- 0.5 tsp cayenne pepper | ½ tsp cayenne pepper
+- 0.25 tsp salt | pinch salt
