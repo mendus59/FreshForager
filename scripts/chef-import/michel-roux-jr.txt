@@ -73,3 +73,93 @@ desc: Little Bordeaux cannelés with a soft vanilla-rum custard center and a dar
 - 1 tbsp rum | 1 tbsp rum
 - 1 tsp vanilla extract | 1 vanilla pod
 - 0.1 tsp salt | A pinch of salt
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/roasted-octopus-salad-with-chilli-mayonnaise-recipe-by-michel-roux-jr-287119/
+servings: 4
+minutes: 115
+meal: dinner
+desc: Simmered then pan-roasted octopus with charred gem lettuce, crisp new potatoes and a sweet chili mayonnaise.
+- 1 each egg yolk | 1 egg yolk
+- 1 tsp dijon mustard | 1 tsp. Dijon mustard
+- 0.5 each lemon | Juice of half a lemon
+- 100 ml vegetable oil | 250ml sunflower / vegetable oil (mayonnaise makes extra)
+- 1 tbsp sweet chili sauce | 1 tbsp. sweet chilli sauce
+- 0.5 tsp salt | 1 tbsp. rock salt (cooking water); A pinch of salt and pepper
+- 0.25 tsp black pepper | A pinch of salt and pepper; 4 peppercorns
+- 300 g lettuce | 3 small gem lettuce hearts
+- 2 each jalapeno | 2 green chillies (or baby green peppers)
+- 250 g potato | 250g new potatoes
+- 3 each scallion | 2 large spring onions cut in half; 1 thinly sliced spring onion
+- 2.5 tbsp butter | 1 1/2 tbsp. butter; 1 tsp. butter; 1 tbsp. butter
+- 6 tbsp olive oil | 4 tbsp. olive oil; 2 tbsp. olive oil (step 6)
+- 1200 g octopus | 1 whole octopus (approx. 2 kg) (cleaned weight estimated)
+- 1 each carrot | 1 roughly chopped carrot
+- 1 each onion | 1 roughly chopped white onion
+- 0.5 g bay leaf | 1 bay leaf
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/lobster-tortellini-and-medallions-with-a-parsley-condiment-and-bisque-sauce-recipe-by-michel-roux-jr-289585/
+servings: 4
+minutes: 180
+meal: dinner
+desc: Lobster tortellini and medallions in a shellfish bisque sauce with a parsley and anchovy condiment.
+- 250 g lobster | 1kg lobster (or 2x 600g lobsters) (meat estimated at a quarter)
+- 1.5 each shallot | 1 shallot finely chopped; ½ a roughly chopped shallot
+- 40 g parsley | ¼ bunch parsley; 1 bunch of parsley
+- 4 tbsp olive oil | 2 tbsp. olive oil; 2 tbsp. olive oil
+- 0.1 tsp hot sauce | A drop of tabasco
+- 0.25 tsp salt | Salt and pepper; 2g salt
+- 0.25 tsp black pepper | Salt and pepper
+- 1 each anchovy | 1 salted anchovy
+- 1 tsp white wine vinegar | 1 tsp. vinegar
+- 2 cup fish stock | 2 cups of fish stock or water
+- 2 tbsp brandy | 2 tbsp. Cognac
+- 2 tbsp butter | 2 tbsp. butter
+- 1 each celery | 1 roughly chopped celery stick
+- 2 each tomato | 2 chopped tomatoes
+- 1 clove garlic | 1 crushed garlic clove
+- 7 each egg yolk | 7 egg yolks
+- 300 g flour | 300g "00" flour
+
+### https://www.decanter.com/learn/food/recipes/rillettes-mackerel-toasted-irish-soda-bread-330237/
+servings: 6
+minutes: 90
+meal: snack,lunch
+desc: Herby mackerel rillettes with crème fraîche and mustard, served on toasted homemade Irish soda bread.
+- 1000 g mackerel | 1kg (or 6 fillets) of deboned mackerel
+- 10 g chives | 1 bunch of chopped chives
+- 10 g parsley | ½ bunch of chopped flat parsley
+- 1 each lemon | 1 lemon (for the juice and zest)
+- 200 g creme fraiche | 200g crème fraiche
+- 1 tsp dijon mustard | 1 tsp Dijon mustard
+- 1 tsp olive oil | A drizzle of olive oil
+- 1 each scallion | 1 spring onion
+- 1 each carrot | 1 carrot
+- 100 ml white wine | 400ml white wine (poaching liquor; mostly discarded)
+- 15 ml white wine vinegar | 50ml white wine vinegar
+- 1 tsp salt | 1 tsp sea salt (escabeche); 1 tsp Sea salt (bread)
+- 0.5 g bay leaf | 1 bay leaf
+- 0.5 tsp black pepper | 1 tsp crushed black peppercorn
+- 100 g whole wheat flour | 200g wholemeal flour (loaf makes extra; half counted)
+- 100 g flour | 200g plain white flour (half counted)
+- 25 g oats | 50g porridge oats (half counted)
+- 0.5 tsp baking soda | 1 tsp bicarbonate
+- 0.5 each egg | 1 whole egg (half counted)
+- 0.5 tsp honey | 1 tsp honey
+- 175 ml buttermilk | 350ml buttermilk (half counted)
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/michel-roux-jr-vitello-tonnato-recipe-279542/
+servings: 4
+minutes: 90
+meal: lunch,dinner
+desc: Chilled thin-sliced veal loin under a creamy tuna, anchovy and caper sauce, with dressed lamb's lettuce.
+- 500 g veal | 500g loin of veal
+- 1 each egg yolk | 1 egg yolk
+- 1 tbsp mustard | 1 tbsp of mustard
+- 1 tbsp white wine vinegar | 1 tbsp of white wine vinegar
+- 120 ml vegetable oil | 200g neutral oil (sauce makes extra)
+- 5 each anchovy | 5 fillets of anchovies
+- 1 tbsp caper | 1 tbsp of capers
+- 150 g tuna | 150g Tuna in olive oil
+- 150 g lamb's lettuce | 150g lamb's lettuce
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper

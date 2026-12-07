@@ -2926,6 +2926,88 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/can
 - 1 tsp vanilla | 1 vanilla pod
 - 0.1 tsp salt | A pinch of salt
 
+## michel-roux-jr-roasted-octopus-salad-with-chilli-mayonnaise | Roasted Octopus Salad with Chilli Mayonnaise | 4 | 115 | dinner | | Simmered then pan-roasted octopus with charred gem lettuce, crisp new potatoes and a sweet chili mayonnaise.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/roasted-octopus-salad-with-chilli-mayonnaise-recipe-by-michel-roux-jr-287119/
+- 1 each eggs | 1 egg yolk
+- 1 tsp dijon | 1 tsp. Dijon mustard
+- 0.5 each lemon | Juice of half a lemon
+- 100 ml vegetable-oil | 250ml sunflower / vegetable oil (mayonnaise makes extra)
+- 1 tbsp hot-sauce | 1 tbsp. sweet chilli sauce
+- 0.5 tsp salt | 1 tbsp. rock salt (cooking water); A pinch of salt and pepper
+- 0.25 tsp black-pepper | A pinch of salt and pepper; 4 peppercorns
+- 300 g lettuce | 3 small gem lettuce hearts
+- 2 each chiles | 2 green chillies (or baby green peppers)
+- 250 g potatoes | 250g new potatoes
+- 3 each scallions | 2 large spring onions cut in half; 1 thinly sliced spring onion
+- 2.5 tbsp butter | 1 1/2 tbsp. butter; 1 tsp. butter; 1 tbsp. butter
+- 6 tbsp olive-oil | 4 tbsp. olive oil; 2 tbsp. olive oil (step 6)
+- 1200 g octopus | 1 whole octopus (approx. 2 kg) (cleaned weight estimated)
+- 1 each carrots | 1 roughly chopped carrot
+- 1 each onions | 1 roughly chopped white onion
+- 0.5 g bay-leaves | 1 bay leaf
+
+## michel-roux-jr-lobster-tortellini-and-medallions | Lobster Tortellini and Medallions | 4 | 180 | dinner | | Lobster tortellini and medallions in a shellfish bisque sauce with a parsley and anchovy condiment.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/lobster-tortellini-and-medallions-with-a-parsley-condiment-and-bisque-sauce-recipe-by-michel-roux-jr-289585/
+- 250 g lobster | 1kg lobster (or 2x 600g lobsters) (meat estimated at a quarter)
+- 1.5 each shallots | 1 shallot finely chopped; ½ a roughly chopped shallot
+- 40 g parsley | ¼ bunch parsley; 1 bunch of parsley
+- 4 tbsp olive-oil | 2 tbsp. olive oil; 2 tbsp. olive oil
+- 0.1 tsp hot-sauce | A drop of tabasco
+- 0.25 tsp salt | Salt and pepper; 2g salt
+- 0.25 tsp black-pepper | Salt and pepper
+- 4.0 g anchovies | 1 salted anchovy
+- 1 tsp white-vinegar | 1 tsp. vinegar
+- 2 cup stock | 2 cups of fish stock or water
+- 2 tbsp sake | 2 tbsp. Cognac
+- 2 tbsp butter | 2 tbsp. butter
+- 1 each celery | 1 roughly chopped celery stick
+- 2 each tomatoes | 2 chopped tomatoes
+- 1 clove garlic | 1 crushed garlic clove
+- 7 each eggs | 7 egg yolks
+- 300 g flour | 300g "00" flour
+
+## michel-roux-jr-rillettes-of-mackerel | Rillettes of Mackerel | 6 | 90 | snack,lunch | | Herby mackerel rillettes with crème fraîche and mustard, served on toasted homemade Irish soda bread.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/rillettes-mackerel-toasted-irish-soda-bread-330237/
+- 1000 g mackerel | 1kg (or 6 fillets) of deboned mackerel
+- 10 g chives | 1 bunch of chopped chives
+- 10 g parsley | ½ bunch of chopped flat parsley
+- 1 each lemon | 1 lemon (for the juice and zest)
+- 200 g sour-cream | 200g crème fraiche
+- 1 tsp dijon | 1 tsp Dijon mustard
+- 1 tsp olive-oil | A drizzle of olive oil
+- 1 each scallions | 1 spring onion
+- 1 each carrots | 1 carrot
+- 100 ml white-wine | 400ml white wine (poaching liquor; mostly discarded)
+- 15 ml white-vinegar | 50ml white wine vinegar
+- 1 tsp salt | 1 tsp sea salt (escabeche); 1 tsp Sea salt (bread)
+- 0.5 g bay-leaves | 1 bay leaf
+- 0.5 tsp black-pepper | 1 tsp crushed black peppercorn
+- 100 g whole-wheat-flour | 200g wholemeal flour (loaf makes extra; half counted)
+- 100 g flour | 200g plain white flour (half counted)
+- 25 g oats | 50g porridge oats (half counted)
+- 0.5 tsp baking-soda | 1 tsp bicarbonate
+- 0.5 each eggs | 1 whole egg (half counted)
+- 0.5 tsp honey | 1 tsp honey
+- 175 ml buttermilk | 350ml buttermilk (half counted)
+
+## michel-roux-jr-vitello-tonnato | Vitello Tonnato | 4 | 90 | lunch,dinner | | Chilled thin-sliced veal loin under a creamy tuna, anchovy and caper sauce, with dressed lamb's lettuce.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/michel-roux-jr-vitello-tonnato-recipe-279542/
+- 500 g veal | 500g loin of veal
+- 1 each eggs | 1 egg yolk
+- 1 tbsp dijon | 1 tbsp of mustard
+- 1 tbsp white-vinegar | 1 tbsp of white wine vinegar
+- 120 ml vegetable-oil | 200g neutral oil (sauce makes extra)
+- 20.0 g anchovies | 5 fillets of anchovies
+- 1 tbsp capers | 1 tbsp of capers
+- 150 g canned-tuna | 150g Tuna in olive oil
+- 150 g arugula | 150g lamb's lettuce
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
