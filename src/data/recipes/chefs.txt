@@ -2943,6 +2943,61 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-me
 - 500 g greek-yogurt | 500g natural yoghurt
 - 2.5 tbsp chili-powder | 2-3 tbsp harissa paste
 
+## marcus-wareing-padron-peppers | Padrón Peppers | 2 | 5 | side,snack | | Blistered Padrón peppers charred quickly in a hot pan with olive oil and sea salt.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-padron-peppers
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 180 g green-bell-pepper | 180g Padrón peppers
+- 0.25 tsp salt | Coarse sea salt
+
+## marcus-wareing-tomato-toast | Tomato Toast | 4 | 15 | snack,breakfast | | Grated tomato pulp and garlic spooned over crisp oil-fried bread.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-tomato-toast
+- 250 g sourdough | 1 loaf of rustic bread or baguette
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 600 g tomatoes | 3 large heirloom tomatoes, halved
+- 2 clove garlic | 2 garlic cloves
+- 0.25 tsp salt | Salt and black pepper
+- 0.25 tsp black-pepper | Salt and black pepper
+
+## marcus-wareing-baked-eggs-and-creamed-spinach-chorizo-and-parmesan | Baked Eggs and Creamed Spinach, Chorizo and Parmesan | 4 | 40 | breakfast | | Eggs baked in a cheesy spinach béchamel with chorizo, served with garlicky grilled baguette.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-baked-eggs-and-creamed-spinach-chorizo-and-parmesan
+- 200 ml milk | 200ml milk
+- 1 tsp nutmeg | ½ nutmeg, for grating
+- 50 g butter | 50g unsalted butter
+- 2 tbsp flour | 2 tbsp plain flour
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 120 g sour-cream | 120g crème fraîche
+- 30 g parmesan | 30g Parmesan cheese
+- 2 tsp dijon | 2 tsp Dijon mustard
+- 1 tbsp olive-oil | 1 tbsp olive oil, plus extra for drizzling
+- 300 g spinach | 300g baby leaf spinach, washed
+- 4 each eggs | 4 eggs
+- 60 g chorizo | ¼ Chorizo sausage, or to taste
+- 0.5 each shallots | ½ shallot, finely sliced
+- 250 g sourdough | 1 baguette
+- 2 clove garlic | 2 cloves garlic
+- 5 g parsley | Fresh parsley, for garnishing
+
+## marcus-wareing-apple-and-membrillo-tart-and-spanish-iced-coffee | Apple and Membrillo Tart and Spanish Iced Coffee | 2 | 45 | dessert | | Quince-glazed apple tart on puff pastry, served with a spiced Spanish iced coffee.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-apple-and-membrillo-tart-and-spanish-iced-coffee
+- 160 g flour | 1 pack ready-rolled all-butter puff pastry (half used; counted at 160g)
+- 1 each eggs | 1 egg yolk
+- 1 tbsp ghee | 1 tbsp pork fat or butter
+- 50 g jam | 50g membrillo (quince purée)
+- 25 ml sake | 25ml brandy
+- 20 g butter | 20g butter, cubed
+- 2 each apples | 2 Braeburn or Pink lady apples, halved and cored
+- 30 ml coffee | 1 espresso shot
+- 1 tbsp milk | 1 dash semi-skimmed milk
+- 1 tbsp heavy-cream | Condensed milk
+- 0.5 tsp cinnamon | ½ tsp cinnamon
+- 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
+- 0.25 tsp salt | 1 pinch salt
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/

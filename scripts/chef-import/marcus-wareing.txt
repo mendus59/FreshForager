@@ -89,3 +89,66 @@ desc: Charred Mediterranean vegetables with a tomato salad and spicy harissa yog
 - 1 tsp caper | 1 tsp capers
 - 500 g greek yogurt | 500g natural yoghurt
 - 2.5 tbsp harissa paste | 2-3 tbsp harissa paste
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-padron-peppers
+servings: 2
+minutes: 5
+meal: side,snack
+desc: Blistered Padrón peppers charred quickly in a hot pan with olive oil and sea salt.
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 180 g padron pepper | 180g Padrón peppers
+- 0.25 tsp salt | Coarse sea salt
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-tomato-toast
+servings: 4
+minutes: 15
+meal: snack,breakfast
+desc: Grated tomato pulp and garlic spooned over crisp oil-fried bread.
+- 250 g baguette | 1 loaf of rustic bread or baguette
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 600 g tomato | 3 large heirloom tomatoes, halved
+- 2 clove garlic | 2 garlic cloves
+- 0.25 tsp salt | Salt and black pepper
+- 0.25 tsp black pepper | Salt and black pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-baked-eggs-and-creamed-spinach-chorizo-and-parmesan
+servings: 4
+minutes: 40
+meal: breakfast
+desc: Eggs baked in a cheesy spinach béchamel with chorizo, served with garlicky grilled baguette.
+- 200 ml milk | 200ml milk
+- 1 tsp nutmeg | ½ nutmeg, for grating
+- 50 g butter | 50g unsalted butter
+- 2 tbsp flour | 2 tbsp plain flour
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 120 g creme fraiche | 120g crème fraîche
+- 30 g parmesan | 30g Parmesan cheese
+- 2 tsp dijon mustard | 2 tsp Dijon mustard
+- 1 tbsp olive oil | 1 tbsp olive oil, plus extra for drizzling
+- 300 g spinach | 300g baby leaf spinach, washed
+- 4 each egg | 4 eggs
+- 60 g chorizo | ¼ Chorizo sausage, or to taste
+- 0.5 each shallot | ½ shallot, finely sliced
+- 250 g baguette | 1 baguette
+- 2 clove garlic | 2 cloves garlic
+- 5 g parsley | Fresh parsley, for garnishing
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-apple-and-membrillo-tart-and-spanish-iced-coffee
+servings: 2
+minutes: 45
+meal: dessert
+desc: Quince-glazed apple tart on puff pastry, served with a spiced Spanish iced coffee.
+- 160 g puff pastry | 1 pack ready-rolled all-butter puff pastry (half used; counted at 160g)
+- 1 each egg yolk | 1 egg yolk
+- 1 tbsp pork fat | 1 tbsp pork fat or butter
+- 50 g quince paste | 50g membrillo (quince purée)
+- 25 ml brandy | 25ml brandy
+- 20 g butter | 20g butter, cubed
+- 2 each apple | 2 Braeburn or Pink lady apples, halved and cored
+- 30 ml espresso | 1 espresso shot
+- 1 tbsp milk | 1 dash semi-skimmed milk
+- 1 tbsp condensed milk | Condensed milk
+- 0.5 tsp cinnamon | ½ tsp cinnamon
+- 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
+- 0.25 tsp salt | 1 pinch salt
