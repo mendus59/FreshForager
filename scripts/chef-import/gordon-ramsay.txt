@@ -1883,3 +1883,809 @@ desc: Corn tortillas filled with scrambled eggs, chorizo, bacon and mushrooms wi
 - 1 each shallot | 1 Shallot
 - 1 tbsp creme fraiche | Crème fraîche
 - 1 tbsp butter | Butter
+
+### https://www.gordonramsay.com/gr/recipes/southern-indian-fish-curry/
+servings: 4
+minutes: 35
+meal: dinner
+desc: A South Indian-style white fish curry with coconut milk, tamarind, mustard seeds and vegetables.
+- 0.5 tbsp vegetable oil | ½ tbsp flavourless oil, e.g. groundnut, for frying
+- 2 each onion | 2 onions, peeled and finely sliced
+- 2 tsp mustard seed | 2 tsp mustard seeds
+- 1 tsp turmeric | 1 tsp ground turmeric
+- 2 tsp cumin | 2 tsp ground cumin
+- 15 g ginger | 3cm piece of fresh root ginger, peeled and grated
+- 1.5 each jalapeno | 1–2 long red chillies, deseeded and finely chopped, to taste
+- 400 ml coconut milk | 1 x 400ml tin reduced fat coconut milk
+- 1.5 tbsp tamarind | 1–2 tbsp tamarind paste or watered-down tamarind block
+- 250 g eggplant | 1 small aubergine, cut into bite-sized pieces
+- 2 each carrot | 2 carrots, chopped into bite-sized rounds
+- 200 g green bean | 200g green beans, topped and tailed and cut in half
+- 600 g cod | 600g meaty white fish (e.g. cod, pollock, haddock or coley), cut into bite-sized pieces
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 2 tbsp coconut | 2 tbsp desiccated coconut, toasted (optional)
+
+### https://www.gordonramsay.com/gr/recipes/raspberry-chia-seed-jam/
+servings: 8
+minutes: 65
+meal: breakfast,snack
+desc: A no-cook raspberry spread sweetened with honey and set with chia seeds.
+- 250 g raspberry | 250g fresh raspberries (see below)
+- 0.5 each lemon | Juice of ½ lemon
+- 2 tbsp honey | 2–3 tbsp runny honey, to taste
+- 3 tbsp chia seed | 3 tbsp chia seeds
+
+### https://www.gordonramsay.com/gr/recipes/chocolate-and-avocado-mousse/
+servings: 8
+minutes: 70
+meal: dessert
+desc: A chilled chocolate mousse made by blending ripe avocado with honey, vanilla and raw cacao.
+- 2 each avocado | 2 large ripe avocados, peeled and stoned
+- 3 tbsp honey | 3–4 tbsp runny honey, to taste
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 50 g cocoa powder | 50g raw cacao powder
+
+### https://www.gordonramsay.com/gr/recipes/california-fried-chicken-sandwich/
+servings: 4
+minutes: 40
+meal: lunch
+desc: Oven-crisped chicken in a puffed rice crust, served in wholemeal buns with avocado, lettuce and garlic yogurt.
+- 50 g whole wheat flour | 50g wholemeal flour
+- 200 ml buttermilk | 200ml buttermilk (or 2 eggs, beaten)
+- 150 g puffed rice | 150g puffed rice
+- 2 tsp garlic powder | 2 tsp garlic powder
+- 2 tsp onion powder | 2 tsp onion powder or granules
+- 4 tsp paprika | 4 tsp paprika
+- 1 tsp sage | 1 tsp dried sage
+- 500 g chicken breast | 8 mini chicken breast fillets
+- 4 each burger bun | 4 wholemeal buns
+- 1 each avocado | 1 ripe avocado, peeled, stoned and sliced
+- 200 g iceberg lettuce | ½ iceberg lettuce, shredded
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 75 ml greek yogurt | 75ml Greek yoghurt
+- 0.5 clove garlic | ½ garlic clove, crushed
+- 1 tsp apple cider vinegar | 1 tsp cider vinegar
+
+### https://www.gordonramsay.com/gr/recipes/courgetti-spaghetti-and-turkey-meatballs/
+servings: 4
+minutes: 60
+meal: dinner
+desc: Lean turkey meatballs simmered in tomato sauce and served over spiralized zucchini noodles.
+- 4 each zucchini | 4 large courgettes, trimmed
+- 2 tbsp olive oil | Olive oil, for frying
+- 500 g ground turkey | 500g lean turkey mince
+- 2 each onion | 1 small onion, peeled and very finely chopped; 1 onion, peeled and diced
+- 4 clove garlic | 2 garlic cloves, peeled and very finely chopped; 2 garlic cloves, peeled and crushed
+- 2 tsp worcestershire sauce | 2 tsp Worcestershire sauce
+- 1 each egg | 1 egg, beaten
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 1 tbsp tomato paste | 1 tbsp tomato purée
+- 800 g canned tomato | 2 x 400g tins chopped tomatoes
+- 0.5 tsp oregano | ½ tsp dried oregano
+- 0.5 tsp balsamic vinegar | ½ tsp balsamic vinegar
+
+### https://www.gordonramsay.com/gr/recipes/cheesecake-in-a-jam-jar/
+servings: 4
+minutes: 80
+meal: dessert
+desc: A no-bake cheesecake in jars with a crunchy almond base, vanilla yogurt cream cheese and blueberries.
+- 200 g almond | 200g almonds, skins on
+- 3 tbsp coconut oil | 3 tbsp coconut oil
+- 3 tbsp brown sugar | 2 tbsp coconut sugar or golden caster sugar; 1–2 tbsp coconut sugar, maple syrup or runny honey, to taste
+- 250 g cream cheese | 250g low-fat cream cheese, at room temperature
+- 300 g greek yogurt | 300g Greek yoghurt
+- 1 tbsp lemon juice | 1 tbsp lemon juice
+- 1 tbsp vanilla extract | 1 tbsp vanilla extract
+- 200 g blueberry | 200g frozen blueberries, defrosted
+- 0.1 tsp salt | Pinch of salt
+
+### https://www.gordonramsay.com/gr/recipes/banana-ice-cream/
+servings: 2
+minutes: 490
+meal: dessert
+desc: Frozen ripe bananas blended into a one-ingredient soft-serve.
+- 4 each banana | 4 ripe bananas, peeled
+
+### https://www.gordonramsay.com/gr/recipes/tray-baked-chicken-with-butter-beans-leeks-and-spinach/
+servings: 4
+minutes: 65
+meal: dinner
+desc: Skinless chicken pieces baked on one tray with butter beans, leeks, garlic, wine and spinach.
+- 900 g chicken thigh | 1 whole chicken, jointed, or 2 breasts, 2 thighs and 2 drumsticks, skin removed (meat estimated)
+- 1 tbsp olive oil | 1 tbsp olive oil
+- 10 clove garlic | 1 head of garlic, cut in half horizontally
+- 1 each leek | 1 leek, trimmed, halved lengthways and sliced
+- 200 ml white wine | 200ml dry white wine
+- 400 ml chicken stock | 400ml chicken or vegetable stock
+- 1 g thyme | 2 thyme sprigs
+- 480 g butter bean | 2 x 400g tins butter beans, drained and rinsed
+- 250 g spinach | 250g baby spinach leaves
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/bavette-steak-with-rosemary-chimichurri/
+servings: 4
+minutes: 140
+meal: dinner
+desc: Griddled bavette steak with a rosemary and chili chimichurri, portobello mushrooms and vine tomatoes.
+- 30 g parsley | Large bunch of parsley, finely chopped
+- 10 g oregano | Small bunch of oregano, leaves finely chopped
+- 3 clove garlic | 3 garlic cloves, peeled and crushed
+- 2 g rosemary | 2 rosemary sprigs, leaves finely chopped
+- 1 each jalapeno | 1 red chilli, deseeded and finely chopped
+- 35 ml red wine vinegar | 35ml red wine vinegar
+- 30 ml canola oil | 30ml rapeseed oil
+- 1000 g flank steak | 1kg piece of bavette steak
+- 4 each portobello | 4 Portobello mushrooms, brushed clean and cut into thick slices
+- 12 each cherry tomato | 12 whole cherry tomatoes on the vine
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/banana-and-apple-crisps/
+servings: 2
+minutes: 135
+meal: snack
+desc: Thin apple and banana slices baked low and slow into crunchy lunchbox chips.
+- 2 each apple | 2 apples
+- 2 each banana | 2 bananas, peeled
+
+### https://www.gordonramsay.com/gr/recipes/prawn-waldorf-salad/
+servings: 2
+minutes: 15
+meal: lunch
+desc: A light Waldorf salad of king prawns, apple, grapes, celery and walnuts in a yogurt-mustard dressing.
+- 75 g walnut | 75g walnuts
+- 250 g romaine | 1 small romaine lettuce, finely shredded
+- 200 g shrimp | 200g cooked, peeled king prawns, deveined if necessary
+- 100 g celery | 1 celery heart, chopped
+- 1 each apple | 1 eating apple e.g. Granny Smith, cored and cut into 1cm pieces
+- 100 g grape | 100g seedless green grapes, washed and halved
+- 100 g greek yogurt | 100g Greek yoghurt
+- 1.5 tsp dijon mustard | 1½ tsp Dijon mustard
+- 1 tsp apple cider vinegar | 1 tsp cider vinegar
+- 0.5 each lemon | Juice of ½ lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/apple-pie-spiced-porridge/
+servings: 2
+minutes: 25
+meal: breakfast
+desc: Warm oat porridge cooked with apple, dates and apple-pie spices.
+- 150 g oats | 150g jumbo rolled oats
+- 4 each date | 4 dates, stoned and finely chopped
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.1 tsp nutmeg | Pinch of freshly grated nutmeg
+- 0.1 tsp allspice | Pinch of ground allspice
+- 2 each apple | 2 eating apples, cored and cut into chunks
+- 400 ml milk | 400ml semi-skimmed milk, plus extra for serving
+- 0.1 tsp salt | Sea salt
+
+### https://www.gordonramsay.com/gr/recipes/carrot-cake-macaroons/
+servings: 18
+minutes: 30
+meal: dessert,snack
+desc: Coconut macaroons flavored like carrot cake, with grated carrot, walnuts and warm spices.
+- 200 g coconut | 200g unsweetened desiccated coconut
+- 1.5 tsp cinnamon | 1½ tsp ground cinnamon
+- 1 tsp ground ginger | 1 tsp ground ginger
+- 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
+- 50 g walnut | 50g walnuts, chopped
+- 1 each carrot | 1 large carrot, grated
+- 75 g sugar | 75g golden caster sugar
+- 4 each egg white | 4 egg whites
+- 0.1 tsp salt | Pinch of salt
+
+### https://www.gordonramsay.com/gr/recipes/frozen-berry-breakfast-bowl/
+servings: 2
+minutes: 5
+meal: breakfast
+desc: A thick soft-serve bowl of blended frozen berries, banana and acai, topped with fresh blueberries and granola.
+- 6 tbsp acai juice | 6 tbsp acai juice or 4 tbsp acai powder
+- 300 g mixed berry | 300g frozen berries, such as blueberries, raspberries, strawberries or mixed berries
+- 5 each banana | 4 bananas, peeled, broken into pieces and frozen for at least 2 hours; 1 fresh banana
+- 100 g granola | 4 small handfuls of granola
+- 80 g blueberry | 2 handfuls of fresh blueberries
+
+### https://www.gordonramsay.com/gr/recipes/grilled-salmon-with-garlic-mushroom-and-lentil-salad/
+servings: 4
+minutes: 30
+meal: lunch,dinner
+desc: Grilled wild salmon over warm Puy lentils and garlic mushrooms with arugula and a honey-mustard dressing.
+- 200 g lentil | 200g Puy lentils
+- 0.5 g bay leaf | 1 bay leaf
+- 1 g thyme | 2 thyme sprigs
+- 800 ml vegetable stock | 800ml vegetable stock (or water)
+- 2 tbsp olive oil | 1 tbsp olive oil; 1 tbsp extra virgin olive oil
+- 200 g mushroom | 200g chestnut mushrooms, cut into eighths
+- 200 g portobello | 200g large flat or Portobello mushrooms, sliced
+- 3 clove garlic | 2 garlic cloves, peeled and finely chopped; 1 garlic clove, peeled and crushed
+- 400 g salmon | 4 x 100g wild salmon fillets
+- 100 g arugula | 100g rocket leaves
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 2 tbsp white wine vinegar | 2 tbsp white wine vinegar
+- 1 tsp mustard | 1 tsp wholegrain mustard
+- 1 tsp honey | 1 tsp runny honey
+
+### https://www.gordonramsay.com/gr/recipes/gold-medal-biscuits/
+servings: 12
+minutes: 87
+meal: dessert,snack
+desc: Buttery vanilla shortbread cookies cut into medals and decorated with icing and edible gold.
+- 225 g butter | 225g soft butter
+- 170 g sugar | 170g caster sugar
+- 1 each egg | 1 egg
+- 350 g flour | 350g plain flour, plus extra for dusting
+- 100 g powdered sugar | 100g icing sugar
+- 1 tsp vanilla extract | 1 vanilla pod, seeds scraped out (see dad's tip)
+- 1 tbsp milk | A little whole milk, if needed
+
+### https://www.gordonramsay.com/gr/recipes/peanut-butter-and-raspberry-jam-pancakes/
+servings: 4
+minutes: 25
+meal: breakfast
+desc: Thin flourless pancakes made from peanut butter, eggs and raspberry chia jam, served with sliced banana.
+- 250 g peanut butter | 250g peanut butter, smooth or crunchy
+- 5 each egg | 5 eggs
+- 4 tbsp yogurt | 4 tbsp natural yoghurt
+- 3 tbsp raspberry jam | 3 tbsp Raspberry Chia Seed Jam, plus extra for serving
+- 1 tbsp canola oil | 1 tbsp rapeseed oil, for frying
+- 4 each banana | 4 bananas, peeled and sliced
+
+### https://www.gordonramsay.com/gr/recipes/spring-green-wraps/
+servings: 4
+minutes: 20
+meal: lunch
+desc: Spring green leaves wrapped around hummus, carrot, red cabbage, avocado and cress, with a tahini dipping sauce.
+- 240 g collard greens | 8 large, outer spring green leaves
+- 200 g hummus | 200g houmous
+- 2 each carrot | 2 carrots, grated
+- 150 g red cabbage | ¼ small red cabbage, very finely shredded
+- 1 each avocado | 1 ripe avocado, peeled, stoned and sliced
+- 15 g watercress | 1 punnet of salad cress, snipped
+- 4 tbsp tahini | 4 tbsp tahini
+- 1 tbsp soy sauce | 1 tbsp soy sauce
+- 2 tsp maple syrup | 2 tsp maple syrup or runny honey
+- 1 each lime | Juice of 1 lime
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/crispy-roast-duck-with-chinese-pancakes/
+servings: 4
+minutes: 255
+meal: dinner
+desc: Five-spice roast duck shredded and served with warm Chinese pancakes, spring onions and a black bean dipping sauce.
+- 900 g duck | 1 duck (meat estimated at 40% of a whole bird)
+- 2 tbsp five-spice | 4 tbsp Chinese five-spice powder (mostly a rub)
+- 1 g star anise | 4 star anise
+- 4 clove garlic | 2 garlic cloves, bashed; 2 garlic cloves, peeled and chopped
+- 20 g ginger | 4cm piece of fresh root ginger, peeled and roughly sliced
+- 4 each scallion | 4 spring onions, trimmed and cut in half
+- 200 g flour | 20 Chinese pancakes
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 1 tbsp vegetable oil | Groundnut oil, for frying
+- 3.5 tbsp black bean sauce | 3–4 tbsp black bean sauce
+- 2 tsp rice vinegar | 2 tsp rice vinegar
+- 1.5 tbsp soy sauce | 1–2 tbsp soy sauce
+- 0.75 tbsp honey | ½ –1 tbsp runny honey
+
+### https://www.gordonramsay.com/gr/recipes/beef-wellington/
+servings: 4
+minutes: 180
+meal: dinner
+desc: Seared beef fillets wrapped in mushroom duxelles, Parma ham and puff pastry, with a red wine sauce.
+- 800 g beef tenderloin | 2 x 400g beef fillets
+- 3 tbsp olive oil | Olive oil, for frying; 2 tbsp olive oil
+- 500 g mushroom | 500g mixture of wild mushrooms, cleaned
+- 1 g thyme | 1 thyme sprig, leaves only; 1 thyme sprig
+- 500 g puff pastry | 500g puff pastry
+- 120 g prosciutto | 8 slices of Parma ham
+- 2 each egg yolk | 2 egg yolks, beaten with 1 tbsp water and a pinch of salt
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 100 g beef chuck | 200g beef trimmings (for the sauce; mostly strained out)
+- 4 each shallot | 4 large shallots, peeled and sliced
+- 0.5 g black pepper | 12 black peppercorns
+- 0.5 g bay leaf | 1 bay leaf
+- 1 tbsp red wine vinegar | Splash of red wine vinegar
+- 375 ml red wine | 1 x 750ml bottle red wine (reduced; counted at half)
+- 750 ml beef stock | 750ml beef stock
+
+### https://www.gordonramsay.com/gr/recipes/teriyaki-salmon/
+servings: 4
+minutes: 27
+meal: dinner
+desc: Salmon fillets marinated in soy, maple syrup and mirin, then pan-seared until sticky and glazed.
+- 5 g ginger | 2cm piece of fresh root ginger, finely sliced
+- 2 clove garlic | 2 garlic cloves, peeled and finely sliced
+- 3 tbsp soy sauce | 3 tbsp soy sauce
+- 2 tbsp maple syrup | 2 tbsp maple syrup
+- 1 tbsp mirin | 1 tbsp mirin (rice wine)
+- 1 tbsp olive oil | Olive oil
+- 500 g salmon | 4 salmon fillets (about 500g in total)
+- 0.25 tsp salt | Sea salt and freshly ground pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground pepper
+
+### https://www.gordonramsay.com/gr/recipes/honey-glazed-ham/
+servings: 12
+minutes: 249
+meal: dinner
+desc: A gammon joint poached with vegetables and spices, then roasted under a honey, Madeira and clove glaze.
+- 3000 g ham | 3kg unsmoked boneless gammon joint
+- 4 each carrot | 4 medium carrots, peeled and roughly chopped (poaching; mostly discarded)
+- 1 each leek | 1 leek, cleaned and roughly chopped
+- 1 each onion | 1 onion, peeled and roughly chopped
+- 1 tsp black pepper | 1 tsp black peppercorns, lightly crushed
+- 1 tsp coriander seed | 1 tsp coriander seeds, lightly crushed
+- 1 tsp cinnamon | 1 cinnamon stick, broken in half
+- 0.5 g bay leaf | 3 bay leaves
+- 1 tsp clove | handful of cloves
+- 100 g brown sugar | 100g demerara sugar
+- 50 ml madeira | 50ml Madeira
+- 25 ml sherry vinegar | 25ml sherry vinegar
+- 125 g honey | 125g honey
+
+### https://www.gordonramsay.com/gr/recipes/turkey-gravy-with-cider-and-walnuts/
+servings: 8
+minutes: 60
+meal: side
+desc: A Christmas gravy built from the roast turkey juices, dry cider and stock, finished with toasted walnuts.
+- 50 g bacon | Bacon, onions, lemon and trimmings from the roast turkey
+- 1 each onion | Bacon, onions, lemon and trimmings from the roast turkey
+- 0.25 each lemon | Bacon, onions, lemon and trimmings from the roast turkey
+- 1 g rosemary | 3 rosemary sprigs
+- 3 each tomato | 3 tomatoes, chopped
+- 500 ml cider | 1 litre good-quality dry cider (reduced; counted at half)
+- 600 ml chicken stock | 600ml good-quality chicken stock
+- 2 tbsp walnut | 2 tbsp walnut pieces, toasted
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/christmas-bombe/
+servings: 8
+minutes: 90
+meal: dessert
+desc: A frozen bombe of cherries, stem ginger, glacé fruit and pistachios folded into cream and meringue, wrapped in chocolate Swiss roll.
+- 400 g swiss roll | 400g good-quality chocolate Swiss roll (jumbo size)
+- 390 g cherry | 390g jar cherries in kirsch-flavoured syrup
+- 180 g sugar | 180g caster sugar
+- 2 each egg white | 2 large egg whites
+- 300 ml heavy cream | 300ml double cream
+- 50 g ginger | 50g preserved stem ginger in syrup, chopped, plus 1 tbsp syrup from the jar
+- 1 tbsp honey | 1 tbsp ginger syrup from the jar
+- 1 tbsp orange liqueur | 1 tbsp Grand Marnier or Cointreau
+- 50 g raisin | 50g chopped mixed glacé fruit
+- 30 g chestnut | 30g marron glacé (optional), chopped
+- 30 g pistachio | 30g shelled pistachio nuts, toasted and roughly chopped
+
+### https://www.gordonramsay.com/gr/recipes/roast-beef-carpaccio-with-truffle-dressing/
+servings: 4
+minutes: 155
+meal: dinner
+desc: Chilled, thinly sliced seared rib eye over a mushroom and truffle crème fraîche, with frisée and chives.
+- 600 g ribeye | 600g beef rib eye
+- 1 tbsp vegetable oil | Drizzle of vegetable oil
+- 50 g frisee | 50g frisee lettuce
+- 2 tbsp chives | 2 tbsp snipped fresh chives
+- 100 g beet | 2 small cooked beetroot, thinly sliced, to serve (optional)
+- 10 g butter | 10g butter
+- 20 g mushroom | 20g trompette mushrooms (or use chestnut mushrooms), roughly chopped
+- 100 g creme fraiche | 100g crème fraîche
+- 2 tbsp olive oil | 2 tbsp olive oil
+- 1 tsp truffle oil | 1 tsp truffle oil
+- 1 tsp sherry vinegar | 1 tsp sherry vinegar
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/magic-chocolate-wands/
+servings: 8
+minutes: 95
+meal: dessert,snack
+desc: Orange-scented bread dough twisted into wands, then dipped in milk and white chocolate.
+- 7 g yeast | 1 x 7g sachet of dried yeast
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 1 each orange | 1 large orange
+- 250 g flour | 250g plain flour, plus extra for dusting
+- 1 tsp vegetable oil | Vegetable or sunflower oil, for greasing the bowl
+- 2 tbsp milk | 2 tbsp milk
+- 0.5 tsp salt | 1 tsp sea salt flakes (optional)
+- 200 g milk chocolate | 200g milk chocolate
+- 70 g white chocolate | 70g white chocolate
+
+### https://www.gordonramsay.com/gr/recipes/macaroni-and-cauliflower-bake-with-three-cheeses/
+servings: 4
+minutes: 45
+meal: dinner
+desc: Baked macaroni and cauliflower in a three-cheese mustard sauce with a crisp thyme breadcrumb top.
+- 300 g cauliflower | 300g cauliflower florets
+- 300 g macaroni | 300g dried macaroni
+- 70 g butter | 60g butter, plus a few extra knobs
+- 4 tbsp flour | 4 tbsp plain flour
+- 2 tsp mustard powder | 2 tsp English mustard powder
+- 600 ml milk | 600ml whole milk
+- 0.1 tsp cayenne | Pinch of cayenne pepper
+- 0.25 tsp salt | Sea salt, to taste
+- 100 g cheddar | 100g mature Cheddar cheese, grated
+- 100 g lancashire cheese | 100g Lancashire cheese, crumbled
+- 100 g cheshire cheese | 100g Cheshire cheese, crumbled
+- 3 tbsp breadcrumb | 3 tbsp fresh white breadcrumbs
+- 1 tbsp thyme | 1 tbsp thyme leaves
+
+### https://www.gordonramsay.com/gr/recipes/beef-empanadas/
+servings: 18
+minutes: 60
+meal: snack,dinner
+desc: Puff pastry empanadas filled with spiced beef, green olives and egg, served with a herby chimichurri.
+- 750 g puff pastry | 2 x 375g packets all-butter puff pastry
+- 6 tbsp olive oil | Olive oil, for frying; 5 tbsp olive oil
+- 1 each onion | 1 onion, peeled and finely diced
+- 5 clove garlic | 2 garlic cloves, peeled and finely chopped; 3 garlic cloves, peeled
+- 0.1 tsp cumin | Pinch of ground cumin
+- 0.1 tsp cinnamon | Pinch of ground cinnamon
+- 0.5 tsp paprika | ½ tsp paprika
+- 300 g ground beef | 300g minced beef
+- 4 tbsp olive | 4 tbsp pitted green olives, chopped
+- 2 tsp oregano | 1 tsp dried oregano; 1 tbsp chopped fresh oregano leaves, or 1 tsp dried oregano
+- 1.5 tsp red pepper flakes | ½ tsp dried chilli flakes; 1 tsp dried chilli flakes, to taste
+- 0.1 tsp sugar | Pinch of sugar
+- 3 each egg | 2 hardboiled eggs, finely chopped; 1 large egg, beaten
+- 30 g parsley | Bunch of flat leaf parsley
+- 1 tbsp red wine vinegar | 1 tbsp red wine vinegar
+- 1 tbsp lemon juice | 1 tbsp lemon juice
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/cranberry-mince-pies/
+servings: 24
+minutes: 105
+meal: dessert,snack
+desc: Orange-scented shortcrust mince pies with a cranberry-studded mincemeat filling.
+- 250 g flour | 250g plain flour, plus extra to dust
+- 25 g powdered sugar | 25g icing sugar
+- 125 g butter | 125g chilled unsalted butter, diced finely
+- 1 each orange | grated zest of 1 orange
+- 1 each egg | 1 medium egg, lightly beaten
+- 1 each egg yolk | 1 egg yolk, beaten with 1 tsp water (eggwash), to glaze
+- 400 g mincemeat | 400g jar good-quality mincemeat (or use home-made, see below)
+- 150 g dried cranberry | 150g dried cranberries
+
+### https://www.gordonramsay.com/gr/recipes/mozzarella-and-rosemary-pizza/
+servings: 4
+minutes: 120
+meal: dinner
+desc: Homemade pan pizza topped with passata, mozzarella and rosemary, finished under the grill.
+- 14 g yeast | 2 x 7g sachets dried yeast
+- 1 tbsp sugar | 1 tbsp golden caster sugar
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 500 g bread flour | 500g strong bread flour or Italian '00' flour
+- 1 tbsp salt | 1 tbsp fine sea salt
+- 8 tbsp passata | 8 tbsp tomato passata
+- 250 g mozzarella | 2 balls of mozzarella cheese
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 1 g rosemary | 2 rosemary sprigs
+
+### https://www.gordonramsay.com/gr/recipes/apricot-and-frangipane-tart/
+servings: 9
+minutes: 90
+meal: dessert,snack
+desc: A sweet shortcrust tart filled with almond frangipane, topped with apricot halves and an apricot jam glaze.
+- 500 g shortcrust pastry | 500g sweet shortcrust pastry
+- 25 g flour | 25g plain flour
+- 4 each apricot | 4 large, or 6 small, apricots, halved and stoned
+- 3.5 tbsp apricot jam | 3–4 tablespoons apricot jam
+- 125 g butter | Butter, for greasing; 125g unsalted butter, softened to room temperature
+- 125 g sugar | 125g caster sugar
+- 125 g ground almond | 125g ground almonds
+- 1 each egg | 1 large free-range egg, beaten
+
+### https://www.gordonramsay.com/gr/recipes/griddled-pineapple-with-spiced-caramel/
+servings: 2
+minutes: 20
+meal: dessert
+desc: Griddled pineapple wedges with a vanilla and five-spice caramel sauce.
+- 600 g pineapple | 1 ripe pineapple (edible fruit estimated)
+- 4 tbsp sugar | 4 tbsp caster sugar, plus a little extra for sprinkling
+- 1 tsp vanilla extract | 1 vanilla pod, seeds removed
+- 0.1 tsp five-spice | Pinch of Chinese five-spice powder
+- 20 g butter | 20g butter, cut in half
+- 150 ml heavy cream | 150ml double cream
+
+### https://www.gordonramsay.com/gr/recipes/beef-meatball-sandwich-with-melting-mozzarella-and-tomato-salsa/
+servings: 4
+minutes: 50
+meal: lunch
+desc: Chili-spiked beef meatballs in toasted rolls with melting mozzarella and a fresh tomato salsa.
+- 1 each onion | 1 small onion, peeled and finely diced
+- 2 clove garlic | 2 garlic cloves, peeled and finely sliced
+- 2 tbsp olive oil | Olive oil, for frying
+- 1 tsp red pepper flakes | 1 tsp dried chilli flakes
+- 500 g ground beef | 500g minced beef
+- 75 g breadcrumb | 75g fresh breadcrumbs
+- 3.5 tbsp milk | 3–4 tbsp milk
+- 4 each sub roll | 4 submarine or hot dog rolls
+- 250 g mozzarella | 2 balls of mozzarella cheese, torn
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 3 each tomato | 3 tomatoes, finely chopped
+- 0.5 each red onion | ½ red onion, peeled and finely chopped
+- 1 tbsp cilantro | 1 tbsp chopped coriander
+- 1 tsp white wine vinegar | 1 tsp white wine vinegar
+- 0.1 tsp sugar | Pinch of sugar
+
+### https://www.gordonramsay.com/gr/recipes/easy-arancini/
+servings: 6
+minutes: 90
+meal: snack,side
+desc: Wild mushroom risotto balls with a molten mozzarella center, breadcrumbed and fried until crisp.
+- 25 g porcini | 25g mixed dried wild mushrooms
+- 2 tbsp butter | Butter
+- 1 each vegetable oil | Flavourless oil, e.g. groundnut, for frying
+- 1 each onion | 1 small onion or banana shallot, peeled and finely diced
+- 1 clove garlic | 1 garlic clove, peeled and crushed
+- 250 g arborio rice | 250g risotto rice
+- 125 ml white wine | 125ml dry white wine
+- 500 ml chicken stock | 500ml vegetable or chicken stock
+- 25 g parmesan | 25g Parmesan cheese, grated
+- 125 g mozzarella | 9 mini mozzarella cheese balls or ½ a large ball
+- 1.5 each egg | 1–2 eggs, beaten
+- 50 g flour | About 100g plain flour (for coating; about half used)
+- 125 g breadcrumb | 125g panko breadcrumbs or ordinary breadcrumbs
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/home-made-gnocchi/
+servings: 4
+minutes: 95
+meal: dinner
+desc: Potato and ricotta gnocchi pan-fried until golden, then tossed with peas, thyme and lemon zest.
+- 600 g potato | 2 large floury potatoes
+- 50 g ricotta | 50g ricotta cheese
+- 90 g flour | 90g plain flour
+- 1 each egg | 1 free-range egg, beaten
+- 1 g thyme | 1 thyme sprig, leaves only / 1 thyme sprig, leaves only
+- 0.25 tsp salt | Sea salt and freshly ground white pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground white pepper; Freshly ground black pepper
+- 1 tbsp olive oil | Olive oil, for frying
+- 150 g pea | 150g peas, podded if fresh, defrosted if frozen
+- 1 tbsp butter | Butter
+- 1 each lemon | Zest of 1 lemon
+
+### https://www.gordonramsay.com/gr/recipes/chilli-beef-lettuce-wraps/
+servings: 4
+minutes: 20
+meal: dinner
+desc: Crispy spiced beef and pork mince spooned into little gem lettuce cups with a lime, soy and fish sauce dressing.
+- 200 g ground beef | 200g lean minced beef
+- 200 g ground pork | 200g minced pork
+- 2 tbsp olive oil | Olive oil, for frying; 1 tbsp olive oil
+- 2 tsp sesame oil | Toasted sesame oil, for frying; 1 tsp sesame oil
+- 2 clove garlic | 2 garlic cloves, peeled and finely chopped
+- 10 g ginger | 5cm piece of fresh root ginger, peeled and finely chopped
+- 2 each jalapeno | 1–2 red chillies, deseeded and chopped; ½ red chilli, thinly sliced
+- 4 tsp brown sugar | 1 tbsp light brown sugar; 1 tsp light brown sugar
+- 1.5 tbsp fish sauce | 1 tbsp fish sauce; 1–2 tsp fish sauce, to taste
+- 1 each lime | Zest of 1 lime, juice of ¹/³; Juice of ½ lime
+- 3 each scallion | 3 spring onions, trimmed and chopped
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 1 tbsp soy sauce | 1 tbsp soy sauce
+- 10 g cilantro | Small bunch of coriander leaves, chopped
+- 200 g lettuce | 2 little gem lettuces, separated into leaves, to serve
+
+### https://www.gordonramsay.com/gr/recipes/shawarma-spiced-chicken-wraps/
+servings: 2
+minutes: 40
+meal: dinner
+desc: Shawarma-spiced griddled chicken thighs in warm wraps with shredded cabbage, spring onion and a garlicky herb sauce.
+- 400 g chicken thigh | 4 boneless, skinless chicken thighs
+- 3 each flour tortilla | 2–4 tortilla wraps or paratha breads
+- 3 tbsp olive oil | Olive oil, for frying; Olive oil
+- 2 each scallion | 2 spring onions, trimmed and finely shredded
+- 200 g cabbage | ¼ head of pointed cabbage, finely shredded
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp ground ginger | ½ tsp ground ginger
+- 0.5 tsp coriander seed | ½ tsp ground coriander
+- 0.25 tsp cardamom | Seeds from 3 cardamom pods, ground in a mortar
+- 0.1 tsp nutmeg | Pinch of freshly grated nutmeg
+- 2 clove garlic | 2 garlic cloves, peeled
+- 0.25 each lemon | Juice of ¼ lemon
+- 15 g cilantro | Small bunch of coriander, leaves chopped
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/grilled-corn-with-chipotle-chilli-butter/
+servings: 4
+minutes: 15
+meal: side
+desc: Charred corn on the cob slathered with a smoky chipotle, cilantro and crumbled cheese butter.
+- 1 tbsp olive oil | Olive oil, for frying
+- 400 g corn | 4 whole corn on the cob, husks removed (kernels estimated)
+- 80 g butter | 80g butter, softened
+- 3 g dried chili | 1–2 dried chipotle chillies, rehydrated and finely chopped
+- 2 tbsp cilantro | 2 tbsp chopped coriander leaves
+- 40 g lancashire cheese | 4 tbsp crumbled Lancashire cheese
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/raspberry-millefeuille/
+servings: 4
+minutes: 40
+meal: dessert
+desc: Crisp baked puff pastry layered with orange-scented vanilla cream and fresh raspberries.
+- 320 g puff pastry | 320–375g ready-rolled all-butter puff pastry
+- 3 tbsp powdered sugar | 3 tbsp icing sugar, plus extra to dust
+- 2 tsp vanilla extract | Seeds from 2 vanilla pods
+- 600 ml heavy cream | 600ml double cream
+- 1 each orange | Zest of 1 orange
+- 0.5 tbsp orange liqueur | ½ tbsp orange-flavoured liqueur, e.g. Grand Marnier
+- 200 g raspberry | 200g fresh raspberries
+
+### https://www.gordonramsay.com/gr/recipes/fresh-prawn-rolls/
+servings: 6
+minutes: 40
+meal: lunch
+desc: Fresh rice paper rolls packed with king prawns, rice noodles, carrot and herbs, with a sweet-sour fish sauce dip.
+- 200 g rice noodle | 200g dried vermicelli or fine rice noodles
+- 500 g shrimp | 500g cooked king prawns, peeled, deveined and roughly chopped (see page 167)
+- 200 g lettuce | 2 baby gem lettuces, shredded
+- 6 each scallion | 4 spring onions, trimmed and chopped; 2 spring onions, trimmed and finely sliced
+- 2 each carrot | 2 large carrots, peeled and grated
+- 8 tbsp cilantro | 4 tbsp chopped coriander; 4 tbsp chopped coriander
+- 4 tbsp basil | 4 tbsp chopped Thai basil
+- 8 tbsp mint | 4 tbsp chopped mint; 4 tbsp chopped mint
+- 2 each lime | Juice of 2 limes
+- 190 g rice paper | 24–28 round rice paper sheets (16cm diameter)
+- 4 tbsp sugar | 4 tbsp caster sugar
+- 4 tbsp rice vinegar | 4 tbsp rice vinegar
+- 60 ml fish sauce | 180ml fish sauce (dipping sauce; mostly not eaten)
+- 2 each jalapeno | 2 red chillies, deseeded and finely chopped
+- 2 clove garlic | 2 garlic cloves, peeled and finely chopped
+
+### https://www.gordonramsay.com/gr/recipes/steak-sandwiches/
+servings: 4
+minutes: 60
+meal: lunch,dinner
+desc: Roast beef fillet sliced into toasted ciabatta with a spicy cherry tomato relish and mustard mayonnaise.
+- 700 g beef tenderloin | 700g fillet of beef
+- 10 clove garlic | 1 whole head of garlic, cut in half horizontally
+- 1 g thyme | 3–4 thyme sprigs
+- 2 tbsp butter | Butter
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 100 g lettuce | 1 baby gem lettuce, to serve
+- 2 tbsp olive oil | Olive oil, for frying
+- 0.5 each red onion | ½ red onion, peeled and finely chopped
+- 2 each jalapeno | 2 red chillies, deseeded and chopped
+- 250 g cherry tomato | 250g mixed red and yellow cherry tomatoes, halved
+- 1.5 tsp sherry vinegar | 1–2 tsp sherry vinegar, to taste
+- 3 g basil | Small handful of shredded basil leaves
+- 3 tbsp mayonnaise | 3 tbsp good-quality mayonnaise
+- 3 tsp mustard | 3 tsp wholegrain mustard
+- 360 g ciabatta | 12 slices of ciabatta, about 1.5cm thick
+
+### https://www.gordonramsay.com/gr/recipes/sea-bass-with-fennel-lemon-and-capers/
+servings: 4
+minutes: 20
+meal: dinner
+desc: Whole sea bass baked in foil parcels with fennel, lemon, capers, dill, butter and white wine.
+- 625 g sea bass | 2 sea bass, 1.25kg in total (or use 4 small ones, about 300g each), scaled and cleaned (edible fillet estimated at half)
+- 400 g fennel | 2 small fennel bulbs, fronds reserved
+- 3 tbsp caper | 3 tbsp small capers, drained and rinsed
+- 1 each lemon | 1 lemon, sliced
+- 2 g dill | 2 dill sprigs
+- 25 g butter | 25g butter
+- 1 tbsp olive oil | Olive oil
+- 100 ml white wine | 100ml white wine
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/bacon-pea-and-goats-cheese-frittata/
+servings: 4
+minutes: 20
+meal: breakfast,lunch
+desc: A frittata packed with crispy smoked bacon, peas, red pepper, basil and goat cheese.
+- 1 tbsp olive oil | Olive oil, for frying
+- 8 each bacon | 8 rashers of smoked streaky bacon, chopped into bite-sized pieces
+- 1 each red bell pepper | 1 red pepper, deseeded and sliced
+- 3 each scallion | 3 spring onions, trimmed and sliced diagonally
+- 150 g pea | 150g frozen peas
+- 5 g basil | Handful of basil, leaves roughly chopped
+- 120 g goat cheese | 2 goat’s cheese crottins (about 120g in total)
+- 8 each egg | 8 eggs, beaten
+- 3.5 tbsp parmesan | 3–4 tbsp grated Parmesan cheese
+- 0.25 tsp black pepper | Freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/grilled-seafood-with-sweet-pepper-sauce/
+servings: 4
+minutes: 40
+meal: dinner
+desc: Charred squid and king prawns with a smoky roasted red pepper, tomato and almond sauce.
+- 400 g squid | 4 medium to large squid, prepared and cleaned
+- 200 g shrimp | 12 king prawns, shell on (peeled weight estimated)
+- 2 tbsp parsley | 2 tbsp chopped parsley, to garnish
+- 2 each red bell pepper | 2 red peppers
+- 40 g sourdough | 1 thick slice of ciabatta or farmhouse white bread, crusts removed, torn into chunks
+- 4 tbsp olive oil | Olive oil
+- 3 clove garlic | 3 garlic cloves, peeled and roughly chopped
+- 3 each tomato | 3 ripe tomatoes, e.g. plum, on the vine
+- 1 tsp smoked paprika | 1 tsp smoked paprika
+- 1 tsp red pepper flakes | 1 tsp dried chilli flakes
+- 60 g almond | 60g blanched almonds, toasted and roughly chopped
+- 0.5 each lemon | Juice of ½ lemon
+- 1 tbsp sherry vinegar | 1–2 tbsp sherry vinegar
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/slow-cooked-fiery-lamb/
+servings: 4
+minutes: 210
+meal: dinner
+desc: Lamb shanks rubbed with smoked paprika, chili and cumin, then braised slowly in red wine and stock.
+- 800 g lamb | 4 lamb shanks (meat estimated at half the weight)
+- 3 tbsp olive oil | Olive oil, for frying; Olive oil
+- 2 each carrot | 2 carrots, peeled and sliced
+- 1 each onion | 1 onion, peeled and thickly sliced
+- 0.5 g bay leaf | 2 bay leaves
+- 375 ml red wine | 1 x 750ml bottle red wine (reduced; counted at half)
+- 500 ml chicken stock | 500ml chicken stock
+- 5 g mint | Small handful of mint leaves, to garnish
+- 2 each jalapeno | 1–2 green chillies, deseeded and sliced, to taste; 1–2 red chillies, deseeded and sliced, to taste
+- 2 tsp smoked paprika | 2 tsp smoked paprika
+- 2 tsp oregano | 2 tsp dried oregano
+- 1 tsp cumin | 1 tsp cumin seeds
+- 1 tsp cinnamon | 2 cinnamon sticks, snapped in half
+- 3 clove garlic | 3 garlic cloves, peeled, roughly chopped and crushed
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/coconut-pancakes-with-mango-slices-and-lime-syrup/
+servings: 6
+minutes: 45
+meal: breakfast
+desc: Coconut pancakes topped with sliced mango and a sharp lime syrup.
+- 100 g coconut | 100g unsweetened desiccated coconut
+- 100 g flour | 100g plain flour
+- 1.5 tsp baking powder | 1½ tsp baking powder
+- 1 each egg | 1 egg, beaten
+- 250 ml coconut milk | 250ml coconut milk (shake the tin before measuring to distribute the solids evenly)
+- 1 tbsp honey | 1 tbsp runny honey
+- 1 tbsp vegetable oil | Oil, for frying
+- 1 each mango | 1 ripe mango
+- 150 g sugar | 150g caster sugar
+- 4 each lime | Juice of 4 limes, finely grated zest of 1
+
+### https://www.gordonramsay.com/gr/recipes/halloumi-courgette-and-herb-cakes/
+servings: 4
+minutes: 55
+meal: lunch,dinner
+desc: Crisp halloumi, zucchini and carrot patties with fresh herbs and a ginger-chili dressing.
+- 2 each carrot | 2 carrots, peeled and grated
+- 1 each zucchini | 1 courgette, grated
+- 500 g halloumi | 500g halloumi cheese, grated
+- 3 each scallion | 2–4 spring onions, trimmed and finely chopped
+- 2 tbsp cilantro | 2 tbsp chopped coriander leaves
+- 2 tbsp mint | 2 tbsp chopped mint leaves
+- 2 each egg | 2 free-range eggs, lightly beaten
+- 3 tbsp breadcrumb | 2–4 tbsp breadcrumbs
+- 4 tbsp olive oil | Olive oil, for frying; 2–3 tbsp olive oil
+- 0.25 tsp salt | Sea salt and freshly ground black pepper; Pinch of salt
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 1 each jalapeno | 1 red chilli, finely sliced on the diagonal
+- 10 g ginger | 2 cm piece of fresh root ginger, peeled and finely diced
+- 2 tsp sugar | 2 tsp caster sugar
+- 2.5 tbsp rice vinegar | 2–3 tbsp rice wine vinegar
+
+### https://www.gordonramsay.com/gr/recipes/indulgent-mini-chocolate-tarts-with-peanut-brittle/
+servings: 10
+minutes: 120
+meal: dessert
+desc: Mini shortcrust tarts filled with dark chocolate ganache and topped with salted peanut brittle.
+- 270 g sugar | 90g caster sugar; 150g caster sugar; 2 tbsp caster sugar (optional)
+- 185 g butter | 125g butter; 60g butter, cubed
+- 1 each egg | 1 egg
+- 250 g flour | 250g plain flour, plus extra for dusting
+- 400 g dark chocolate | 400g plain chocolate, broken up
+- 8 tbsp heavy cream | 8 tbsp double cream
+- 100 g peanut | 100g salted peanuts, roughly chopped
