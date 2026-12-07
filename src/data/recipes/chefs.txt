@@ -454,6 +454,63 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/picklebrine
 - 1 tbsp garlic-powder | 1 tablespoon garlic powder
 - 2 tbsp vegetable-oil | Neutral frying oil, such as peanut or canola
 
+## gordon-ramsay-melted-brie-toast-with-macerated-berries | Melted Brie Toast with Macerated Berries | 2 | 95 | breakfast | | Warm brie on buttery toast topped with lemony macerated berries.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/brietoastwithberries/
+- 3 cup strawberries | 3 cups mixed berries, divided
+- 50 g sugar | ¼ cup (50g) sugar
+- 0.5 each lemon | Zest of ½ lemon
+- 1 tbsp lemon | 1 tablespoon lemon juice (Meyer if you can find)
+- 120 g sourdough | 2 thick slices sourdough or country bread, toasted in a pan with butter
+- 100 g brie | Brie (quantity not stated; estimated)
+
+## gordon-ramsay-4th-of-july-festive-summer-berry-trifle | 4th of July Festive Summer Berry Trifle | 10 | 45 | dessert | | A layered trifle of macerated summer berries, pound cake and cream cheese whipped cream.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/4thofjulytrifle/
+- 3 cup blueberries | 3 cups blueberries, divided
+- 3 cup blackberries | 3 cups blackberries, divided
+- 3 cup strawberries | 3 cups strawberries
+- 3 cup raspberries | 3 cups raspberries
+- 0.25 cup sugar | ¼ cup sugar
+- 1 each orange | 1 large orange
+- 227 g cream-cheese | 8 ounces cream cheese, softened
+- 1 cup heavy-cream | 1 cup heavy cream
+- 0.25 tsp salt | Pinch of salt
+- 1 tsp vanilla | 1 teaspoon vanilla extract
+- 2 tbsp powdered-sugar | Powdered sugar, if desired
+- 624 g flour | 2, 11-ounce pound cakes, cut into 1” chunks
+
+## gordon-ramsay-smoky-mountain-breakfast-from-scrambled | Smoky Mountain Breakfast from Scrambled | 2 | 30 | breakfast | | A skillet breakfast of split biscuit, fried eggs, smoky bacon and buttery chanterelles.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/smoky-mountain-breakfast-from-scrambled/
+- 1 each english-muffins | 1 fresh American flaky biscuit, sliced in half lengthwise
+- 1 tsp dijon | Sweet or spicy mustard (not the yellow kind)
+- 0.25 tsp chili-flakes | Chili flakes
+- 1 tbsp olive-oil | Olive oil
+- 120 g bacon | 4 slices bacon
+- 60 g chanterelles | 2 large chanterelle mushrooms, thickly sliced
+- 1 each shallots | 1 shallot, thinly sliced
+- 2 clove garlic | 2 cloves garlic, sliced
+- 2 tbsp butter | Unsalted butter
+- 2 each eggs | 2 eggs
+- 1 tbsp sake | Apple moonshine (substitute apple brandy)
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+
+## gordon-ramsay-puerto-rican-crispy-rice-from-scrambled | Puerto Rican Crispy Rice from Scrambled | 2 | 40 | breakfast | | Crispy pegao rice with leftover chicken and chorizo, topped with a soft egg and cilantro.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/puertoricanpegao/
+- 300 g chicken-thigh | 2 legs leftover cooked chicken
+- 2 tbsp olive-oil | Olive oil
+- 1 each onions | 1 yellow onion, sliced
+- 3 clove garlic | 3 cloves garlic, sliced, separated
+- 100 g chorizo | Puerto Rican chorizo (or other raw spicy sausage), casing removed
+- 0.25 tsp salt | Kosher salt
+- 130 g rice | 2 cups leftover arroz con gandules (Puerto Rican rice and beans; counted as dry rice)
+- 1 each chiles | 1 Puerto Rican Yellow pepper (substitute any hot pepper), diced small
+- 2 tbsp butter | Unsalted butter
+- 2 each eggs | 2 eggs
+- 0.5 cup cilantro | ½ cup chopped cilantro
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

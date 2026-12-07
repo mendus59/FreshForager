@@ -505,3 +505,68 @@ desc: Pickle-brined, buttermilk-soaked fried chicken with hot honey butter and a
 - 1 tbsp onion powder | 1 tablespoon onion powder
 - 1 tbsp garlic powder | 1 tablespoon garlic powder
 - 1 each vegetable oil | Neutral frying oil, such as peanut or canola
+
+### https://www.gordonramsay.com/gr/recipes/brietoastwithberries/
+servings: 2
+minutes: 95
+meal: breakfast
+desc: Warm brie on buttery toast topped with lemony macerated berries.
+- 3 cup strawberry | 3 cups mixed berries, divided
+- 50 g sugar | ¼ cup (50g) sugar
+- 0.5 each lemon | Zest of ½ lemon
+- 1 tbsp lemon juice | 1 tablespoon lemon juice (Meyer if you can find)
+- 120 g sourdough | 2 thick slices sourdough or country bread, toasted in a pan with butter
+- 100 g brie | Brie (quantity not stated; estimated)
+
+### https://www.gordonramsay.com/gr/recipes/4thofjulytrifle/
+servings: 10
+minutes: 45
+meal: dessert
+desc: A layered trifle of macerated summer berries, pound cake and cream cheese whipped cream.
+- 3 cup blueberry | 3 cups blueberries, divided
+- 3 cup blackberry | 3 cups blackberries, divided
+- 3 cup strawberry | 3 cups strawberries
+- 3 cup raspberry | 3 cups raspberries
+- 0.25 cup sugar | ¼ cup sugar
+- 1 each orange | 1 large orange
+- 227 g cream cheese | 8 ounces cream cheese, softened
+- 1 cup heavy cream | 1 cup heavy cream
+- 0.25 tsp salt | Pinch of salt
+- 1 tsp vanilla extract | 1 teaspoon vanilla extract
+- 2 tbsp powdered sugar | Powdered sugar, if desired
+- 624 g pound cake | 2, 11-ounce pound cakes, cut into 1” chunks
+
+### https://www.gordonramsay.com/gr/recipes/smoky-mountain-breakfast-from-scrambled/
+servings: 2
+minutes: 30
+meal: breakfast
+desc: A skillet breakfast of split biscuit, fried eggs, smoky bacon and buttery chanterelles.
+- 1 each biscuit | 1 fresh American flaky biscuit, sliced in half lengthwise
+- 1 tsp dijon mustard | Sweet or spicy mustard (not the yellow kind)
+- 0.25 tsp chili flake | Chili flakes
+- 1 tbsp olive oil | Olive oil
+- 120 g bacon | 4 slices bacon
+- 60 g chanterelle | 2 large chanterelle mushrooms, thickly sliced
+- 1 each shallot | 1 shallot, thinly sliced
+- 2 clove garlic | 2 cloves garlic, sliced
+- 2 tbsp butter | Unsalted butter
+- 2 each egg | 2 eggs
+- 1 tbsp brandy | Apple moonshine (substitute apple brandy)
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+
+### https://www.gordonramsay.com/gr/recipes/puertoricanpegao/
+servings: 2
+minutes: 40
+meal: breakfast
+desc: Crispy pegao rice with leftover chicken and chorizo, topped with a soft egg and cilantro.
+- 300 g chicken thigh | 2 legs leftover cooked chicken
+- 2 tbsp olive oil | Olive oil
+- 1 each onion | 1 yellow onion, sliced
+- 3 clove garlic | 3 cloves garlic, sliced, separated
+- 100 g chorizo | Puerto Rican chorizo (or other raw spicy sausage), casing removed
+- 0.25 tsp salt | Kosher salt
+- 130 g rice | 2 cups leftover arroz con gandules (Puerto Rican rice and beans; counted as dry rice)
+- 1 each chiles | 1 Puerto Rican Yellow pepper (substitute any hot pepper), diced small
+- 2 tbsp butter | Unsalted butter
+- 2 each egg | 2 eggs
+- 0.5 cup cilantro | ½ cup chopped cilantro
