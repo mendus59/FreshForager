@@ -939,3 +939,72 @@ desc: Pan-fried pollock with a creamy mushroom velouté, sautéed wild mushrooms
 - 0.25 tsp black pepper | Sea salt and freshly ground black pepper
 - 400 g wild mushroom | 400g wild mushrooms, sliced
 - 2 tbsp parsley | 2 tbsp freshly chopped flat-leaf parsley
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-parsnip-and-horseradish-crumble
+servings: 4
+minutes: 65
+meal: side,dinner
+desc: Roast parsnips, squash and celeriac under a horseradish white sauce and a cheesy oat crumble.
+- 2 tbsp olive oil | Olive oil
+- 600 g butternut squash | ½ large butternut squash, peeled and cut into chunks
+- 500 g celeriac | 1 small celeriac, peeled and cut into chunks
+- 500 g parsnip | 12 baby parsnips, peeled and topped and tailed
+- 6 clove garlic | 6 cloves of garlic, skin on
+- 10 g thyme | Bunch of Thyme; ½ bunch of thyme; 2 tbsp thyme leaves
+- 4 tbsp honey | 4 Tbsp Honey
+- 5 g sage | Small handful of sage leaves
+- 600 ml milk | 600ml milk
+- 1 g bay leaf | 2 bay leaves
+- 1 g clove | 10 cloves (infused)
+- 100 g butter | 50g butter; 50g soft butter, diced
+- 50 g flour | 50g plain flour
+- 3 tbsp horseradish | 3 tbsp horseradish sauce
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 75 g whole wheat flour | 75g wholemeal flour
+- 30 g rolled oat | 30g rolled oats
+- 50 g cheddar | 50g grated cheddar cheese
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-chocolate-mousse
+servings: 4
+minutes: 140
+meal: dessert
+desc: A light, airy dark chocolate mousse finished with grated chocolate and gold leaf.
+- 250 ml heavy cream | 250ml double cream
+- 1 tbsp honey | 1 tbsp runny honey
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 120 g dark chocolate | 120g dark chocolate, broken into small pieces
+- 2 each egg | 2 eggs, separated
+- 20 g sugar | 20g caster sugar
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-pork-belly-with-caramelised-pears-and-onion-and-pear-sauce
+servings: 12
+minutes: 235
+meal: dinner
+desc: Slow-roasted pork belly with crisp crackling, caramelised pears and a sweet pear and onion sauce.
+- 3000 g pork belly | 3kg boneless pork belly, skin on
+- 1 tsp nutmeg | 1 whole nutmeg (grated over the skin)
+- 1 tsp salt | 100g rock salt (for the crackling; mostly brushed off, counted at 1 tsp)
+- 10 g thyme | Bunch of thyme; Thyme sprigs
+- 6 tbsp brown sugar | 6 tbsp demerara sugar
+- 2 each onion | 2 onions, peeled and sliced
+- 6 each pear | 2 pears, peeled and sliced; 4 pears, quartered
+- 200 ml chicken stock | 200ml chicken stock
+- 6 clove garlic | 6 cloves of garlic, squashed, skin on
+- 1 g clove | Few whole cloves
+- 5 g rosemary | Rosemary sprigs
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp black pepper | Salt and pepper
+- 6 tbsp maple syrup | 6 tbsp maple syrup
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-rye-crisps
+servings: 4
+minutes: 25
+meal: snack
+desc: Thin rye bread triangles rubbed with garlic, brushed with oil and baked with thyme until crisp.
+- 250 g rye bread | ½ loaf of rye bread (square tin loaf)
+- 4 tbsp olive oil | 4 tbsp olive oil
+- 1 clove garlic | 1 x garlic clove, peeled
+- 2 g thyme | 4 sprigs of thyme
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
