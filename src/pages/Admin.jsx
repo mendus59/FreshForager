@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { REPO, WORKFLOW, getToken, gh, readFile, setToken, verifyOwner, writeFile } from '../lib/github.js'
+import { useIsAdmin } from '../lib/admin.js'
 
 const CONFIG_PATH = 'scripts/ingest/config.json'
 const NUMBER_FIELDS = [
@@ -11,9 +12,17 @@ const NUMBER_FIELDS = [
 ]
 
 // Owner-only controls for the daily recipe importer (.github/workflows/ingest-recipes.yml).
-// Access needs a GitHub token that belongs to the repository owner, so nobody else can
-// start runs or change settings even if they open this page.
+// The page shows only when the owner's Google account is signed in (lib/admin.js), and every
+// action needs a GitHub token that belongs to the repository owner, so nobody else can start
+// runs or change settings even if they open this page.
 export default function Admin() {
+  const isAdmin = useIsAdmin()
+  if (isAdmin === null) return <p className="muted">Checking access…</p>
+  if (!isAdmin) return <p>Page not found.</p>
+  return <AdminGate />
+}
+
+function AdminGate() {
   const [token, setTok] = useState(getToken())
   const [login, setLogin] = useState(null)
   const [error, setError] = useState(null)
@@ -65,6 +74,9 @@ function AdminPanel({ login, onForget }) {
   const [wf, setWf] = useState(null)
   const [runs, setRuns] = useState([])
   const [report, setReport] = useState(null)
+  const [needed, setNeeded] = useState(null)
+  const [copied, setCopied] = useState(false)
+  const [newSite, setNewSite] = useState({ name: '', url: '', sitemap: false, inline: true })
   const [history, setHistory] = useState([])
   const [config, setConfig] = useState(null)
   const [configSha, setConfigSha] = useState(null)
@@ -87,6 +99,7 @@ function AdminPanel({ login, onForget }) {
       setConfig(JSON.parse(cfg.text))
       setConfigSha(cfg.sha)
       setReport(await gh(`/repos/${REPO}/contents/scripts/ingest/reports/latest.json`, { raw: true }).then(JSON.parse).catch(() => null))
+      setNeeded(await gh(`/repos/${REPO}/contents/scripts/ingest/reports/ingredients-needed.json`, { raw: true }).then(JSON.parse).catch(() => null))
       const hist = await gh(`/repos/${REPO}/contents/scripts/ingest/reports/history.jsonl`, { raw: true }).catch(() => '')
       setHistory(hist.trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)).reverse().slice(0, 14))
     } catch (e) {
@@ -123,6 +136,36 @@ function AdminPanel({ login, onForget }) {
     const res = await writeFile(CONFIG_PATH, JSON.stringify(config, null, 2) + '\n', configSha, 'Update recipe importer settings from the Admin page')
     setConfigSha(res.content.sha)
   }, 'Settings saved. The next run uses them.')
+
+  const addSite = () => {
+    setError(null)
+    let url
+    try {
+      url = new URL(newSite.url.trim())
+    } catch {
+      setError('Enter the full address of the page that lists the recipes, starting with https://')
+      return
+    }
+    const key = url.hostname.replace(/^www\./, '').split('.').slice(0, -1).join('-').replace(/[^a-z0-9-]/gi, '').toLowerCase()
+    if (config.sites.some((s) => s.key === key)) {
+      setError(`${url.hostname} is already in the list.`)
+      return
+    }
+    const site = { key, name: newSite.name.trim() || url.hostname, enabled: true, mode: 'link', start: [url.href], sitemap: newSite.sitemap, inline: newSite.inline }
+    setConfig({ ...config, sites: [...config.sites, site] })
+    setNewSite({ name: '', url: '', sitemap: false, inline: true })
+  }
+  const removeSite = (i) => setConfig({ ...config, sites: config.sites.filter((_, j) => j !== i) })
+  const neededText = () => [
+    'FreshForager importer: ingredients to add (from reports/ingredients-needed.json)',
+    ...(needed?.unmatched || []).map((e) => `- unmatched: ${e.name} (${e.recipes} recipe${e.recipes === 1 ? '' : 's'}, e.g. ${e.examples[0]})`),
+    ...(needed?.noSeason || []).map((e) => `- no season: ${e.id} (${e.name}; USDA "${e.usda}")`),
+  ].join('\n')
+  const copyNeeded = async () => {
+    await navigator.clipboard.writeText(neededText())
+    setCopied(true)
+    setTimeout(() => setCopied(false), 2000)
+  }
 
   const setField = (k, v) => setConfig({ ...config, [k]: v })
   const setSite = (i, patch) => setConfig({ ...config, sites: config.sites.map((s, j) => (j === i ? { ...s, ...patch } : s)) })
@@ -196,6 +239,39 @@ function AdminPanel({ login, onForget }) {
         </section>
       )}
 
+      {needed && (needed.unmatched.length > 0 || needed.noSeason.length > 0) && (
+        <section className="card">
+          <div className="section-head">
+            <h2>Ingredients to add</h2>
+            <button type="button" className="button small" onClick={copyNeeded}>{copied ? 'Copied' : 'Copy list'}</button>
+          </div>
+          <p className="small">
+            The importer couldn't match these to the catalog or USDA data, or couldn't tell their season. Paste the list to
+            Claude to have them added. Recipes skipped because of them are tried again automatically once they match.
+            Updated {new Date(needed.updatedAt).toLocaleString()}.
+          </p>
+          {needed.noSeason.length > 0 && (
+            <>
+              <h3>No season</h3>
+              <ul className="small">{needed.noSeason.map((e) => <li key={e.id}>{e.name} <span className="muted">({e.usda})</span></li>)}</ul>
+            </>
+          )}
+          {needed.unmatched.length > 0 && (
+            <>
+              <h3>Not matched ({needed.unmatched.length})</h3>
+              <table className="admin-table small">
+                <thead><tr><th>Name in recipe</th><th>Recipes</th><th>Example</th></tr></thead>
+                <tbody>
+                  {needed.unmatched.slice(0, 200).map((e) => (
+                    <tr key={e.name}><td>{e.name}</td><td>{e.recipes}</td><td><a href={e.examples[0]} target="_blank" rel="noopener noreferrer">recipe</a></td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          )}
+        </section>
+      )}
+
       {history.length > 1 && (
         <section className="card">
           <h2>History</h2>
@@ -220,15 +296,43 @@ function AdminPanel({ login, onForget }) {
           </div>
           <label className="check small"><input type="checkbox" checked={config.requireSteps !== false} onChange={(e) => setField('requireSteps', e.target.checked)} /> Only recipes with written steps</label>
           <label className="check small"><input type="checkbox" checked={config.autoAddIngredients !== false} onChange={(e) => setField('autoAddIngredients', e.target.checked)} /> Add new ingredients from USDA automatically</label>
-          <h3>Sites</h3>
+          <h3>Rated recipe sites</h3>
+          <p className="tiny muted">Recipes are kept only with the rating above, and their steps are copied.</p>
           <ul className="plain">
-            {config.sites.map((s, i) => (
+            {config.sites.map((s, i) => s.mode !== 'link' && (
               <li key={s.key}>
                 <label className="check small"><input type="checkbox" checked={s.enabled !== false} onChange={(e) => setSite(i, { enabled: e.target.checked })} /> {s.name}</label>
                 {report?.sites?.[s.key] && <span className="tiny muted"> · last run: {report.sites[s.key].accepted || 0} added of {report.sites[s.key].tried} tried</span>}
               </li>
             ))}
           </ul>
+          <h3>Your recipe sources</h3>
+          <p className="tiny muted">
+            Every recipe found on these sites is added, whatever its rating, with its ingredients and a link to the source
+            for the method. Each run checks them for new recipes.
+          </p>
+          <ul className="plain">
+            {config.sites.map((s, i) => s.mode === 'link' && (
+              <li key={s.key}>
+                <label className="check small"><input type="checkbox" checked={s.enabled !== false} onChange={(e) => setSite(i, { enabled: e.target.checked })} /> {s.name}</label>
+                <span className="tiny muted"> · <a href={s.start[0]} target="_blank" rel="noopener noreferrer">{s.start[0]}</a></span>
+                <label className="check tiny"><input type="checkbox" checked={!!s.sitemap} onChange={(e) => setSite(i, { sitemap: e.target.checked })} /> whole site</label>
+                <label className="check tiny"><input type="checkbox" checked={s.inline !== false} onChange={(e) => setSite(i, { inline: e.target.checked })} /> blog-style recipes</label>
+                {report?.sites?.[s.key] && <span className="tiny muted"> · last run: {report.sites[s.key].accepted || 0} added of {report.sites[s.key].tried} tried</span>}
+                {' '}<button type="button" className="link-button tiny" onClick={() => removeSite(i)}>Remove</button>
+              </li>
+            ))}
+          </ul>
+          <div className="toolbar">
+            <input placeholder="Site name" value={newSite.name} onChange={(e) => setNewSite({ ...newSite, name: e.target.value })} aria-label="Site name" />
+            <input placeholder="https://example.com/recipes/" value={newSite.url} onChange={(e) => setNewSite({ ...newSite, url: e.target.value })} aria-label="Recipe index page" style={{ minWidth: '18em' }} />
+            <label className="check small"><input type="checkbox" checked={newSite.sitemap} onChange={(e) => setNewSite({ ...newSite, sitemap: e.target.checked })} /> Search the whole site</label>
+            <button type="button" className="button secondary" onClick={addSite} disabled={!newSite.url.trim()}>Add source</button>
+          </div>
+          <p className="tiny muted">
+            "Whole site" also reads the site's sitemap, for sites whose recipes aren't all on one index page.
+            "Blog-style recipes" reads recipes written into a post without a recipe card. Save settings to keep changes.
+          </p>
           <button type="button" className="button" onClick={saveConfig} disabled={busy}>Save settings</button>
         </section>
       )}

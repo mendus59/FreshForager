@@ -13,6 +13,10 @@ Admin page). Standard library only. For each run it:
   4. maps every ingredient line to a catalog id (mapper.py); a food the catalog does not
      know is added from USDA SR28 when a confident match exists (usda_auto.py), otherwise
      the recipe is skipped and the name is listed in the report;
+  Sites with "mode": "link" (small sites Patrick trusts, e.g. foraging blogs) are read from
+     their recipe index pages and sitemaps; any recipe found there is kept, whatever its rating,
+     and its method links to the source page instead of being copied. Recipes written inline in
+     a blog post (no schema.org data) are read from the post's ingredient lines.
   5. appends the recipe to src/data/recipes/imported/<site>.txt with a link to the source,
      and writes reports/latest.json plus a line in reports/history.jsonl.
 
@@ -32,7 +36,9 @@ import usda_auto  # noqa: E402
 
 CONFIG = os.path.join(HERE, 'config.json')
 SEEN = os.path.join(HERE, 'state', 'seen.tsv')
+UNMAPPED = os.path.join(HERE, 'state', 'unmapped.tsv')  # url <tab> ingredient names it could not match
 REPORTS = os.path.join(HERE, 'reports')
+NEEDED = os.path.join(REPORTS, 'ingredients-needed.json')  # shown on the Admin page
 OUT_DIR = os.path.join(ROOT, 'src', 'data', 'recipes', 'imported')
 UA = 'FreshForagerRecipeBot/1.0 (+https://github.com/mendus59/FreshForager)'
 
@@ -122,6 +128,23 @@ class Fetcher:
         self.robots = {}
         self.requests = 0
         self.errors = Counter()
+        self.fails = Counter()  # consecutive failures per host
+        self.blocked = set()    # hosts given up on for this run
+
+    def note(self, url, ok, why=''):
+        host = urllib.parse.urlsplit(url).netloc
+        if ok:
+            self.fails[host] = 0
+            return
+        self.fails[host] += 1
+        if self.fails[host] <= 5:
+            log(f'  ! {why} {url}')
+        if self.fails[host] >= 8 and host not in self.blocked:
+            self.blocked.add(host)
+            log(f'  ! {host}: {self.fails[host]} failures in a row ({why}); skipping it for the rest of this run')
+
+    def is_blocked(self, url):
+        return urllib.parse.urlsplit(url).netloc in self.blocked
 
     def allowed(self, url):
         host = urllib.parse.urlsplit(url).netloc
@@ -157,7 +180,7 @@ class Fetcher:
                 return self._get(url)
             except urllib.error.HTTPError as e:
                 self.errors[f'HTTP {e.code}'] += 1
-                if e.code in (403, 404, 410, 451):
+                if e.code in (401, 402, 403, 404, 410, 451) or attempt == 2:
                     raise
                 if e.code == 429:
                     time.sleep(30 * (attempt + 1))
@@ -221,6 +244,71 @@ def extract(page):
         if r:
             return r
     return None
+
+
+QTY_START = re.compile(r'^(?:\d|[½⅓⅔¼¾⅛⅜⅝⅞]|(?:a|an|one|two|three|four|five|six|half|a few|several|handful)\b)', re.I)
+UNIT_START = re.compile(r'^(?:cups?|tbsps?|tsps?|tablespoons?|teaspoons?|pinch|dash|lbs?|pounds?|oz|ounces?|grams?|g|kg|ml|cloves?|bunch(?:es)?|handful)\b', re.I)
+
+
+def page_title(page):
+    for rx in (r'<h1[^>]*class="[^"]*(?:entry|post)-title[^"]*"[^>]*>(.*?)</h1>',
+               r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', r'<h1[^>]*>(.*?)</h1>', r'<title>(.*?)</title>'):
+        m = re.search(rx, page, re.S | re.I)
+        if m and clean_text(m.group(1)):
+            return re.sub(r'\s+[|–—-]\s+[^|–—-]{2,60}$', '', clean_text(m.group(1)))  # drop " - Site name"
+    return ''
+
+
+def page_lines(page):
+    """The text lines of a blog post's body."""
+    m = re.search(r'<(?:div|section)[^>]+class="[^"]*\b(?:entry-content|post-content|article-content|post-body)\b', page, re.I)
+    if m:
+        body = page[m.start():]
+    else:
+        m = re.search(r'<article\b', page, re.I)
+        body = page[m.start():] if m else page
+    body = re.split(r'(?i)<footer\b|<aside\b|class="[^"]*\b(?:sharedaddy|jp-relatedposts|comments-area|entry-footer|post-navigation)\b', body)[0]
+    body = re.sub(r'(?is)<(script|style|noscript|figure|figcaption)\b.*?</\1>', ' ', body)
+    body = re.sub(r'(?i)<br\s*/?>|</(?:p|li|h[1-6]|div|tr|td|dd|dt)>', '\n', body)
+    return [t for t in (clean_text(x) for x in body.split('\n')) if t]
+
+
+def ingredient_like(line):
+    words = line.split()
+    if not words or len(line) > 110 or len(words) > 16:
+        return False
+    if re.search(r'[.!?]["”]?$', line) and not QTY_START.match(line):
+        return False  # a sentence, not a list item
+    return not re.match(r'(?i)(?:serves|yield|makes|prep|cook|total|step|directions|instructions|method|ingredients|for the|note)\b', line)
+
+
+def inline_recipe(page):
+    """A recipe written inline in a blog post: the longest run of ingredient-like lines
+    (most starting with a quantity) followed by method text. Returns a JSON-LD-like dict."""
+    lines = page_lines(page)
+    best, i = None, 0
+    while i < len(lines):
+        if not ingredient_like(lines[i]):
+            i += 1
+            continue
+        j, run = i, []
+        while j < len(lines):
+            if ingredient_like(lines[j]):
+                run.append(lines[j])
+            elif not (lines[j].endswith(':') and len(lines[j]) < 50):  # sub-heading such as "For the sauce:"
+                break
+            j += 1
+        qty = sum(1 for x in run if QTY_START.match(x) or UNIT_START.match(x))
+        after = lines[j:j + 12]
+        method = any(len(x) > 40 and re.search(r'[.!]$', x) for x in after)
+        if len(run) >= 4 and qty >= max(3, len(run) / 2) and method and (not best or len(run) > len(best[0])):
+            best = (run, after)
+        i = j + 1
+    if not best:
+        return None
+    text = ' '.join(lines)
+    m = re.search(r'(?i)\b(?:serves|servings?:?|yield:?|makes)\s*(?:about\s*)?(\d+)', text)
+    return {'name': page_title(page), 'recipeIngredient': best[0], 'recipeYield': m.group(1) if m else '4', 'inline': True}
 
 
 def steps_of(instr):
@@ -398,6 +486,7 @@ def load_seen():
             parts = line.rstrip('\n').split('\t')
             if len(parts) >= 2:
                 seen[parts[0]] = parts[1]
+                seen[same_page(parts[0])] = parts[1]
     return seen
 
 
@@ -416,12 +505,105 @@ def existing_recipes():
                 if line.startswith('## '):
                     parts = [p.strip() for p in line[3:].split('|')]
                     ids.add(parts[0])
-                    titles.add((fn, parts[1].lower()))
+                    titles.add((fn[:-4], parts[1].lower()))
     return ids, titles
 
 
-def candidates(cfg, fetcher, seen, only_site, rng):
-    """Yield (site, url, known_rating) in the order to try them."""
+NOT_POST = re.compile(r'/(?:tag|category|categories|author|page|feed|comments|wp-content|wp-json|wp-admin|search|cart|shop|'
+                      r'product|about|contact|privacy|terms|subscribe|newsletter|books?|events?|shop)(?:/|$)|[?#]|\.(?:jpe?g|png|gif|pdf|webp)$|'
+                      r'^https?://[^/]+/\d{4}/(?:\d{2}/)?(?:\d{2}/)?$', re.I)
+
+
+def link_site_urls(fetcher, site):
+    """Post URLs from a link site's recipe index pages, and its sitemap when `sitemap` is on."""
+    urls = []
+    hosts = {urllib.parse.urlsplit(u).netloc.removeprefix('www.') for u in site.get('start', [])}
+    for start in site.get('start', []):
+        try:
+            page = fetcher.get(start)
+        except Exception as e:
+            fetcher.note(start, False, f'index page: {e}')
+            continue
+        for href in re.findall(r'<a[^>]+href="([^"]+)"', page, re.I):
+            u = urllib.parse.urljoin(start, html.unescape(href)).split('#')[0]
+            parts = urllib.parse.urlsplit(u)
+            if parts.netloc.removeprefix('www.') in hosts and parts.path.strip('/') and not NOT_POST.search(u) \
+                    and u.rstrip('/') != start.rstrip('/'):
+                urls.append(urllib.parse.urlunsplit(('https', parts.netloc, parts.path, '', '')))
+    if site.get('sitemap', False):
+        for host in hosts:
+            for sm in (f'https://{host}/wp-sitemap.xml', f'https://{host}/sitemap_index.xml', f'https://{host}/sitemap.xml'):
+                got = sitemap_urls(fetcher, sm, site.get('urlPattern', '.'))
+                if got:
+                    urls += [u for u in got if not NOT_POST.search(u) and urllib.parse.urlsplit(u).path.strip('/')]
+                    break
+    return list(dict.fromkeys(urls))
+
+
+def same_page(url):
+    """http/https and www variants of a URL share one entry in seen.tsv."""
+    p = urllib.parse.urlsplit(url)
+    return p.netloc.removeprefix('www.') + p.path.rstrip('/')
+
+
+def load_unmapped():
+    out = {}
+    if os.path.exists(UNMAPPED):
+        for line in open(UNMAPPED, encoding='utf-8'):
+            parts = line.rstrip('\n').split('\t')
+            if len(parts) >= 2 and not line.startswith('#'):
+                out[parts[0]] = [n for n in parts[1].split(';') if n]
+    return out
+
+
+def save_unmapped(rows):
+    os.makedirs(os.path.dirname(UNMAPPED), exist_ok=True)
+    with open(UNMAPPED, 'w', encoding='utf-8') as f:
+        f.write('# Recipes skipped because an ingredient could not be matched. They are tried again\n'
+                '# automatically once every name below maps (rules.txt, names.txt or a new catalog row).\n')
+        for url, names in sorted(rows.items()):
+            f.write(f'{url}\t{";".join(names)}\n')
+
+
+def site_for(cfg, url):
+    host = urllib.parse.urlsplit(url).netloc.removeprefix('www.')
+    for site in cfg['sites']:
+        hosts = [urllib.parse.urlsplit(u).netloc.removeprefix('www.') for u in site.get('start', []) + site.get('sitemaps', [])]
+        if host in hosts or re.search(site.get('urlPattern', '^$'), url):
+            return site
+    return None
+
+
+def write_needed(unmapped, cfg):
+    """reports/ingredients-needed.json: what the importer could not handle on its own, for the Admin page."""
+    names = {}
+    for url, missing in unmapped.items():
+        for n in missing:
+            e = names.setdefault(n, {'name': n, 'recipes': 0, 'examples': []})
+            e['recipes'] += 1
+            if len(e['examples']) < 3:
+                e['examples'].append(url)
+    no_season = []
+    if os.path.exists(usda_auto.AUTO_FILE):
+        for line in open(usda_auto.AUTO_FILE, encoding='utf-8'):
+            parts = line.rstrip('\n').split('|')
+            if len(parts) == 11 and not line.startswith('#') and usda_auto.SEASON_UNKNOWN in parts[10]:
+                no_season.append({'id': parts[0], 'name': parts[1], 'usda': re.sub(r'\\(.)', r'\1', parts[9].strip('^$'))})
+    out = {
+        'updatedAt': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
+        'unmatched': sorted(names.values(), key=lambda e: (-e['recipes'], e['name'])),
+        'noSeason': no_season,
+    }
+    os.makedirs(REPORTS, exist_ok=True)
+    json.dump(out, open(NEEDED, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    return out
+
+
+def candidates(cfg, fetcher, seen, only_site, rng, retry=()):
+    """Yield (site, url) in the order to try them."""
+    for site, url in retry:
+        if not only_site or site['key'] == only_site:
+            yield site, url
     for site in cfg['sites']:
         if not site.get('enabled', True) or (only_site and site['key'] != only_site):
             continue
@@ -438,11 +620,16 @@ def candidates(cfg, fetcher, seen, only_site, rng):
         if not site.get('enabled', True) or (only_site and site['key'] != only_site):
             continue
         urls = []
+        if site.get('mode') == 'link':
+            urls = link_site_urls(fetcher, site)
         for sm in site.get('sitemaps', []):
             urls += sitemap_urls(fetcher, sm, site.get('urlPattern', '.'))
-        urls = [u for u in dict.fromkeys(urls) if u not in seen]
-        log(f'  {site["key"]}: {len(urls)} unseen pages in sitemaps')
-        rng.shuffle(urls)
+        urls = [u for u in dict.fromkeys(urls) if u not in seen and same_page(u) not in seen]
+        log(f'  {site["key"]}: {len(urls)} unseen pages')
+        if site.get('mode') == 'link':
+            urls.reverse()  # index order (usually newest first), popped from the end
+        else:
+            rng.shuffle(urls)
         site['_queue'] = urls
     # interleave sites so one slow or blocked site does not use up the run
     queues = [s for s in cfg['sites'] if s.get('_queue')]
@@ -478,13 +665,28 @@ def main():
     ids, titles = existing_recipes()
     outcome, per_site, problems = Counter(), {}, Counter()
     seen_rows, accepted = [], []
+    # Recipes skipped earlier for an unmatched ingredient are retried once every name maps now.
+    unmapped = load_unmapped()
+    retry = []
+    for url, names in unmapped.items():
+        if names and all(not n.startswith('unit ') and conv.mapper(normalize(n)) and not conv.ingredient_rows([n])[1] for n in names):
+            site = site_for(cfg, url)
+            if site and site.get('enabled', True):
+                retry.append((site, url))
+    if retry:
+        log(f'Retrying {len(retry)} recipes whose missing ingredients now match')
     log(f'Target {want} recipes, at most {max_fetch} pages, rating >= {min_rating} from >= {min_count} ratings')
 
-    for site, url in candidates(cfg, fetcher, seen, args.site, rng):
+    for site, url in candidates(cfg, fetcher, seen, args.site, rng, retry):
         if len(accepted) >= want or fetcher.requests >= max_fetch or (time.time() - started) / 60 > args.max_minutes:
             break
         st = per_site.setdefault(site['key'], Counter())
+        if fetcher.is_blocked(url):
+            outcome['host-skipped'] += 1
+            st['host-skipped'] += 1
+            continue
         st['tried'] += 1
+        link = site.get('mode') == 'link'
         try:
             if not fetcher.allowed(url):
                 status = 'robots'
@@ -495,13 +697,15 @@ def main():
             status = f'http-{e.code}'
         except Exception:
             status = 'error'
+        if status not in ('robots',):
+            fetcher.note(url, not status, status or '')
         if status:
             outcome[status] += 1
             st[status] += 1
             if status not in ('error', 'http-429'):
                 seen_rows.append((url, status))
             continue
-        r = extract(page)
+        r = extract(page) or (inline_recipe(page) if link and site.get('inline', True) else None)
         if not r:
             status = 'no-recipe-data'
         else:
@@ -512,11 +716,11 @@ def main():
             steps = steps_of(r.get('recipeInstructions'))
             if not title:
                 status = 'no-title'
-            elif count < min_count or value < min_rating:
+            elif not link and (count < min_count or value < min_rating):
                 status = 'below-rating'
             elif len(lines) < 2:
                 status = 'no-ingredients'
-            elif not steps and cfg.get('requireSteps', True):
+            elif not steps and not link and cfg.get('requireSteps', True):
                 status = 'no-steps'
             elif (site['key'], title.lower()) in titles:
                 status = 'duplicate'
@@ -525,6 +729,7 @@ def main():
                 servings = max(1, min(100, int(first_number(r.get('recipeYield'), 4))))
                 if bad:
                     status = 'unmapped'
+                    unmapped[url] = sorted(set(bad))
                     for b in bad:
                         problems[b] += 1
                 elif len(rows) < 2:
@@ -545,11 +750,15 @@ def main():
                             n += 1
                         ids.add(rid)
                         titles.add((site['key'], title.lower()))
+                        if link:
+                            steps = []  # link sites: the method stays on the source page
                         accepted.append((site, url, rid, title, servings, min(minutes, 2880), meal_of(r, title), value, count, rows, steps))
-                        log(f'  + {title} ({value}★ x{count}) {url}')
+                        log(f'  + {title} ({value}★ x{count}{", inline" if r.get("inline") else ""}) {url}')
         outcome[status] += 1
         st[status] += 1
         seen_rows.append((url, status))
+        if status != 'unmapped':
+            unmapped.pop(url, None)
 
     # ---- write results
     added = Counter()
@@ -561,10 +770,12 @@ def main():
             with open(path, 'a', encoding='utf-8') as f:
                 if new:
                     f.write(f'# Recipes from {site["name"]}, added by scripts/ingest/ingest.py. Each links to its source.\n\n')
-                desc = f'Rated {value:.1f} from {count:,} ratings on {site["name"]}.'
+                rated = count > 0 and value > 0
+                desc = f'Rated {value:.1f} from {count:,} ratings on {site["name"]}.' if rated else f'From {site["name"]}.'
                 f.write(f'## {rid} | {title} | {servings} | {minutes} | {meal} | | {desc}\n')
                 f.write(f'citation: {site["name"]} | {url}\n')
-                f.write(f'rating: {value} | {count}\n')
+                if rated:
+                    f.write(f'rating: {value} | {count}\n')
                 for iid, q, u, line in rows:
                     f.write(f'- {fmt_qty(q)} {u} {iid} | {line}\n')
                 for s in steps:
@@ -574,6 +785,9 @@ def main():
         if conv.new_rows:
             usda_auto.append_rows(conv.new_rows)
         record_seen(seen_rows)
+        save_unmapped(unmapped)
+        needed = write_needed(unmapped, cfg)
+        log(f'Ingredients needing review: {len(needed["unmatched"])} unmatched, {len(needed["noSeason"])} without a season')
 
     total = len(ids)
     report = {
@@ -590,6 +804,7 @@ def main():
         'newIngredients': [r.split('|')[0] for r in conv.new_rows],
         'topUnmapped': problems.most_common(40),
         'fetchErrors': dict(fetcher.errors),
+        'hostsSkipped': sorted(fetcher.blocked),
         'settings': {k: cfg.get(k) for k in ('minRating', 'minRatingCount', 'perRun', 'maxFetchesPerRun', 'requireSteps')},
     }
     log(json.dumps(report, indent=1))

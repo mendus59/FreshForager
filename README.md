@@ -62,11 +62,13 @@ npm run build    # production build in dist/
 
 ## Recipe importer
 
-`scripts/ingest/ingest.py` adds top-rated recipes from recipe sites to the Recipes tab. The `Import recipes` workflow runs it once a day and can be started from the Actions tab or the app's Admin page (`#/admin`, which needs a GitHub token belonging to the repository owner).
+`scripts/ingest/ingest.py` adds top-rated recipes from recipe sites to the Recipes tab. The `Import recipes` workflow runs it once a day and can be started from the Actions tab or the app's Admin page (`#/admin`). The Admin page only appears for the owner's Google account (`src/lib/admin.js`), and its actions need a GitHub token belonging to the repository owner.
 
 - It reads each page's schema.org Recipe data and keeps recipes with a full ingredient list, written steps and at least `minRating` stars from `minRatingCount` ratings (`scripts/ingest/config.json`). Allrecipes pages are tried in rating order from `seeds/allrecipes.tsv` first, then each enabled site's sitemap.
 - The first 5,022 Allrecipes recipes (4.5+ stars from 25+ ratings) were loaded in one go from the CC0 tastyR data set, which has ingredients and ratings but no steps, so their method links to Allrecipes. Their URLs are in `state/seen.tsv`, so the daily run skips them.
 - Ingredient lines are mapped to catalog ids with `names.txt` (exact overrides) and `rules.txt` (patterns). A food the catalog lacks is added from USDA SR28 to `auto-ingredients.txt` when there is a confident match; otherwise the recipe is skipped and the name is listed in `reports/latest.json`.
+- Sites with `"mode": "link"` in `config.json` (added from the Admin page, e.g. Langdon Cook and Forager Chef) are checked each run for recipes not seen before, from their index page and, with `"sitemap": true`, their sitemap. Every recipe found is kept whatever its rating, with its ingredients and a link to the source for the method. With `"inline": true`, recipes written into a blog post without a recipe card are read from the post's ingredient lines.
+- Recipes skipped for an unmatched ingredient are listed in `state/unmapped.tsv` and tried again once the name matches. Those names, and new produce whose season is unknown, are collected in `reports/ingredients-needed.json`, shown on the Admin page.
 - Recipes are written to `src/data/recipes/imported/<site>.txt` with a source link and rating, and load after the app starts. The workflow runs lint, tests and a build before it commits to `main` and starts a deploy.
 
 ## Deployment
