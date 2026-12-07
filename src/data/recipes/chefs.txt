@@ -2395,14 +2395,14 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/indulgent-m
 - 185 g butter | 125g butter; 60g butter, cubed
 - 1 each eggs | 1 egg
 - 250 g flour | 250g plain flour, plus extra for dusting
-- 400 g dark-chocolate | 400g plain chocolate, broken up
+- 400 g chocolate-chips | 400g plain chocolate, broken up
 - 8 tbsp heavy-cream | 8 tbsp double cream
 - 100 g peanuts | 100g salted peanuts, roughly chopped
 
 ## gordon-ramsay-coffee-and-chocolate-cups | Coffee & Chocolate Cups | 4 | 20 | dessert | | No-bake mocha mascarpone pots topped with cream, grated dark chocolate and crushed amaretti.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/coffee-and-chocolate-cups/
-- 100 g dark-chocolate | 100g good-quality dark chocolate (about 60–65% cocoa solids); a little dark grated chocolate
+- 100 g chocolate-chips | 100g good-quality dark chocolate (about 60–65% cocoa solids); a little dark grated chocolate
 - 125 g cream-cheese | 125g mascarpone
 - 2 tbsp powdered-sugar | 2 tbsp icing sugar
 - 4 tbsp coffee | 4 tbsp strong espresso coffee, cooled
@@ -2834,7 +2834,7 @@ chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pop-power-chocolate-brownies/
 - 115 g butter | 115g butter, plus a little extra for greasing
 - 300 g sugar | 300g caster sugar
-- 225 g dark-chocolate | 225g dark chocolate
+- 225 g chocolate-chips | 225g dark chocolate
 - 75 g flour | 75g plain flour
 - 0.1 tsp salt | Pinch of salt
 - 1 tsp vanilla | 1 tsp vanilla extract
@@ -3431,6 +3431,64 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ch
 - 75 g sugar | 5 x Meringue nests
 - 240 g ice-cream | 4 x scoops of soft vanilla ice-cream
 
+## marcus-wareing-bubble-and-squeak-pie | Bubble and Squeak Pie | 6 | 60 | lunch,dinner | | A festive leftovers pie of roast vegetables, sprouts and meat in a creamy sauce under crisp filo.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-bubble-and-squeak-pie
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 100 g butter | 100g butter
+- 1 each onions | 1 large onion, peeled and thinly sliced
+- 2 g sage | 6-8 fresh sage leaves, chopped
+- 800 g potatoes | 800g leftover roast vegetables, such as roast potatoes, sweet potato, squash or parsnips
+- 200 g brussels-sprouts | 200g cooked brussels sprouts, halved
+- 100 ml white-wine | A good splash of white wine (approx 100ml)
+- 400 ml stock | 400ml Chicken stock
+- 250 ml heavy-cream | 250ml Double cream
+- 500 g turkey | 500g cooked meat (turkey, ham or beef), diced
+- 160 g flour | 8 sheets of filo pastry
+- 0.25 tsp salt | Sea salt and ground white pepper
+- 0.25 tsp black-pepper | Sea salt and ground white pepper
+
+## marcus-wareing-mini-doughnuts-with-chocolate-and-rosemary-dipping-sauc | Mini Doughnuts with Chocolate & Rosemary Dipping Sauce | 6 | 60 | dessert | | Bite-sized cinnamon-sugar doughnuts with a rosemary-infused dark chocolate dipping sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-doughnuts-with-chocolate-sauce
+- 250 ml heavy-cream | 250ml double cream
+- 2 tbsp honey | 2 tbsp honey
+- 130 g butter | 40g unsalted butter; 90g cold butter, cubed
+- 2 g rosemary | 2 sprigs of rosemary
+- 100 g chocolate-chips | 100g dark chocolate (70% cocoa solid), finely chopped
+- 330 g flour | 330g plain flour, plus extra for dusting
+- 11 g baking-powder | 11g baking powder
+- 165 g sugar | 65g caster sugar; 200g caster sugar (for coating; counted at half)
+- 3 tsp cinnamon | 1 tsp cinnamon; 2 tsp ground cinnamon
+- 0.25 tsp salt | Pinch of table salt (optional)
+- 300 ml sour-cream | 300ml sour cream, at room temperature
+- 3 tbsp vegetable-oil | 500-750ml sunflower or vegetable oil, for deep-frying
+
+## marcus-wareing-baby-roast-potatoes-with-3-dips | Baby Roast Potatoes with 3 Dips | 8 | 40 | side,snack | | Crisp roast baby potatoes with garlic, herbs and parmesan, served with three flavoured mayonnaise dips.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-baby-roast-potatoes-with-three-dips
+- 2000 g potatoes | 2kg baby new potatoes, skin on
+- 3 tbsp olive-oil | Olive oil
+- 11 clove garlic | 9 cloves of garlic, skin on and bashed; 2 cloves of garlic, finely grated
+- 5 g thyme | A bunch of thyme
+- 5 g rosemary | A bunch of rosemary
+- 100 g butter | 100g unsalted butter
+- 5 tbsp parmesan | Freshly grated parmesan cheese; 4 tbsp freshly grated parmesan
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 450 g mayonnaise | 3 x 300g mayonnaise for the dips (dips make extra; counted at half)
+- 50 g ketchup | 100g tomato ketchup (counted at half)
+- 2 tsp sake | 1-2 tsp brandy
+- 1 each lemon | ½ juice of a lemon; Squeeze of lemon
+- 0.25 tsp cayenne | Pinch of cayenne pepper (optional)
+- 3 tbsp hot-sauce | 6 tbsp Siracha (counted at half)
+- 0.25 tsp hot-sauce | Tabasco sauce
+- 8 each scallions | 4 Spring onions, sliced; 4 spring onions, shredded to garnish
+- 5 g chives | Small bunch of chives, chopped
+- 2 tbsp capers | 2 tbsp whole capers
+- 25 g anchovies | ½ tin of anchovies, chopped
+- 3 tbsp sour-cream | 3-4 tbsp sour cream
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
@@ -3784,7 +3842,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/307
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/brownie-raspberry-sorbet-creme-anglaise-recipe-michel-roux-jr-306288/
 - 65 g chocolate-chips | 65g milk chocolate
-- 135 g dark-chocolate | 135g dark chocolate
+- 135 g chocolate-chips | 135g dark chocolate
 - 150 g butter | 150g diced butter
 - 180 g sugar | 100g sugar; 50g caster sugar; 30g caster sugar
 - 50 g flour | 50g flour
@@ -3840,7 +3898,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/cho
 - 2 each eggs | 2 egg yolks
 - 310 ml heavy-cream | 150ml double cream; 160ml double cream
 - 0.5 tsp salt | ½ teaspoon of sea salt
-- 140 g dark-chocolate | 140g roughly chopped dark chocolate
+- 140 g chocolate-chips | 140g roughly chopped dark chocolate
 - 150 g pecans | 150g pecan nuts halves
 
 ## michel-roux-jr-bucatini-and-watercress-pesto | Bucatini and Watercress Pesto | 2 | 20 | dinner | | Bucatini tossed in a peppery watercress and hazelnut pesto with spiralized zucchini and samphire.
@@ -4011,7 +4069,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-salte
 - 60 g butter | 30g unsalted butter; 30g unsalted butter
 - 80 ml heavy-cream | 80ml double cream
 - 0.5 tsp salt | ½ tsp sea salt
-- 330 g dark-chocolate | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
+- 330 g chocolate-chips | 330g dark chocolate (55-70% cocoa solids), broken into small pieces
 - 8 each eggs | 8 free-range eggs, separated
 
 ## michel-roux-jr-truffade | Truffade | 6 | 50 | dinner,side | | A rustic Auvergne potato and melted cheese cake, browned in the pan and flipped like a pancake.
@@ -4281,7 +4339,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-mouss
 - 300 g pineapple | 300g pineapple, diced (leave the rest for garnishing)
 - 2 tbsp honey | 2 tbsp honey
 - 75 ml sake | 75ml dark rum
-- 350 g dark-chocolate | 350g dark chocolate, 65% minimum
+- 350 g chocolate-chips | 350g dark chocolate, 65% minimum
 - 6 each eggs | 6 eggs, separated
 - 2 tbsp sugar | 2 tbsp caster sugar
 - 200 ml heavy-cream | 200ml double cream
@@ -4723,7 +4781,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-tira
 - 50 ml sake | 50ml coffee liqueur, eg Kahlua
 - 200.0 g crackers | 20-24 savoiardi / lady fingers sponge biscuits
 - 2 tbsp cocoa-powder | 2 tbsp cocoa powder
-- 30 g dark-chocolate | 30g dark chocolate, finely grated
+- 30 g chocolate-chips | 30g dark chocolate, finely grated
 - 3 each eggs | 3 large free range eggs, separated
 - 105 g sugar | 75g golden caster sugar, plus 2 tbsp
 - 250 g cream-cheese | 250g mascarpone
@@ -5555,7 +5613,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pane
 ## tom-kerridge-chocolate-and-coffee-mousse | Chocolate and Coffee Mousse | 4 | 150 | dessert | | A make-ahead dark chocolate and espresso mousse lightened with whipped egg whites and cream.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-chocolate-and-coffee-mousse
-- 170 g dark-chocolate | 170g dark chocolate, at least 70% cocoa, broken, plus extra for decorating
+- 170 g chocolate-chips | 170g dark chocolate, at least 70% cocoa, broken, plus extra for decorating
 - 70 ml coffee | 70ml hot espresso
 - 115 g sugar | 115g caster sugar
 - 5 each egg-whites | 5 egg whites
@@ -5895,7 +5953,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-pear
 - 2 tsp vanilla | 2 tsp vanilla bean paste
 - 2.0 g vanilla | 1 vanilla pod, halved lengthways and seeds scraped out
 - 150 g almond-flour | 150g ground almonds
-- 100 g dark-chocolate | 100g dark chocolate
+- 100 g chocolate-chips | 100g dark chocolate
 - 3 each pears | 3 ripe pears, peeled, cored and cut into wedges
 - 50 g almonds | 50g flaked almonds
 - 2 tbsp maple-syrup | 2 tbsp maple syrup
@@ -6595,7 +6653,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-butt
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-mocha-cake-with-hazelnut-praline-cream
 - 200 g butter | 200g butter, diced into cubes (plus additional needed for greasing)
-- 200 g dark-chocolate | 200g dark chocolate chips
+- 200 g chocolate-chips | 200g dark chocolate chips
 - 1 tbsp coffee | 1 tbsp instant coffee granules
 - 2 tsp vanilla | 2 tsp vanilla extract
 - 0.25 tsp salt | pinch of salt
@@ -6721,7 +6779,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-chur
 - 370 g sugar | 250g caster sugar; 120g light muscovado sugar
 - 2 tsp cinnamon | 2 tsp ground cinnamon
 - 500 ml heavy-cream | 250ml double cream; 250ml whipped double cream
-- 80 g dark-chocolate | 80g dark chocolate chips
+- 80 g chocolate-chips | 80g dark chocolate chips
 
 ## tom-kerridge-pink-pickled-onions | Pink Pickled Onions | 6 | 45 | side | | Quick lime and cumin pickled red onions that turn bright pink.
 chef: Tom Kerridge
@@ -6849,7 +6907,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-bake
 - 270 g crackers | 16 of your favourite choc dipped biscuits
 - 120 g sugar | 8 giant marshmallows
 - 4 each banana | 4 bananas
-- 220 g dark-chocolate | 120g chocolate honeycomb, roughly chopped; 100g dark chocolate, roughly chopped
+- 220 g chocolate-chips | 120g chocolate honeycomb, roughly chopped; 100g dark chocolate, roughly chopped
 - 200 ml heavy-cream | 200ml double cream
 - 2 tbsp honey | 2 tbsp honey
 - 600 g strawberries | 600g assorted soft fruit, cut into bite size pieces (we used strawberries, mangoes, grapes and pineapple)

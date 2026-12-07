@@ -634,3 +634,67 @@ desc: Leftover Christmas pudding folded with meringue, cinnamon cream, pistachio
 - 200 g christmas pudding | 2 mini Christmas puddings, cooked
 - 75 g meringue | 5 x Meringue nests
 - 240 g vanilla ice cream | 4 x scoops of soft vanilla ice-cream
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-bubble-and-squeak-pie
+servings: 6
+minutes: 60
+meal: lunch,dinner
+desc: A festive leftovers pie of roast vegetables, sprouts and meat in a creamy sauce under crisp filo.
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 100 g butter | 100g butter
+- 1 each onion | 1 large onion, peeled and thinly sliced
+- 2 g sage | 6-8 fresh sage leaves, chopped
+- 800 g potato | 800g leftover roast vegetables, such as roast potatoes, sweet potato, squash or parsnips
+- 200 g brussels sprout | 200g cooked brussels sprouts, halved
+- 100 ml white wine | A good splash of white wine (approx 100ml)
+- 400 ml chicken stock | 400ml Chicken stock
+- 250 ml heavy cream | 250ml Double cream
+- 500 g turkey | 500g cooked meat (turkey, ham or beef), diced
+- 160 g filo pastry | 8 sheets of filo pastry
+- 0.25 tsp salt | Sea salt and ground white pepper
+- 0.25 tsp white pepper | Sea salt and ground white pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-doughnuts-with-chocolate-sauce
+servings: 6
+minutes: 60
+meal: dessert
+desc: Bite-sized cinnamon-sugar doughnuts with a rosemary-infused dark chocolate dipping sauce.
+- 250 ml heavy cream | 250ml double cream
+- 2 tbsp honey | 2 tbsp honey
+- 130 g butter | 40g unsalted butter; 90g cold butter, cubed
+- 2 g rosemary | 2 sprigs of rosemary
+- 100 g dark chocolate | 100g dark chocolate (70% cocoa solid), finely chopped
+- 330 g flour | 330g plain flour, plus extra for dusting
+- 11 g baking powder | 11g baking powder
+- 165 g sugar | 65g caster sugar; 200g caster sugar (for coating; counted at half)
+- 3 tsp cinnamon | 1 tsp cinnamon; 2 tsp ground cinnamon
+- 0.25 tsp salt | Pinch of table salt (optional)
+- 300 ml sour cream | 300ml sour cream, at room temperature
+- 1 each vegetable oil | 500-750ml sunflower or vegetable oil, for deep-frying
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-baby-roast-potatoes-with-three-dips
+servings: 8
+minutes: 40
+meal: side,snack
+desc: Crisp roast baby potatoes with garlic, herbs and parmesan, served with three flavoured mayonnaise dips.
+- 2000 g potato | 2kg baby new potatoes, skin on
+- 3 tbsp olive oil | Olive oil
+- 11 clove garlic | 9 cloves of garlic, skin on and bashed; 2 cloves of garlic, finely grated
+- 5 g thyme | A bunch of thyme
+- 5 g rosemary | A bunch of rosemary
+- 100 g butter | 100g unsalted butter
+- 5 tbsp parmesan | Freshly grated parmesan cheese; 4 tbsp freshly grated parmesan
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 450 g mayonnaise | 3 x 300g mayonnaise for the dips (dips make extra; counted at half)
+- 50 g ketchup | 100g tomato ketchup (counted at half)
+- 2 tsp brandy | 1-2 tsp brandy
+- 1 each lemon | ½ juice of a lemon; Squeeze of lemon
+- 0.25 tsp cayenne pepper | Pinch of cayenne pepper (optional)
+- 3 tbsp sriracha | 6 tbsp Siracha (counted at half)
+- 0.25 tsp tabasco sauce | Tabasco sauce
+- 8 each green onion | 4 Spring onions, sliced; 4 spring onions, shredded to garnish
+- 5 g chive | Small bunch of chives, chopped
+- 2 tbsp caper | 2 tbsp whole capers
+- 25 g anchovy | ½ tin of anchovies, chopped
+- 3 tbsp sour cream | 3-4 tbsp sour cream

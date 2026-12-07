@@ -617,3 +617,5 @@ mixed nut = walnuts
 stout = beer
 sultana = raisins
 thai basil = basil
+filo pastry = flour
+dark chocolate = chocolate-chips
