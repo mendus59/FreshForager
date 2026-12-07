@@ -5,6 +5,8 @@ import { SUBSTITUTIONS } from '../data/substitutions.js'
 import { analyze } from '../lib/recipes.js'
 import { recipeNutrition } from '../lib/nutrition.js'
 import { suggestPairings, suggestRecipes } from '../lib/suggest.js'
+import { unitFits } from '../lib/units.js'
+import { parseRecipes } from '../data/recipes/parse.js'
 
 describe('seed data', () => {
   it('has unique ingredient ids and 18 nutrients each', () => {
@@ -88,5 +90,35 @@ describe('USDA data', () => {
   it('has sensible calories for whole foods', () => {
     expect(INGREDIENT_BY_ID.butter.nutrition.kcal).toBe(717)
     expect(INGREDIENT_BY_ID.elk.nutrition.protein).toBeGreaterThan(20)
+  })
+})
+
+describe('recipe library', () => {
+  it('has a large library with unique ids', () => {
+    expect(SEED_RECIPES.length).toBeGreaterThan(240)
+    expect(new Set(SEED_RECIPES.map((r) => r.id)).size).toBe(SEED_RECIPES.length)
+  })
+
+  it('gives every recipe steps, servings and a meal type', () => {
+    for (const r of SEED_RECIPES) {
+      expect(r.steps.length, r.id).toBeGreaterThan(0)
+      expect(r.servings, r.id).toBeGreaterThan(0)
+      expect(r.meal.length, r.id).toBeGreaterThan(0)
+    }
+  })
+
+  it('uses units each ingredient understands', () => {
+    for (const r of SEED_RECIPES) for (const i of r.ingredients) expect(unitFits(i.ingredientId, i.unit), `${r.id}: ${i.unit} ${i.ingredientId}`).toBe(true)
+  })
+
+  it('parses the text format, including citations', () => {
+    const [r] = parseRecipes(`## test-dish | Test Dish | 2 | 10 | lunch,dinner | mediterranean | A test.
+citation: Example Kitchen | https://example.com/dish
+- 1.5 tbsp olive-oil | extra virgin
+- 2 each eggs
+> Do the thing.`)
+    expect(r).toMatchObject({ id: 'test-dish', servings: 2, minutes: 10, meal: ['lunch', 'dinner'], styles: ['mediterranean'], citation: { name: 'Example Kitchen', url: 'https://example.com/dish' } })
+    expect(r.ingredients[0]).toEqual({ ingredientId: 'olive-oil', qty: 1.5, unit: 'tbsp', prep: 'extra virgin' })
+    expect(r.steps).toEqual(['Do the thing.'])
   })
 })

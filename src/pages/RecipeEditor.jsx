@@ -53,7 +53,10 @@ function RecipeEditorInner() {
     setErrors(errs)
     if (errs.length) return
     const steps = stepsText.split('\n').map((s) => s.trim()).filter(Boolean)
-    const savedId = saveRecipe({ ...r, title: r.title.trim(), servings: Number(r.servings) || 1, minutes: Number(r.minutes) || 0, ingredients, steps, id: existing?.id })
+    const name = r.citation?.name?.trim() || ''
+    const url = r.citation?.url?.trim() || ''
+    const citation = name || url ? { name, url } : null
+    const savedId = saveRecipe({ ...r, citation, title: r.title.trim(), servings: Number(r.servings) || 1, minutes: Number(r.minutes) || 0, ingredients, steps, id: existing?.id })
     navigate(`/recipe/${savedId}`)
   }
 
@@ -66,6 +69,8 @@ function RecipeEditorInner() {
           <section className="card form-grid">
             <label className="wide">Title<input value={r.title} onChange={(e) => update({ title: e.target.value })} required /></label>
             <label className="wide">Description<input value={r.description} onChange={(e) => update({ description: e.target.value })} /></label>
+            <label>Source (if adapted)<input placeholder="e.g. Serious Eats" value={r.citation?.name || ''} onChange={(e) => update({ citation: { ...r.citation, name: e.target.value } })} /></label>
+            <label>Source link<input type="url" placeholder="https://…" value={r.citation?.url || ''} onChange={(e) => update({ citation: { ...r.citation, url: e.target.value } })} /></label>
             <label>Servings<input type="number" min="1" value={r.servings} onChange={(e) => update({ servings: e.target.value })} /></label>
             <label>Minutes<input type="number" min="0" value={r.minutes} onChange={(e) => update({ minutes: e.target.value })} /></label>
             <fieldset className="wide">

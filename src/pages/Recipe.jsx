@@ -74,6 +74,7 @@ function RecipeInner() {
       </div>
       <p className="muted">{recipe.description}</p>
       {recipe.source === 'friend' && <p className="small">Shared by {recipe.ownerName || 'a friend'}</p>}
+      <Citation recipe={recipe} />
 
       {planOpen && (
         <form className="card plan-form" onSubmit={addToPlan}>
@@ -185,4 +186,19 @@ function SubTable({ original, options, servings, current, onPick }) {
       </table>
     </div>
   )
+}
+
+function Citation({ recipe }) {
+  const c = recipe.citation
+  if (c?.name || c?.url) {
+    const label = c.name || c.url
+    return (
+      <p className="small citation">
+        Adapted from{' '}
+        {/^https?:\/\//.test(c.url || '') ? <a href={c.url} target="_blank" rel="noopener noreferrer">{label}</a> : label}
+      </p>
+    )
+  }
+  if (recipe.source === 'seed') return <p className="tiny muted citation">FreshForager house recipe</p>
+  return null
 }
