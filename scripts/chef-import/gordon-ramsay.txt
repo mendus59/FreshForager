@@ -2821,3 +2821,65 @@ desc: Meaty beef short ribs braised slowly in red wine and stock with garlic, fi
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 - 0.25 tsp black pepper | Sea salt and freshly ground black pepper
 - 1 tbsp parsley | Chopped flat leaf parsley, to garnish
+
+### https://www.gordonramsay.com/gr/recipes/pan-fried-scallops-with-crunchy-apple-salad/
+servings: 2
+minutes: 15
+meal: lunch,dinner
+desc: Pan-seared scallops with a crisp Granny Smith apple and lamb's lettuce salad dressed with lemon.
+- 180 g scallops | 6 large scallops, cleaned
+- 2 tbsp olive oil | Olive oil, for frying; Olive oil
+- 1 each lemon | Juice of ½ lemon; Juice and zest of ½ lemon
+- 1 each apple | 1 sharp apple, e.g. Granny Smith
+- 60 g lamb's lettuce | 2 handfuls of lamb's lettuce
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/sea-bream-with-tomato-and-herb-salsa/
+servings: 2
+minutes: 20
+meal: dinner
+desc: Crisp-skinned sea bream fillets over a warm salsa of cherry tomatoes, black olives, lemon and soft herbs.
+- 3 tbsp olive oil | Olive oil, for frying; Olive oil
+- 300 g sea bream | 2 sea bream fillets, about 150g each
+- 200 g cherry tomato | 200g cherry tomatoes
+- 60 g olive | 60g pitted black olives (Kalamata if possible), drained
+- 10 g cilantro | Small bunch of coriander
+- 10 g basil | Small bunch of basil
+- 1 each lemon | 1 lemon
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/lamb-koftas-with-mint-and-yoghurt-dressing/
+servings: 4
+minutes: 35
+meal: dinner
+desc: Cumin-spiced lamb koftas with fresh herbs, served with a cool mint and yogurt dressing.
+- 2 tbsp olive oil | Olive oil
+- 1 each onion | 1 onion, peeled and finely diced
+- 2 clove garlic | 2 garlic cloves, peeled and crushed
+- 2.5 tsp cumin | 2 tsp cumin seeds, toasted and ground; ½ tsp toasted cumin seeds
+- 0.25 tsp red pepper flakes | Chilli flakes, to taste
+- 500 g ground lamb | 500g minced lamb
+- 2 tbsp parsley | 2 tbsp chopped parsley leaves
+- 15 g mint | 2 tbsp chopped mint leaves; Small bunch of mint, leaves only
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 2.5 tbsp yogurt | 2–3 tbsp natural yoghurt
+- 1 tbsp lemon juice | 1 tbsp lemon juice
+
+### https://www.gordonramsay.com/gr/recipes/orzo-pasta-salad/
+servings: 4
+minutes: 25
+meal: lunch,side
+desc: Orzo tossed with arugula, basil, toasted pine nuts, lemon zest and Parmesan.
+- 200 g orzo | 200g orzo
+- 0.5 g bay leaf | 1 bay leaf
+- 75 g pine nut | 50–100g pine nuts
+- 30 g basil | Large bunch of basil, chopped
+- 100 g arugula | 100g rocket, roughly chopped
+- 6 tbsp olive oil | 6 tbsp extra virgin olive oil; Olive oil, for drizzling
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 30 g parmesan | 30g Parmesan cheese, finely grated
+- 1 each lemon | Zest of 1 lemon
