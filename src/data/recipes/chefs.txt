@@ -1965,6 +1965,65 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/beef-wellin
 - 375 ml red-wine | 1 x 750ml bottle red wine (reduced; counted at half)
 - 750 ml beef-broth | 750ml beef stock
 
+## gordon-ramsay-teriyaki-salmon | Teriyaki Salmon | 4 | 27 | dinner | | Salmon fillets marinated in soy, maple syrup and mirin, then pan-seared until sticky and glazed.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/teriyaki-salmon/
+- 5 g ginger | 2cm piece of fresh root ginger, finely sliced
+- 2 clove garlic | 2 garlic cloves, peeled and finely sliced
+- 3 tbsp soy-sauce | 3 tbsp soy sauce
+- 2 tbsp maple-syrup | 2 tbsp maple syrup
+- 1 tbsp sake | 1 tbsp mirin (rice wine)
+- 1 tbsp olive-oil | Olive oil
+- 500 g salmon | 4 salmon fillets (about 500g in total)
+- 0.25 tsp salt | Sea salt and freshly ground pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground pepper
+
+## gordon-ramsay-honey-glazed-ham | Honey Glazed Ham | 12 | 249 | dinner | | A gammon joint poached with vegetables and spices, then roasted under a honey, Madeira and clove glaze.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/honey-glazed-ham/
+- 3000 g ham | 3kg unsmoked boneless gammon joint
+- 4 each carrots | 4 medium carrots, peeled and roughly chopped (poaching; mostly discarded)
+- 1 each leeks | 1 leek, cleaned and roughly chopped
+- 1 each onions | 1 onion, peeled and roughly chopped
+- 1 tsp black-pepper | 1 tsp black peppercorns, lightly crushed
+- 1 tsp coriander-seed | 1 tsp coriander seeds, lightly crushed
+- 1 tsp cinnamon | 1 cinnamon stick, broken in half
+- 0.5 g bay-leaves | 3 bay leaves
+- 1 tsp cloves | handful of cloves
+- 100 g brown-sugar | 100g demerara sugar
+- 50 ml red-wine | 50ml Madeira
+- 25 ml red-wine-vinegar | 25ml sherry vinegar
+- 125 g honey | 125g honey
+
+## gordon-ramsay-turkey-gravy-with-cider-and-walnuts | Turkey Gravy with Cider & Walnuts | 8 | 60 | side | | A Christmas gravy built from the roast turkey juices, dry cider and stock, finished with toasted walnuts.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/turkey-gravy-with-cider-and-walnuts/
+- 50 g bacon | Bacon, onions, lemon and trimmings from the roast turkey
+- 1 each onions | Bacon, onions, lemon and trimmings from the roast turkey
+- 0.25 each lemon | Bacon, onions, lemon and trimmings from the roast turkey
+- 1 g rosemary | 3 rosemary sprigs
+- 3 each tomatoes | 3 tomatoes, chopped
+- 500 ml white-wine | 1 litre good-quality dry cider (reduced; counted at half)
+- 600 ml stock | 600ml good-quality chicken stock
+- 2 tbsp walnuts | 2 tbsp walnut pieces, toasted
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+
+## gordon-ramsay-christmas-bombe | Christmas Bombe | 8 | 90 | dessert | | A frozen bombe of cherries, stem ginger, glacé fruit and pistachios folded into cream and meringue, wrapped in chocolate Swiss roll.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/christmas-bombe/
+- 400 g flour | 400g good-quality chocolate Swiss roll (jumbo size)
+- 390 g cherries | 390g jar cherries in kirsch-flavoured syrup
+- 180 g sugar | 180g caster sugar
+- 2 each egg-whites | 2 large egg whites
+- 300 ml heavy-cream | 300ml double cream
+- 50 g ginger | 50g preserved stem ginger in syrup, chopped, plus 1 tbsp syrup from the jar
+- 1 tbsp honey | 1 tbsp ginger syrup from the jar
+- 1 tbsp sake | 1 tbsp Grand Marnier or Cointreau
+- 50 g raisins | 50g chopped mixed glacé fruit
+- 30 g chestnuts | 30g marron glacé (optional), chopped
+- 30 g pistachios | 30g shelled pistachio nuts, toasted and roughly chopped
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
