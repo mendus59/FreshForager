@@ -3008,6 +3008,74 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/mic
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
 
+## michel-roux-jr-brioche-and-butter-pudding | Brioche and Butter Pudding | 4 | 45 | dessert | | A family-style brioche bread pudding with raisins, rum and a vanilla custard.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/brioche-and-butter-pudding-recipe-by-michel-roux-jr-291327/
+- 240 g whole-wheat-bread | 240g sliced brioche
+- 3 each eggs | 3 whole eggs
+- 100 g sugar | 100g white sugar (+ a little to sprinkle on top)
+- 1 tsp vanilla | 1 scraped vanilla pod
+- 180 ml milk | 180g whole milk
+- 1 tbsp sake | 1 tbsp. rum
+- 30 g raisins | 30g raisins
+- 15 g butter | 15g diced butter (+ a little for greasing)
+
+## michel-roux-jr-bbq-flank-steak | BBQ Flank Steak | 6 | 35 | dinner | | Barbecued flank steak over a fresh bulgur salad with broad beans, tomato, feta, olives and herbs.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/bbq-flank-steak-329071/
+- 800 g flank-steak | 800gr of flank steak
+- 4 each tomatoes | 4 tomatoes
+- 120 g bulgur | 120gr of bulgur
+- 200 g fava-beans | 200gr of blanched broad beans
+- 1 each scallions | 1 spring onion
+- 2 tbsp olives | 2 tbsps. of pitted black olives
+- 150 g feta | 150gr fetta
+- 1 tbsp dijon | 1 tbsp. of dijon mustard
+- 1 each lemon | 1 lemon (juice and zests)
+- 10 g parsley | A handful of picked parsley
+- 10 g mint | A handful of mint leaves
+- 10 g basil | A handful of basil leaves
+- 0.25 tsp salt | Salt, pepper and olive oil
+- 0.25 tsp black-pepper | Salt, pepper and olive oil
+- 2 tbsp olive-oil | Salt, pepper and olive oil
+
+## michel-roux-jr-stuffed-courgettes | Stuffed Courgettes | 2 | 60 | dinner | | Large zucchini halves stuffed with pork, sausage, Parmesan and mint, baked and served with a wine and stock jus.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux-jr-stuffed-courgettes-278730/
+- 2 each zucchini | 2 large courgettes
+- 150 g italian-sausage | 150g sausage meat
+- 150 g ground-pork | 150g minced pork loin
+- 50 g parmesan | 50g of grated Parmesan
+- 1 each eggs | 1 egg yolk
+- 1 each carrots | 1 carrot
+- 1 each onions | 1 onion
+- 1 each leeks | 1 leek
+- 1 clove garlic | 1 garlic clove
+- 20 g mint | 50g fresh mint
+- 100 ml white-wine | 20cl white wine (reduced; counted at half)
+- 200 ml beef-broth | 40cl veal stock (reduced; counted at half)
+- 0.25 tsp salt | Salt, pepper and olive oil
+- 0.25 tsp black-pepper | Salt, pepper and olive oil
+- 1 tbsp olive-oil | Salt, pepper and olive oil
+
+## michel-roux-jr-individual-cherry-rolls | Individual Cherry Rolls | 4 | 105 | dessert | | Flaky pastry rolls filled with syrupy vanilla cherries, served with a rum-spiked whipped cream.
+chef: Michel Roux Jr
+citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/individual-cherry-rolls-297705/
+- 240 g flour | 240g white flour
+- 3 tbsp sugar | 2 tbsps. white caster sugar (+ one extra for sprinkling)
+- 200 g butter | 200g cubed butter
+- 0.1 tsp salt | A pinch of sea salt
+- 280 g cherries | 280g fresh pitted cherries
+- 4 tbsp brown-sugar | 4 tbsp. Demerara sugar
+- 0.5 each lemon | ½ the juice of a lemon
+- 1 tsp cornstarch | 1 tsp. corn flour
+- 0.5 tsp vanilla | ½ a scraped vanilla pod
+- 1 tbsp sake | 1 tbsp. dark rum
+- 2 tbsp powdered-sugar | 2 tbsps. icing sugar
+- 150 ml heavy-cream | 150ml whipping cream
+- 2 each eggs | 2 egg yolk
+- 1 tbsp milk | 1 tbsp. milk
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

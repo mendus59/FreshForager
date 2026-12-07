@@ -163,3 +163,79 @@ desc: Chilled thin-sliced veal loin under a creamy tuna, anchovy and caper sauce
 - 150 g lamb's lettuce | 150g lamb's lettuce
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black pepper | Salt and pepper
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/brioche-and-butter-pudding-recipe-by-michel-roux-jr-291327/
+servings: 4
+minutes: 45
+meal: dessert
+desc: A family-style brioche bread pudding with raisins, rum and a vanilla custard.
+- 240 g brioche | 240g sliced brioche
+- 3 each egg | 3 whole eggs
+- 100 g sugar | 100g white sugar (+ a little to sprinkle on top)
+- 1 tsp vanilla extract | 1 scraped vanilla pod
+- 180 ml milk | 180g whole milk
+- 1 tbsp rum | 1 tbsp. rum
+- 30 g raisin | 30g raisins
+- 15 g butter | 15g diced butter (+ a little for greasing)
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/bbq-flank-steak-329071/
+servings: 6
+minutes: 35
+meal: dinner
+desc: Barbecued flank steak over a fresh bulgur salad with broad beans, tomato, feta, olives and herbs.
+- 800 g flank steak | 800gr of flank steak
+- 4 each tomato | 4 tomatoes
+- 120 g bulgur | 120gr of bulgur
+- 200 g fava bean | 200gr of blanched broad beans
+- 1 each scallion | 1 spring onion
+- 2 tbsp olive | 2 tbsps. of pitted black olives
+- 150 g feta | 150gr fetta
+- 1 tbsp dijon mustard | 1 tbsp. of dijon mustard
+- 1 each lemon | 1 lemon (juice and zests)
+- 10 g parsley | A handful of picked parsley
+- 10 g mint | A handful of mint leaves
+- 10 g basil | A handful of basil leaves
+- 0.25 tsp salt | Salt, pepper and olive oil
+- 0.25 tsp black pepper | Salt, pepper and olive oil
+- 2 tbsp olive oil | Salt, pepper and olive oil
+
+### https://www.decanter.com/learn/food/recipes/michel-roux-jr-stuffed-courgettes-278730/
+servings: 2
+minutes: 60
+meal: dinner
+desc: Large zucchini halves stuffed with pork, sausage, Parmesan and mint, baked and served with a wine and stock jus.
+- 2 each zucchini | 2 large courgettes
+- 150 g sausage | 150g sausage meat
+- 150 g ground pork | 150g minced pork loin
+- 50 g parmesan | 50g of grated Parmesan
+- 1 each egg yolk | 1 egg yolk
+- 1 each carrot | 1 carrot
+- 1 each onion | 1 onion
+- 1 each leek | 1 leek
+- 1 clove garlic | 1 garlic clove
+- 20 g mint | 50g fresh mint
+- 100 ml white wine | 20cl white wine (reduced; counted at half)
+- 200 ml beef stock | 40cl veal stock (reduced; counted at half)
+- 0.25 tsp salt | Salt, pepper and olive oil
+- 0.25 tsp black pepper | Salt, pepper and olive oil
+- 1 tbsp olive oil | Salt, pepper and olive oil
+
+### https://www.decanter.com/learn/food/recipes/michel-roux/individual-cherry-rolls-297705/
+servings: 4
+minutes: 105
+meal: dessert
+desc: Flaky pastry rolls filled with syrupy vanilla cherries, served with a rum-spiked whipped cream.
+- 240 g flour | 240g white flour
+- 3 tbsp sugar | 2 tbsps. white caster sugar (+ one extra for sprinkling)
+- 200 g butter | 200g cubed butter
+- 0.1 tsp salt | A pinch of sea salt
+- 280 g cherry | 280g fresh pitted cherries
+- 4 tbsp brown sugar | 4 tbsp. Demerara sugar
+- 0.5 each lemon | ½ the juice of a lemon
+- 1 tsp cornstarch | 1 tsp. corn flour
+- 0.5 tsp vanilla extract | ½ a scraped vanilla pod
+- 1 tbsp rum | 1 tbsp. dark rum
+- 2 tbsp powdered sugar | 2 tbsps. icing sugar
+- 150 ml heavy cream | 150ml whipping cream
+- 2 each egg yolk | 2 egg yolk
+- 1 tbsp milk | 1 tbsp. milk
