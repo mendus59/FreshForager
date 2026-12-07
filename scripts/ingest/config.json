@@ -1,0 +1,61 @@
+{
+  "perRun": 150,
+  "maxFetchesPerRun": 1500,
+  "minRating": 4.5,
+  "minRatingCount": 25,
+  "requireSteps": true,
+  "autoAddIngredients": true,
+  "delaySeconds": 1.0,
+  "sites": [
+    {
+      "key": "allrecipes",
+      "name": "Allrecipes",
+      "enabled": true,
+      "seeds": ["seeds/allrecipes.tsv"],
+      "sitemaps": ["https://www.allrecipes.com/sitemap.xml"],
+      "urlPattern": "allrecipes\\.com/(?:recipe/\\d+/|[a-z0-9-]+-recipe-\\d+$)"
+    },
+    {
+      "key": "simplyrecipes",
+      "name": "Simply Recipes",
+      "enabled": true,
+      "sitemaps": ["https://www.simplyrecipes.com/sitemap.xml"],
+      "urlPattern": "simplyrecipes\\.com/(?:recipes/[a-z0-9_-]+/?$|[a-z0-9-]+-recipe-\\d+$)"
+    },
+    {
+      "key": "seriouseats",
+      "name": "Serious Eats",
+      "enabled": true,
+      "sitemaps": ["https://www.seriouseats.com/sitemap.xml"],
+      "urlPattern": "seriouseats\\.com/[a-z0-9-]+-recipe(?:-\\d+)?$"
+    },
+    {
+      "key": "eatingwell",
+      "name": "EatingWell",
+      "enabled": true,
+      "sitemaps": ["https://www.eatingwell.com/sitemap.xml"],
+      "urlPattern": "eatingwell\\.com/(?:recipe/\\d+/|[a-z0-9-]+-recipe-\\d+$)"
+    },
+    {
+      "key": "bbcgoodfood",
+      "name": "BBC Good Food",
+      "enabled": true,
+      "sitemaps": ["https://www.bbcgoodfood.com/sitemap.xml"],
+      "urlPattern": "bbcgoodfood\\.com/recipes/[a-z0-9-]+$"
+    },
+    {
+      "key": "budgetbytes",
+      "name": "Budget Bytes",
+      "enabled": true,
+      "sitemaps": ["https://www.budgetbytes.com/sitemap_index.xml"],
+      "urlPattern": "budgetbytes\\.com/[a-z0-9-]+/$"
+    },
+    {
+      "key": "tasteofhome",
+      "name": "Taste of Home",
+      "enabled": true,
+      "sitemaps": ["https://www.tasteofhome.com/sitemap_index.xml"],
+      "urlPattern": "tasteofhome\\.com/recipes/[a-z0-9-]+/?$"
+    }
+  ]
+}

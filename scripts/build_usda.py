@@ -4,6 +4,7 @@
 Inputs:
   usda-map.txt               existing ingredient id -> USDA description regex
   ingredients-extended.txt   extra ingredients with metadata and a USDA regex
+  ingest/auto-ingredients.txt  the same, added by the recipe importer (scripts/ingest)
 
 Every regex must match exactly one SR28 food. Run: python3 scripts/build_usda.py
 Source: USDA ARS, National Nutrient Database for Standard Reference, Release 28 (public domain).
@@ -77,7 +78,8 @@ for line in open(os.path.join(HERE, 'usda-map.txt')):
         result[ident] = {'ndb': ndb, 'desc': desc[ndb], 'n': nutrients(abbrev[ndb]), 'units': units(abbrev[ndb])}
 
 seen = set()
-for line in open(os.path.join(HERE, 'ingredients-extended.txt')):
+EXTENDED_FILES = [os.path.join(HERE, 'ingredients-extended.txt'), os.path.join(HERE, 'ingest', 'auto-ingredients.txt')]
+for line in (l for p in EXTENDED_FILES if os.path.exists(p) for l in open(p, encoding='utf-8')):
     line = line.rstrip('\n')
     if not line.strip() or line.startswith('#'):
         continue

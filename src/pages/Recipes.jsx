@@ -8,10 +8,19 @@ import { useData } from '../state/DataContext.jsx'
 import DietFilter, { useDietFilter } from '../components/DietFilter.jsx'
 import RecipeCard from '../components/RecipeCard.jsx'
 
-const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'side', 'appetizer', 'dessert']
+const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'side', 'appetizer', 'dessert', 'drink']
+const PAGE = 48
+
+// Average rating pulled toward 4 when there are few ratings, so 5 stars from 3 people
+// does not outrank 4.8 from 3,000. Recipes without a rating sort after rated ones.
+function ratingScore(r) {
+  if (!r.rating) return 0
+  const { value, count } = r.rating
+  return (value * count + 4 * 20) / (count + 20)
+}
 
 export default function Recipes() {
-  const { allRecipes, saved } = useData()
+  const { allRecipes, saved, importedLoading } = useData()
   const dietFilter = useDietFilter()
   const [q, setQ] = useState('')
   const [meal, setMeal] = useState('')
@@ -21,8 +30,16 @@ export default function Recipes() {
   const [pnwOnly, setPnwOnly] = useState(false)
   const [sort, setSort] = useState('season')
   const [chef, setChef] = useState('')
+  const [shown, setShown] = useState(PAGE)
   const chefs = useMemo(() => [...new Set(allRecipes.map((r) => r.chef).filter(Boolean))].sort(), [allRecipes])
   const month = currentMonth()
+
+  const filterKey = [q, meal, chef, source, seasonalOnly, forageOnly, pnwOnly, sort, dietFilter.required.join()].join('|')
+  const [lastKey, setLastKey] = useState(filterKey)
+  if (filterKey !== lastKey) {
+    setLastKey(filterKey)
+    setShown(PAGE)
+  }
 
   const list = useMemo(() => {
     const term = q.trim().toLowerCase()
@@ -31,6 +48,8 @@ export default function Recipes() {
         if (source === 'saved' && !saved.includes(r.id)) return false
         if (source === 'mine' && r.source !== 'user') return false
         if (source === 'friends' && r.source !== 'friend') return false
+        if (source === 'web' && !r.imported) return false
+        if (source === 'house' && r.imported) return false
         if (meal && !(r.meal || []).includes(meal)) return false
         if (chef === 'any' ? !r.chef : chef && r.chef !== chef) return false
         if (forageOnly && !usesForaged(r)) return false
@@ -45,7 +64,8 @@ export default function Recipes() {
       .sort((a, b) => {
         if (sort === 'kcal') return analyze(a).perServing.kcal - analyze(b).perServing.kcal
         if (sort === 'protein') return analyze(b).perServing.protein - analyze(a).perServing.protein
-        if (sort === 'time') return a.minutes - b.minutes
+        if (sort === 'time') return (a.minutes || 999) - (b.minutes || 999)
+        if (sort === 'rating') return ratingScore(b) - ratingScore(a)
         return seasonality(b, month).score - seasonality(a, month).score
       })
   }, [allRecipes, saved, q, meal, chef, source, seasonalOnly, forageOnly, pnwOnly, sort, month, dietFilter.required])
@@ -67,6 +87,8 @@ export default function Recipes() {
           <option value="saved">Saved</option>
           <option value="mine">My recipes</option>
           <option value="friends">Friends' recipes</option>
+          <option value="web">From recipe sites</option>
+          <option value="house">FreshForager & chef recipes</option>
         </select>
         {chefs.length > 0 && (
           <select value={chef} onChange={(e) => setChef(e.target.value)} aria-label="Chef">
@@ -77,6 +99,7 @@ export default function Recipes() {
         )}
         <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort">
           <option value="season">Most in season</option>
+          <option value="rating">Highest rated</option>
           <option value="time">Quickest</option>
           <option value="kcal">Fewest calories</option>
           <option value="protein">Most protein</option>
@@ -86,10 +109,20 @@ export default function Recipes() {
         <label className="check small"><input type="checkbox" checked={forageOnly} onChange={(e) => setForageOnly(e.target.checked)} /> Uses foraged foods</label>
       </div>
       <DietFilter filter={dietFilter} />
-      <p className="muted small">{list.length} recipe{list.length === 1 ? '' : 's'}</p>
+      <p className="muted small">
+        {list.length.toLocaleString()} recipe{list.length === 1 ? '' : 's'}
+        {importedLoading && ' (loading recipes from recipe sites…)'}
+      </p>
       <div className="recipe-grid">
-        {list.map((r) => <RecipeCard key={r.id} recipe={r} month={month} required={dietFilter.required} />)}
+        {list.slice(0, shown).map((r) => <RecipeCard key={r.id} recipe={r} month={month} required={dietFilter.required} />)}
       </div>
+      {list.length > shown && (
+        <p className="center">
+          <button type="button" className="button" onClick={() => setShown(shown + PAGE)}>
+            Show more ({(list.length - shown).toLocaleString()} left)
+          </button>
+        </p>
+      )}
     </div>
   )
 }

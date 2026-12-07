@@ -3,6 +3,7 @@
 //   ## id | Title | servings | minutes | meal,meal | style,style | Description
 //   chef: Chef name                                       (optional)
 //   citation: Source name | https://example.com/recipe   (optional)
+//   rating: 4.8 | 1234                                    (optional: average stars | number of ratings)
 //   - qty unit ingredient-id | preparation
 //   > Step text
 //
@@ -30,6 +31,9 @@ export function parseRecipes(text) {
     } else if (line.startsWith('citation:')) {
       const [name, url] = line.slice(9).split('|').map((x) => x.trim())
       cur.citation = { name, url: url || '' }
+    } else if (line.startsWith('rating:')) {
+      const [value, count] = line.slice(7).split('|').map((x) => Number(x.trim()))
+      cur.rating = { value, count: count || 0 }
     } else if (line.startsWith('- ')) {
       const [main, ...prep] = line.slice(2).split('|')
       const [qty, unit, ingredientId] = main.trim().split(/\s+/)

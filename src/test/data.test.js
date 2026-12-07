@@ -135,3 +135,33 @@ describe('chef recipe index', () => {
     }
   })
 })
+
+describe('imported recipes', () => {
+  const files = import.meta.glob('../data/recipes/imported/*.txt', { query: '?raw', import: 'default', eager: true })
+  const recipes = Object.values(files).flatMap(parseRecipes)
+
+  it('parses ratings', () => {
+    const [r] = parseRecipes(`## t | T | 2 | 0 | dinner | | x
+citation: Site | https://example.com/t
+rating: 4.7 | 1234
+- 1 cup rice
+> Cook.`)
+    expect(r.rating).toEqual({ value: 4.7, count: 1234 })
+  })
+
+  it('cite a source, keep known ingredients and units, and have steps', () => {
+    const ids = new Set(SEED_RECIPES.map((r) => r.id))
+    for (const r of recipes) {
+      expect(ids.has(r.id), `duplicate id ${r.id}`).toBe(false)
+      ids.add(r.id)
+      expect(r.citation?.url, r.id).toMatch(/^https:\/\//)
+      expect(r.rating?.value, r.id).toBeGreaterThan(0)
+      expect(r.steps.length, r.id).toBeGreaterThan(0)
+      expect(r.servings, r.id).toBeGreaterThan(0)
+      for (const i of r.ingredients) {
+        expect(INGREDIENT_BY_ID[i.ingredientId], `${r.id}: ${i.ingredientId}`).toBeTruthy()
+        expect(unitFits(i.ingredientId, i.unit), `${r.id}: ${i.unit} ${i.ingredientId}`).toBe(true)
+      }
+    }
+  })
+})

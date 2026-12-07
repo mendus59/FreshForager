@@ -22,7 +22,8 @@ export default function RecipeCard({ recipe, month, required = [], matched = [],
       <div className="meta small">
         <span>{Math.round(perServing.kcal)} kcal</span>
         <span>{Math.round(perServing.protein)} g protein</span>
-        <span>{recipe.minutes} min</span>
+        {recipe.minutes > 0 && <span>{recipe.minutes} min</span>}
+        {recipe.rating && <span title={`${recipe.rating.count.toLocaleString()} ratings on ${recipe.citation?.name || 'the source site'}`}>★ {recipe.rating.value.toFixed(1)} ({recipe.rating.count.toLocaleString()})</span>}
         <span>serves {recipe.servings}</span>
         {pnwIngredients(recipe).length > 0 && <span className="badge badge-pnw" title={`PNW: ${pnwIngredients(recipe).map((i) => i.name).join(', ')}`}>PNW</span>}
         {usesForaged(recipe) && <span className="badge badge-forage">foraged</span>}

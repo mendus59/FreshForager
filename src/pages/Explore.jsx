@@ -62,7 +62,8 @@ export default function Explore() {
   const pairings = useMemo(() => suggestPairings(selected, month), [selected, month])
   const recipes = useMemo(() => {
     if (!selected.length) return []
-    return suggestRecipes(allRecipes, { selected, extras, month })
+    // Imported site recipes stay in the Recipes tab.
+    return suggestRecipes(allRecipes.filter((r) => !r.imported), { selected, extras, month })
       .filter((r) => matchesDiets(analyze(r.recipe).tags, dietFilter.required))
       .slice(0, 12)
   }, [allRecipes, selected, extras, month, dietFilter.required])

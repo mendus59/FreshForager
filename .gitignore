@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Recipe importer scratch files
+scripts/ingest/.catalog.json
+__pycache__/

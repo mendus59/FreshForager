@@ -1,0 +1,2 @@
+# Exact overrides for ingredient names from recipe sites: `normalized name = catalog id` or `= skip`.
+# Checked before rules.txt. Names are lower case without brands, sizes or parentheses (see lineparse.normalize).

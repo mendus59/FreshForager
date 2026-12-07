@@ -262,3 +262,10 @@ input.invalid { border-color: var(--red); }
 .chef-recipe-title { font-weight: 600; color: var(--ink); text-decoration: none; }
 .chef-recipe-title:hover { text-decoration: underline; }
 .link-button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.center { text-align: center; }
+.admin-table { width: 100%; border-collapse: collapse; }
+.admin-table th, .admin-table td { text-align: left; padding: 4px 8px; border-bottom: 1px solid #e5e5e5; }
+.admin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.admin-grid label { display: flex; flex-direction: column; gap: 4px; }
+.admin-grid h3 { margin: 0 0 4px; font-size: 1em; }
+.narrow { max-width: 680px; }
