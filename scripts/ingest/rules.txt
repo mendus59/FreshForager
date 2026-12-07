@@ -91,7 +91,7 @@ sesame oil = sesame-oil
 coconut oil = coconut-oil
 avocado oil = avocado-oil
 canola = canola-oil
-(?:vegetable|corn|peanut|sunflower|safflower|grapeseed|grape seed|cooking|frying|neutral|salad|rice bran|walnut|soybean|hazelnut|light|flavorless|high-heat|truffle|pumpkin seed|chile|chili|hot chili|mct)\s*(?:seed )?oil|^oil$|oil for (?:frying|deep frying)|^deep frying oil = vegetable-oil
+(?:vegetable|corn|peanut|sunflower|safflower|grapeseed|grape seed|cooking|frying|neutral|salad|rice bran|walnut|soybean|hazelnut|light|flavorless|high-heat|truffle|pumpkin seed|chile|chili|hot chili|mct)\s*(?:seed )?oil|^oil$|oil for (?:frying|deep frying|deep-frying)|^deep frying oil = vegetable-oil
 
 # --- dairy ---
 sweetened condensed|condensed milk = condensed-milk
@@ -563,3 +563,19 @@ salmonberr(?:y|ies) = salmonberries
 thimbleberr(?:y|ies) = thimbleberries
 razor clams?|razor clam meat = razor-clams
 green vegetables?|greens of your choice|asian greens = mixed-vegetables
+
+# --- tuning from the first Langdon Cook run (2026-12-07) ---
+\b(?:sauce |batter |marinade |dough |filling )?ingredients$|to accompany|jars? with lids?|^\W*$|^rub$|^for the [a-z ]+$ = skip
+oil (?:or|and) butter|butter (?:or|and) oil|^knob butter$|knobs? of butter = butter
+^granulated$|granulated (?:white )?sugar|rock sugar|yellow rock sugar = sugar
+rock (?:or|and) sea salt|sea (?:or|and) rock salt = salt
+(?:sichuan|szechuan|szechwan) peppercorns?|sichuan pepper = black-pepper
+chili bean (?:paste|sauce)|chile bean (?:paste|sauce)|doubanjiang|toban ?djan|gochuj[au]ng|gochujiang|korean chili paste|chili garlic sauce = hot-sauce
+^soy$ = soy-sauce
+fettuc+in[ie]|fettucini|tagliatelle|pappardelle = pasta
+dandelion (?:petals|flowers|blossoms) = dandelion-greens
+worcester sauce = worcestershire
+yuzu(?: juice| zest)? = lemon
+^parm$|^parm reggiano$ = parmesan
+pickling spices?|pickling spice mix = spice-blend
+chinese (?:leafy )?greens?|asian leafy greens? = bok-choy
