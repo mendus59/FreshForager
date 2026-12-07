@@ -230,6 +230,71 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/sheetpanfoc
 - 1 cup pecorino | 1 cup grated Asiago or Romano cheese
 - 0.33 cup parmesan | ⅓ cup Parmigiano Reggiano
 
+## gordon-ramsay-michigan-french-toast-sandwich | Michigan French Toast Sandwich | 1 | 30 | breakfast | | A stacked French toast with caramelised apples, berry jam and crème fraîche.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/appleberryjamfrenchtoast/
+- 3 each eggs | 3 eggs
+- 0.25 cup sugar | ¼ cup granulated sugar, divided
+- 0.25 cup heavy-cream | About ¼ cup heavy cream, divided
+- 2 each apples | 2 small red apples, cores removed and chopped into large pieces
+- 2 tbsp butter | Unsalted butter
+- 1 tbsp sake | 1 tablespoon apple cognac
+- 3 slice whole-wheat-bread | 3 thick slices white sandwich bread
+- 1 tbsp olive-oil | Olive oil
+- 2 tbsp jam | Thimbleberry jam
+- 1.5 tbsp sour-cream | 1 ½ tablespoons crème fraîche
+
+## gordon-ramsay-finnish-reindeer-burger-from-ramsay-around-the-world | Finnish Reindeer Burger from Ramsay Around The World | 1 | 30 | lunch,dinner | | A reindeer burger with gouda, buttery chanterelles and onion on a toasted brioche bun.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/reindeerburger/
+- 227 g venison | 5 ounces ground reindeer; 3 ounces ground smoked reindeer (venison works as well)
+- 1 each eggs | 1 egg
+- 1 tbsp olive-oil | Olive oil
+- 0.25 tsp salt | Kosher salt; Flaky salt; Freshly cracked black pepper
+- 1 cup chanterelles | 1 cup chanterelle mushrooms, cleaned
+- 1 each onions | 1 small yellow onion, sliced into ½-inch rounds
+- 2 tbsp butter | Unsalted butter
+- 40 g swiss-cheese | 2 slices gouda cheese
+- 1 each english-muffins | 1 brioche bun, sliced and toasted on both sides
+- 1 tbsp mayonnaise | Mayonnaise
+- 1 tsp dijon | Dijon mustard
+- 20 g butter-lettuce | Butter lettuce leaves
+- 1 each tomatoes | 1 large tomato, sliced
+
+## gordon-ramsay-pimento-dip | Pimento Dip | 8 | 15 | snack | | Cheddar and pimento dip under crisp smoked paprika breadcrumbs.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pimento-dip/
+- 1 tbsp olive-oil | 1 tablespoon olive oil
+- 1 tbsp butter | 1 tablespoon unsalted butter
+- 0.75 tsp paprika | ½ teaspoon smoked paprika; Smoked paprika (pinch, to taste)
+- 0.5 cup panko | ½ cup panko breadcrumbs
+- 0.25 tsp salt | Kosher salt (to taste)
+- 170 g cheddar | 1½ cup (6 oz) finely shredded cheddar
+- 56 g cream-cheese | 2 ounces (56g) cream cheese, at room temperature
+- 130 g bell-pepper | 4 ounce jar diced pimentos, drained (about 130g)
+- 0.25 cup mayonnaise | ¼ cup (66g) mayonnaise (Duke's if you can find)
+- 0.25 tsp cayenne | Cayenne pepper
+- 0.5 tsp hot-sauce | Vinegar-based hot sauce
+- 1 each scallions | Sliced scallions, for garnish
+
+## gordon-ramsay-texas-hanger-steak-tacos-with-pico-de-gallo-from-ramsay- | Texas Hanger Steak Tacos with Pico de Gallo from Ramsay Around The World | 4 | 35 | dinner | | Seared hanger steak and charred cactus in blue corn tortillas with pico de gallo, avocado and crema.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/texassteaktacos/
+- 500 g steak | 1 hanger steak
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 3 tbsp olive-oil | Olive oil
+- 100 g green-bell-pepper | 1 nopal (cactus pad), cleaned
+- 150.0 g red-onion | 1 small red onion, diced
+- 1 each lime | 1 lime
+- 1 each chiles | 1 fresno chile, diced
+- 3 each scallions | 3 scallions, roots discarded, sliced thick
+- 30 g cilantro | 1 bunch cilantro, roughly chopped
+- 1 each tomatoes | 1 tomato, diced
+- 1 clove garlic | 1 clove garlic, finely chopped
+- 1 each avocado | 1 avocado, sliced thick
+- 4 each corn-tortillas | 4 blue corn tortillas
+- 4 tbsp sour-cream | Mexican crema or sour cream
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

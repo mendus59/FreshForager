@@ -257,3 +257,76 @@ desc: A sheet-pan focaccia pizza with crushed San Marzano tomatoes, mozzarella, 
 - 226 g mozzarella | 1 cup grated mozzarella (low-moisture); 4 ounces fresh mozzarella ciliegine or burrata pearls, torn in half
 - 1 cup pecorino | 1 cup grated Asiago or Romano cheese
 - 0.33 cup parmesan | ⅓ cup Parmigiano Reggiano
+
+### https://www.gordonramsay.com/gr/recipes/appleberryjamfrenchtoast/
+servings: 1
+minutes: 30
+meal: breakfast
+desc: A stacked French toast with caramelised apples, berry jam and crème fraîche.
+- 3 each egg | 3 eggs
+- 0.25 cup sugar | ¼ cup granulated sugar, divided
+- 0.25 cup heavy cream | About ¼ cup heavy cream, divided
+- 2 each apple | 2 small red apples, cores removed and chopped into large pieces
+- 2 tbsp butter | Unsalted butter
+- 1 tbsp brandy | 1 tablespoon apple cognac
+- 3 each white bread | 3 thick slices white sandwich bread
+- 1 tbsp olive oil | Olive oil
+- 2 tbsp jam | Thimbleberry jam
+- 1.5 tbsp creme fraiche | 1 ½ tablespoons crème fraîche
+
+### https://www.gordonramsay.com/gr/recipes/reindeerburger/
+servings: 1
+minutes: 30
+meal: lunch,dinner
+desc: A reindeer burger with gouda, buttery chanterelles and onion on a toasted brioche bun.
+- 227 g venison | 5 ounces ground reindeer; 3 ounces ground smoked reindeer (venison works as well)
+- 1 each egg | 1 egg
+- 1 tbsp olive oil | Olive oil
+- 0.25 tsp salt | Kosher salt; Flaky salt; Freshly cracked black pepper
+- 1 cup chanterelle | 1 cup chanterelle mushrooms, cleaned
+- 1 each onion | 1 small yellow onion, sliced into ½-inch rounds
+- 2 tbsp butter | Unsalted butter
+- 40 g gouda | 2 slices gouda cheese
+- 1 each brioche bun | 1 brioche bun, sliced and toasted on both sides
+- 1 tbsp mayonnaise | Mayonnaise
+- 1 tsp dijon mustard | Dijon mustard
+- 20 g butter lettuce | Butter lettuce leaves
+- 1 each tomato | 1 large tomato, sliced
+
+### https://www.gordonramsay.com/gr/recipes/pimento-dip/
+servings: 8
+minutes: 15
+meal: snack
+desc: Cheddar and pimento dip under crisp smoked paprika breadcrumbs.
+- 1 tbsp olive oil | 1 tablespoon olive oil
+- 1 tbsp butter | 1 tablespoon unsalted butter
+- 0.75 tsp smoked paprika | ½ teaspoon smoked paprika; Smoked paprika (pinch, to taste)
+- 0.5 cup panko breadcrumb | ½ cup panko breadcrumbs
+- 0.25 tsp salt | Kosher salt (to taste)
+- 170 g cheddar | 1½ cup (6 oz) finely shredded cheddar
+- 56 g cream cheese | 2 ounces (56g) cream cheese, at room temperature
+- 130 g pimento | 4 ounce jar diced pimentos, drained (about 130g)
+- 0.25 cup mayonnaise | ¼ cup (66g) mayonnaise (Duke's if you can find)
+- 0.25 tsp cayenne pepper | Cayenne pepper
+- 0.5 tsp hot sauce | Vinegar-based hot sauce
+- 1 each scallion | Sliced scallions, for garnish
+
+### https://www.gordonramsay.com/gr/recipes/texassteaktacos/
+servings: 4
+minutes: 35
+meal: dinner
+desc: Seared hanger steak and charred cactus in blue corn tortillas with pico de gallo, avocado and crema.
+- 500 g steak | 1 hanger steak
+- 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+- 3 tbsp olive oil | Olive oil
+- 100 g nopal | 1 nopal (cactus pad), cleaned
+- 1 each red onion | 1 small red onion, diced
+- 1 each lime | 1 lime
+- 1 each chiles | 1 fresno chile, diced
+- 3 each scallion | 3 scallions, roots discarded, sliced thick
+- 30 g cilantro | 1 bunch cilantro, roughly chopped
+- 1 each tomato | 1 tomato, diced
+- 1 clove garlic | 1 clove garlic, finely chopped
+- 1 each avocado | 1 avocado, sliced thick
+- 4 each corn tortilla | 4 blue corn tortillas
+- 4 tbsp sour cream | Mexican crema or sour cream
