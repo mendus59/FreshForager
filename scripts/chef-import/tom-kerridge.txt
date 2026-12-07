@@ -2066,3 +2066,146 @@ desc: Bacon-wrapped chipolatas roasted with a maple syrup glaze.
 - 480 g sausage | 16 chipolata sausages
 - 400 g bacon | 16 rashers smoked streaky bacon
 - 80 ml maple syrup | 80ml maple syrup
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-snowball-truffles
+servings: 21
+minutes: 10
+meal: dessert,snack
+desc: No-cook chocolate biscuit truffles rolled in desiccated coconut.
+- 300 g cookie | 150g gingernut biscuits; 150g digestive biscuits
+- 40 g cocoa powder | 40g cocoa powder
+- 397 g condensed milk | 397g can condensed milk
+- 150 g shredded coconut | 150g desiccated coconut
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-christmas-sticky-toffee-puddings
+servings: 8
+minutes: 60
+meal: dessert
+desc: Mini spiced date and dried fruit sticky toffee puddings with toffee sauce.
+- 200 g medjool date | 200g pitted medjool dates
+- 1 tsp baking soda | 1 tsp bicarbonate of soda
+- 80 g raisin | 40g mixed peel; 40g mixed dried fruit
+- 40 ml rum | 40ml dark rum
+- 265 g butter | 85g softened butter; 180g butter; Extra softened butter for greasing
+- 450 g brown sugar | 100g light muscovado sugar; 350g light muscovado sugar
+- 2 tbsp molasses | 2 tbsp black treacle
+- 2 each egg | 2 large free-range eggs
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 175 g self-rising flour | 175g self-raising flour; Extra flour for dusting
+- 100 ml milk | 100ml whole milk
+- 450 ml heavy cream | 450ml double cream
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-christmas-roasties
+servings: 6
+minutes: 35
+meal: side
+desc: Saffron-boiled potatoes rolled in polenta, roasted crisp and finished with parmesan.
+- 2000 g potato | 2kg King Edward potatoes
+- 0.1 g saffron | Pinch of saffron
+- 4 g rosemary | 4 sprigs rosemary
+- 150 g polenta | 150g polenta
+- 4 tbsp olive oil | 4 tbsp mild olive oil
+- 0.25 tsp salt | Salt to season
+- 50 g parmesan | 50g grated parmesan
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-butter-chicken
+servings: 6
+minutes: 60
+meal: dinner
+desc: Yoghurt-marinated spiced chicken simmered in a mild, creamy tomato and butter sauce.
+- 1400 g chicken thigh | 1.4kg boneless and skinless chicken thighs, cut in half
+- 250 g greek yogurt | 250g Greek style yoghurt
+- 20 g ginger | 4cm piece of ginger, finely grated (twice)
+- 6 clove garlic | 3 cloves garlic, finely grated (twice)
+- 2 tsp garam masala | 1 tsp garam masala (twice)
+- 2 tsp cumin | 1 tsp ground cumin (twice)
+- 2 tsp ground coriander | 1 tsp ground coriander (twice)
+- 2 tsp chili powder | 1 tsp Kashmiri chilli powder (twice)
+- 1 tsp turmeric | 1 tsp turmeric
+- 1 tsp paprika | 1 tsp sweet paprika
+- 2 tsp salt | 1 tsp salt (twice)
+- 2 tbsp ghee | 2 tbsp ghee/butter
+- 1 each onion | 1 large onion, finely chopped
+- 2 g cardamom | 4 green cardamom pods
+- 3 g cinnamon | 1 cinnamon stick
+- 3 tbsp tomato paste | 3 tbsp tomato puree
+- 300 ml passata | 300ml passata
+- 400 ml cream | 400ml single cream
+- 2 tbsp fenugreek leaf | 2 tbsp fenugreek leaves
+- 0.25 tsp sugar | Pinch of sugar (optional)
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mocha-cake-with-hazelnut-praline-cream
+servings: 10
+minutes: 105
+meal: dessert
+desc: A soft flourless chocolate and coffee cake with hazelnut praline cream.
+- 200 g butter | 200g butter, diced into cubes (plus additional needed for greasing)
+- 200 g dark chocolate | 200g dark chocolate chips
+- 1 tbsp instant coffee | 1 tbsp instant coffee granules
+- 2 tsp vanilla extract | 2 tsp vanilla extract
+- 0.25 tsp salt | pinch of salt
+- 40 g cocoa powder | 40g cocoa powder
+- 6 each egg | 6 large free-range eggs, separated
+- 200 g sugar | 125g golden caster sugar; 50g caster sugar; 2 tbsp caster sugar
+- 125 g brown sugar | 125g light brown sugar
+- 150 g hazelnut | 100g blanched hazelnuts, ground; 50g toasted blanched hazelnuts, roughly chopped
+- 350 ml heavy cream | 350ml double cream
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-apple-and-pear-crumble-with-proper-custard
+servings: 8
+minutes: 80
+meal: dessert
+desc: Apple, pear, raisin and prune crumble with a nutty topping and homemade vanilla custard.
+- 1000 g apple | 3 Bramley apples (approx. 500g); 3 Granny Smith apples (approx. 500g)
+- 170 g butter | 20g softened butter; 150g cold butter
+- 3 each pear | 3 ripe pears
+- 50 g raisin | 50g raisins
+- 150 g prune | 150g prunes, halved
+- 1 tsp allspice | 1 tsp mixed spice
+- 1 tsp cinnamon | 1 tsp ground cinnamon
+- 240 g sugar | 50g light brown sugar; 150g golden caster sugar; 40g caster sugar
+- 100 ml apple juice | 100ml fresh apple juice
+- 200 g all-purpose flour | 200g plain flour
+- 150 g walnut | 150g nuts (pecans, walnuts and flaked almonds)
+- 600 ml heavy cream | 600ml double cream
+- 2 each vanilla bean | 2 vanilla pods, seeds scraped
+- 6 each egg yolk | 6 large egg yolks
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-beef-short-rib-stew
+servings: 6
+minutes: 180
+meal: dinner
+desc: Short ribs braised in red wine with pancetta, shallots and mushrooms.
+- 3 tbsp vegetable oil | 3 tbsp vegetable oil
+- 250 g pancetta | 250g smoked pancetta lardons
+- 350 g shallot | 350g shallots, peeled
+- 1600 g beef short rib | 8 meaty beef short ribs (2.75kg; bone weight excluded)
+- 120 g all-purpose flour | 120g plain flour
+- 4 clove garlic | 4 garlic cloves, finely chopped
+- 3 tbsp tomato paste | 3 tbsp tomato puree
+- 500 ml red wine | 500ml red wine
+- 1000 ml beef stock | 1 litre good quality beef stock
+- 1 g bay leaf | 2 bay leaves
+- 3 g thyme | Small bunch thyme
+- 4 g rosemary | 4 sprigs rosemary
+- 250 g chestnut mushroom | 250g baby chestnut mushrooms
+- 0.25 tsp salt | Salt and freshly ground black pepper
+- 2.5 tbsp parsley | 2-3 tbsp curly parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-lemon-and-rosemary-polenta-cake
+servings: 12
+minutes: 70
+meal: dessert
+desc: A lemon, almond and polenta cake soaked in rosemary syrup.
+- 250 g butter | 250g butter, softened, plus extra for greasing
+- 350 g sugar | 250g golden caster sugar; 100g golden caster sugar
+- 1 each vanilla bean | 1 vanilla pod, seeds scraped out
+- 1 tsp vanilla extract | 1 tsp vanilla extract
+- 4 each egg | 4 large eggs
+- 4 g rosemary | 2 tsp fresh rosemary, finely chopped; 3 sprigs fresh rosemary
+- 2 each lemon | Zest of 2 lemons; Juice from 2 lemons
+- 250 g ground almond | 250g ground almonds
+- 150 g polenta | 150g fine polenta
+- 2 tsp baking powder | 2 tsp baking powder
+- 300 ml heavy cream | 300ml double cream
+- 2 tbsp powdered sugar | 2 tbsp icing sugar
