@@ -2337,3 +2337,58 @@ desc: Puff pastry empanadas filled with spiced beef, green olives and egg, serve
 - 1 tbsp red wine vinegar | 1 tbsp red wine vinegar
 - 1 tbsp lemon juice | 1 tbsp lemon juice
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
+
+### https://www.gordonramsay.com/gr/recipes/cranberry-mince-pies/
+servings: 24
+minutes: 105
+meal: dessert,snack
+desc: Orange-scented shortcrust mince pies with a cranberry-studded mincemeat filling.
+- 250 g flour | 250g plain flour, plus extra to dust
+- 25 g powdered sugar | 25g icing sugar
+- 125 g butter | 125g chilled unsalted butter, diced finely
+- 1 each orange | grated zest of 1 orange
+- 1 each egg | 1 medium egg, lightly beaten
+- 1 each egg yolk | 1 egg yolk, beaten with 1 tsp water (eggwash), to glaze
+- 400 g mincemeat | 400g jar good-quality mincemeat (or use home-made, see below)
+- 150 g dried cranberry | 150g dried cranberries
+
+### https://www.gordonramsay.com/gr/recipes/mozzarella-and-rosemary-pizza/
+servings: 4
+minutes: 120
+meal: dinner
+desc: Homemade pan pizza topped with passata, mozzarella and rosemary, finished under the grill.
+- 14 g yeast | 2 x 7g sachets dried yeast
+- 1 tbsp sugar | 1 tbsp golden caster sugar
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 500 g bread flour | 500g strong bread flour or Italian '00' flour
+- 1 tbsp salt | 1 tbsp fine sea salt
+- 8 tbsp passata | 8 tbsp tomato passata
+- 250 g mozzarella | 2 balls of mozzarella cheese
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 1 g rosemary | 2 rosemary sprigs
+
+### https://www.gordonramsay.com/gr/recipes/apricot-and-frangipane-tart/
+servings: 9
+minutes: 90
+meal: dessert,snack
+desc: A sweet shortcrust tart filled with almond frangipane, topped with apricot halves and an apricot jam glaze.
+- 500 g shortcrust pastry | 500g sweet shortcrust pastry
+- 25 g flour | 25g plain flour
+- 4 each apricot | 4 large, or 6 small, apricots, halved and stoned
+- 3.5 tbsp apricot jam | 3–4 tablespoons apricot jam
+- 125 g butter | Butter, for greasing; 125g unsalted butter, softened to room temperature
+- 125 g sugar | 125g caster sugar
+- 125 g ground almond | 125g ground almonds
+- 1 each egg | 1 large free-range egg, beaten
+
+### https://www.gordonramsay.com/gr/recipes/griddled-pineapple-with-spiced-caramel/
+servings: 2
+minutes: 20
+meal: dessert
+desc: Griddled pineapple wedges with a vanilla and five-spice caramel sauce.
+- 600 g pineapple | 1 ripe pineapple (edible fruit estimated)
+- 4 tbsp sugar | 4 tbsp caster sugar, plus a little extra for sprinkling
+- 1 tsp vanilla extract | 1 vanilla pod, seeds removed
+- 0.1 tsp five-spice | Pinch of Chinese five-spice powder
+- 20 g butter | 20g butter, cut in half
+- 150 ml heavy cream | 150ml double cream

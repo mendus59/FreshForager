@@ -566,3 +566,5 @@ truffle oil = olive-oil
 lancashire cheese = cheddar
 cheshire cheese = cheddar
 yeast = skip
+apricot jam = jam
+mincemeat = raisins

@@ -2088,6 +2088,52 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/beef-empana
 - 1 tbsp lemon | 1 tbsp lemon juice
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 
+## gordon-ramsay-cranberry-mince-pies | Cranberry Mince Pies | 24 | 105 | dessert,snack | | Orange-scented shortcrust mince pies with a cranberry-studded mincemeat filling.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/cranberry-mince-pies/
+- 250 g flour | 250g plain flour, plus extra to dust
+- 25 g powdered-sugar | 25g icing sugar
+- 125 g butter | 125g chilled unsalted butter, diced finely
+- 1 each orange | grated zest of 1 orange
+- 1 each eggs | 1 medium egg, lightly beaten
+- 1 each eggs | 1 egg yolk, beaten with 1 tsp water (eggwash), to glaze
+- 400 g raisins | 400g jar good-quality mincemeat (or use home-made, see below)
+- 150 g dried-cranberries | 150g dried cranberries
+
+## gordon-ramsay-mozzarella-and-rosemary-pizza | Mozzarella & Rosemary Pizza | 4 | 120 | dinner | | Homemade pan pizza topped with passata, mozzarella and rosemary, finished under the grill.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mozzarella-and-rosemary-pizza/
+- 1 tbsp sugar | 1 tbsp golden caster sugar
+- 4 tbsp olive-oil | 4 tbsp extra virgin olive oil
+- 500 g bread-flour | 500g strong bread flour or Italian '00' flour
+- 1 tbsp salt | 1 tbsp fine sea salt
+- 8 tbsp tomato-sauce | 8 tbsp tomato passata
+- 250 g mozzarella | 2 balls of mozzarella cheese
+- 0.25 tsp black-pepper | Freshly ground black pepper
+- 1 g rosemary | 2 rosemary sprigs
+
+## gordon-ramsay-apricot-and-frangipane-tart | Apricot and Frangipane Tart | 9 | 90 | dessert,snack | | A sweet shortcrust tart filled with almond frangipane, topped with apricot halves and an apricot jam glaze.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/apricot-and-frangipane-tart/
+- 500 g flour | 500g sweet shortcrust pastry
+- 25 g flour | 25g plain flour
+- 4 each apricots | 4 large, or 6 small, apricots, halved and stoned
+- 3.5 tbsp jam | 3–4 tablespoons apricot jam
+- 125 g butter | Butter, for greasing; 125g unsalted butter, softened to room temperature
+- 125 g sugar | 125g caster sugar
+- 125 g almond-flour | 125g ground almonds
+- 1 each eggs | 1 large free-range egg, beaten
+
+## gordon-ramsay-griddled-pineapple-with-spiced-caramel | Griddled Pineapple with Spiced Caramel | 2 | 20 | dessert | | Griddled pineapple wedges with a vanilla and five-spice caramel sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/griddled-pineapple-with-spiced-caramel/
+- 600 g pineapple | 1 ripe pineapple (edible fruit estimated)
+- 4 tbsp sugar | 4 tbsp caster sugar, plus a little extra for sprinkling
+- 1 tsp vanilla | 1 vanilla pod, seeds removed
+- 0.1 tsp cinnamon | Pinch of Chinese five-spice powder
+- 20 g butter | 20g butter, cut in half
+- 150 ml heavy-cream | 150ml double cream
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
