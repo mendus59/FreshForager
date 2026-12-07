@@ -778,3 +778,79 @@ desc: A moist stem ginger loaf cake served with a buttery salted caramel sauce.
 - 125 g sugar | 125g caster sugar
 - 125 ml heavy cream | 125ml double cream
 - 0.25 tsp salt | Pinch of sea salt
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-oaty-pancakes-with-berry-compote-and-maple-bacon
+servings: 4
+minutes: 50
+meal: breakfast
+desc: Spiced oat pancakes with a warm cherry and berry compote and maple-glazed bacon.
+- 250 ml milk | 250ml milk
+- 1 each vanilla pod | 1 vanilla pod, split
+- 100 g rolled oat | 100g rolled oats
+- 0.25 tsp salt | Generous pinch of salt
+- 0.25 tsp allspice | Generous pinch of allspice
+- 3 each egg | 3 free range eggs
+- 2 tbsp olive oil | Olive oil, for frying
+- 100 g cherry | 100g frozen dark cherries, de-frosted
+- 100 g blackberry | 100g blackberries
+- 100 g redcurrant | 100g redcurrants
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 3 each cardamom pod | 3 cardamom pods
+- 200 g bacon | 8 slices of streaky bacon
+- 2 tbsp maple syrup | Maple syrup
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-pear-ginger-trifle
+servings: 10
+minutes: 320
+meal: dessert
+desc: A layered trifle of ginger cake and pears set in rum jelly, with rosemary custard, cream, chocolate and almonds.
+- 400 g pear | 1 tin of pear halves, drained and juice reserved
+- 275 g ginger cake | 275g Jamaican ginger cake
+- 200 g sugar | 200g caster sugar and 200ml water (stock syrup)
+- 750 ml pear juice | 750ml pear juice
+- 50 ml rum | 50ml white rum
+- 20 g gelatin | 6 leaves of gelatine; 4 x gelatine leaves
+- 1000 g custard | 2kg custard (counted at half)
+- 3 g rosemary | 9-10 rosemary sprigs (infused)
+- 1 tsp nutmeg | 1 whole nutmeg, finely grated
+- 3 each clementine | Zest of 2 clementines; Zest of 1 x clementine
+- 600 ml heavy cream | 600ml double cream whipped to stiff peaks
+- 60 g dark chocolate | 2 x flaked chocolate bars crumbled
+- 20 g flaked almond | Toasted flaked almonds
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-panettone-bread-and-butter-pudding
+servings: 8
+minutes: 65
+meal: dessert
+desc: A rich panettone bread and butter pudding baked in a water bath, served with marmalade custard.
+- 750 g panettone | 750g panettone, cut into thick slices
+- 50 g butter | 50g butter, melted
+- 50 g dark chocolate | 50g dark chocolate, roughly chopped
+- 50 g sultana | 50g sultanas
+- 500 ml heavy cream | 500ml double cream
+- 5 each egg | 5 eggs
+- 100 g sugar | 100g caster sugar
+- 50 g demerara sugar | 50g demerara sugar
+- 1 tsp nutmeg | 1 whole nutmeg, grated
+- 500 g custard | 500g custard (optional)
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-almond-and-ginger-bundt-cake
+servings: 12
+minutes: 60
+meal: dessert
+desc: A moist almond and ginger bundt cake finished with amaretto icing, pistachios and lemon zest.
+- 250 g butter | 250g unsalted butter, softened
+- 250 g sugar | 250g golden caster sugar
+- 200 g muscovado sugar | 200g light muscovado sugar
+- 4 tsp baking powder | 4 tsp baking powder
+- 360 g flour | 360g plain flour
+- 140 g ground almond | 140g ground almonds
+- 2 tsp almond extract | 2tsp almond extract
+- 60 g stem ginger | 4 knobs of stem ginger, finely chopped; 2tbsp chopped crystallised stem ginger
+- 6 each egg | 6 eggs
+- 10 tbsp amaretto | 6tbsp Amaretto / 4tbsp Amaretto
+- 3 tbsp milk | 3tbsp milk
+- 150 g icing sugar | 150g sifted icing sugar
+- 1 tbsp stem ginger syrup | 1 tbsp stem ginger syrup
+- 2 tbsp pistachio | 2tbsp chopped pistachios
+- 1 each lemon | Lemon zest
