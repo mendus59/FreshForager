@@ -646,3 +646,85 @@ desc: Seared pork skirt steak with sautéed peppers and mushrooms and gently coo
 - 3 each egg | 3 eggs
 - 454 g pork | 1 pound Porco Preto skirt steak, sliced at an angle (substitute Kurobuta pork)
 - 0.25 tsp salt | Kosher salt and freshly cracked black pepper
+
+### https://www.gordonramsay.com/gr/recipes/texassteakandeggs/
+servings: 2
+minutes: 40
+meal: breakfast
+desc: Seared ribeye and fried eggs over buttery onions, garlic and scallions with lime and cilantro.
+- 380 g steak | Bone-in Ribeye steak, highest quality you can find, about 1 pound (bone weight excluded)
+- 0.25 tsp salt | Kosher salt; Flaky salt; Freshly cracked black pepper
+- 2 tbsp olive oil | Olive oil
+- 1 each onion | 1 white onion, cut into ¾ - 1” thick slices
+- 5 clove garlic | 5 cloves garlic, smashed
+- 2 tbsp butter | unsalted butter
+- 6 each scallion | 1 bunch scallions, sliced into ½” rounds, white and green parts separated
+- 2 each egg | 2 eggs
+- 20 g cilantro | 1 small bunch cilantro, chopped
+- 1 each lime | 1 lime
+
+### https://www.gordonramsay.com/gr/recipes/oniontatinburger/
+servings: 4
+minutes: 60
+meal: dinner
+desc: Short rib and chuck burgers with Camembert and apple butter on caramelised onion and apple tatin buns.
+- 50 g sugar | ¼ cup (50g) granulated sugar
+- 57 g butter | 4 tablespoons (57g) unsalted butter, cubed
+- 60 ml cider | ¼ cup (60ml) hard apple cider (non-alcoholic will work as well)
+- 2 tbsp molasses | 2 tablespoons Molasses
+- 283 g red onion | 1 medium red onion (about 10 ounces / 283g)
+- 1 each apple | 1 small Pink Lady apple
+- 396 g puff pastry | 1 - 14 ounce (396g) box of puff pastry, thawed
+- 1 tbsp all-purpose flour | All-purpose flour, for dusting
+- 1 tbsp sesame seed | Black and white sesame seeds, for buns
+- 449 g ground beef | 4 ounces (112g) ground short rib; 8 ounces (225g) ground chuck; 4 ounces (112g) ground sirloin
+- 1 tsp garlic powder | 1 teaspoon granulated garlic
+- 1 tbsp salt | 1 tablespoon kosher salt
+- 1 tsp black pepper | 1 teaspoon ground black pepper
+- 57 g apple butter | ¼ cup (57g) apple butter
+- 226 g camembert | 8 ounce (226g) Camembert cheese wheel, chilled
+- 1 tbsp vegetable oil | Lightly coat with a touch of vegetable oil in the bottom of the pan
+
+### https://www.gordonramsay.com/gr/recipes/stickyhoisinporkribs/
+servings: 4
+minutes: 165
+meal: dinner
+desc: Five-spice hoisin glazed baby back ribs with smashed cucumbers and garlic rice.
+- 600 g pork ribs | 2 pound rack baby back pork ribs, silverskin removed (meat estimated)
+- 15 g five-spice | 3 tablespoons (15g) Chinese Five Spice Mix (homemade from star anise, cinnamon, fennel, cloves and Sichuan pepper)
+- 1 tsp salt | 1 teaspoon kosher salt, plus more for sprinkling
+- 1 tbsp olive oil | Olive oil
+- 80 g prune | 13 pitted prunes (about 80g)
+- 300 g brown sugar | 1 ½ cups (300g) dark brown sugar
+- 125 g sriracha | ½ cup (125g) sriracha
+- 105 ml soy sauce | ⅓ cup (105ml) soy sauce
+- 112 g black bean sauce | ¼ cup plus 2 tablespoons (112g) sweet black bean sauce
+- 5 tbsp rice vinegar | ¼ cup plus 1 tablespoon (60g) rice vinegar; 1 tablespoon rice vinegar
+- 1 each jalapeno | 1 small jalapeño or fresno chile, thinly sliced
+- 2 each scallion | 2 scallions, white and light green parts, thinly sliced
+- 5 each persian cucumber | 5 persian cucumbers, ends trimmed
+- 6 clove garlic | 5 cloves of garlic; 1 clove garlic, grated
+- 1 tbsp black vinegar | 1 tablespoon black vinegar
+- 1 tbsp soy sauce | 1 tablespoon light soy sauce
+- 2 tsp sesame oil | 2 teaspoons toasted sesame oil
+- 2 tsp sugar | 2 teaspoons sugar
+- 0.5 tsp chili flake | ½ tsp red pepper flakes
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 1 tbsp canola oil | 1 tablespoon canola oil
+- 200 g jasmine rice | 1 cup (200g) jasmine rice
+
+### https://www.gordonramsay.com/gr/recipes/avocadotoastwithchorizo/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: Toast topped with avocado, crisp Spanish chorizo and blistered sherry-glazed cherry tomatoes.
+- 170 g chorizo | 6 ounces Spanish hard chorizo, cut into small cubes
+- 1 tbsp olive oil | Olive oil
+- 0.5 each onion | ½ small yellow onion, finely diced (about ⅓ cup)
+- 2 clove garlic | 2 cloves garlic, minced
+- 1 cup cherry tomato | 1 cup cherry tomatoes, halved
+- 2 tbsp chicken stock | Chicken stock
+- 1 tbsp sherry vinegar | Pedro Ximenez or sherry vinegar
+- 2 tbsp parsley | Parsley, chopped
+- 1 each avocado | 1 ripe avocado, sliced thin, plus salt and lemon juice
+- 120 g sourdough | 2 thick slices sourdough or country bread, toasted in a pan with butter
