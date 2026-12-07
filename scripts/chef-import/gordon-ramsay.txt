@@ -2062,3 +2062,63 @@ desc: Warm oat porridge cooked with apple, dates and apple-pie spices.
 - 2 each apple | 2 eating apples, cored and cut into chunks
 - 400 ml milk | 400ml semi-skimmed milk, plus extra for serving
 - 0.1 tsp salt | Sea salt
+
+### https://www.gordonramsay.com/gr/recipes/carrot-cake-macaroons/
+servings: 18
+minutes: 30
+meal: dessert,snack
+desc: Coconut macaroons flavored like carrot cake, with grated carrot, walnuts and warm spices.
+- 200 g coconut | 200g unsweetened desiccated coconut
+- 1.5 tsp cinnamon | 1½ tsp ground cinnamon
+- 1 tsp ground ginger | 1 tsp ground ginger
+- 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
+- 50 g walnut | 50g walnuts, chopped
+- 1 each carrot | 1 large carrot, grated
+- 75 g sugar | 75g golden caster sugar
+- 4 each egg white | 4 egg whites
+- 0.1 tsp salt | Pinch of salt
+
+### https://www.gordonramsay.com/gr/recipes/frozen-berry-breakfast-bowl/
+servings: 2
+minutes: 5
+meal: breakfast
+desc: A thick soft-serve bowl of blended frozen berries, banana and acai, topped with fresh blueberries and granola.
+- 6 tbsp acai juice | 6 tbsp acai juice or 4 tbsp acai powder
+- 300 g mixed berry | 300g frozen berries, such as blueberries, raspberries, strawberries or mixed berries
+- 5 each banana | 4 bananas, peeled, broken into pieces and frozen for at least 2 hours; 1 fresh banana
+- 100 g granola | 4 small handfuls of granola
+- 80 g blueberry | 2 handfuls of fresh blueberries
+
+### https://www.gordonramsay.com/gr/recipes/grilled-salmon-with-garlic-mushroom-and-lentil-salad/
+servings: 4
+minutes: 30
+meal: lunch,dinner
+desc: Grilled wild salmon over warm Puy lentils and garlic mushrooms with arugula and a honey-mustard dressing.
+- 200 g lentil | 200g Puy lentils
+- 0.5 g bay leaf | 1 bay leaf
+- 1 g thyme | 2 thyme sprigs
+- 800 ml vegetable stock | 800ml vegetable stock (or water)
+- 2 tbsp olive oil | 1 tbsp olive oil; 1 tbsp extra virgin olive oil
+- 200 g mushroom | 200g chestnut mushrooms, cut into eighths
+- 200 g portobello | 200g large flat or Portobello mushrooms, sliced
+- 3 clove garlic | 2 garlic cloves, peeled and finely chopped; 1 garlic clove, peeled and crushed
+- 400 g salmon | 4 x 100g wild salmon fillets
+- 100 g arugula | 100g rocket leaves
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 2 tbsp white wine vinegar | 2 tbsp white wine vinegar
+- 1 tsp mustard | 1 tsp wholegrain mustard
+- 1 tsp honey | 1 tsp runny honey
+
+### https://www.gordonramsay.com/gr/recipes/gold-medal-biscuits/
+servings: 12
+minutes: 87
+meal: dessert,snack
+desc: Buttery vanilla shortbread cookies cut into medals and decorated with icing and edible gold.
+- 225 g butter | 225g soft butter
+- 170 g sugar | 170g caster sugar
+- 1 each egg | 1 egg
+- 350 g flour | 350g plain flour, plus extra for dusting
+- 100 g powdered sugar | 100g icing sugar
+- 1 tsp vanilla extract | 1 vanilla pod, seeds scraped out (see dad's tip)
+- 1 tbsp milk | A little whole milk, if needed

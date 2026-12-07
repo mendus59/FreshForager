@@ -1849,6 +1849,58 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/apple-pie-s
 - 400 ml milk | 400ml semi-skimmed milk, plus extra for serving
 - 0.1 tsp salt | Sea salt
 
+## gordon-ramsay-carrot-cake-macaroons | Carrot Cake Macaroons | 18 | 30 | dessert,snack | | Coconut macaroons flavored like carrot cake, with grated carrot, walnuts and warm spices.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/carrot-cake-macaroons/
+- 200 g coconut | 200g unsweetened desiccated coconut
+- 1.5 tsp cinnamon | 1½ tsp ground cinnamon
+- 1 tsp ground-ginger | 1 tsp ground ginger
+- 0.5 tsp nutmeg | ½ tsp freshly grated nutmeg
+- 50 g walnuts | 50g walnuts, chopped
+- 1 each carrots | 1 large carrot, grated
+- 75 g sugar | 75g golden caster sugar
+- 4 each egg-whites | 4 egg whites
+- 0.1 tsp salt | Pinch of salt
+
+## gordon-ramsay-frozen-berry-breakfast-bowl | Frozen Berry Breakfast Bowl | 2 | 5 | breakfast | | A thick soft-serve bowl of blended frozen berries, banana and acai, topped with fresh blueberries and granola.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/frozen-berry-breakfast-bowl/
+- 6 tbsp pomegranate | 6 tbsp acai juice or 4 tbsp acai powder
+- 300 g raspberries | 300g frozen berries, such as blueberries, raspberries, strawberries or mixed berries
+- 5 each banana | 4 bananas, peeled, broken into pieces and frozen for at least 2 hours; 1 fresh banana
+- 100 g granola | 4 small handfuls of granola
+- 80 g blueberries | 2 handfuls of fresh blueberries
+
+## gordon-ramsay-grilled-salmon-with-garlic-mushroom-and-lentil-salad | Grilled Salmon with Garlic Mushroom and Lentil Salad | 4 | 30 | lunch,dinner | | Grilled wild salmon over warm Puy lentils and garlic mushrooms with arugula and a honey-mustard dressing.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/grilled-salmon-with-garlic-mushroom-and-lentil-salad/
+- 200 g lentils | 200g Puy lentils
+- 0.5 g bay-leaves | 1 bay leaf
+- 1 g thyme | 2 thyme sprigs
+- 800 ml veg-stock | 800ml vegetable stock (or water)
+- 2 tbsp olive-oil | 1 tbsp olive oil; 1 tbsp extra virgin olive oil
+- 200 g mushrooms-cremini | 200g chestnut mushrooms, cut into eighths
+- 200 g portobello | 200g large flat or Portobello mushrooms, sliced
+- 3 clove garlic | 2 garlic cloves, peeled and finely chopped; 1 garlic clove, peeled and crushed
+- 400 g salmon | 4 x 100g wild salmon fillets
+- 100 g arugula | 100g rocket leaves
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 2 tbsp white-vinegar | 2 tbsp white wine vinegar
+- 1 tsp dijon | 1 tsp wholegrain mustard
+- 1 tsp honey | 1 tsp runny honey
+
+## gordon-ramsay-gold-medal-biscuits | Gold Medal Biscuits | 12 | 87 | dessert,snack | | Buttery vanilla shortbread cookies cut into medals and decorated with icing and edible gold.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gold-medal-biscuits/
+- 225 g butter | 225g soft butter
+- 170 g sugar | 170g caster sugar
+- 1 each eggs | 1 egg
+- 350 g flour | 350g plain flour, plus extra for dusting
+- 100 g powdered-sugar | 100g icing sugar
+- 1 tsp vanilla | 1 vanilla pod, seeds scraped out (see dad's tip)
+- 1 tbsp milk | A little whole milk, if needed
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
