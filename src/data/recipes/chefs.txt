@@ -3356,6 +3356,81 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-gi
 - 1 g anise-seed | 3 star anise
 - 250 g figs | 5 ripe figs
 
+## marcus-wareing-mini-christmas-puddings-with-chantilly-cream | Mini Christmas Puddings with Chantilly Cream | 6 | 140 | dessert | | Six mini steamed Christmas puddings soaked in brandy and amaretto, served with boozy cream.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-mini-christmas-puddings
+- 75 g raisins | 75g sultanas
+- 100 g raisins | 100g raisins
+- 85 g dried-cherries | 85g dried cherries
+- 110 ml sake | 50ml brandy; 4 tbsp brandy
+- 50 ml sake | 50ml amaretto
+- 65 g orange | 65g mixed citrus peel
+- 50 g walnuts | 50g chopped mixed nuts
+- 1 each apples | 1 x small grated apple
+- 0.5 each lemon | Zest of half a lemon
+- 0.5 each orange | Zest of half an orange
+- 45 g almond-flour | 45g ground almonds
+- 80 g ghee | 80g suet
+- 95 g panko | 95g breadcrumbs
+- 70 g brown-sugar | 70g dark brown sugar
+- 30 g flour | 30g plain white flour
+- 0.5 tsp allspice | ½ tsp ground allspice
+- 0.5 tsp cinnamon | ½ tsp ground cinnamon
+- 0.5 tsp ground-ginger | ½ tsp ground ginger
+- 1 each eggs | 1 x large egg
+- 50 g molasses | 50g black treacle
+- 150 ml beer | 150ml guinness
+- 400 ml heavy-cream | 400ml double cream
+- 40 g powdered-sugar | 40g icing sugar
+
+## marcus-wareing-two-cheese-welsh-rarebit | Two Cheese Welsh Rarebit | 4 | 20 | lunch,snack | | Sourdough toast spread with an ale and cheese mixture, grilled until bubbling and golden.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-welsh-rarebit
+- 80 ml beer | 80ml ale, or your favourite beer
+- 100 g cheddar | 100g Lancashire cheese, grated
+- 100 g cheddar | 100g extra mature Cheddar cheese, grated
+- 1 tsp dijon | 1 tsp English mustard
+- 1 tsp worcestershire | 1 tsp Worcestershire sauce
+- 1 tbsp flour | 1 tbsp plain flour
+- 0.25 tsp salt | Pinch of salt
+- 1 each eggs | 1 egg, beaten
+- 200 g sourdough | 4 thick slices of sourdough bread
+- 10 g chiles | 1 green chilli, thinly sliced (optional)
+
+## marcus-wareing-asian-inspired-turkey-salad | Asian Inspired Turkey Salad | 4 | 25 | lunch | | A leftover-turkey slaw of cabbage, carrot and bean sprouts in a sweet chilli, peanut and sesame dressing.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-turkey-coleslaw
+- 2 each carrots | 2 carrots, peeled and grated
+- 400 g cabbage | 1/2 small white cabbage, cored and shredded
+- 200 g bean-sprouts | 200g bean sprouts
+- 10 g cilantro | Handful of fresh coriander and fresh mint
+- 10 g mint | Handful of fresh coriander and fresh mint
+- 4 tbsp sesame-oil | 1 tbsp sesame oil; 3 tbsp toasted sesame oil
+- 150 g cucumber | 1/2 cucumber, peeled into strips
+- 10 g chiles | 1 green chilli, finely chopped (optional)
+- 100 g peanuts | 100g roasted peanuts, chopped
+- 550 g turkey | 500-600g cooked left-over turkey, cut into chunks
+- 2 g basil | Micro thai basil
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 1 each onions | 1 small onion, peeled and thinly sliced
+- 2 clove garlic | 2 garlic cloves, thinly sliced
+- 15 g ginger | 1 large piece fresh ginger, grated
+- 2 tbsp peanut-butter | 2 tbsp peanut butter
+- 6 tbsp hot-sauce | 6 tbsp sweet chilli sauce
+- 3 tbsp rice-vinegar | 3 tbsp rice wine vinegar
+- 2 tsp fish-sauce | 2 tsp Thai fish sauce
+
+## marcus-wareing-christmas-pudding-eton-mess | Christmas Pudding Eton Mess | 4 | 20 | dessert | | Leftover Christmas pudding folded with meringue, cinnamon cream, pistachios and vanilla ice cream.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-christmas-pudding-eton-mess
+- 300 ml heavy-cream | 300ml double cream
+- 0.25 tsp cinnamon | Pinch of ground cinnamon
+- 100 g pistachios | 50g pistachio nuts; 50g pistachio nuts, chopped
+- 200 g raisins | 2 mini Christmas puddings, cooked
+- 75 g sugar | 5 x Meringue nests
+- 240 g ice-cream | 4 x scoops of soft vanilla ice-cream
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
