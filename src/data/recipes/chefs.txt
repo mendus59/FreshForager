@@ -3550,6 +3550,75 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-smoke
 - 2 tsp dijon | 2 tsp Dijon mustard
 - 20 g lettuce | Few leaves of your favourite lettuce
 
+## michel-roux-jr-cheese-and-ham-pie | Cheese & Ham Pie | 8 | 45 | dinner | | A puff pastry pie layered with thin-sliced ham, Stilton, pecorino and a nutmeg béchamel.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-cheese-ham-pie
+- 25 g butter | 25g butter
+- 25 g flour | 25g flour
+- 150 ml milk | 150ml milk
+- 50 ml heavy-cream | 50ml double cream
+- 0.5 tsp nutmeg | 1 nutmeg
+- 375 g flour | 375g puff pastry
+- 50 g blue-cheese | 50g stilton, grated
+- 150 g pecorino | 150g pecorino, grated
+- 700 g ham | 700g good quality cooked ham, sliced thinly
+- 1 each eggs | 1 egg, beaten
+
+## michel-roux-jr-venison-pies | Venison Pies | 6 | 90 | dinner | | Puff pastry pies filled with minced venison and pork and a port-scented chicken liver farce.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-venison-pies
+- 75 g beef-liver | 75g chicken liver
+- 1 tbsp ghee | 1 tbsp duck fat
+- 1 each shallots | 1 shallot, chopped
+- 0.5 g thyme | 1 sprig thyme
+- 0.5 g bay-leaves | 1 bay leaf
+- 2 tbsp red-wine | 1 tbsp port (for the farce); 1 tbsp port (for the pies)
+- 300 g venison | 300g minced venison
+- 200 g ground-pork | 200g fatty pork meat, minced
+- 130 g ghee | 130g pork fat, minced
+- 750 g flour | 750g all-butter puff pastry
+- 1 each eggs | 1 egg, beaten
+
+## michel-roux-jr-venison-stew-with-chestnuts-and-apricots | Venison Stew with Chestnuts and Apricots | 6 | 250 | dinner | | A slow autumn venison stew with juniper, chestnuts and apricots, served with a creamy roast squash purée.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-venison-stew-with-chestnuts-and-apricots
+- 1600 g venison | 1.6kg venison, cut into 2 inch cubes (shoulder and neck are best)
+- 3 tbsp vegetable-oil | vegetable oil
+- 2 each onions | 2 medium onions, roughly chopped
+- 2 each carrots | 2 carrots, peeled and roughly chopped
+- 2 each celery | 2 sticks celery, cut into 1 inch lengths
+- 0.5 tsp salt | salt and pepper; salt and freshly ground pepper
+- 0.5 tsp black-pepper | salt and pepper; salt and freshly ground pepper
+- 1 tbsp tomato-paste | 1 tbsp tomato paste
+- 50 ml sake | 50ml chestnut liquor or brandy
+- 125 ml white-wine | 125ml dry white wine
+- 0.6 g black-pepper | 6 juniper berries, roughly chopped
+- 600 ml beef-broth | 1.2L veal steak (reduced; counted at half)
+- 8 each apricots | 8 dried apricots, sliced
+- 180.0 g chestnuts | 18 cooked chestnuts
+- 1400 g winter-squash | 2kg crown prince squash (edible flesh estimated)
+- 3 tbsp olive-oil | 3 tbsp olive oil
+- 1 g rosemary | 3 sprigs rosemary
+- 1 g thyme | 3 sprigs thyme
+- 100 ml heavy-cream | 100ml double cream
+
+## michel-roux-jr-gelee-de-fruits-au-muscat-and-sable-breton | Gelee de Fruits au Muscat and Sable Breton | 10 | 300 | dessert | | A Muscat wine jelly set around poached pear, blackberries and citrus, served with Breton shortbread.
+chef: Michel Roux Jr
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-gelee-de-fruits-au-muscat
+- 1000 ml white-wine | 1L of Muscact de Venise/sweet white wine
+- 5 g lemongrass | 5 stalks of lemon verbena leaves
+- 500 g sugar | 500g sugar
+- 24 g gelatin | 12 leaves of gelatine- softened in cold water
+- 2 each pears | 2 pears
+- 150 g blackberries | 150g of blackberries
+- 2 each orange | 2 oranges
+- 2 each grapefruit | 2 pink grapefruit
+- 4 each eggs | 3 egg yolks; 1 extra egg yolk, beaten for glaze
+- 80 g powdered-sugar | 80g icing sugar
+- 120 g butter | 120g salted Brittany butter
+- 180 g flour | 180g flour
+- 0.5 tsp baking-powder | 1/2 tsp baking powder
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
