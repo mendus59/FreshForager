@@ -2358,3 +2358,90 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-barb
 - 100 g olives | 100g pitted black olives, roughly chopped
 - 25 ml red-wine-vinegar | 25ml sherry vinegar
 - 0.25 tsp salt | salt and freshly ground black pepper
+
+## tom-kerridge-indian-spiced-lamb-with-coconut-beans | Indian Spiced Lamb with Coconut Beans | 6 | 300 | dinner | | Tandoori-spiced lamb shoulder slow-roasted over onions, with coconut green beans and mint yoghurt.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-indian-spiced-lamb-with-coconut-beans
+- 1500 g lamb | 1 shoulder of lamb (meat estimated at 1.5kg)
+- 6 tbsp curry-powder | 6 tbsp tandoori curry powder
+- 4 tbsp white-vinegar | 4 tbsp distilled vinegar
+- 340 g plain-yogurt | 6 tbsp Greek yoghurt; 250ml natural yoghurt
+- 3 tbsp ginger | 3 tbsp ginger, finely chopped
+- 8 clove garlic | 8 cloves of garlic, grated
+- 2.25 tsp salt | 2 tsp table salt; Salt to season
+- 1.5 tbsp chili-flakes | 1-2 tbsp dried chilli flakes (depending on how hot you like it)
+- 4 each onions | 4 onions, thinly sliced
+- 1 tbsp mint | 1 tbsp mint sauce
+- 1 tbsp pickles | 1 tbsp mixed pickle, finely chopped
+- 0.5 each lemon | ½ juice lemon
+- 2 tbsp ghee | 2 tbsp ghee
+- 1 tbsp mustard-seed | 1 tbsp black mustard seeds
+- 2 g bay-leaves | 1 handful curry leaves
+- 0.75 tsp turmeric | 1 scant tsp turmeric
+- 400 g green-beans | 400g green beans, blanched
+- 100 g coconut-flakes | 100g desiccated coconut – rehydrated with 100ml hot water
+
+## tom-kerridge-sticky-bbq-short-ribs-with-potato-salad | Sticky BBQ Short Ribs with Potato Salad | 4 | 240 | dinner | | Cured, spiced short ribs barbecued under an ale and treacle glaze, with warm herby new potatoes.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-sticky-bbq-short-ribs-with-potato-salad
+- 1200 g short-ribs | 4 x 400g portions of Jacobs ladder/short rib (bone weight excluded)
+- 1 tbsp salt | 4 tbsp rock salt; 1 tbsp Maldon salt (cure; mostly rinsed off)
+- 1.5 tsp black-pepper | 1 tbsp cracked black pepper; ½ tsp white pepper
+- 1 tbsp garlic-powder | 1 tbsp garlic powder
+- 1 tbsp onion-powder | 1 tbsp onion powder
+- 1 tbsp salt | 1 tbsp celery salt
+- 1 tbsp ground-ginger | 1 tbsp ground ginger
+- 1 tbsp nutmeg | 1 tbsp ground mace
+- 0.5 tbsp sage | ½ tbsp dried sage
+- 0.5 tbsp dried-thyme | ½ tbsp dried thyme
+- 284 ml beer | ½ pint dark ale
+- 4 tbsp yellow-mustard | 3 tbsp English mustard; 1 tbsp English mustard
+- 2 tbsp worcestershire | 2 tbsp Worcestershire sauce
+- 2 tbsp ketchup | 2 tbsp ketchup
+- 142 ml apples | ¼ pint apple juice
+- 4 tbsp honey | 3 tbsp runny honey; 1 tbsp runny honey
+- 3 tbsp molasses | 3 tbsp black treacle
+- 3 tbsp maple-syrup | 3 tbsp golden syrup
+- 1 tbsp hot-sauce | 1 tbsp tabasco
+- 1 tbsp tomato-paste | 1 tbsp tomato puree
+- 3 tbsp brown-sugar | 3 tbsp soft dark brown sugar
+- 800 g potatoes | 800g new potatoes, boiled
+- 4 tbsp olive-oil | 4 tbsp good quality olive oil
+- 4 clove garlic | 4 cloves of garlic, skin on and crushed with your hand
+- 6 g rosemary | 3 sprigs of rosemary, torn roughly
+- 2 tbsp chives | 2 tbsp chives, finely chopped
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, roughly chopped
+
+## tom-kerridge-bbq-thai-style-starter | BBQ Thai Style Starter | 2 | 50 | dinner | | Thai-marinated grilled chicken skewers with a green papaya salad.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-thai-style-starter
+- 400 g chicken-thigh | 400g skinless, boneless chicken thighs
+- 1 tbsp lime | 1 tbsp tamarind paste
+- 1 tsp lemongrass | 1 tsp lemongrass paste
+- 2 tbsp soy-sauce | 2 tbsp thai soy sauce
+- 3 tbsp fish-sauce | 1 tbsp fish sauce; 2 tbsp fish sauce
+- 3.5 tbsp lime | juice of ½ lime; 3 tbsp lime juice
+- 3 tbsp brown-sugar | 2 tbsp palm sugar, crumbled; 1 tbsp palm sugar
+- 10 g ginger | 3cm piece of fresh ginger, peeled and finely grated
+- 1 g lime | 3 kaffir lime leaves, finely chopped
+- 250 g papaya | 250g green papaya, peeled and julienned
+- 1 each shallots | 1 small shallot, thinly sliced
+- 2 each chiles | 1 long red chilli, finely chopped; 1 birds eye red chilli, thinly sliced
+- 1 clove garlic | 1 garlic clove, finely chopped
+- 136.0 g cherry-tomatoes | 8 cherry tomatoes, halved
+- 80 g green-beans | 80g green beans, trimmed & halved
+- 10 g cilantro | handful fresh coriander, roughly chopped
+- 5 g mint | handful fresh mint leaves, torn
+- 30 g peanuts | 30g salted roasted peanuts
+
+## tom-kerridge-sweet-charred-nectarines | Sweet Charred Nectarines | 2 | 15 | dessert | | Grilled caramelised nectarines with lemon verbena cream, shortbread and raspberries.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-sweet-charred-nectarines
+- 4 each nectarines | 4 ripe nectarines cut in half, stones removed
+- 2 tbsp canola-oil | 2 tbsp rapeseed oil
+- 4 tbsp sugar | 4 tbsp caster sugar
+- 200 ml heavy-cream | 200ml double cream
+- 2.5 tbsp lemongrass | 1-2 tbsp lemon verbena, finely chopped; 4 sprigs of verbena to garnish
+- 40 g powdered-sugar | 40g icing sugar
+- 40.0 g crackers | 4 shortbread fingers
+- 80 g raspberries | 80g raspberries
