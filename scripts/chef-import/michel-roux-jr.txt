@@ -948,3 +948,66 @@ desc: A Sète-style saffron fish stew of monkfish, langoustines and prawns with 
 - 3 each celery | 3 stalks of celery (including leaves), roughly chopped
 - 0.25 tsp black pepper | 6 black peppercorns
 - 0.5 g thyme | 1 sprig of thyme
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-mousse-au-chocolat
+servings: 6
+minutes: 240
+meal: dessert
+desc: Dark chocolate mousse layered over rum and honey caramelized pineapple.
+- 300 g pineapple | 300g pineapple, diced (leave the rest for garnishing)
+- 2 tbsp honey | 2 tbsp honey
+- 75 ml rum | 75ml dark rum
+- 350 g dark chocolate | 350g dark chocolate, 65% minimum
+- 6 each egg | 6 eggs, separated
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 200 ml heavy cream | 200ml double cream
+- 0.1 tsp salt | Pinch of sea salt
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-chicken-with-honey-and-rosemary-baked-in-a-salt-crust
+servings: 6
+minutes: 100
+meal: dinner
+desc: Honey and paprika glazed chicken stuffed with liver, mushrooms and sausage, baked in a rosemary salt crust.
+- 1300 g chicken thigh | 1 good quality chicken, about 2.2kg (meat estimated at 60%)
+- 2 tbsp honey | 2 tbsp clear honey
+- 1 tbsp paprika | 1 tbsp paprika
+- 0.25 tsp black pepper | Cracked black Pepper
+- 240 g chicken liver | 6 chicken livers, cleaned and trimmed of any sinew
+- 100 g porcini | 100g mixed dry mushrooms, soaked overnight
+- 2 tbsp butter | 2 tbsp butter
+- 400 g sausage | 6 pure meat pork sausages, skins removed
+- 2 tbsp breadcrumb | 2 tbsp fresh breadcrumbs
+- 4 tbsp chives | 4 tbsp chives, finely chopped
+- 2 tbsp rosemary | 2 tbsp rosemary, finely chopped; 3 tbsp chopped rosemary (crust)
+- 1 each egg | 1 egg
+- 0.5 tsp salt | 250g fine table salt; 400g coarse sea salt (crust is discarded with the flour and egg whites)
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-pears-in-red-wine
+servings: 6
+minutes: 40
+meal: dessert
+desc: Pears poached in spiced red wine with cassis, then glazed with the reduced syrup.
+- 6 each pear | 6 pears, still a little firm
+- 250 ml red wine | 1 bottle red wine (Chateauneuf Du Pape) (poaching liquor reduced; a third counted)
+- 150 g sugar | 200g caster sugar
+- 1 tsp cinnamon | 1 cinnamon stick
+- 1 tsp vanilla extract | 1 vanilla pod, split
+- 0.25 tsp black pepper | 6 black peppercorns
+- 1 each orange | 2 strips of orange peel
+- 4 tbsp creme de cassis | 4 tablespoons crème de cassis
+
+### https://foodnetwork.co.uk/recipes/michel-rouxs-salted-caramel-walnut-tart
+servings: 8
+minutes: 105
+meal: dessert
+desc: A sweet pastry tart filled with salted caramel and walnuts, served with citrus-zested crème fraîche.
+- 450 g flour | 450g flour
+- 300 g butter | 150g butter; 150g salted butter
+- 390 g sugar | 90g sugar; 300g caster sugar
+- 4 each egg yolk | 4 egg yolks
+- 170 ml heavy cream | 3 tbsp cream; 125ml single cream
+- 150 g corn syrup | 150g liquid glucose
+- 300 g walnut | 300g walnuts (shelled weight)
+- 300 g creme fraiche | 300g crème fraiche
+- 0.5 each orange | Zest of ½ an orange
+- 0.25 each grapefruit | Zest of ¼ pink grapefruit
