@@ -543,3 +543,4 @@ wild rice = rice
 kimchi = cabbage
 napa cabbage = cabbage
 savoy cabbage = cabbage
+garlic chive = chives

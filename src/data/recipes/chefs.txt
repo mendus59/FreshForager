@@ -943,6 +943,68 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/kingcakesta
 - 0.25 cup pecans | ¼ cup pecans
 - 1 tbsp sugar | Green, purple, and gold sanding sugars, for decorating
 
+## gordon-ramsay-pavlova-for-two-with-raspberry-curd | Pavlova for Two with Raspberry Curd | 2 | 320 | dessert | | Mini meringue pavlovas filled with tangy raspberry curd and chocolate-dipped strawberries.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pavlovawithraspberrycurd/
+- 1 each egg-whites | 1 egg white
+- 150 g sugar | ¼ cup (50g) sugar; ½ cup (100g) sugar
+- 1.5 tsp cornstarch | 1 ½ teaspoons cornstarch
+- 0.5 tsp white-vinegar | ½ teaspoon white vinegar
+- 0.5 tsp vanilla | ½ teaspoon vanilla extract
+- 100 g butter | 7 tablespoons unsalted butter
+- 1 cup raspberries | 1 cup raspberries
+- 5 each eggs | 5 egg yolks
+- 1 tbsp lemon | 1 tablespoon lemon juice
+- 0.25 tsp salt | Pinch of salt
+- 0.5 each lemon | Zest of ½ lemon
+- 170 g chocolate-chips | 1 cup chocolate chips
+- 1 tbsp coconut-oil | 1 tablespoon coconut oil
+- 5 each strawberries | 5-10 strawberries
+
+## gordon-ramsay-pork-and-chive-dumplings-with-black-vinegar-dipping-sauc | Pork and Chive Dumplings with Black Vinegar Dipping Sauce | 4 | 150 | dinner | | Hand-rolled pork and shiitake dumplings with a spiced soy and black vinegar dipping sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/porkdumplings/
+- 200 g bread-flour | 200g bread flour
+- 0.5 tsp salt | ½ teaspoon salt
+- 227 g ground-pork | 8 ounces ground pork
+- 57 g shiitake | 2 ounces shiitake mushrooms
+- 3 clove garlic | 3 garlic cloves
+- 3 each scallions | 3 scallions
+- 0.6 cup soy-sauce | 2 tablespoons soy sauce; ½ cup soy sauce
+- 0.33 cup chives | ⅓ cup garlic chives
+- 1 tbsp ginger | 1 ounce ginger, grated, about 1 tablespoon
+- 1.5 tbsp sake | 1 ½ tablespoons Shaoxing wine
+- 1 tbsp sesame-oil | 1 tablespoon sesame oil
+- 1 each eggs | 1 egg
+- 1 tsp coriander-seed | 3 cloves, 1 star anise, 1 teaspoon coriander seeds, 1 cinnamon stick
+- 0.5 cup rice-vinegar | ½ cup black vinegar
+- 2 tbsp sugar | 2 tablespoons sugar
+
+## gordon-ramsay-hot-ones-inspired-baked-chicken-wings | Hot Ones Inspired Baked Chicken Wings | 4 | 55 | dinner,snack | | Lollipopped chicken wings baked crisp with garlic and smoked paprika, then glossed with butter and hot sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/bakedchickenwings/
+- 907 g chicken-wings | 2 pounds chicken wings, lollipopped
+- 1 tbsp garlic-powder | 1 tablespoon garlic powder
+- 1 tbsp paprika | 1 tablespoon smoked paprika
+- 1 tsp salt | 1 teaspoon kosher salt
+- 2 tbsp canola-oil | 2 tablespoons canola oil
+- 2 tbsp butter | A few knobs unsalted butter
+- 0.25 tsp black-pepper | Freshly ground black pepper
+- 1 tbsp hot-sauce | Hot sauce
+
+## gordon-ramsay-candied-chickpea-snack-mix | Candied Chickpea Snack Mix | 4 | 90 | snack | | Oven-roasted chickpeas candied with brown sugar and cayenne, tossed with nuts and dried fruit.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/candiedchickpeasnackmix/
+- 240 g chickpeas | 1, 15.5-ounce can of chickpeas, rinsed and drained
+- 0.5 cup pecans | ½ cup pecans
+- 0.5 cup cashews | ½ cup cashews
+- 2 tbsp canola-oil | 2 tablespoons canola oil
+- 0.25 cup brown-sugar | ¼ cup brown sugar
+- 0.5 tsp salt | ½ teaspoon salt
+- 0.25 tsp cayenne | ¼ teaspoon cayenne
+- 0.25 cup dried-apricots | ¼ cup dried apricots
+- 0.25 cup dried-cherries | ¼ cup dried cherries
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
