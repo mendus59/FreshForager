@@ -2742,3 +2742,104 @@ desc: Grilled caramelised nectarines with lemon verbena cream, shortbread and ra
 - 40 g powdered sugar | 40g icing sugar
 - 4 each shortbread | 4 shortbread fingers
 - 80 g raspberry | 80g raspberries
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-pulled-beef-brisket-buns
+servings: 4
+minutes: 480
+meal: lunch,dinner
+desc: Spice-rubbed brisket slow-cooked, pulled and tossed in bourbon barbecue sauce, with a crunchy slaw.
+- 1000 g beef brisket | 1kg whole piece of beef brisket, good fat content needed for this
+- 200 ml beef stock | 200ml beef stock
+- 1 tbsp coriander seed | 1 tbsp coriander seeds
+- 1 tbsp cumin seed | 1 tbsp cumin seeds
+- 0.75 tbsp mustard seed | ¾ tbsp yellow mustard seeds
+- 2.5 tsp black pepper | ½ tbsp black peppercorns; 1 tsp cracked black pepper
+- 52 g brown sugar | 1 tbsp dark muscovado sugar; 40g soft dark brown sugar
+- 1 tsp smoked paprika | 1 heaped tsp smoked paprika
+- 0.5 tsp cayenne pepper | ½ tsp cayenne pepper
+- 125 ml red wine vinegar | 125ml cabernet sauvignon vinegar
+- 125 ml ketchup | 125ml tomato ketchup
+- 100 ml beef stock | 100ml ready-made beef gravy
+- 50 ml molasses | 50ml black treacle
+- 40 ml bourbon | 40ml bourbon
+- 40 ml cola | 40ml Coca-Cola
+- 0.5 tsp worcestershire sauce | Good Splash of Worcestershire sauce
+- 2 each red onion | 2 red onions
+- 1 each onion | 1 Spanish onion
+- 10 each radish | 10 radish, thinly sliced
+- 200 g cabbage | ¼ white cabbage, tough core removed
+- 6 each spring onion | 1 bunch spring onions, finely sliced
+- 4 tbsp chive | 4 tbsp chives, finely chopped
+- 80 g mayonnaise | 80g mayonnaise
+- 1 tbsp english mustard | 1 tbsp English mustard
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-seafood-platter
+servings: 4
+minutes: 50
+meal: dinner
+desc: Barbecued langoustines, scallops, squid, prawns, razor clams and oysters with three flavoured butters.
+- 200 g shrimp | 4 langoustines (meat estimated)
+- 4 each scallop | 4 scallops, cleaned but in their shells
+- 600 g squid | 4 x medium squid, cleaned but keep the tentacles
+- 240 g prawn | 8 x large tiger prawns
+- 8 each razor clam | 8 x razor clams
+- 6 each oyster | 6 x oysters
+- 300 g samphire | 300g samphire, blanched
+- 0.25 tsp salt | Salt to season
+- 1 tbsp olive oil | Olive oil
+- 300 g butter | 100g salted butter (nduja butter); 100g salted butter (seaweed butter); 100g salted butter (lemongrass and chilli butter)
+- 0.5 tsp smoked paprika | ½ tsp smoked paprika
+- 2 tbsp nduja | 2 tbsp nduja paste
+- 1 tbsp nori | 1 tbsp dried nori seaweed flakes
+- 1 tsp black pepper | 1 tsp crushed pink peppercorns
+- 1 tsp fennel seed | 1 tsp crushed fennel seeds
+- 1 each red chili | 1 bird's eye chilli, chopped fine
+- 1 clove garlic | 1 garlic clove, grated
+- 1 tsp lemongrass | 1 tsp lemongrass paste
+- 1 tsp fish sauce | 1 tsp fish sauce
+- 2 tbsp cilantro | 2 tbsp chopped coriander
+- 2 each lemon | 2 x lemons cut into wedges
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-grilled-john-dory-with-smoked-potato-salad
+servings: 2
+minutes: 40
+meal: dinner
+desc: Herb and spice rubbed John Dory grilled whole, with a smoky creamy potato salad.
+- 400 g john dory | 2 x 500g sea John Dory, cleaned and fins removed (fillet estimated at 40%)
+- 3 g rosemary | 3 rosemary sprigs, leaves finely chopped
+- 4 tbsp olive oil | 4 tbsp olive oil
+- 1 tsp salt | 1 tbsp flaky sea salt
+- 1 tsp smoked paprika | 1 tsp smoked paprika
+- 2 tsp fennel seed | 2 tsp fennel seeds, lightly ground
+- 1.5 tsp garlic powder | 1½ tsp garlic powder
+- 1 each lemon | Juice of 1 lemon
+- 800 g new potato | 800g cooked new potatoes, halved
+- 3 tbsp mayonnaise | 3 tbsp good quality mayonnaise
+- 3 tbsp creme fraiche | 3 tbsp thick crème fraiche
+- 6 each celery | 6 celery sticks, finely chopped
+- 50 g cornichon | 50g Cornichons, sliced
+- 2 tbsp dill | 2 tbsp dill, roughly chopped
+- 2 tbsp parsley | 2 tbsp flat leaf parsley, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-bbq-chicken-wings-in-3-ways
+servings: 4
+minutes: 55
+meal: dinner,snack
+desc: Brined barbecued wings finished in Korean, honey-soy and maple-mustard glazes.
+- 1800 g chicken wing | 20 x jumbo chicken wings, jointed with wing tips removed
+- 1 tsp salt | 200g table salt; 2L water (brine; discarded)
+- 1 g black pepper | 10 black peppercorns
+- 1 g bay leaf | 4 bay leaves
+- 80 ml rice vinegar | 80ml rice vinegar
+- 60 g sugar | 60g caster sugar
+- 50 ml sriracha | 50ml Sriracha
+- 50 ml ketchup | 50ml ketchup
+- 2 tbsp gochujang | 2 tbsp Gochujang
+- 3 tbsp sesame oil | 2 tbsp sesame oil; 1 tbsp sesame oil
+- 95 g butter | 20g butter; 75g melted butter
+- 100 g honey | 100g runny honey
+- 30 ml soy sauce | 30ml soy sauce
+- 2 clove garlic | 2 garlic, finely grated
+- 1 tbsp cider vinegar | 1 tbsp cider vinegar
+- 2 tbsp wholegrain mustard | 2 tbsp whole grain mustard
+- 80 ml maple syrup | 80ml maple syrup
