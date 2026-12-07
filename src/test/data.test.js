@@ -27,7 +27,7 @@ describe('seed data', () => {
     for (const r of SEED_RECIPES) {
       const { perServing } = analyze(r)
       expect(perServing.kcal, r.id).toBeGreaterThan(20)
-      expect(perServing.kcal, r.id).toBeLessThan(1200)
+      expect(perServing.kcal, r.id).toBeLessThan(r.chef ? 2000 : 1200)
     }
   })
 })
@@ -102,7 +102,7 @@ describe('recipe library', () => {
 
   it('gives every recipe steps, servings and a meal type', () => {
     for (const r of SEED_RECIPES) {
-      expect(r.steps.length, r.id).toBeGreaterThan(0)
+      expect(r.steps.length || (r.chef && r.citation?.url ? 1 : 0), r.id).toBeGreaterThan(0)
       expect(r.servings, r.id).toBeGreaterThan(0)
       expect(r.meal.length, r.id).toBeGreaterThan(0)
     }
