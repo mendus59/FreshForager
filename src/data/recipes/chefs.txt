@@ -1005,6 +1005,80 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/candiedchic
 - 0.25 cup dried-apricots | ¼ cup dried apricots
 - 0.25 cup dried-cherries | ¼ cup dried cherries
 
+## gordon-ramsay-warm-french-lentils-with-labneh-poached-egg-and-crunchy- | Warm French Lentils with Labneh, Poached Egg and Crunchy Salad | 2 | 45 | lunch,dinner | | Warm Puy lentils over seasoned labneh with a poached egg and a shaved fennel salad.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/frenchlentilswithlabneh/
+- 2.5 tbsp olive-oil | 2 tablespoons olive or avocado oil; ½ tablespoon extra virgin olive oil or walnut oil
+- 1 each onions | 1 small yellow onion, finely chopped
+- 1 each carrots | 1 large carrot, finely chopped
+- 2 clove garlic | 2 cloves garlic, minced
+- 1 cup lentils | 1 cup French (Puy) lentils, picked through for debris and rinsed
+- 3 cup stock | 3 cups chicken or vegetable stock
+- 0.5 g bay-leaves | 1 bay leaf
+- 0.5 tbsp red-wine-vinegar | Sherry vinegar
+- 0.5 tsp salt | Kosher salt
+- 120 g fennel | ½ head fennel, shaved very thinly
+- 0.25 tsp paprika | ¼ teaspoon sumac
+- 0.5 tbsp lemon | Freshly squeezed lemon juice
+- 0.25 tsp black-pepper | Freshly ground black pepper
+- 30 g arugula | Large handful arugula
+- 0.5 cup greek-yogurt | Labneh yogurt, seasoned to taste with salt, pepper, lemon zest and juice
+- 2 each eggs | 2 poached eggs, topped with flaky salt and pepper
+
+## gordon-ramsay-harissa-tomato-jam-toast-with-poached-egg-feta-preserved | Harissa Tomato Jam Toast with Poached Egg, Feta, Preserved Lemon | 8 | 75 | breakfast,lunch | | Toast spread with a sweet harissa tomato jam, topped with a poached egg, feta, arugula and preserved lemon.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/harissatoast/
+- 907 g tomatoes | 2 pounds tomatoes, cored and diced
+- 1 each onions | 1 yellow onion, finely diced
+- 0.75 cup brown-sugar | ¾ cup brown sugar, packed
+- 3 tbsp lemon | 3 tablespoons lemon juice
+- 2 tbsp chili-powder | 2 tablespoons harissa paste (more if you want an extra kick)
+- 1 tsp coriander-seed | 1 teaspoon ground coriander
+- 1 tsp cumin | 1 teaspoon ground cumin
+- 1.25 tsp salt | 1 teaspoon kosher salt; flaky salt
+- 400 g sourdough | Hearty Artisan Bread, sliced and toasted
+- 60 g arugula | Arugula
+- 8 each eggs | Poached eggs
+- 120 g feta | Feta cheese, crumbled
+- 30 g lemon | Preserved lemons, chopped
+- 75 g red-onion | Thinly shaved red onions, soaked in ice water for 5 minutes then patted dry
+- 2 tbsp olive-oil | Extra virgin olive oil
+- 0.25 tsp black-pepper | Freshly cracked black pepper
+
+## gordon-ramsay-mushroom-barley-risotto-with-truffle-cheese-herb-and-mic | Mushroom Barley "Risotto" with Truffle Cheese, Herb and Microgreen Salad | 4 | 95 | dinner | | Vegetarian pearl barley risotto cooked in mushroom stock and finished with truffle cheese and a lemony herb salad.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/barleyrisotto/
+- 681 g mushrooms-cremini | 8 ounces mushrooms, cleaned and roughly chopped; 1 pound mushrooms such as shiitake
+- 1 each carrots | 1 carrot, roughly chopped
+- 1 each onions | 1 yellow onion, roughly chopped
+- 3 clove garlic | 3 cloves garlic, smashed
+- 28 g porcini | 1 ounce dried mushrooms such as porcini
+- 0.25 tsp salt | Kosher salt
+- 2 tbsp olive-oil | Olive oil; Good quality extra virgin olive oil
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 1 each shallots | 1 shallot, finely chopped
+- 1 each leeks | 1 leek, white and light green parts thinly sliced into half moons, rinsed to remove any grit
+- 1 g thyme | 2 sprigs thyme
+- 1 cup barley | 1 cup pearl barley
+- 0.5 cup white-wine | ½ cup white wine
+- 57 g brie | 2 ounces truffle cheese such as boschetto al tartufo or or truffle Taleggio
+- 1 each lemon | Zest of 1 lemon; Zest and juice of 1 lemon
+- 0.25 cup parsley | ¼ cup parsley leaves, torn
+- 15 g arugula | ½ cup microgreens
+
+## gordon-ramsay-sausage-and-cheddar-buttermilk-biscuit-with-hot-honey-gl | Sausage and Cheddar Buttermilk Biscuit with Hot Honey Glaze | 16 | 45 | breakfast | | Flaky buttermilk biscuits studded with breakfast sausage, sharp cheddar and chives.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/buttermilkbiscuit/
+- 2 cup flour | 2 cups all purpose flour, plus more for dusting
+- 2.5 tsp baking-powder | 2 ½ teaspoons baking powder
+- 0.5 tsp baking-soda | ½ teaspoon baking soda
+- 1 tsp salt | 1 teaspoon kosher salt
+- 0.5 cup butter | ½ cup (1 stick) unsalted butter, frozen
+- 227 g italian-sausage | ½ pound breakfast sausage, cooked and drained on paper towels
+- 113 g cheddar | 4 ounces sharp cheddar, shredded
+- 2 tbsp chives | 2 tablespoons sliced chives
+- 1 cup buttermilk | 1 cup buttermilk, cold
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

@@ -544,3 +544,5 @@ kimchi = cabbage
 napa cabbage = cabbage
 savoy cabbage = cabbage
 garlic chive = chives
+labneh = greek-yogurt
+taleggio = brie
