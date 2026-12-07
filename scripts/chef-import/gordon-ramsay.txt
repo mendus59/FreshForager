@@ -946,3 +946,940 @@ desc: A plant-based eggplant steak with red wine mushrooms, garlic mash and a ve
 - 1 tbsp tomato paste | 1 tablespoon tomato paste
 - 10 g kombu | 1 strip of kombu (optional)
 - 0.5 g bay leaf | 1 bay leaf
+
+### https://www.gordonramsay.com/gr/recipes/sesamecrustedshrimp/
+servings: 4
+minutes: 60
+meal: dinner
+desc: Sesame-crusted shrimp on black rice with stir-fried bok choy, kimchi carrot slaw and a ginger sauce.
+- 1 cup black rice | 1 cup black rice, rinsed in cold water
+- 1 tsp vegetable stock | 1 teaspoon vegetable or seafood bouillon paste
+- 2 tbsp soy sauce | 2 tablespoons soy sauce or tamari
+- 2 tbsp rice vinegar | 2 tablespoons rice vinegar
+- 1 tsp sesame oil | 1 teaspoon sesame oil
+- 2 clove garlic | 2 garlic cloves, grated
+- 1 tsp sugar | 1 teaspoon sugar or honey
+- 227 g shrimp | ½ pound (8 oz) shrimp, raw, peeled and deveined
+- 1 each egg white | 1 egg white, whipped
+- 0.5 cup sesame seed | ½ cup sesame seeds (black, white or mixed)
+- 0.5 each onion | ½ yellow onion, chopped (about ¾ cup)
+- 3 tbsp ginger | 1, 3-inch piece ginger, peeled and roughly chopped, about 3 tablespoons
+- 2 tbsp lemon juice | 2 tablespoons lemon juice
+- 0.5 cup kimchi | ½ cup kimchi, thinly sliced
+- 1 each carrot | 1 large carrot, shredded
+- 0.25 tsp salt | Small pinch kosher salt
+- 1 tbsp vegetable oil | 1 tablespoon vegetable oil
+- 3 each bok choy | 3 heads baby bok choy
+- 2 cup napa cabbage | ¼ head napa or savoy cabbage, sliced thinly (about 2 cups)
+- 1 tbsp oyster sauce | 1 tablespoon oyster sauce
+
+### https://www.gordonramsay.com/gr/recipes/marinatedbeetsalad/
+servings: 2
+minutes: 150
+meal: lunch,dinner
+desc: Roasted marinated beets with herbed goat cheese, pickled apple, crisp prosciutto and candied pistachios.
+- 907 g beet | 2 pounds beets, any color but about the same size, washed and dried
+- 8 tbsp olive oil | 5 tablespoons olive oil, divided; 3 tablespoons olive oil
+- 0.5 cup white wine vinegar | ½ cup Champagne or raspberry vinegar, or a mix of both, divided
+- 3 tbsp sugar | ⅓ cup granulated sugar (pickling liquid); 3 tablespoons granulated sugar
+- 1 tsp salt | 1 tablespoon salt (pickling liquid)
+- 1 tsp black pepper | 1 teaspoon black peppercorns; Generous cracks fresh black pepper
+- 0.25 cup white vinegar | 1 cup distilled white vinegar (pickling liquid; mostly discarded)
+- 1 each apple | 1 granny smith apple (or any tart apple), sliced into wedges then cut in half to make triangles
+- 2 g dill | 2 sprigs dill
+- 0.5 cup pistachio | ½ cup roasted and salted pistachios
+- 227 g goat cheese | 8 oz fresh chevre (good quality goat's cheese), at room temperature
+- 2 tbsp heavy cream | Heavy cream, to thin
+- 3 tbsp tarragon | 3 tablespoons mixed soft herbs such as tarragon, chives, parsley, dill, and mint, chopped
+- 1 each lemon | Zest of ½ lemon; Juice of ½ lemon
+- 6 slice prosciutto | 6 thin slices Prosciutto
+- 2 tsp honey | 2 teaspoons honey
+- 2 each beet | 2 small Chioggia (candy cane) beets, peeled, shaved thinly
+- 3 cup endive | 2-3 small heads of chicories, torn into bite-size pieces
+
+### https://www.gordonramsay.com/gr/recipes/tortillasoup/
+servings: 4
+minutes: 180
+meal: dinner
+desc: Chicken tortilla soup with crispy tortilla strips, chicken quesadillas and spicy pickled jalapeños.
+- 2.5 each onion | 1 yellow onion, quartered; ½ white onion, sliced; 1 small white onion, quartered
+- 700 g carrot | 2 large carrots, cut into 2” chunks; 1 pound carrots, peeled and sliced diagonally
+- 15 clove garlic | 4 cloves garlic; 6 cloves of garlic, peeled; 5 garlic cloves, peels still on
+- 3 tsp dried oregano | 2 teaspoons dried mexican oregano; 1 teaspoon dried oregano, preferably Mexican
+- 1 tsp cumin seed | ½ teaspoon cumin seeds
+- 2 each chicken breast | 2 chicken breasts, boneless skinless
+- 3 tbsp vegetable oil | 1 tablespoon neutral oil, such as canola; Vegetable oil, for frying
+- 110 g jalapeno | 1 pound jalapeños, sliced into long strips (pickled; about a quarter served)
+- 1 tsp black pepper | 1 teaspoon black peppercorns
+- 0.5 g bay leaf | 2 bay leaves
+- 0.5 cup white vinegar | 2 cups distilled white vinegar (pickling liquid; mostly discarded)
+- 5 each plum tomato | 5 roma tomatoes
+- 15 g dried chili | 2 dried guajillo chiles, stemmed and seeds removed (3 if you want it spicier)
+- 9 each corn tortilla | 3, 6-inch corn tortillas, torn; 6 corn tortillas, cut into ½-inch strips
+- 7 cup chicken stock | 6-8 cups homemade chicken stock (made from 2 pounds raw chicken bones)
+- 1.25 tsp salt | 1 teaspoon kosher salt; Kosher salt
+- 1 cup mozzarella | ½ cup shredded Oaxaca cheese; ½ cup cheddar cheese or low-moisture mozzarella, shredded
+
+### https://www.gordonramsay.com/gr/recipes/kingcakestackwithmapleglaze/
+servings: 4
+minutes: 170
+meal: dessert
+desc: Cinnamon-swirled king cake rolls with cream cheese filling, stacked under a warm maple pecan glaze.
+- 7 g yeast | 1 (¼ oz) package active dry yeast
+- 79 g sugar | ¼ cup (50g) + 1 teaspoon granulated sugar, divided; 2 tablespoons granulated sugar
+- 0.75 cup milk | ½ cup (4 oz) whole milk, room temperature; ¼ cup milk
+- 75 g brown sugar | 3 tablespoons (45g) brown sugar; 2 tablespoons (30g) brown sugar
+- 3 tsp vanilla extract | 1 teaspoon vanilla extract; 2 teaspoons vanilla extract
+- 1 each egg | 1 egg
+- 3 each egg yolk | 2 egg yolks; Egg wash (1 egg yolk mixed with a splash of heavy cream)
+- 420 g bread flour | 3 cups (420g) bread flour
+- 0.75 tsp salt | ½ teaspoon kosher salt; Pinch of kosher salt
+- 211 g butter | ½ cup (113g) unsalted butter, softened; 3 tablespoons unsalted butter, melted; 4 tablespoons (56g) unsalted butter
+- 227 g cream cheese | 8 oz cream cheese, room temperature
+- 375 g powdered sugar | 1 cup (125g) powdered sugar; 2 cups (250g) powdered sugar
+- 0.5 tbsp cinnamon | ½ tablespoon cinnamon
+- 0.25 cup heavy cream | ¼ cup heavy cream
+- 0.25 cup maple syrup | ¼ cup maple syrup
+- 0.25 cup pecan | ¼ cup pecans
+- 1 tbsp sugar | Green, purple, and gold sanding sugars, for decorating
+
+### https://www.gordonramsay.com/gr/recipes/pavlovawithraspberrycurd/
+servings: 2
+minutes: 320
+meal: dessert
+desc: Mini meringue pavlovas filled with tangy raspberry curd and chocolate-dipped strawberries.
+- 1 each egg white | 1 egg white
+- 150 g sugar | ¼ cup (50g) sugar; ½ cup (100g) sugar
+- 1.5 tsp cornstarch | 1 ½ teaspoons cornstarch
+- 0.5 tsp white vinegar | ½ teaspoon white vinegar
+- 0.5 tsp vanilla extract | ½ teaspoon vanilla extract
+- 100 g butter | 7 tablespoons unsalted butter
+- 1 cup raspberry | 1 cup raspberries
+- 5 each egg yolk | 5 egg yolks
+- 1 tbsp lemon juice | 1 tablespoon lemon juice
+- 0.25 tsp salt | Pinch of salt
+- 0.5 each lemon | Zest of ½ lemon
+- 170 g chocolate chip | 1 cup chocolate chips
+- 1 tbsp coconut oil | 1 tablespoon coconut oil
+- 5 each strawberry | 5-10 strawberries
+
+### https://www.gordonramsay.com/gr/recipes/porkdumplings/
+servings: 4
+minutes: 150
+meal: dinner
+desc: Hand-rolled pork and shiitake dumplings with a spiced soy and black vinegar dipping sauce.
+- 200 g bread flour | 200g bread flour
+- 0.5 tsp salt | ½ teaspoon salt
+- 227 g ground pork | 8 ounces ground pork
+- 57 g shiitake | 2 ounces shiitake mushrooms
+- 3 clove garlic | 3 garlic cloves
+- 3 each scallion | 3 scallions
+- 0.6 cup soy sauce | 2 tablespoons soy sauce; ½ cup soy sauce
+- 0.33 cup garlic chive | ⅓ cup garlic chives
+- 1 tbsp ginger | 1 ounce ginger, grated, about 1 tablespoon
+- 1.5 tbsp shaoxing wine | 1 ½ tablespoons Shaoxing wine
+- 1 tbsp sesame oil | 1 tablespoon sesame oil
+- 1 each egg | 1 egg
+- 1 tsp coriander seed | 3 cloves, 1 star anise, 1 teaspoon coriander seeds, 1 cinnamon stick
+- 0.5 cup black vinegar | ½ cup black vinegar
+- 2 tbsp sugar | 2 tablespoons sugar
+
+### https://www.gordonramsay.com/gr/recipes/bakedchickenwings/
+servings: 4
+minutes: 55
+meal: dinner,snack
+desc: Lollipopped chicken wings baked crisp with garlic and smoked paprika, then glossed with butter and hot sauce.
+- 907 g chicken wing | 2 pounds chicken wings, lollipopped
+- 1 tbsp garlic powder | 1 tablespoon garlic powder
+- 1 tbsp smoked paprika | 1 tablespoon smoked paprika
+- 1 tsp salt | 1 teaspoon kosher salt
+- 2 tbsp canola oil | 2 tablespoons canola oil
+- 2 tbsp butter | A few knobs unsalted butter
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 1 tbsp hot sauce | Hot sauce
+
+### https://www.gordonramsay.com/gr/recipes/candiedchickpeasnackmix/
+servings: 4
+minutes: 90
+meal: snack
+desc: Oven-roasted chickpeas candied with brown sugar and cayenne, tossed with nuts and dried fruit.
+- 240 g chickpea | 1, 15.5-ounce can of chickpeas, rinsed and drained
+- 0.5 cup pecan | ½ cup pecans
+- 0.5 cup cashew | ½ cup cashews
+- 2 tbsp canola oil | 2 tablespoons canola oil
+- 0.25 cup brown sugar | ¼ cup brown sugar
+- 0.5 tsp salt | ½ teaspoon salt
+- 0.25 tsp cayenne | ¼ teaspoon cayenne
+- 0.25 cup dried apricot | ¼ cup dried apricots
+- 0.25 cup dried cherry | ¼ cup dried cherries
+
+### https://www.gordonramsay.com/gr/recipes/frenchlentilswithlabneh/
+servings: 2
+minutes: 45
+meal: lunch,dinner
+desc: Warm Puy lentils over seasoned labneh with a poached egg and a shaved fennel salad.
+- 2.5 tbsp olive oil | 2 tablespoons olive or avocado oil; ½ tablespoon extra virgin olive oil or walnut oil
+- 1 each onion | 1 small yellow onion, finely chopped
+- 1 each carrot | 1 large carrot, finely chopped
+- 2 clove garlic | 2 cloves garlic, minced
+- 1 cup lentil | 1 cup French (Puy) lentils, picked through for debris and rinsed
+- 3 cup chicken stock | 3 cups chicken or vegetable stock
+- 0.5 g bay leaf | 1 bay leaf
+- 0.5 tbsp sherry vinegar | Sherry vinegar
+- 0.5 tsp salt | Kosher salt
+- 120 g fennel | ½ head fennel, shaved very thinly
+- 0.25 tsp sumac | ¼ teaspoon sumac
+- 0.5 tbsp lemon juice | Freshly squeezed lemon juice
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 30 g arugula | Large handful arugula
+- 0.5 cup labneh | Labneh yogurt, seasoned to taste with salt, pepper, lemon zest and juice
+- 2 each egg | 2 poached eggs, topped with flaky salt and pepper
+
+### https://www.gordonramsay.com/gr/recipes/harissatoast/
+servings: 8
+minutes: 75
+meal: breakfast,lunch
+desc: Toast spread with a sweet harissa tomato jam, topped with a poached egg, feta, arugula and preserved lemon.
+- 907 g tomato | 2 pounds tomatoes, cored and diced
+- 1 each onion | 1 yellow onion, finely diced
+- 0.75 cup brown sugar | ¾ cup brown sugar, packed
+- 3 tbsp lemon juice | 3 tablespoons lemon juice
+- 2 tbsp harissa | 2 tablespoons harissa paste (more if you want an extra kick)
+- 1 tsp coriander seed | 1 teaspoon ground coriander
+- 1 tsp cumin | 1 teaspoon ground cumin
+- 1.25 tsp salt | 1 teaspoon kosher salt; flaky salt
+- 400 g sourdough | Hearty Artisan Bread, sliced and toasted
+- 60 g arugula | Arugula
+- 8 each egg | Poached eggs
+- 120 g feta | Feta cheese, crumbled
+- 30 g lemon | Preserved lemons, chopped
+- 75 g red onion | Thinly shaved red onions, soaked in ice water for 5 minutes then patted dry
+- 2 tbsp olive oil | Extra virgin olive oil
+- 0.25 tsp black pepper | Freshly cracked black pepper
+
+### https://www.gordonramsay.com/gr/recipes/barleyrisotto/
+servings: 4
+minutes: 95
+meal: dinner
+desc: Vegetarian pearl barley risotto cooked in mushroom stock and finished with truffle cheese and a lemony herb salad.
+- 681 g mushroom | 8 ounces mushrooms, cleaned and roughly chopped; 1 pound mushrooms such as shiitake
+- 1 each carrot | 1 carrot, roughly chopped
+- 1 each onion | 1 yellow onion, roughly chopped
+- 3 clove garlic | 3 cloves garlic, smashed
+- 28 g porcini | 1 ounce dried mushrooms such as porcini
+- 0.25 tsp salt | Kosher salt
+- 2 tbsp olive oil | Olive oil; Good quality extra virgin olive oil
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 1 each shallot | 1 shallot, finely chopped
+- 1 each leek | 1 leek, white and light green parts thinly sliced into half moons, rinsed to remove any grit
+- 1 g thyme | 2 sprigs thyme
+- 1 cup pearl barley | 1 cup pearl barley
+- 0.5 cup white wine | ½ cup white wine
+- 57 g taleggio | 2 ounces truffle cheese such as boschetto al tartufo or or truffle Taleggio
+- 1 each lemon | Zest of 1 lemon; Zest and juice of 1 lemon
+- 0.25 cup parsley | ¼ cup parsley leaves, torn
+- 15 g microgreen | ½ cup microgreens
+
+### https://www.gordonramsay.com/gr/recipes/buttermilkbiscuit/
+servings: 16
+minutes: 45
+meal: breakfast
+desc: Flaky buttermilk biscuits studded with breakfast sausage, sharp cheddar and chives.
+- 2 cup flour | 2 cups all purpose flour, plus more for dusting
+- 2.5 tsp baking powder | 2 ½ teaspoons baking powder
+- 0.5 tsp baking soda | ½ teaspoon baking soda
+- 1 tsp salt | 1 teaspoon kosher salt
+- 0.5 cup butter | ½ cup (1 stick) unsalted butter, frozen
+- 227 g breakfast sausage | ½ pound breakfast sausage, cooked and drained on paper towels
+- 113 g cheddar | 4 ounces sharp cheddar, shredded
+- 2 tbsp chives | 2 tablespoons sliced chives
+- 1 cup buttermilk | 1 cup buttermilk, cold
+
+### https://www.gordonramsay.com/gr/recipes/mojochickenquinoabowl/
+servings: 4
+minutes: 60
+meal: dinner
+desc: Mojo-marinated chicken thighs with fried plantains, black beans, wilted spinach and a herby crema.
+- 60 g parsley | 2 bunches parsley, stems discarded
+- 60 g cilantro | 2 bunches cilantro, bottom of stems discarded
+- 1 each jalapeno | 1 small jalapeño or serrano, stem and seeds discarded
+- 4 clove garlic | 2 cloves garlic; 2 cloves garlic, minced
+- 3 each lime | Zest and juice of 3 limes
+- 2 tbsp honey | 2 tablespoons honey or agave
+- 3 tbsp apple cider vinegar | 3 tablespoons apple cider vinegar
+- 3 tbsp olive oil | 3 tablespoons olive or avocado oil
+- 0.5 tsp salt | Kosher salt
+- 454 g chicken thigh | 1 pound boneless skinless chicken thighs
+- 142 g spinach | 5 ounces spinach
+- 360 g plantain | 2 ripe plantains, peeled and sliced diagonally into 1-2” pieces
+- 1 each vegetable oil | Vegetable oil, for frying
+- 0.5 each onion | ½ white onion, finely chopped
+- 240 g black bean | 1 - 15-ounce can black beans
+- 0.5 cup sour cream | ½ cup sour cream or Mexican crema
+
+### https://www.gordonramsay.com/gr/recipes/gingerbreadbundtcake/
+servings: 12
+minutes: 85
+meal: dessert
+desc: A moist, warmly spiced gingerbread bundt cake finished with an orange and rum glaze.
+- 468 g flour | 3 ¾ cups (468g) all-purpose flour
+- 1 tbsp ground ginger | 1 tablespoon ground ginger
+- 3.25 tsp cinnamon | 1 tablespoon ground cinnamon; ¼ teaspoon ground cinnamon
+- 1 tsp nutmeg | 1 teaspoon freshly grated nutmeg
+- 1 tsp clove | 1 teaspoon ground cloves; Tiny pinch ground cloves
+- 0.5 tsp allspice | ½ teaspoon ground allspice
+- 1 tbsp baking powder | 1 tablespoon baking powder
+- 1 tsp baking soda | 1 teaspoon baking soda
+- 0.75 tsp salt | ¾ teaspoon kosher salt
+- 255 g butter | 1 cup + 2 tablespoons (255g) unsalted butter, at room temperature
+- 225 g brown sugar | 1 cup + 2 tablespoons (225g) brown sugar, packed
+- 150 g sugar | ¾ cup (150g) granulated sugar
+- 1 each orange | Zest of 1 orange
+- 1 tsp ginger | 1 teaspoon freshly grated ginger
+- 180 ml molasses | ¾ cup (180ml) molasses
+- 3 each egg | 3 large eggs, at room temperature
+- 390 ml milk | 1 ½ cups (360ml) whole milk; 2 tablespoons milk
+- 128 g powdered sugar | 1 cup (128g) powdered sugar, sifted
+- 1 tbsp rum | 1 tablespoon good quality rum (optional, see Recipe Note)
+- 1 tbsp orange juice | 1 tablespoon orange juice
+
+### https://www.gordonramsay.com/gr/recipes/holidaystuffing/
+servings: 9
+minutes: 60
+meal: side
+desc: Baked sausage stuffing topped with torn cornbread, dried cranberries and chestnuts.
+- 4 tbsp butter | 1 tablespoon unsalted butter, plus more for greasing; 2-4 tablespoons unsalted butter, divided
+- 1 each onion | 1 small yellow onion, finely chopped
+- 0.25 tsp salt | Kosher salt
+- 28 g breadcrumb | 1 ounce (a generous ⅓ cup) breadcrumbs
+- 3 g sage | 1 tablespoon finely chopped sage; Fresh sage, for garnish
+- 0.5 tsp garlic powder | ½ tsp garlic powder
+- 0.5 tsp smoked paprika | ½ tsp smoked paprika
+- 0.5 tsp thyme | ½ teaspoon dried thyme
+- 0.5 tsp baking powder | ½ tsp baking powder
+- 1 tsp flour | 1 tsp all purpose flour
+- 0.25 tsp black pepper | Freshly ground white pepper
+- 680 g sausage | 1 ½ pounds ground sausage
+- 0.25 cup dried cranberry | ¼ cup dried cranberries
+- 227 g cornbread | 8 ounces store bought cornbread, torn into bite-sized chunks
+- 0.5 cup chestnut | ½ cup cooked chestnuts, chopped
+
+### https://www.gordonramsay.com/gr/recipes/stickytoffee-pudding/
+servings: 6
+minutes: 40
+meal: dessert
+desc: Little date sponges baked in a muffin tin and served with a bourbon toffee sauce.
+- 142 g date | 5 ounces dates, pits removed, roughly chopped (about ¾ cup)
+- 0.5 tsp baking soda | ½ teaspoon baking soda
+- 155 g butter | 3 tablespoons (42g) unsalted butter, room temperature; ½ cup (113g, 1 stick) unsalted butter
+- 309 g brown sugar | 6 tablespoons (84g) light brown sugar; 1 cup (225g) packed brown sugar
+- 1 each egg | 1 egg
+- 78 g flour | ½ cup + 2 tablespoons (78g) all purpose flour
+- 0.5 tsp baking powder | ½ teaspoon baking powder
+- 2 tbsp milk | 2 tablespoons (30ml) milk
+- 2 tbsp heavy cream | 2 tablespoons (30ml) heavy cream
+- 2 tbsp corn syrup | 2 tablespoons (35g) corn syrup
+- 0.25 tsp salt | Tiny pinch kosher salt
+- 2 tbsp bourbon | 2 tablespoons (30ml) bourbon
+
+### https://www.gordonramsay.com/gr/recipes/cacioepepepotatoes/
+servings: 4
+minutes: 65
+meal: side
+desc: Smashed crispy fingerling potatoes tossed with pecorino and black pepper, topped with pancetta breadcrumbs.
+- 57 g pancetta | 2 ounces pancetta, diced
+- 0.33 cup breadcrumb | ⅓ cup panko breadcrumbs
+- 454 g potato | 1 pound fingerling potatoes, washed
+- 0.25 tsp salt | Kosher salt
+- 1 each vegetable oil | Canola or avocado oil
+- 0.5 tsp black pepper | Freshly ground black pepper
+- 43 g parmesan | 1 ½ ounces Parmesan or Pecorino cheese, finely shredded
+
+### https://www.gordonramsay.com/gr/recipes/turkey-wellington/
+servings: 8
+minutes: 420
+meal: dinner
+desc: Boneless turkey breast wrapped in herb crepes and apricot sausage stuffing, then baked in puff pastry.
+- 1134 g turkey breast | 1, 2-3 pound turkey breast, deboned and skin removed
+- 3 tbsp vegetable oil | Avocado or vegetable oil; Vegetable oil
+- 1.5 tsp salt | Kosher salt; ½ teaspoon kosher salt; ½ teaspoon kosher salt
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 1 each shallot | 1 large shallot, finely chopped
+- 71 g dried apricot | 2 ½ ounces diced dried apricot (about ½ cup)
+- 2 tbsp brandy | 2 tablespoons brandy
+- 2 tbsp thyme | 1 tablespoon chopped thyme leaves; 1 tablespoon thyme leaves
+- 1 tbsp sage | 1 tablespoon chopped sage leaves
+- 340 g sausage | ¾ pound ground sausage meat
+- 0.25 tsp black pepper | A few very generous cracks freshly ground black pepper; Freshly ground black pepper
+- 37 g suet | 37g suet or tallow (about 3 tablespoons)
+- 71 g breadcrumb | 2 ½ ounces panko breadcrumbs (about ¾ cup)
+- 3 each egg | 2 eggs; 1 egg yolk, beaten with a splash of water and small pinch of salt
+- 60 g flour | ½ cup all purpose flour (60g)
+- 125 ml milk | ½ cup whole milk (125ml)
+- 490 g puff pastry | 2, 9 x 9-inch sheets frozen puff pastry
+
+### https://www.gordonramsay.com/gr/recipes/turkey-breast-and-gravy/
+servings: 6
+minutes: 90
+meal: dinner
+desc: Boneless turkey breast roasted under a sage, rosemary and thyme butter, with a quick pan gravy.
+- 0.75 cup butter | ¾ cup unsalted butter, room temperature
+- 2 tbsp sage | 2 tablespoons chopped sage
+- 2 tbsp rosemary | 2 tablespoons chopped rosemary
+- 2 tbsp thyme | 2 tablespoons chopped thyme
+- 2 clove garlic | 2 cloves garlic, finely grated
+- 1 each lemon | Zest of 1 lemon
+- 0.5 tsp salt | ½ teaspoon kosher salt; Kosher salt
+- 1134 g turkey breast | 1, 2-3-pound boneless, skin-on turkey breast
+- 1.5 cup chicken stock | ½ cup chicken or turkey stock; 1 cup chicken or turkey stock
+- 0.25 tsp black pepper | Freshly ground black pepper
+- 1 tbsp flour | 1 tablespoon AP flour
+
+### https://www.gordonramsay.com/gr/recipes/potato-and-butternut-squash-gratin-with-crispy-shallots/
+servings: 6
+minutes: 75
+meal: side
+desc: Creamy layered potato and butternut squash gratin under gruyere and crisp fried shallots.
+- 3 each shallot | 3 shallots, peeled
+- 1 each vegetable oil | 2 cups neutral oil such as canola (for frying)
+- 1 tsp salt | 1 tablespoon kosher salt
+- 680 g butternut squash | 1 ½ pounds butternut squash, neck only, ideally less than 3" diameter
+- 680 g potato | 1 ½ pounds large waxy potatoes, such as red, about 3 medium potatoes
+- 2 cup milk | 16 oz (2 cups) whole milk
+- 2 cup heavy cream | 16 oz (2 cups) heavy cream
+- 4 clove garlic | 4 large garlic cloves, smashed
+- 1 g thyme | 2 sprigs thyme
+- 0.5 g bay leaf | 2 bay leaves
+- 113 g gruyere | 4 ounces gruyere cheese, finely grated
+- 0.25 tsp black pepper | A few cracks of freshly ground black pepper
+- 1 tbsp butter | Butter, for greasing
+
+### https://www.gordonramsay.com/gr/recipes/mini-apple-galettes/
+servings: 4
+minutes: 105
+meal: dessert
+desc: Individual apple galettes with a cardamom and orange-spiced filling in a cinnamon pastry.
+- 225 g flour | 225g (1 ⅔ cups) AP flour, plus more for dusting
+- 2 tbsp powdered sugar | 2 tablespoons powdered sugar
+- 2 tsp cinnamon | 1 teaspoon ground cinnamon; 1 teaspoon ground cinnamon
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 170 g butter | 170g (6 ounces, ¾ cup, or 1 ½ sticks) cold butter, diced
+- 2 each egg | 1 egg, beaten; 1 egg
+- 454 g apple | 1 pound apples (such as Grannysmith or Pink Lady), peeled if desired, sliced thinly
+- 0.25 cup sugar | ¼ cup granulated sugar
+- 0.5 tsp cardamom | ½ teaspoon ground cardamom
+- 0.25 tsp clove | ¼ teaspoon ground cloves
+- 1 each orange | Zest of 1 orange
+- 1 tbsp lemon juice | 1 tablespoon fresh lemon juice
+- 0.5 tsp vanilla extract | ½ teaspoon vanilla extract
+- 1 tbsp heavy cream | 1 tablespoon heavy cream
+- 1 tbsp brown sugar | Demerara or turbinado sugar, for sprinkling
+
+### https://www.gordonramsay.com/gr/recipes/pumpkincurry/
+servings: 6
+minutes: 70
+meal: dinner
+desc: Acorn squash simmered in a spicy coconut curry with ginger, chilies and lime leaves, finished with lime and cilantro.
+- 700 g winter squash | 1 Acorn Squash (known as Pumpkin)
+- 2 tbsp ghee | Ghee
+- 3 each onion | 3 Onions, Sliced
+- 2 clove garlic | 2 Cloves of Garlic, Chopped
+- 1 tbsp ginger | 1 Inch Piece of Ginger, Chopped
+- 2 each jalapeno | 2 Green Chilis,  Chopped with Seeds In
+- 1 g lime leaf | 5-6 Kaffir Lime Leaves
+- 3 g dried chili | 3 Red Dried Chilis
+- 1.5 cup coconut milk | 1 1/2 Cups of Coconut Milk
+- 3 each tomato | 3 Roma Tomatoes, Chopped
+- 2 each scallion | 2 Green Onions, Chopped
+- 30 g cilantro | 1 Bushel of Coriander/Cilantro, Chopped
+- 1 tsp chili powder | Red Chili Powder (This should be spicy); Chili Powder
+- 1 tsp coriander seed | Ground Coriander
+- 1 tsp turmeric | Turmeric
+- 4 tbsp brown sugar | Palm Sugar; 3 Tablespoons Jaggery Sugar
+- 1 each lime | 1 Lime
+- 0.25 cup coconut | 1/4 Cup of Coconut Meal plus extra for Topping
+
+### https://www.gordonramsay.com/gr/recipes/grilledcheese/
+servings: 1
+minutes: 15
+meal: lunch
+desc: A crisp country-bread grilled cheese with Romano, Asiago and kimchi, fried in olive oil and butter.
+- 40 g pecorino | Romano Cheese, Sliced to fit bread (depending on size of bread, around 4 slices)
+- 40 g asiago | Asiago Cheese, Sliced to fit bread (depending on size of bread, around 4 slices)
+- 40 g kimchi | Kimchi
+- 1 tbsp butter | Butter
+- 80 g sourdough | 2 Slices of Country Bread
+- 0.1 tsp salt | Salt
+- 1 tbsp olive oil | Olive Oil
+
+### https://www.gordonramsay.com/gr/recipes/reindeeromelette/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: A hearty omelette filled with sliced reindeer or venison sausage, mushrooms and melted Norwegian brown cheese.
+- 100 g venison sausage | 1 Reindeer Sausage, Sliced (you can use venison as a substitute)
+- 80 g mushroom | 4-5 Mushrooms, Thinly Sliced
+- 4 each egg | 4 Eggs
+- 1 tbsp butter | Butter
+- 40 g brunost | Brunost Cheese (Brown Cheese)
+- 2 each tomato | 2 Slow Roasted Tomatoes (Optional)
+- 0.1 tsp salt | Salt
+
+### https://www.gordonramsay.com/gr/recipes/spicyscrambledroti/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: Spiced scrambled eggs with onion, tomato, green chili and coconut milk, finished with herbs and pickled onions.
+- 5 each egg | 5 Eggs
+- 0.5 tsp garam masala | Black Masala
+- 0.5 tsp chili powder | Chili Powder
+- 0.5 tsp turmeric | Turmeric
+- 0.25 tsp black pepper | Pepper
+- 1 each onion | 1 Small Onion or Shallot, Sliced
+- 1 each jalapeno | 1 Green Chili, Sliced with Seeds Kept In
+- 1 each tomato | 1 Roma Tomato, Chopped
+- 3 each scallion | 1 Bunch of Green Onion, Chopped
+- 10 g cilantro | 1 Small Bunch of Coriander (Cilantro), Chopped
+- 0.25 cup coconut milk | 1/4 Cup of Coconut Milk
+- 15 g red onion | Pickled Onions
+- 1 tbsp ghee | Ghee
+- 0.25 tsp salt | Salt
+
+### https://www.gordonramsay.com/gr/recipes/rendangomelette/
+servings: 2
+minutes: 25
+meal: breakfast
+desc: A Malaysian-style duck egg omelette with shallots, ginger, galangal, chili pastes and dried whitebait.
+- 4 each shallot | 4 Shallots, Thinly Sliced
+- 3 clove garlic | 3 Garlic Cloves, Thinly Sliced
+- 20 g ginger | 2 Inches of Ginger Root, Thinly Sliced
+- 2 each jalapeno | 2 Red Chilis, Chopped
+- 1 tbsp vegetable oil | Oil (Canola or Grapeseed)
+- 1 g lime leaf | Kaffir Lime Leaves
+- 10 g galangal | 1 1 Inch Slice of Galangal (Available at Speciality and Asian Grocery Stores)
+- 15 g anchovy | 4-6 dried whitebait (or your favorite dried fish), chopped
+- 4 each egg | 4 Duck Eggs (or use regular eggs as a substitute)
+- 2 tsp chili paste | 1 Teaspoon of Red Chili Paste; 1 Teaspoon of Green Chili Paste
+
+### https://www.gordonramsay.com/gr/recipes/cajun-style-breakfast-sandwich/
+servings: 1
+minutes: 20
+meal: breakfast
+desc: A croissant breakfast sandwich with tasso ham, a fried egg, cheddar and a spicy Old Bay mayo.
+- 60 g croissant | 1 Croissant
+- 1 each egg | 1 Egg
+- 85 g ham | 3 Oz Tasso Ham thinly sliced (Substitute with Canadian Bacon or Black Forest Ham)
+- 1 tbsp butter | Butter
+- 0.5 tsp old bay | Old Bay Seasoning / Old Bay
+- 1 tsp olive oil | Olive Oil
+- 0.1 tsp salt | Salt
+- 20 g romaine | 2 Pieces of Romaine Lettuce
+- 60 g tomato | 3 Slices of Tomato
+- 20 g cheddar | 1 Slice Cheddar Cheese
+- 2 tbsp mayonnaise | 2 Tablespoons of Mayonnaise
+- 2 tsp hot sauce | 2 Teaspoons of Hot Sauce (Crystal Hot Sauce Preferred)
+- 0.25 each lemon | 2 Lemon Wedges
+
+### https://www.gordonramsay.com/gr/recipes/ostrich-egg-inspired-scrambled-eggs-from-scrambled-on-the-road/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: Soft scrambled eggs finished with crème fraîche and topped with a fresh chili, tomato and red onion relish.
+- 3 each egg | 3 Chicken Eggs
+- 2 tbsp butter | 2 Tablespoons of Butter
+- 3 each scallion | 1 Bunch Spring Onions
+- 2 each jalapeno | 1 Red Chili; 1 Green Chili
+- 1 tbsp creme fraiche | 1 Tablespoon Crème Fraiche
+- 2 each tomato | 2 Roma Tomatoes
+- 0.5 each red onion | 1/2 Red Onion
+- 1 each serrano | 1 Serrano Pepper
+
+### https://www.gordonramsay.com/gr/recipes/sea-urchin/
+servings: 2
+minutes: 10
+meal: breakfast
+desc: Soft scrambled eggs folded with sea urchin and served back in the shell with sea asparagus.
+- 5 each egg | 4-6 Eggs
+- 60 g sea urchin | 4-6 Slices of Sea Urchin
+- 15 g sea bean | 1 Sea Asparagus (substitute with thin haricots verts)
+- 0.25 tsp black pepper | Tasmanian Pepper Berries (substitute with Chinese Szechwan Peppercorn)
+- 0.25 each lemon | Lemon
+- 2 tbsp butter | Butter
+
+### https://www.gordonramsay.com/gr/recipes/bangers-and-mash-in-10-minutes/
+servings: 2
+minutes: 10
+meal: dinner
+desc: Quick pork sausages and buttery mash with a sticky balsamic red onion gravy.
+- 225 g sausage | 3 Pork Sausage
+- 450 g potato | 3 Peeled Potatoes, Chopped
+- 1 each red onion | 1 Red Onion, Sliced
+- 3 clove garlic | 3 Garlic Cloves
+- 10 g chives | 1 Bunch of Chives, Chopped
+- 1 g rosemary | 2. Rosemary Sprigs
+- 1 tsp sugar | 1 Teaspoon Sugar
+- 4 tbsp beef stock | 4 Tablespoons of Beef Stock (or other stock)
+- 2 tbsp olive oil | Olive Oil
+- 3 tbsp butter | Butter
+- 2 tsp worcestershire sauce | 2 Teaspoons of Worcestershire Sauce
+- 3 tbsp balsamic vinegar | 3 Tablespoons of Balsamic Vinegar
+- 1 tbsp mustard | 1 Tablespoon Grain Mustard
+- 0.25 tsp salt | Smoked Salt
+
+### https://www.gordonramsay.com/gr/recipes/steak-with-chimichurri-and-potatoes-from-ramsay-in-10-live/
+servings: 1
+minutes: 30
+meal: dinner
+desc: Seared sirloin with a herb and chili chimichurri, crisp sliced potatoes, mushrooms and vine tomatoes.
+- 200 g steak | 180g-200g Sirloin Steak
+- 2 tbsp olive oil | 2 Tablespoons of Olive Oil
+- 250 g potato | 10 New Potaoes (or whatever leftovers you have), thinly sliced
+- 100 g mushroom | 6 Whole Mushrooms
+- 4 each cherry tomato | 4-5 Small Vine Ripe Tomatoes
+- 3 each scallion | 3-4 Spring Onions Chopped
+- 1.5 clove garlic | 1 1/2 Garlic Cloves
+- 0.5 each red onion | 1 Red Onion, Thinly sliced
+- 15 g parsley | Handful of Parsley
+- 0.25 tsp salt | Salt
+- 0.25 tsp black pepper | Pepper
+- 1 tbsp butter | Butter
+- 5 g mint | A handful of Mint
+- 5 g basil | A handful of Basil
+- 1 each jalapeno | 1 Chili, sliced
+- 1 tbsp red wine vinegar | 1 Tablespoon Red Wine Vinegar
+- 1 tbsp honey | 1 Tablespoon of Honey
+- 0.25 each lemon | Lemon Zest
+
+### https://www.gordonramsay.com/gr/recipes/quick-butternut-squash-curry/
+servings: 2
+minutes: 15
+meal: dinner
+desc: A fast chicken curry with grated butternut squash, peas and coconut milk, served with quick charred flatbreads.
+- 400 g chicken breast | 2 Chicken Breasts, Diced
+- 400 g butternut squash | 1 Butternut Squash, peeled
+- 1 each red onion | 1 Red Onion
+- 10 g ginger | 1 inch of Ginger
+- 0.33 cup pea | 1/3 Cup of Peas
+- 1 cup canned tomato | 1 Cup of Canned Tomatoes
+- 1 cup coconut milk | 1 Cup Coconut Milk
+- 2.5 tsp curry powder | 2 1/2 Teaspoons of Curry Powder
+- 2 tbsp chicken stock | Chicken or Vegetable Stock
+- 1 each jalapeno | 1 Chili, Chopped
+- 0.5 cup spinach | 1/2 Cup of Spinach
+- 1 tbsp vegetable oil | Oil
+- 0.25 cup flour | 1/4 Cup Flour
+- 1 tsp salt | 1 Teaspoon Salt
+- 2 tbsp olive oil | 2 Tablespoons of Olive Oil
+
+### https://www.gordonramsay.com/gr/recipes/gordons-chorizo-torta/
+servings: 2
+minutes: 20
+meal: lunch
+desc: A chorizo and melted Oaxaca cheese torta on sourdough with avocado, pickled onion, radish and salsa verde.
+- 120 g sourdough | 1 Sourdough Roll (or any medium size roll)
+- 1 each red onion | 1 Red Onion, sliced
+- 150 g chorizo | 2 Chorizo Links, 1 Chopped into Chunks and 1 Crumbled without casing
+- 1 tsp red pepper flakes | 1 Teaspoon Chili Flakes (or to taste)
+- 6 clove garlic | 2 Tablespoon Minced Garlic
+- 20 g cilantro | 1 Bunch Cilantro, Chopped
+- 250 g oaxaca | 1 Ball Queso de Oxaca (Can be substituted for Buffalo Mozzarella with some extra salt on top)
+- 0.5 each avocado | 1/2 Avocado
+- 0.25 each lime | Lime Wedge
+- 30 g romaine | 3 Slices of Romaine Lettuce
+- 1 tbsp red onion | 1 Tablespoon Pickled Onions (You can make ahead by Combining Red Onions, Lime Juice and Salt)
+- 1 tbsp jalapeno | 1 Tablespoon Pickled Jalapeños (Optional)
+- 1 each radish | 1 Radish sliced
+- 1 tbsp salsa verde | 1 Tablespoon Salsa Verde
+
+### https://www.gordonramsay.com/gr/recipes/gordons-carbonara-in-under-10-minutes/
+servings: 1
+minutes: 10
+meal: dinner
+desc: A ten-minute spaghetti carbonara with crisp bacon, mushrooms, peas, chili and an egg yolk and crème fraîche sauce.
+- 125 g spaghetti | 125g Dried Spaghetti
+- 30 g pea | 30g Frozen Peas
+- 80 g bacon | 80g Streaky Bacon or Pancetta, Cut into small lardons
+- 2 each egg yolk | 2 Egg Yolks
+- 1.5 tbsp creme fraiche | 1 1/2 Tablespoons Crème Fraîche
+- 2 each mushroom | 2 Mushrooms, Sliced
+- 1 each jalapeno | 1 Chili, Minced
+- 1 tbsp olive oil | Olive Oil
+- 2 clove garlic | 2 Garlic Gloves, Thinly Sliced
+- 40 g parmesan | Grana Padano or Parmesan Cheese
+- 2 tbsp parsley | 2 Tablespoons Parsley, Chopped
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black pepper | Salt and Pepper
+
+### https://www.gordonramsay.com/gr/recipes/r10seabass/
+servings: 1
+minutes: 10
+meal: dinner
+desc: Pan-seared sea bass over pearl couscous with a tomato, olive and eggplant sauce lifted with lemon and oregano.
+- 227 g sea bass | 8 oz  Sea Bass filets-skin on
+- 0.5 cup eggplant | ½ Cup Eggplant/Aubergine, Sliced
+- 1 each shallot | 1 Shallots, Sliced
+- 1 clove garlic | 1 large Garlic, Sliced
+- 6 each cherry tomato | 6 Heirloom Cherry Tomatoes
+- 2 tbsp white wine | 2 Tablespoons White Wine
+- 2 tbsp tomato paste | 2 Tablespoons Tomato Puree
+- 3 tbsp vegetable broth | 3 Tablespoons Vegetable Stock
+- 2 tbsp olive | 2 Tablespoons Olives- sliced
+- 20 g sun-dried tomato | 4-5 Sundreid Tomatoes
+- 3 g dried chili | 1 Calabrian Chilies, sliced
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black pepper | Salt and Pepper
+- 2 tbsp olive oil | Olive Oil
+- 0.5 g oregano | 1 Sprig Oregano leaves, Smashed
+- 1 each lemon | 1 Lemon zest and juice
+- 0.5 cup couscous | 1 cup Israeli Cous Cous (cooked; about ½ cup dry)
+
+### https://www.gordonramsay.com/gr/recipes/gordons-fish-and-chips-in-10-minutes/
+servings: 2
+minutes: 10
+meal: dinner
+desc: Curry-spiced beer-battered fish with thin fries and a quick homemade tartar sauce.
+- 120 g flour | 120 Grams Self Rising Flour + additional to coat
+- 175 g cod | 175 Grams White Fleshed Fish (such as Cod)
+- 1 each egg white | 1 Medium Egg White
+- 160 ml beer | 160 ML (1/2 cup or little under half a bottle) Light Beer or Lager
+- 250 g potato | 1 Large Waxy Potato, Peeled
+- 1 each vegetable oil | Sunflower Oil
+- 0.25 tsp salt | Salt
+- 2 tsp curry powder | 1 Teaspoon Curry Powder (used twice)
+- 1 tsp baking powder | 1 Teaspoon Baking Powder
+- 1 tbsp pickle | 1 Tablespoon of Gherkins, chopped
+- 50 g creme fraiche | 50 Grams Creme Fraiche
+- 60 g mayonnaise | 200 Grams Mayonnaise (makes extra tartar sauce)
+- 0.75 each shallot | 3/4 Shallot Diced
+- 1 tsp lemon juice | Lemon Juice (about 1 Teaspoon)
+- 0.25 tsp hot sauce | Hot Sauce (Optional)
+
+### https://www.gordonramsay.com/gr/recipes/gordons-burger-in-10-minutes/
+servings: 1
+minutes: 10
+meal: lunch,dinner
+desc: A quick grill-pan cheeseburger with bacon, charred onion and a sriracha mayo.
+- 227 g ground beef | 1/2 LB of Ground Beef
+- 1 each burger bun | 1 Egg Bun Lettuce
+- 20 g lettuce | Lettuce
+- 1 tsp red pepper flakes | Frozen Chili
+- 3 each bacon | 3-4 Strips Bacon
+- 1 each onion | 1 Onion Thickly Sliced
+- 30 g tomato | 1 Tomato Slice
+- 2 tbsp mayonnaise | 1 Cup Mayonnaise (makes extra sauce)
+- 1 tsp sriracha | 2 Tablespoons Sriracha (or more to taste)
+- 20 g cheddar | Slice of Cheddar Cheese
+- 1 tbsp vegetable oil | Grapeseed Oil
+- 1 tbsp butter | Butter
+
+### https://www.gordonramsay.com/gr/recipes/gordons-10-minute-stir-fry/
+servings: 2
+minutes: 10
+meal: dinner
+desc: A fast high-heat stir fry of ground beef, crisp vegetables and leftover rice, with an optional egg.
+- 227 g ground beef | 1/2 LB Ground Beef
+- 0.66 cup rice | Leftover Rice (about 2 cups cooked)
+- 1 each mushroom | 1 Mushroom Sliced
+- 1 tsp ginger | 1/2 inch of Ginger
+- 0.5 each red onion | Red Onion
+- 0.5 each red bell pepper | 1/2 Red.Pepper, Sliced
+- 0.5 each bell pepper | 1/2 Yellow Pepper, Sliced
+- 50 g snow pea | Handfull of Snow Peas (about 12-15) Sliced
+- 2 each scallion | 2 Spring Onion Stalks Sliced
+- 60 g bok choy | 5 Leaves of Bok Choy
+- 1 each jalapeno | 1 Chile
+- 1 clove garlic | 1 Glove of Garlic
+- 1 tbsp soy sauce | 1 Tablespoon Soy Sauce
+- 1 tbsp vegetable oil | Oil
+- 1 tsp fish sauce | 1 Teaspoon Fish Sauce (Optional)
+- 1 each egg | 1 Egg Whisked (Optional)
+
+### https://www.gordonramsay.com/gr/recipes/breakfastburritorecipe/
+servings: 2
+minutes: 25
+meal: breakfast,lunch
+desc: Scrambled duck eggs and crumbled beef in a crisp flour tortilla with avocado and fresh pico de gallo.
+- 454 g ground beef | 1 lb Ground Kobe (Can be substituted with ground beef)
+- 0.5 tsp salt | ½ Teaspoon Salt
+- 10 each egg | 5 Duck eggs for each burrito (Can be substituted for chicken eggs)
+- 2 tsp butter | 2 Teaspoons Butter
+- 1 tbsp creme fraiche | 1 Tablespoon Crème Fraîche
+- 0.25 tsp chili powder | Pinch Ground Chili Powder
+- 0.25 tsp cumin | Pinch Ground Cumin
+- 2 each avocado | 1 Avocado for Each Burrito, sliced
+- 2 each lime | 1 Lime Each, juiced
+- 2 each flour tortilla | 1 Large Flour Tortillas Each
+- 4 each tomato | 4 Roma Tomatoes Diced
+- 0.25 each onion | 1/4 Small White Onion Diced
+- 3 tbsp cilantro | 3 Tablespoon Cilantro Roughly Chopped
+- 1 tsp serrano | 1 Teaspoon Serrano Chilies- seeded and minced
+- 2 tbsp olive oil | 2 Tablespoon Olive Oil
+
+### https://www.gordonramsay.com/gr/recipes/gordons-10-minute-lamb-chops/
+servings: 2
+minutes: 10
+meal: dinner
+desc: Seared lamb chops with crisp new potatoes, mushrooms and lemony crushed peas, dressed with a mustard-chipotle vinaigrette.
+- 300 g lamb | Lamb Chops (about 6 chops; bone weight excluded)
+- 1 cup potato | 1 Cup or so of New Potatoes (Leftover Boiled Potatoes)
+- 2 clove garlic | 2 Cloves of Garlic
+- 1 cup pea | Frozen Peas
+- 3 each mushroom | Mushrooms
+- 1 each scallion | Spring Onion
+- 0.5 each red onion | Half a red Onion
+- 2 tbsp vegetable oil | Sunflower Oil
+- 3 tbsp olive oil | 1 Tablespoon Olive Oil; 3/4 Cup Olive Oil (vinaigrette; makes extra)
+- 0.25 tsp salt | Salt and Peper
+- 0.5 tbsp creme fraiche | 1/2 Tablespoon crème fraîche
+- 1 each lemon | Lemon
+- 2 tbsp butter | Butter
+- 1 tsp mustard | 1 Tablespoon Mustard
+- 1 tbsp apple cider vinegar | 1/4 Cup Cider Vinegar
+- 1 tsp chili powder | 1 Tablespoon Smoked Chipotle Paste
+
+### https://www.gordonramsay.com/gr/recipes/southwesternomelette/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: A big spicy omelette filled with shredded chicken, chilies, avocado and melted mozzarella.
+- 12 each egg | 6 Eggs Per Omelette-Whisked
+- 283 g chicken breast | 10 oz Pre cooked chicken breast shredded (optional)
+- 2 tbsp creme fraiche | 2 Tablespoons Crème Fraîche
+- 1 each avocado | 1 Avocado sliced
+- 1 each lime | 1 Lime juiced
+- 0.5 cup mozzarella | 1/2 Cup Mozzarella Cheese- shredded
+- 3 each jalapeno | 4-6 each Chilies-Optional poblano, habanero, fresno, jalapeno chopped
+- 2 tsp scallion | 2 Teaspoons Scallions chopped
+- 15 g cilantro | 1/2 bunch Cilantro roughly chopped
+- 1 tsp cumin | 1 Teaspoon Ground cumin
+- 1 tsp coriander seed | 1 Teaspoon Ground coriander
+- 0.25 tsp salt | Pinch Salt and pepper
+- 0.25 tsp black pepper | Pinch Salt and pepper
+- 1 tbsp vegetable oil | To make the chili base, in a medium pan add oil
+
+### https://www.gordonramsay.com/gr/recipes/bellatwinsbreakfastsandwich/
+servings: 2
+minutes: 25
+meal: breakfast
+desc: Toasted sourdough with turkey bacon, a fried egg, wilted spinach, smashed avocado and sriracha mayo.
+- 160 g sourdough | 4 slices Sourdough Bread Loaf
+- 90 g turkey bacon | 6 Turkey Bacon Slices
+- 2 each egg | 2 Eggs
+- 40 g spinach | Handful Baby Spinach
+- 1 tsp shallot | 1 Teaspoon Shallots
+- 2 tsp olive oil | 2 Teaspoon Olive oil
+- 2 tbsp butter | Butter- softened; 1 Tablespoon Butter
+- 0.25 tsp salt | Salt and Pepper to Taste
+- 0.25 tsp black pepper | Salt and Pepper to Taste
+- 1 each avocado | 1 Avocado
+- 2 tsp lime juice | 2 Teaspoons Lime juice
+- 4 tbsp mayonnaise | 4 Tablespoons Mayonnaise
+- 2 tsp sriracha | 2 Teaspoons Sriracha Sauce
+
+### https://www.gordonramsay.com/gr/recipes/simplemarinara/
+servings: 8
+minutes: 125
+meal: dinner
+desc: A slow-simmered San Marzano tomato sauce with onion, garlic, basil and red wine, for pasta or pizza.
+- 1588 g canned tomato | 2 28 Oz Cans of Peeled San Marazano Tomatoes
+- 1 each onion | 1 Large Yellow Onion, Julienned
+- 6 clove garlic | 6 Garlic Gloves, Sliced Thin
+- 3 g basil | 6 Basil Leafs, Torn
+- 2 tbsp tomato paste | 2 Tablespoons Tomato Paste
+- 1 cup red wine | 1 Cup Red Wine
+- 0.125 cup olive oil | 1/8 Cup Olive Oil
+- 0.25 tsp salt | Salt & Pepper to Taste
+- 0.25 tsp black pepper | Salt & Pepper to Taste
+
+### https://www.gordonramsay.com/gr/recipes/ramsay-in-10-shrimp-scampi-with-capellini-pasta/
+servings: 1
+minutes: 10
+meal: dinner
+desc: Angel hair pasta with garlic, chili and lemon-butter shrimp in a white wine and seafood stock sauce.
+- 150 g shrimp | 8-12 shrimp, peeled and de-veined
+- 115 g pasta | 115g angelhair or capellini pasta
+- 2 tbsp olive oil | 2 tbsp extra virgin olive oil
+- 3 clove garlic | 3 garlic cloves
+- 1 each shallot | 1 large shallot, diced finely
+- 1 tsp red pepper flakes | 2 tsp chili flakes
+- 1 each lemon | 2 lemons
+- 100 ml white wine | 100ml white wine
+- 2 tbsp caper | 2 tbsp capers
+- 60 g cherry tomato | 60g cherry tomatoes, halved
+- 100 ml fish stock | 100ml seafood stock
+- 55 g butter | 55g butter, cubed
+- 10 g parmesan | Parmesan, for grating
+- 2 g basil | 1 sprig of basil, picked
+- 0.25 tsp salt | Salt and fresh cracked black pepper, to taste
+- 0.25 tsp black pepper | Salt and fresh cracked black pepper, to taste
+
+### https://www.gordonramsay.com/gr/recipes/gordons-breakfast-pizza-from-scrambled/
+servings: 2
+minutes: 25
+meal: breakfast
+desc: A small breakfast pizza topped with soft scrambled eggs, mushrooms, asparagus and green olives.
+- 35 g flour | 55g pizza dough ball, freshly made (as flour)
+- 4 each egg | 4 whole eggs
+- 2 tbsp butter | 2 tbsp unsalted butter, cubed
+- 2 tbsp creme fraiche | 2 tbsp crème fraiche
+- 1 each shallot | 1 shallot, sliced
+- 90 g asparagus | 6 green asparagus spears, sliced
+- 4 each mushroom | 4 cremini mushrooms, medium size, sliced
+- 0.25 cup olive | ¼ cup green olives, halved
+- 1 g basil | 4 basil leaves, sliced
+- 0.5 g oregano | 2 sprigs of oregano
+- 0.1 tsp red pepper flakes | 1 pinch of red chili flakes
+
+### https://www.gordonramsay.com/gr/recipes/gordons-zedd-inspired-breakfast-sandwich-from-scrambled/
+servings: 2
+minutes: 30
+meal: breakfast
+desc: Brioche buns filled with bacon, shallots, slow-stirred scrambled eggs, goat cheese and cheddar.
+- 4 each shallot | 4 small shallots, diced
+- 4 each bacon | 4 slices of thick cut bacon, cut into thin strips
+- 12 each egg | 12 whole eggs
+- 4 tbsp butter | 4 tbsp unsalted butter, cubed
+- 4 tbsp creme fraiche | 4 tbsp crème fraiche
+- 8 each scallion | 8 spring onions (or scallions), thinly sliced
+- 0.25 tsp salt | Salt and black pepper to taste
+- 0.25 tsp black pepper | Salt and black pepper to taste
+- 2 each burger bun | 2 brioche buns
+- 55 g goat cheese | 55g goat's cheese, at room temperature
+- 55 g cheddar | 55g cheddar cheese
+
+### https://www.gordonramsay.com/gr/recipes/gr10million/
+servings: 2
+minutes: 40
+meal: lunch,dinner
+desc: A grilled beef burger topped with bacon, Swiss cheese and an egg baked in a portobello cap, with sriracha mayo.
+- 454 g ground beef | 1 lb 85/15 ground beef (chuck and brisket)
+- 85 g butter | 2 oz frozen unsalted butter; Butter for toasting
+- 1 tbsp garlic powder | 1 tbsp granulated garlic or garlic powder
+- 1 tsp salt | 1.5 tbsp Maldon salt
+- 1 tsp black pepper | 1 tbsp fresh cracked black pepper
+- 2 tbsp olive oil | 1 tbsp olive oil (burger); 1 tbsp olive oil (toppings)
+- 40 g swiss cheese | 2 slices swiss cheese
+- 2 each portobello | 2 large portabella mushroom caps, with stem and gills taken off
+- 2 each egg | 2 large eggs
+- 4 each bacon | 4 slices thick cut applewood smoked bacon
+- 1 cup arugula | 1 cup baby rocket
+- 1 each tomato | 1 plum tomato, cut
+- 2 each burger bun | 2 brioche burger buns
+- 0.25 cup mayonnaise | 1/4 cup mayonnaise
+- 2 tbsp sriracha | 2 tbsp sriracha sauce
+
+### https://www.gordonramsay.com/gr/recipes/gordons-breakfast-tacos/
+servings: 2
+minutes: 20
+meal: breakfast
+desc: Corn tortillas filled with scrambled eggs, chorizo, bacon and mushrooms with a hit of serrano chili.
+- 2 each corn tortilla | 2 Corn tortillas
+- 4 each egg | 4 Eggs
+- 2 each scallion | 2 Scallions/Green onions
+- 1 each serrano | 1 Serrano chili
+- 30 g chorizo | 2 Tablespoons chorizo
+- 20 g bacon | 2 Tablespoons bacon
+- 6 each mushroom | 6 Crimini mushroom chopped
+- 1 each shallot | 1 Shallot
+- 1 tbsp creme fraiche | Crème fraîche
+- 1 tbsp butter | Butter
