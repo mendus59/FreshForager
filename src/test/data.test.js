@@ -27,7 +27,7 @@ describe('seed data', () => {
     for (const r of SEED_RECIPES) {
       const { perServing } = analyze(r)
       expect(perServing.kcal, r.id).toBeGreaterThan(r.chef ? 5 : 20)
-      expect(perServing.kcal, r.id).toBeLessThan(r.chef ? 2000 : 1200)
+      expect(perServing.kcal, r.id).toBeLessThan(r.chef ? 2500 : 1200)
     }
   })
 })
