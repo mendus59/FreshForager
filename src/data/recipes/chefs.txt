@@ -2817,6 +2817,48 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/ice-cream-s
 - 260 g ice-cream | 4 scoops of vanilla ice cream
 - 2.5 tbsp honey | 2–3 tbsp honey or maple syrup (optional)
 
+## gordon-ramsay-lean-machine-chicken-skewers | Lean Machine Chicken Skewers | 4 | 85 | dinner | | Chicken thigh skewers marinated in a sun-dried tomato, pine nut and Parmesan paste, then grilled.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/lean-machine-chicken-skewers/
+- 50 g pine-nuts | 50g pine nuts
+- 1 clove garlic | 1 garlic clove
+- 1 each chiles | 1 red chilli (optional)
+- 50 g parmesan | 50g Parmesan cheese
+- 200 g tomatoes | 200g sun-blushed tomatoes in oil (you may also need some extra olive oil)
+- 90 ml olive-oil | you need 175ml so if you have less than this, top up with olive oil (marinade; about half eaten)
+- 500 g chicken-thigh | 500g chicken (preferably thigh – see what dad says, below)
+- 2 tbsp parsley | 2 tbsp flat-leaf parsley leaves
+
+## gordon-ramsay-pop-power-chocolate-brownies | Pop Power Chocolate Brownies | 12 | 65 | dessert,snack | | Fudgy dark chocolate brownies studded with sour cherries and topped with popping candy.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pop-power-chocolate-brownies/
+- 115 g butter | 115g butter, plus a little extra for greasing
+- 300 g sugar | 300g caster sugar
+- 225 g dark-chocolate | 225g dark chocolate
+- 75 g flour | 75g plain flour
+- 0.1 tsp salt | Pinch of salt
+- 1 tsp vanilla | 1 tsp vanilla extract
+- 75 g cocoa-powder | 75g cocoa powder
+- 5 each eggs | 5 eggs
+- 250 g dried-cherries | 250g dried sour cherries
+- 2 tbsp milk | 2 tbsp milk, if needed
+- 100 g sugar | 100g popping candy
+
+## gordon-ramsay-crazy-sticky-ribs | Crazy Sticky Ribs | 4 | 170 | dinner | | Pork spare ribs slow-baked in a sticky soy, brown sugar and ketchup glaze with fennel seed and chili.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crazy-sticky-ribs/
+- 1 each onions | 1 onion
+- 2 clove garlic | 2 garlic cloves
+- 2 tbsp olive-oil | 2 tbsp olive oil
+- 0.5 tsp chili-flakes | 1/2 tsp chilli flakes (optional)
+- 1 tsp fennel-seed | 1 tsp fennel seeds
+- 110 g brown-sugar | 110g dark soft brown sugar
+- 300 g ketchup | 600g tomato ketchup (sauce; about half eaten)
+- 55 ml soy-sauce | 110ml dark soy sauce (sauce; about half eaten)
+- 600 g pork-shoulder | 1kg rack of pork spare ribs (meat estimated at 60%)
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin
