@@ -3489,6 +3489,78 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ba
 - 25 g anchovies | ½ tin of anchovies, chopped
 - 3 tbsp sour-cream | 3-4 tbsp sour cream
 
+## marcus-wareing-turkey-crown-sage-onion-and-sausage-stuffed-turkey-legs | Turkey Crown, Sage, Onion and Sausage Stuffed Turkey Legs and Gravy | 8 | 195 | dinner | | A festive roast of turkey crown and sausage-stuffed turkey legs with a rich homemade gravy.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-turkey-crown-stuffed-turkey-legs-and-gravy
+- 3700 g turkey | 4-5kg turkey crown on the bone; 2 turkey legs, deboned (meat estimated at 3.7kg)
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+- 3 tbsp olive-oil | Olive oil
+- 50 g butter | 50g butter
+- 1 each onions | 1 onion, peeled and finely diced
+- 12 clove garlic | 2 garlic cloves, finely grated; 1 garlic bulb (skin on)
+- 400 g italian-sausage | 400g sausage meat
+- 0.5 tsp oregano | ½ tsp dried oregano
+- 10 g sage | 1 bunch of sage, thyme, rosemary and oregano, finely chopped
+- 2 tbsp vegetable-oil | 2 tbsp vegetable oil
+- 2 each shallots | 2 banana shallots, cut into chunks (skin on)
+- 1 g bay-leaves | 4 bay leaves
+- 4 g rosemary | 2 rosemary sprigs
+- 2 g thyme | 2 thyme sprigs
+- 1000 ml stock | 1000ml chicken stock
+- 2 tbsp flour | 2 tbsp plain flour
+- 100 ml sake | 100ml brandy
+- 250 ml white-wine | 250ml dry white wine
+- 2 tbsp tomato-paste | 2 tbsp tomato purée
+
+## marcus-wareing-st-clements-treacle-tart | St Clement's Treacle Tart | 10 | 120 | dessert | | A treacle tart in almond pastry with a lemon and orange scented golden syrup filling.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st-clements-treacle-tart
+- 160 g flour | 160g plain flour, plus extra for dusting
+- 60 g powdered-sugar | 60g icing sugar, sifted
+- 30 g almond-flour | 30g ground almonds
+- 150 g butter | 90g cold butter, cubed; 60g butter
+- 4 each eggs | 4 egg yolks
+- 260 g maple-syrup | 260g golden syrup
+- 40 g molasses | 40g black treacle
+- 2 each eggs | 2 large eggs
+- 90 ml heavy-cream | 90ml double cream
+- 1 each lemon | Grated zest and juice of 1 lemon
+- 1 each orange | Grated zest of 1 orange and a squeeze of juice
+- 100 g panko | 100g fine dried breadcrumbs
+
+## marcus-wareing-salmon-pithivier-with-spring-onions-chives-and-dill | Salmon Pithivier with Spring Onions, Chives and Dill | 6 | 130 | dinner | | A puff pastry dome filled with salmon, herbs, boiled egg and a creamy sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-salmon-pithivier-with-spring-onions-chives-and-dill
+- 640 g flour | 2 x 320g ready rolled puff pastry sheets
+- 30 g flour | Little plain flour, for dusting; 20g plain flour
+- 4 each eggs | 2 egg yolks; 2 hard boiled eggs, quartered
+- 1 tsp sesame-seeds | Nigella seeds, to sprinkle
+- 20 g butter | 20g unsalted butter
+- 300 ml stock | 300ml fish stock
+- 800 g salmon | 800g piece of salmon, skinless
+- 4 each scallions | 4 spring onions, finely sliced
+- 15 g chives | A bunch of chives, finely sliced
+- 15 g dill | A bunch of dill, finely chopped
+- 1 tbsp sour-cream | 1 tbsp crème fraiche
+- 150 ml heavy-cream | 150ml double cream
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-ginger-cake-with-salted-caramel-sauce | Ginger Cake with Salted Caramel Sauce | 8 | 55 | dessert | | A moist stem ginger loaf cake served with a buttery salted caramel sauce.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ginger-cake-with-salted-caramel-sauce
+- 75 g butter | 75g unsalted butter
+- 100 g brown-sugar | 100g soft dark brown sugar
+- 100 g maple-syrup | 100g golden syrup
+- 45 g ginger | 45g stem ginger, in syrup
+- 50 ml milk | 50ml milk
+- 1 each eggs | 1 egg, lightly beaten
+- 150 g flour | 150g self-raising flour
+- 125 g sugar | 125g caster sugar
+- 125 ml heavy-cream | 125ml double cream
+- 0.25 tsp salt | Pinch of sea salt
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/

@@ -698,3 +698,83 @@ desc: Crisp roast baby potatoes with garlic, herbs and parmesan, served with thr
 - 2 tbsp caper | 2 tbsp whole capers
 - 25 g anchovy | ½ tin of anchovies, chopped
 - 3 tbsp sour cream | 3-4 tbsp sour cream
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-turkey-crown-stuffed-turkey-legs-and-gravy
+servings: 8
+minutes: 195
+meal: dinner
+desc: A festive roast of turkey crown and sausage-stuffed turkey legs with a rich homemade gravy.
+- 3700 g turkey | 4-5kg turkey crown on the bone; 2 turkey legs, deboned (meat estimated at 3.7kg)
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+- 3 tbsp olive oil | Olive oil
+- 50 g butter | 50g butter
+- 1 each onion | 1 onion, peeled and finely diced
+- 12 clove garlic | 2 garlic cloves, finely grated; 1 garlic bulb (skin on)
+- 400 g sausage meat | 400g sausage meat
+- 0.5 tsp oregano | ½ tsp dried oregano
+- 10 g sage | 1 bunch of sage, thyme, rosemary and oregano, finely chopped
+- 2 tbsp vegetable oil | 2 tbsp vegetable oil
+- 2 each shallot | 2 banana shallots, cut into chunks (skin on)
+- 1 g bay leaf | 4 bay leaves
+- 4 g rosemary | 2 rosemary sprigs
+- 2 g thyme | 2 thyme sprigs
+- 1000 ml chicken stock | 1000ml chicken stock
+- 2 tbsp flour | 2 tbsp plain flour
+- 100 ml brandy | 100ml brandy
+- 250 ml white wine | 250ml dry white wine
+- 2 tbsp tomato puree | 2 tbsp tomato purée
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-st-clements-treacle-tart
+servings: 10
+minutes: 120
+meal: dessert
+desc: A treacle tart in almond pastry with a lemon and orange scented golden syrup filling.
+- 160 g flour | 160g plain flour, plus extra for dusting
+- 60 g icing sugar | 60g icing sugar, sifted
+- 30 g ground almond | 30g ground almonds
+- 150 g butter | 90g cold butter, cubed; 60g butter
+- 4 each egg yolk | 4 egg yolks
+- 260 g golden syrup | 260g golden syrup
+- 40 g molasses | 40g black treacle
+- 2 each egg | 2 large eggs
+- 90 ml heavy cream | 90ml double cream
+- 1 each lemon | Grated zest and juice of 1 lemon
+- 1 each orange | Grated zest of 1 orange and a squeeze of juice
+- 100 g breadcrumb | 100g fine dried breadcrumbs
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-salmon-pithivier-with-spring-onions-chives-and-dill
+servings: 6
+minutes: 130
+meal: dinner
+desc: A puff pastry dome filled with salmon, herbs, boiled egg and a creamy sauce.
+- 640 g puff pastry | 2 x 320g ready rolled puff pastry sheets
+- 30 g flour | Little plain flour, for dusting; 20g plain flour
+- 4 each egg | 2 egg yolks; 2 hard boiled eggs, quartered
+- 1 tsp nigella seed | Nigella seeds, to sprinkle
+- 20 g butter | 20g unsalted butter
+- 300 ml fish stock | 300ml fish stock
+- 800 g salmon | 800g piece of salmon, skinless
+- 4 each green onion | 4 spring onions, finely sliced
+- 15 g chive | A bunch of chives, finely sliced
+- 15 g dill | A bunch of dill, finely chopped
+- 1 tbsp creme fraiche | 1 tbsp crème fraiche
+- 150 ml heavy cream | 150ml double cream
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-ginger-cake-with-salted-caramel-sauce
+servings: 8
+minutes: 55
+meal: dessert
+desc: A moist stem ginger loaf cake served with a buttery salted caramel sauce.
+- 75 g butter | 75g unsalted butter
+- 100 g dark brown sugar | 100g soft dark brown sugar
+- 100 g golden syrup | 100g golden syrup
+- 45 g stem ginger | 45g stem ginger, in syrup
+- 50 ml milk | 50ml milk
+- 1 each egg | 1 egg, lightly beaten
+- 150 g self-raising flour | 150g self-raising flour
+- 125 g sugar | 125g caster sugar
+- 125 ml heavy cream | 125ml double cream
+- 0.25 tsp salt | Pinch of sea salt
