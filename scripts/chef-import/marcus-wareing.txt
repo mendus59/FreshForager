@@ -1008,3 +1008,78 @@ desc: Thin rye bread triangles rubbed with garlic, brushed with oil and baked wi
 - 2 g thyme | 4 sprigs of thyme
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-brussel-sprouts-with-pomegranate-and-flaked-almonds
+servings: 6
+minutes: 10
+meal: side
+desc: Brussels sprouts tossed in butter and topped with pomegranate seeds and toasted flaked almonds.
+- 500 g brussels sprout | 500g Brussel sprouts, outer leaves peeled
+- 75 g butter | 75g unsalted butter
+- 0.5 each pomegranate | ½ pomegranate, seeds removed
+- 100 g flaked almond | 100g toasted flaked almonds
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/marcus-wareings-roast-carrots-with-honey-and-star-anise
+servings: 4
+minutes: 25
+meal: side
+desc: Thin carrots roasted with star anise, cinnamon, garlic and thyme, then glazed with honey and butter.
+- 2 tbsp olive oil | Olive oil
+- 800 g carrot | 800g whole thin carrots, peeled and top trimmed
+- 2 g star anise | 10 star anise (whole, for roasting)
+- 2 g cinnamon | 2 cinnamon sticks
+- 6 clove garlic | 6 garlic cloves, smashed
+- 3 g thyme | 6 thyme sprigs
+- 50 g butter | 50g unsalted butter
+- 3 tbsp honey | 3 tbsp honey
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black pepper | Salt and pepper
+
+### https://www.greatbritishchefs.com/recipes/coconut-ice-recipe
+servings: 32
+minutes: 40
+meal: dessert,snack
+desc: No-bake coconut ice squares layered with white chocolate and raspberry jam.
+- 4 tbsp raspberry jam | 4 tbsp of raspberry jam
+- 397 g condensed milk | 397g of condensed milk
+- 600 g icing sugar | 600g of icing sugar
+- 100 ml milk | 100ml of milk
+- 25 g butter | 25g of unsalted butter
+- 200 g desiccated coconut | 200g of desiccated coconut
+- 100 g white chocolate | 100g of white chocolate
+- 0.25 tsp salt | salt
+
+### https://www.greatbritishchefs.com/recipes/manchester-tart-recipe
+servings: 6
+minutes: 190
+meal: dessert
+desc: A Manchester tart of jam and custard with rum-caramelised banana between the layers and a coconut top.
+- 178 g butter | 150g of unsalted butter; 2 tbsp of unsalted butter
+- 175 g sugar | 100g of caster sugar; 2 tbsp of caster sugar; 4 tbsp of caster sugar
+- 1 each egg | 1 free-range egg, beaten
+- 4 each egg yolk | 4 free-range egg yolks
+- 175 g flour | 175g of plain flour
+- 1 tsp baking powder | 1 tsp baking powder
+- 200 g raspberry jam | 200g of raspberry jam
+- 2 tbsp rum | 2 tbsp of rum
+- 4 each banana | 4 bananas, ripened and sliced
+- 750 ml milk | 750ml of semi-skimmed milk
+- 5 tbsp custard powder | 5 tbsp of custard powder
+- 50 g desiccated coconut | 50g of desiccated coconut
+
+### https://www.greatbritishchefs.com/recipes/marcus-wareing-custard-tart-recipe
+servings: 8
+minutes: 75
+meal: dessert
+desc: A classic custard tart in a lemon-scented pastry shell with a nutmeg-dusted creamy egg filling.
+- 225 g flour | 225g of flour
+- 1 each lemon | 1 lemon
+- 150 g butter | 150g of butter
+- 150 g sugar | 75g of caster sugar; 75g of caster sugar
+- 1 each egg | 1 egg
+- 10 each egg yolk | 1 egg yolk; 9 egg yolks
+- 0.25 tsp salt | 1 pinch of salt
+- 500 ml whipping cream | 500ml of whipping cream
+- 1 tsp nutmeg | 2 nutmeg (grated)

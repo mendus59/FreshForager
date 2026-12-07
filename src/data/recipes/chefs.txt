@@ -3767,6 +3767,71 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ry
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
 
+## marcus-wareing-brussels-sprouts-with-pomegranate-and-flaked-almonds | Brussels Sprouts with Pomegranate and Flaked Almonds | 6 | 10 | side | | Brussels sprouts tossed in butter and topped with pomegranate seeds and toasted flaked almonds.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-brussel-sprouts-with-pomegranate-and-flaked-almonds
+- 500 g brussels-sprouts | 500g Brussel sprouts, outer leaves peeled
+- 75 g butter | 75g unsalted butter
+- 0.5 each pomegranate | ½ pomegranate, seeds removed
+- 100 g almonds | 100g toasted flaked almonds
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-roast-carrots-with-honey-and-star-anise | Roast Carrots with Honey and Star Anise | 4 | 25 | side | | Thin carrots roasted with star anise, cinnamon, garlic and thyme, then glazed with honey and butter.
+chef: Marcus Wareing
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-roast-carrots-with-honey-and-star-anise
+- 2 tbsp olive-oil | Olive oil
+- 800 g carrots | 800g whole thin carrots, peeled and top trimmed
+- 2 g anise-seed | 10 star anise (whole, for roasting)
+- 2 g cinnamon | 2 cinnamon sticks
+- 6 clove garlic | 6 garlic cloves, smashed
+- 3 g thyme | 6 thyme sprigs
+- 50 g butter | 50g unsalted butter
+- 3 tbsp honey | 3 tbsp honey
+- 0.25 tsp salt | Salt and pepper
+- 0.25 tsp black-pepper | Salt and pepper
+
+## marcus-wareing-coconut-ice | Coconut Ice | 32 | 40 | dessert,snack | | No-bake coconut ice squares layered with white chocolate and raspberry jam.
+chef: Marcus Wareing
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/coconut-ice-recipe
+- 4 tbsp jam | 4 tbsp of raspberry jam
+- 397 g heavy-cream | 397g of condensed milk
+- 600 g powdered-sugar | 600g of icing sugar
+- 100 ml milk | 100ml of milk
+- 25 g butter | 25g of unsalted butter
+- 200 g coconut-flakes | 200g of desiccated coconut
+- 100 g chocolate-chips | 100g of white chocolate
+- 0.25 tsp salt | salt
+
+## marcus-wareing-manchester-tart | Manchester Tart | 6 | 190 | dessert | | A Manchester tart of jam and custard with rum-caramelised banana between the layers and a coconut top.
+chef: Marcus Wareing
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/manchester-tart-recipe
+- 178 g butter | 150g of unsalted butter; 2 tbsp of unsalted butter
+- 175 g sugar | 100g of caster sugar; 2 tbsp of caster sugar; 4 tbsp of caster sugar
+- 1 each eggs | 1 free-range egg, beaten
+- 4 each eggs | 4 free-range egg yolks
+- 175 g flour | 175g of plain flour
+- 1 tsp baking-powder | 1 tsp baking powder
+- 200 g jam | 200g of raspberry jam
+- 2 tbsp sake | 2 tbsp of rum
+- 4 each banana | 4 bananas, ripened and sliced
+- 750 ml milk | 750ml of semi-skimmed milk
+- 5 tbsp cornstarch | 5 tbsp of custard powder
+- 50 g coconut-flakes | 50g of desiccated coconut
+
+## marcus-wareing-custard-tart | Custard Tart | 8 | 75 | dessert | | A classic custard tart in a lemon-scented pastry shell with a nutmeg-dusted creamy egg filling.
+chef: Marcus Wareing
+citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/marcus-wareing-custard-tart-recipe
+- 225 g flour | 225g of flour
+- 1 each lemon | 1 lemon
+- 150 g butter | 150g of butter
+- 150 g sugar | 75g of caster sugar; 75g of caster sugar
+- 1 each eggs | 1 egg
+- 10 each eggs | 1 egg yolk; 9 egg yolks
+- 0.25 tsp salt | 1 pinch of salt
+- 500 ml heavy-cream | 500ml of whipping cream
+- 1 tsp nutmeg | 2 nutmeg (grated)
+
 ## michel-roux-jr-veal-steak | Veal Steak | 4 | 90 | dinner | | T-bone veal steaks with crisp buttermilk onion rings and a tangy beetroot ketchup.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/veal-with-wine-roux-324237/
