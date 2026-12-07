@@ -1413,6 +1413,81 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/quick-butte
 - 1 tsp salt | 1 Teaspoon Salt
 - 2 tbsp olive-oil | 2 Tablespoons of Olive Oil
 
+## gordon-ramsay-chorizo-torta | Chorizo Torta | 2 | 20 | lunch | | A chorizo and melted Oaxaca cheese torta on sourdough with avocado, pickled onion, radish and salsa verde.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gordons-chorizo-torta/
+- 120 g sourdough | 1 Sourdough Roll (or any medium size roll)
+- 150.0 g red-onion | 1 Red Onion, sliced
+- 150 g chorizo | 2 Chorizo Links, 1 Chopped into Chunks and 1 Crumbled without casing
+- 1 tsp chili-flakes | 1 Teaspoon Chili Flakes (or to taste)
+- 6 clove garlic | 2 Tablespoon Minced Garlic
+- 20 g cilantro | 1 Bunch Cilantro, Chopped
+- 250 g mozzarella | 1 Ball Queso de Oxaca (Can be substituted for Buffalo Mozzarella with some extra salt on top)
+- 0.5 each avocado | 1/2 Avocado
+- 0.25 each lime | Lime Wedge
+- 30 g romaine | 3 Slices of Romaine Lettuce
+- 1 tbsp red-onion | 1 Tablespoon Pickled Onions (You can make ahead by Combining Red Onions, Lime Juice and Salt)
+- 1 tbsp chiles | 1 Tablespoon Pickled Jalapeños (Optional)
+- 1 each radishes | 1 Radish sliced
+- 1 tbsp tomatillos | 1 Tablespoon Salsa Verde
+
+## gordon-ramsay-carbonara-in-under-10-minutes | Carbonara in Under 10 Minutes | 1 | 10 | dinner | | A ten-minute spaghetti carbonara with crisp bacon, mushrooms, peas, chili and an egg yolk and crème fraîche sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gordons-carbonara-in-under-10-minutes/
+- 125 g pasta | 125g Dried Spaghetti
+- 30 g peas | 30g Frozen Peas
+- 80 g bacon | 80g Streaky Bacon or Pancetta, Cut into small lardons
+- 2 each eggs | 2 Egg Yolks
+- 1.5 tbsp sour-cream | 1 1/2 Tablespoons Crème Fraîche
+- 2 each mushrooms-cremini | 2 Mushrooms, Sliced
+- 1 each chiles | 1 Chili, Minced
+- 1 tbsp olive-oil | Olive Oil
+- 2 clove garlic | 2 Garlic Gloves, Thinly Sliced
+- 40 g parmesan | Grana Padano or Parmesan Cheese
+- 2 tbsp parsley | 2 Tablespoons Parsley, Chopped
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black-pepper | Salt and Pepper
+
+## gordon-ramsay-sea-bass-with-israeli-couscous-from-ramsay-in-10 | Sea Bass with Israeli Couscous from Ramsay in 10 | 1 | 10 | dinner | | Pan-seared sea bass over pearl couscous with a tomato, olive and eggplant sauce lifted with lemon and oregano.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/r10seabass/
+- 227 g sea-bass | 8 oz  Sea Bass filets-skin on
+- 0.5 cup eggplant | ½ Cup Eggplant/Aubergine, Sliced
+- 1 each shallots | 1 Shallots, Sliced
+- 1 clove garlic | 1 large Garlic, Sliced
+- 102.0 g cherry-tomatoes | 6 Heirloom Cherry Tomatoes
+- 2 tbsp white-wine | 2 Tablespoons White Wine
+- 2 tbsp tomato-paste | 2 Tablespoons Tomato Puree
+- 3 tbsp veg-stock | 3 Tablespoons Vegetable Stock
+- 2 tbsp olives | 2 Tablespoons Olives- sliced
+- 20 g tomatoes | 4-5 Sundreid Tomatoes
+- 3 g chiles | 1 Calabrian Chilies, sliced
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black-pepper | Salt and Pepper
+- 2 tbsp olive-oil | Olive Oil
+- 0.5 g oregano | 1 Sprig Oregano leaves, Smashed
+- 1 each lemon | 1 Lemon zest and juice
+- 0.5 cup couscous | 1 cup Israeli Cous Cous (cooked; about ½ cup dry)
+
+## gordon-ramsay-fish-and-chips-in-10-minutes | Fish & Chips in 10 Minutes | 2 | 10 | dinner | | Curry-spiced beer-battered fish with thin fries and a quick homemade tartar sauce.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gordons-fish-and-chips-in-10-minutes/
+- 120 g flour | 120 Grams Self Rising Flour + additional to coat
+- 175 g cod | 175 Grams White Fleshed Fish (such as Cod)
+- 1 each egg-whites | 1 Medium Egg White
+- 160 ml beer | 160 ML (1/2 cup or little under half a bottle) Light Beer or Lager
+- 250 g potatoes | 1 Large Waxy Potato, Peeled
+- 2 tbsp vegetable-oil | Sunflower Oil
+- 0.25 tsp salt | Salt
+- 2 tsp curry-powder | 1 Teaspoon Curry Powder (used twice)
+- 1 tsp baking-powder | 1 Teaspoon Baking Powder
+- 1 tbsp pickles | 1 Tablespoon of Gherkins, chopped
+- 50 g sour-cream | 50 Grams Creme Fraiche
+- 60 g mayonnaise | 200 Grams Mayonnaise (makes extra tartar sauce)
+- 0.75 each shallots | 3/4 Shallot Diced
+- 1 tsp lemon | Lemon Juice (about 1 Teaspoon)
+- 0.25 tsp hot-sauce | Hot Sauce (Optional)
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

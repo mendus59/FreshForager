@@ -1570,3 +1570,86 @@ desc: A fast chicken curry with grated butternut squash, peas and coconut milk, 
 - 0.25 cup flour | 1/4 Cup Flour
 - 1 tsp salt | 1 Teaspoon Salt
 - 2 tbsp olive oil | 2 Tablespoons of Olive Oil
+
+### https://www.gordonramsay.com/gr/recipes/gordons-chorizo-torta/
+servings: 2
+minutes: 20
+meal: lunch
+desc: A chorizo and melted Oaxaca cheese torta on sourdough with avocado, pickled onion, radish and salsa verde.
+- 120 g sourdough | 1 Sourdough Roll (or any medium size roll)
+- 1 each red onion | 1 Red Onion, sliced
+- 150 g chorizo | 2 Chorizo Links, 1 Chopped into Chunks and 1 Crumbled without casing
+- 1 tsp red pepper flakes | 1 Teaspoon Chili Flakes (or to taste)
+- 6 clove garlic | 2 Tablespoon Minced Garlic
+- 20 g cilantro | 1 Bunch Cilantro, Chopped
+- 250 g oaxaca | 1 Ball Queso de Oxaca (Can be substituted for Buffalo Mozzarella with some extra salt on top)
+- 0.5 each avocado | 1/2 Avocado
+- 0.25 each lime | Lime Wedge
+- 30 g romaine | 3 Slices of Romaine Lettuce
+- 1 tbsp red onion | 1 Tablespoon Pickled Onions (You can make ahead by Combining Red Onions, Lime Juice and Salt)
+- 1 tbsp jalapeno | 1 Tablespoon Pickled Jalapeños (Optional)
+- 1 each radish | 1 Radish sliced
+- 1 tbsp salsa verde | 1 Tablespoon Salsa Verde
+
+### https://www.gordonramsay.com/gr/recipes/gordons-carbonara-in-under-10-minutes/
+servings: 1
+minutes: 10
+meal: dinner
+desc: A ten-minute spaghetti carbonara with crisp bacon, mushrooms, peas, chili and an egg yolk and crème fraîche sauce.
+- 125 g spaghetti | 125g Dried Spaghetti
+- 30 g pea | 30g Frozen Peas
+- 80 g bacon | 80g Streaky Bacon or Pancetta, Cut into small lardons
+- 2 each egg yolk | 2 Egg Yolks
+- 1.5 tbsp creme fraiche | 1 1/2 Tablespoons Crème Fraîche
+- 2 each mushroom | 2 Mushrooms, Sliced
+- 1 each jalapeno | 1 Chili, Minced
+- 1 tbsp olive oil | Olive Oil
+- 2 clove garlic | 2 Garlic Gloves, Thinly Sliced
+- 40 g parmesan | Grana Padano or Parmesan Cheese
+- 2 tbsp parsley | 2 Tablespoons Parsley, Chopped
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black pepper | Salt and Pepper
+
+### https://www.gordonramsay.com/gr/recipes/r10seabass/
+servings: 1
+minutes: 10
+meal: dinner
+desc: Pan-seared sea bass over pearl couscous with a tomato, olive and eggplant sauce lifted with lemon and oregano.
+- 227 g sea bass | 8 oz  Sea Bass filets-skin on
+- 0.5 cup eggplant | ½ Cup Eggplant/Aubergine, Sliced
+- 1 each shallot | 1 Shallots, Sliced
+- 1 clove garlic | 1 large Garlic, Sliced
+- 6 each cherry tomato | 6 Heirloom Cherry Tomatoes
+- 2 tbsp white wine | 2 Tablespoons White Wine
+- 2 tbsp tomato paste | 2 Tablespoons Tomato Puree
+- 3 tbsp vegetable broth | 3 Tablespoons Vegetable Stock
+- 2 tbsp olive | 2 Tablespoons Olives- sliced
+- 20 g sun-dried tomato | 4-5 Sundreid Tomatoes
+- 3 g dried chili | 1 Calabrian Chilies, sliced
+- 0.25 tsp salt | Salt and Pepper
+- 0.25 tsp black pepper | Salt and Pepper
+- 2 tbsp olive oil | Olive Oil
+- 0.5 g oregano | 1 Sprig Oregano leaves, Smashed
+- 1 each lemon | 1 Lemon zest and juice
+- 0.5 cup couscous | 1 cup Israeli Cous Cous (cooked; about ½ cup dry)
+
+### https://www.gordonramsay.com/gr/recipes/gordons-fish-and-chips-in-10-minutes/
+servings: 2
+minutes: 10
+meal: dinner
+desc: Curry-spiced beer-battered fish with thin fries and a quick homemade tartar sauce.
+- 120 g flour | 120 Grams Self Rising Flour + additional to coat
+- 175 g cod | 175 Grams White Fleshed Fish (such as Cod)
+- 1 each egg white | 1 Medium Egg White
+- 160 ml beer | 160 ML (1/2 cup or little under half a bottle) Light Beer or Lager
+- 250 g potato | 1 Large Waxy Potato, Peeled
+- 1 each vegetable oil | Sunflower Oil
+- 0.25 tsp salt | Salt
+- 2 tsp curry powder | 1 Teaspoon Curry Powder (used twice)
+- 1 tsp baking powder | 1 Teaspoon Baking Powder
+- 1 tbsp pickle | 1 Tablespoon of Gherkins, chopped
+- 50 g creme fraiche | 50 Grams Creme Fraiche
+- 60 g mayonnaise | 200 Grams Mayonnaise (makes extra tartar sauce)
+- 0.75 each shallot | 3/4 Shallot Diced
+- 1 tsp lemon juice | Lemon Juice (about 1 Teaspoon)
+- 0.25 tsp hot sauce | Hot Sauce (Optional)

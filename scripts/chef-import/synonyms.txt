@@ -555,3 +555,6 @@ croissant = flour
 galangal = ginger
 old bay = paprika
 sea urchin = scallops
+oaxaca = mozzarella
+salsa verde = tomatillos
+vegetable broth = veg-stock
