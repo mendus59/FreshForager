@@ -5,6 +5,15 @@
 //
 // Ingredient row: [ingredientId, quantity, unit, preparation?]
 
+import { parseRecipes } from './recipes/parse.js'
+import breakfast from './recipes/breakfast.txt?raw'
+import seafood from './recipes/seafood.txt?raw'
+import meat from './recipes/meat.txt?raw'
+import vegetarian from './recipes/vegetarian.txt?raw'
+import soupsSalads from './recipes/soups-salads.txt?raw'
+import sidesSnacks from './recipes/sides-snacks.txt?raw'
+import desserts from './recipes/desserts.txt?raw'
+
 const R = (id, title, description, servings, minutes, meal, styles, ingredients, steps) => ({
   id,
   title,
@@ -18,7 +27,7 @@ const R = (id, title, description, servings, minutes, meal, styles, ingredients,
   source: 'seed',
 })
 
-export const SEED_RECIPES = [
+const CORE_RECIPES = [
   R('roasted-asparagus-parmesan', 'Roasted Asparagus with Lemon & Parmesan', 'Spring asparagus roasted hot and finished with lemon and shaved Parmesan.', 4, 20, ['side'], ['mediterranean'], [
     ['asparagus', 450, 'g', 'woody ends snapped off'], ['olive-oil', 2, 'tbsp'], ['garlic', 2, 'clove', 'minced'], ['lemon', 1, 'each', 'zest and juice'], ['parmesan', 30, 'g', 'shaved'], ['salt', 0.5, 'tsp'],
   ], ['Heat the oven to 220°C / 425°F.', 'Toss asparagus with olive oil, garlic and salt on a sheet pan.', 'Roast 10–12 minutes until tender and browned at the tips.', 'Finish with lemon zest, a squeeze of juice and the Parmesan.']),
@@ -320,3 +329,10 @@ export const SEED_RECIPES = [
     ['cod', 600, 'g'], ['canned-tomatoes', 1, 'can'], ['chickpeas', 1, 'can'], ['garlic', 3, 'clove'], ['oregano', 1, 'tsp'], ['lemon', 1, 'each'], ['olive-oil', 2, 'tbsp'], ['parsley', 10, 'g'], ['salt', 0.75, 'tsp'],
   ], ['Simmer tomatoes, chickpeas, garlic, oregano and oil 10 minutes in an ovenproof pan.', 'Nestle in salted cod and bake at 200°C / 400°F for 12 minutes.', 'Finish with lemon and parsley.']),
 ]
+
+// Further recipes kept in the compact text format (see recipes/parse.js). They are
+// FreshForager house write-ups of widely known dishes; any recipe adapted from a
+// published source carries a `citation: name | url` line, shown on the recipe page.
+export const RECIPE_FILES = { breakfast, seafood, meat, vegetarian, soupsSalads, sidesSnacks, desserts }
+
+export const SEED_RECIPES = [...CORE_RECIPES, ...Object.values(RECIPE_FILES).flatMap(parseRecipes)]
