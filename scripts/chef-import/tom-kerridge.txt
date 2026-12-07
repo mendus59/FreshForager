@@ -1843,3 +1843,107 @@ desc: A punchy green herb sauce with anchovy, capers and cornichons.
 - 1 tbsp dijon mustard | 1 tbsp Dijon mustard
 - 2 tbsp red wine vinegar | 2 tbsp red wine vinegar
 - 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-roast-pork-belly-with-apple-and-cider-sauce
+servings: 6
+minutes: 225
+meal: dinner
+desc: Slow-roast fennel-salted pork belly with crackling and an apple and cider sauce.
+- 1800 g pork belly | 2.2kg bone-in pork belly, skin scored (bone weight excluded)
+- 1 tsp salt | 2 tbsp sea salt flakes (rubbed on the skin)
+- 1 tbsp fennel seed | 1 tbsp fennel seeds, finely crushed
+- 2 each shallot | 2 banana shallots, peeled and cut in half
+- 6 each apple | 6 Braeburn apples, peeled, cored, and quartered
+- 2 g sage | 6 sage leaves
+- 250 ml cider | 250ml dry cider
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-trio-of-green-veg
+servings: 6
+minutes: 13
+meal: side
+desc: Peas, sugar snaps and baby courgettes cooked quickly in stock and butter.
+- 200 ml chicken stock | 200ml chicken stock
+- 50 g butter | 50g butter
+- 400 g pea | 400g fresh peas
+- 400 g sugar snap pea | 400g sugar snap peas
+- 400 g zucchini | 400g baby courgettes, halved lengthways
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-dill-buerre-blanc
+servings: 6
+minutes: 30
+meal: side
+desc: A reduced white wine butter sauce with fresh dill, made for salmon.
+- 3 each shallot | 3 banana shallots, finely diced
+- 450 ml white wine | 450ml white wine
+- 450 ml fish stock | 450ml fish stock
+- 3 tbsp white wine vinegar | 3 tbsp white wine vinegar
+- 100 ml heavy cream | 100ml double cream
+- 300 g butter | 300g cold unsalted butter, diced
+- 0.5 each lemon | Juice of 1/2 a lemon
+- 2 tbsp dill | 2 tbsp fresh dill, finely chopped
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-baked-side-of-salmon
+servings: 6
+minutes: 25
+meal: dinner
+desc: A whole side of salmon baked under brown butter and lemon.
+- 120 g butter | 120g butter
+- 1 each lemon | Zest of 1 lemon; Juice of 1/2 lemon
+- 1200 g salmon | 1.2kg salmon fillet, trimmed, skin removed, and pin boned
+- 0.25 tsp salt | Salt and pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-slow-roast-lamb-on-boulangere-potatoes
+servings: 8
+minutes: 290
+meal: dinner
+desc: Lamb shoulder slow-roasted over sliced potatoes and shallots that soak up the juices.
+- 2000 g potato | 2kg desiree potatoes, peeled and thinly sliced using a mandolin
+- 4 each shallot | 4 banana shallots, peeled and finely sliced
+- 2 tbsp thyme | 2 tbsp picked thyme leaves
+- 2300 g lamb shoulder | 2.3kg spring lamb shoulder
+- 600 ml stock | 600ml lamb stock
+- 4 clove garlic | 4 cloves of garlic, thinly sliced
+- 8 g rosemary | 4 sprigs of rosemary
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-rhubarb-and-blood-orange-panna-cottas
+servings: 6
+minutes: 55
+meal: dessert
+desc: Vanilla yoghurt panna cottas with roasted rhubarb and blood orange.
+- 5 each gelatin | 5 fine leaf gelatine sheets (quick dissolving)
+- 300 ml heavy cream | 300ml double cream
+- 250 g sugar | 200g golden caster sugar; 50ml golden caster sugar
+- 5 each orange | Grated zest of 2 small blood oranges; 3 blood oranges
+- 2 each vanilla bean | 2 vanilla pods, seeds scraped
+- 700 g greek yogurt | 700g greek yoghurt
+- 300 g rhubarb | 300g fresh rhubarb, cut in 2.5cm lengths
+- 100 ml orange juice | 100ml blood orange juice
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-mint-sauce
+servings: 6
+minutes: 5
+meal: side
+desc: Classic sweet-sharp mint sauce for roast lamb.
+- 15 g mint | 1 large handful mint leaves, finely chopped
+- 0.25 tsp salt | Pinch of salt
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 4 tbsp red wine vinegar | 4 tbsp red wine vinegar
+
+### https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-spring-salad
+servings: 6
+minutes: 16
+meal: lunch,side
+desc: Blanched asparagus, broad beans and peas with little gem, radish and a mustard dressing.
+- 500 g asparagus | 2 bunches asparagus, trimmed and cut in half lengthways
+- 200 g broad bean | 200g fresh broad beans
+- 150 g pea | 150g fresh peas
+- 2 each little gem lettuce | 2 little gem lettuces, leaves separated
+- 80 g pea shoot | 80g pea shoots
+- 12 each radish | 12 radishes, trimmed and finely sliced
+- 4 tbsp olive oil | 4 tbsp extra virgin olive oil
+- 1.5 tbsp red wine vinegar | 1/12 tbsp red wine vinegar (as published)
+- 1 tsp dijon mustard | 1 tsp dijon mustard
+- 1 tsp wholegrain mustard | 1 tsp wholegrain mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper

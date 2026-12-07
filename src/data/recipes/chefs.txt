@@ -1650,3 +1650,91 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-sals
 - 1 tbsp dijon | 1 tbsp Dijon mustard
 - 2 tbsp red-wine-vinegar | 2 tbsp red wine vinegar
 - 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-roast-pork-belly-with-apple-and-cider-sauce | Roast Pork Belly with Apple and Cider Sauce | 6 | 225 | dinner | | Slow-roast fennel-salted pork belly with crackling and an apple and cider sauce.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-roast-pork-belly-with-apple-and-cider-sauce
+- 1800 g pork-belly | 2.2kg bone-in pork belly, skin scored (bone weight excluded)
+- 1 tsp salt | 2 tbsp sea salt flakes (rubbed on the skin)
+- 1 tbsp fennel-seed | 1 tbsp fennel seeds, finely crushed
+- 2 each shallots | 2 banana shallots, peeled and cut in half
+- 6 each apples | 6 Braeburn apples, peeled, cored, and quartered
+- 2 g sage | 6 sage leaves
+- 250 ml white-wine | 250ml dry cider
+
+## tom-kerridge-trio-of-green-veg | Trio of Green Veg | 6 | 13 | side | | Peas, sugar snaps and baby courgettes cooked quickly in stock and butter.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-trio-of-green-veg
+- 200 ml stock | 200ml chicken stock
+- 50 g butter | 50g butter
+- 400 g peas | 400g fresh peas
+- 400 g snow-peas | 400g sugar snap peas
+- 400 g zucchini | 400g baby courgettes, halved lengthways
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-dill-beurre-blanc | Dill Beurre Blanc | 6 | 30 | side | | A reduced white wine butter sauce with fresh dill, made for salmon.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-dill-buerre-blanc
+- 3 each shallots | 3 banana shallots, finely diced
+- 450 ml white-wine | 450ml white wine
+- 450 ml stock | 450ml fish stock
+- 3 tbsp white-vinegar | 3 tbsp white wine vinegar
+- 100 ml heavy-cream | 100ml double cream
+- 300 g butter | 300g cold unsalted butter, diced
+- 0.5 each lemon | Juice of 1/2 a lemon
+- 2 tbsp dill | 2 tbsp fresh dill, finely chopped
+
+## tom-kerridge-baked-side-of-salmon | Baked Side of Salmon | 6 | 25 | dinner | | A whole side of salmon baked under brown butter and lemon.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-baked-side-of-salmon
+- 120 g butter | 120g butter
+- 1 each lemon | Zest of 1 lemon; Juice of 1/2 lemon
+- 1200 g salmon | 1.2kg salmon fillet, trimmed, skin removed, and pin boned
+- 0.25 tsp salt | Salt and pepper
+
+## tom-kerridge-slow-roast-lamb-on-boulangere-potatoes | Slow Roast Lamb on Boulangère Potatoes | 8 | 290 | dinner | | Lamb shoulder slow-roasted over sliced potatoes and shallots that soak up the juices.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-slow-roast-lamb-on-boulangere-potatoes
+- 2000 g potatoes | 2kg desiree potatoes, peeled and thinly sliced using a mandolin
+- 4 each shallots | 4 banana shallots, peeled and finely sliced
+- 2 tbsp thyme | 2 tbsp picked thyme leaves
+- 2300 g lamb | 2.3kg spring lamb shoulder
+- 600 ml stock | 600ml lamb stock
+- 4 clove garlic | 4 cloves of garlic, thinly sliced
+- 8 g rosemary | 4 sprigs of rosemary
+- 0.25 tsp salt | Salt and freshly ground black pepper
+
+## tom-kerridge-rhubarb-and-blood-orange-panna-cottas | Rhubarb and Blood Orange Panna Cottas | 6 | 55 | dessert | | Vanilla yoghurt panna cottas with roasted rhubarb and blood orange.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-rhubarb-and-blood-orange-panna-cottas
+- 10.0 g gelatin | 5 fine leaf gelatine sheets (quick dissolving)
+- 300 ml heavy-cream | 300ml double cream
+- 250 g sugar | 200g golden caster sugar; 50ml golden caster sugar
+- 5 each orange | Grated zest of 2 small blood oranges; 3 blood oranges
+- 4.0 g vanilla | 2 vanilla pods, seeds scraped
+- 700 g greek-yogurt | 700g greek yoghurt
+- 300 g rhubarb | 300g fresh rhubarb, cut in 2.5cm lengths
+- 100 ml orange | 100ml blood orange juice
+
+## tom-kerridge-mint-sauce | Mint Sauce | 6 | 5 | side | | Classic sweet-sharp mint sauce for roast lamb.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-mint-sauce
+- 15 g mint | 1 large handful mint leaves, finely chopped
+- 0.25 tsp salt | Pinch of salt
+- 2 tbsp sugar | 2 tbsp caster sugar
+- 4 tbsp red-wine-vinegar | 4 tbsp red wine vinegar
+
+## tom-kerridge-crunchy-spring-salad | Crunchy Spring Salad | 6 | 16 | lunch,side | | Blanched asparagus, broad beans and peas with little gem, radish and a mustard dressing.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-crunchy-spring-salad
+- 500 g asparagus | 2 bunches asparagus, trimmed and cut in half lengthways
+- 200 g fava-beans | 200g fresh broad beans
+- 150 g peas | 150g fresh peas
+- 2 each romaine | 2 little gem lettuces, leaves separated
+- 80 g peas | 80g pea shoots
+- 12 each radishes | 12 radishes, trimmed and finely sliced
+- 4 tbsp olive-oil | 4 tbsp extra virgin olive oil
+- 1.5 tbsp red-wine-vinegar | 1/12 tbsp red wine vinegar (as published)
+- 1 tsp dijon | 1 tsp dijon mustard
+- 1 tsp dijon | 1 tsp wholegrain mustard
+- 0.25 tsp salt | Salt and freshly ground black pepper
