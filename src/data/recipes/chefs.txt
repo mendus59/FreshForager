@@ -2399,6 +2399,63 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/indulgent-m
 - 8 tbsp heavy-cream | 8 tbsp double cream
 - 100 g peanuts | 100g salted peanuts, roughly chopped
 
+## gordon-ramsay-coffee-and-chocolate-cups | Coffee & Chocolate Cups | 4 | 20 | dessert | | No-bake mocha mascarpone pots topped with cream, grated dark chocolate and crushed amaretti.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/coffee-and-chocolate-cups/
+- 100 g dark-chocolate | 100g good-quality dark chocolate (about 60–65% cocoa solids); a little dark grated chocolate
+- 125 g cream-cheese | 125g mascarpone
+- 2 tbsp powdered-sugar | 2 tbsp icing sugar
+- 4 tbsp coffee | 4 tbsp strong espresso coffee, cooled
+- 210 ml heavy-cream | 150ml double cream; 4 tbsp double cream
+- 20 g crackers | few amaretti biscuits, crushed
+
+## gordon-ramsay-crushed-peas-and-mozzarella-on-toast-with-pecorino | Crushed Peas & Mozzarella on Toast with Pecorino | 6 | 20 | lunch,snack | | Toasted ciabatta topped with crushed peas and mascarpone, torn mozzarella and pecorino.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crushed-peas-and-mozzarella-on-toast-with-pecorino/
+- 400 g peas | 400g shelled fresh peas
+- 0.25 tsp salt | sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | sea salt and freshly ground black pepper
+- 125 g cream-cheese | 125g mascarpone
+- 4 tbsp olive-oil | 4 tbsp olive oil, plus extra to drizzle
+- 400 g sourdough | 12–16 thick slices of ciabatta
+- 250 g mozzarella | 2 balls of mozzarella (amount estimated)
+- 40 g pecorino | pecorino (amount estimated)
+
+## gordon-ramsay-spicy-beef-salad | Spicy Beef Salad | 4 | 30 | lunch,dinner | | Seared sirloin sliced over a crunchy herb and vegetable salad with a Thai-style lime, fish sauce and chili dressing.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/spicy-beef-salad/
+- 450 g steak | 2 beef sirloin steaks, 200–250g each
+- 3 tbsp olive-oil | Olive oil, for frying
+- 2 each carrots | 2 carrots, trimmed and peeled
+- 6 each radishes | 6 radishes, trimmed and finely sliced
+- 200 g cherry-tomatoes | 200g cherry tomatoes, sliced in half
+- 15 g mint | Bunch of mint, leaves only, shredded
+- 1 each shallots | 1 small banana shallot, peeled and finely sliced
+- 3 each scallions | 3 spring onions, trimmed and shredded
+- 150 g cucumber | ½ large cucumber, trimmed, peeled, deseeded and sliced
+- 200 g lettuce | 2 baby gem lettuces, shredded
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+- 4 tbsp peanuts | 4 tbsp skinned peanuts, to garnish
+- 1 clove garlic | 1 garlic clove, peeled and roughly chopped
+- 1 each chiles | 1 red chilli, deseeded and chopped
+- 2 tsp brown-sugar | 2 tsp grated palm sugar or palm sugar paste (if unavailable, use golden caster sugar)
+- 2.5 tbsp fish-sauce | 2–3 tbsp fish sauce, or to taste
+- 1.5 each lime | Juice of 1–2 limes
+
+## gordon-ramsay-gazpacho | Gazpacho | 4 | 60 | lunch,side | | A chilled Spanish soup of ripe tomatoes, cucumber, peppers and garlic, served with garlic toasts.
+chef: Gordon Ramsay
+citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/gazpacho/
+- 300 g cucumber | 1 cucumber, peeled and chopped
+- 1 each bell-pepper | 1 red pepper, deseeded and chopped
+- 1 each bell-pepper | 1 green pepper, deseeded and chopped
+- 1000 g tomatoes | 1kg ripe plum tomatoes, cored and chopped
+- 2 clove garlic | 2 garlic cloves, peeled and crushed
+- 2 each scallions | 2 spring onions, trimmed and finely chopped
+- 275 g sourdough | 75g stale crusty white bread, chopped; 8 thin slices of country-style white bread
+- 2.25 tbsp red-wine-vinegar | 2–2½ tbsp sherry vinegar, or to taste
+- 3 tbsp olive-oil | Olive oil, for brushing
+
 ## tom-kerridge-coq-au-vin | Coq au Vin | 4 | 60 | dinner | | Chicken braised in red wine with bacon, glazed onions and mushrooms, served over mash.
 chef: Tom Kerridge
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-coq-au-vin

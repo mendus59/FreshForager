@@ -2689,3 +2689,68 @@ desc: Mini shortcrust tarts filled with dark chocolate ganache and topped with s
 - 400 g dark chocolate | 400g plain chocolate, broken up
 - 8 tbsp heavy cream | 8 tbsp double cream
 - 100 g peanut | 100g salted peanuts, roughly chopped
+
+### https://www.gordonramsay.com/gr/recipes/coffee-and-chocolate-cups/
+servings: 4
+minutes: 20
+meal: dessert
+desc: No-bake mocha mascarpone pots topped with cream, grated dark chocolate and crushed amaretti.
+- 100 g dark chocolate | 100g good-quality dark chocolate (about 60–65% cocoa solids); a little dark grated chocolate
+- 125 g mascarpone | 125g mascarpone
+- 2 tbsp powdered sugar | 2 tbsp icing sugar
+- 4 tbsp coffee | 4 tbsp strong espresso coffee, cooled
+- 210 ml heavy cream | 150ml double cream; 4 tbsp double cream
+- 20 g cookie | few amaretti biscuits, crushed
+
+### https://www.gordonramsay.com/gr/recipes/crushed-peas-and-mozzarella-on-toast-with-pecorino/
+servings: 6
+minutes: 20
+meal: lunch,snack
+desc: Toasted ciabatta topped with crushed peas and mascarpone, torn mozzarella and pecorino.
+- 400 g pea | 400g shelled fresh peas
+- 0.25 tsp salt | sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | sea salt and freshly ground black pepper
+- 125 g mascarpone | 125g mascarpone
+- 4 tbsp olive oil | 4 tbsp olive oil, plus extra to drizzle
+- 400 g ciabatta | 12–16 thick slices of ciabatta
+- 250 g mozzarella | 2 balls of mozzarella (amount estimated)
+- 40 g pecorino | pecorino (amount estimated)
+
+### https://www.gordonramsay.com/gr/recipes/spicy-beef-salad/
+servings: 4
+minutes: 30
+meal: lunch,dinner
+desc: Seared sirloin sliced over a crunchy herb and vegetable salad with a Thai-style lime, fish sauce and chili dressing.
+- 450 g steak | 2 beef sirloin steaks, 200–250g each
+- 1 tbsp olive oil | Olive oil, for frying
+- 2 each carrot | 2 carrots, trimmed and peeled
+- 6 each radish | 6 radishes, trimmed and finely sliced
+- 200 g cherry tomato | 200g cherry tomatoes, sliced in half
+- 15 g mint | Bunch of mint, leaves only, shredded
+- 1 each shallot | 1 small banana shallot, peeled and finely sliced
+- 3 each scallion | 3 spring onions, trimmed and shredded
+- 150 g cucumber | ½ large cucumber, trimmed, peeled, deseeded and sliced
+- 200 g lettuce | 2 baby gem lettuces, shredded
+- 0.25 tsp salt | Sea salt and freshly ground black pepper
+- 0.25 tsp black pepper | Sea salt and freshly ground black pepper
+- 4 tbsp peanut | 4 tbsp skinned peanuts, to garnish
+- 1 clove garlic | 1 garlic clove, peeled and roughly chopped
+- 1 each jalapeno | 1 red chilli, deseeded and chopped
+- 2 tsp brown sugar | 2 tsp grated palm sugar or palm sugar paste (if unavailable, use golden caster sugar)
+- 2.5 tbsp fish sauce | 2–3 tbsp fish sauce, or to taste
+- 1.5 each lime | Juice of 1–2 limes
+
+### https://www.gordonramsay.com/gr/recipes/gazpacho/
+servings: 4
+minutes: 60
+meal: lunch,side
+desc: A chilled Spanish soup of ripe tomatoes, cucumber, peppers and garlic, served with garlic toasts.
+- 300 g cucumber | 1 cucumber, peeled and chopped
+- 1 each red bell pepper | 1 red pepper, deseeded and chopped
+- 1 each bell pepper | 1 green pepper, deseeded and chopped
+- 1000 g tomato | 1kg ripe plum tomatoes, cored and chopped
+- 2 clove garlic | 2 garlic cloves, peeled and crushed
+- 2 each scallion | 2 spring onions, trimmed and finely chopped
+- 275 g sourdough | 75g stale crusty white bread, chopped; 8 thin slices of country-style white bread
+- 2.25 tbsp sherry vinegar | 2–2½ tbsp sherry vinegar, or to taste
+- 3 tbsp olive oil | Olive oil, for brushing
