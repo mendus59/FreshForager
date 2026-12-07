@@ -696,7 +696,7 @@ rating: 5.0 | 3
 - 25 g garlic | 25 grams garlic cloves (whole)
 - 1 each celery | 1 rib of celery chopped
 - 1 each carrots | 1 medium carrot chopped
-- 120 g onion | 1 small onion chopped
+- 1 each onions | 1 small onion chopped
 - 1 cup half-and-half | 1 cup half and half
 - 1 cup white-wine | 1 cup dry white wine
 - 1 can canned-tomatoes | 1 28 oz can whole peeled tomatoes
@@ -751,7 +751,7 @@ rating: 5.0 | 2
 - 1 cup tomato-sauce | 1 cup tomato sauce (you could use canned, or just puree some fresh)
 - 1 cup sweet-corn | 1 cup fresh sweet corn
 - 0.5 cup celery | 1/2 cup celery (diced 1/4 inch)
-- 1 cup onion | 1 cup onion (diced 1/4 inch)
+- 1 cup onions | 1 cup onion (diced 1/4 inch)
 - 2 each bell-pepper | 2 large red sweet peppers (seeds removed and diced 1/2 inch)
 - 4 clove garlic | 4 small cloves of garlic (thinly sliced)
 - 0.5 cup white-wine | 1/2 cup white wine
@@ -1317,7 +1317,7 @@ rating: 5.0 | 1
 - 1 can canned-tomatoes | 1 15 oz can whole peeled tomatoes
 - 2 tbsp soy-sauce | 2 tablespoons soy sauce (This may seem strange but soy helps to add glutamates to the dish that are lost without meat. )
 - 3 cup white-mushrooms | 3 cups mushroom or vegetable stock
-- 2.5 cup cooked-beans | 2.5 cups cooked beans (such as black or pinto beans, or 2 15 oz cans)
+- 2.5 cup white-beans | 2.5 cups cooked beans (such as black or pinto beans, or 2 15 oz cans)
 - 0.5 tsp dried-thyme | ½ teaspoon dried thyme
 - 0.2 g bay-leaves | 1 dried bay leaf
 - 0.5 tsp salt | ½ teaspoon kosher salt (plus more to taste)
@@ -1330,13 +1330,13 @@ rating: 5.0 | 1
 citation: Forager Chef | https://foragerchef.com/white-risotto-with-cauliflower-mushroom-ragu/
 rating: 5.0 | 4
 - 1 cup rice | 1 cup Arborio, carnaroli, or vialone nano rice
-- 60 g onion | 1/2 a medium-sized onion
+- 0.5 each onions | 1/2 a medium-sized onion
 - 5 cup stock | 5 cups hot meat stock (like chicken, preferably homemade)
 - 0.5 cup parmesan | ½ cup grated high quality parmesan (like grana Padano)
 - 6 tbsp butter | 6 tablespoons unsalted butter
 - 0.25 cup white-wine | ¼ cup dry white wine
 - 1.5 cup stock | 1.5 cups light meat stock (such as chicken)
-- 60 g onion | 1/2 a medium-sized onion
+- 0.5 each onions | 1/2 a medium-sized onion
 - 198.45 g cauliflower | 6-8 oz fresh cleaned cauliflower mushrooms (cut into clusters)
 - 15 g white-wine | Splash of dry white wine (optional)
 - 1 tbsp butter | 1 tablespoon unsalted butter
@@ -1401,7 +1401,7 @@ rating: 5.0 | 1
 - 113.4 g venison | 4 oz venison bacon about 1 heaping ½ cup (roughly diced)
 - 1 tsp caraway | 1 teaspoon lightly toasted wild caraway seed
 - 2 tbsp lard | 2 tablespoons lard or cooking oil
-- 60 g onion | ½ medium onion (thinly sliced, about ½ cup)
+- 0.5 each onions | ½ medium onion (thinly sliced, about ½ cup)
 - 1 tsp salt | 1 teaspoon kosher salt
 - 0.25 cup stock | ¼ cup meat stock or water
 - 1 clove garlic | 1 small clove garlic (finely chopped or grated )
@@ -1510,7 +1510,7 @@ citation: Forager Chef | https://foragerchef.com/basic-pheasant-back-broth/
 rating: 4.34 | 15
 - 907.2 g white-mushrooms | 2 lbs pheasant back mushrooms (cut into 1 inch pieces)
 - 1 each celery | 1 rib of celery chopped
-- 120 g onion | 1 small onion (halved)
+- 1 each onions | 1 small onion (halved)
 - 1 each garlic | A few cloves of garlic (whole)
 - 1 bunch scallions | 1 bunch scallions (optional )
 - 7.5 g ginger | 1/2 inch slice fresh ginger (optional )
@@ -1834,7 +1834,7 @@ rating: 5.0 | 4
 - 150 g nutmeg | 10 scrapings of fresh nutmeg (or ¼ teaspoon ground)
 - 0.5 tsp marjoram | ½ teaspoon dried marjoram or ¼ teaspoon dried oregano
 - 1 tsp ginger | 1 teaspoon finely grated fresh ginger or ½ teaspoon dried
-- 60 g onion | ½ small onion (2 oz)
+- 0.5 each onions | ½ small onion (2 oz)
 - 1 tsp baking-powder | 1 teaspoon baking powder
 
 ## foragerchef-honey-truffle-french-toast | Honey Truffle French Toast | 4 | 45 | breakfast | | Rated 5.0 from 1 ratings on Forager Chef.

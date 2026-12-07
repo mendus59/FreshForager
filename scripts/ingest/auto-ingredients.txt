@@ -21,11 +21,7 @@ beef-fat|Beef fat|pantry|all|0|1|0|||^Fat, beef tallow$|Added by the recipe impo
 fireweed|Fireweed|vegetable|all|0|0|0|||^Fireweed, leaves, raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
 cardoon|Cardoon|vegetable|all|0|0|0|||^Cardoon, raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
 white-pepper|White pepper|herb|all|0|1|0|||^Spices, pepper, white$|Added by the recipe importer; nutrition from USDA SR28.
-onion|Onion|vegetable|all|0|0|0|||^Onions, raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
 lamb-hearts|Lamb hearts|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, heart, raw$|Added by the recipe importer; nutrition from USDA SR28.
-vegetable|Vegetable|vegetable|all|0|0|0|||^Vegetables, mixed, frozen, unprepared$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
 fruit-syrup|Fruit syrup|pantry|all|0|1|0|sugar;sweetener||^Fruit syrup$|Added by the recipe importer; nutrition from USDA SR28.
 brick-cheese|Brick cheese|dairy|all|0|1|0|dairy||^Cheese, brick$|Added by the recipe importer; nutrition from USDA SR28.
-cooked-beans|Cooked beans|legume|all|0|1|0|legume||^Beans, chili, barbecue, ranch style, cooked$|Added by the recipe importer; nutrition from USDA SR28.
-spices|Spices|herb|all|0|1|0|||^Spices, cardamom$|Added by the recipe importer; nutrition from USDA SR28.
 lamb-sweetbreads|Lamb sweetbreads|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, sweetbread, raw$|Added by the recipe importer; nutrition from USDA SR28.

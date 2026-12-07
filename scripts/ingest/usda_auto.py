@@ -56,7 +56,8 @@ NOT_FOOD = set('''sweetened unsweetened unpeeled peeled soft hard cold hot warm 
 mixed roasted toasted fat lean light dark sweet sour spicy mild smoked cured plain regular low reduced free heavy thick thin
 cut whole half quarter neck giblet bone skin seed stem extra virgin pure natural organic raw cooked uncooked dry wet
 fine coarse instant quick old fashioned refrigerated prepared homemade store bought granulated batter sauce rub
-ingredients mix firm young diced dressing extender'''.split())
+ingredients mix firm young diced dressing extender
+vegetable vegetables spice spices'''.split())
 
 GENERIC_FIRST = set('''fish mollusks crustaceans spices oil beverages alcoholic beverage nuts seeds cereals snacks candies
 cookies sauce soup beans peppers squash lettuce cabbage cheese pork beef lamb veal chicken turkey game meat sausage bread
