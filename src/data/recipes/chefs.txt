@@ -2618,3 +2618,66 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-barb
 - 1 tbsp mint | 1 tbsp chopped mint
 - 0.5 each lemon | ½ lemon Juiced
 - 60 g pine-nuts | 60g toasted pine nuts
+
+## tom-kerridge-barbecued-baby-back-ribs | Barbecued Baby Back Ribs | 4 | 90 | dinner | | Smoky barbecued baby back ribs with a bourbon-mustard glaze and a crunchy slaw.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-barbecued-baby-back-ribs
+- 1100 g pork-shoulder | 2 racks of baby back ribs, trimmed and cleaned of all sinew (meat estimated)
+- 100 ml beer | 330ml can of beer (mostly not eaten)
+- 2 tsp salt | 2 tsp table salt
+- 2 tbsp paprika | 2 tbsp smoked paprika
+- 2 tsp garlic-powder | 2 tsp garlic powder
+- 4 tbsp vegetable-oil | 4 tbsp vegetable oil
+- 1 tbsp maple-syrup | 1 tbsp maple syrup
+- 230 ml yellow-mustard | 200ml American mustard; 2 tbsp American mustard
+- 30 ml sake | 30ml bourbon
+- 4 tbsp honey | 4 tbsp runny honey
+- 4 tbsp apple-cider-vinegar | 4 tbsp cider vinegar
+- 4 tbsp brown-sugar | 4 tbsp soft light brown sugar
+- 200 g red-cabbage | ¼ red cabbage, finely shredded
+- 200 g cabbage | ¼ white cabbage, finely shredded
+- 1 each onions | 1 onion, thinly sliced
+- 1 each fennel | 1 head fennel, thinly sliced
+- 1 each carrots | 1 large carrot, peeled and grated
+- 6 tbsp mayonnaise | 6 tbsp thick mayonnaise
+- 2 tbsp white-vinegar | 2 tbsp white wine vinegar
+- 30 g cilantro | 2 handful of coriander, roughly chopped
+- 40 g chiles | 4 pickled chillies, chopped
+
+## tom-kerridge-fire-pit-flatbreads-with-creamy-burrata-salad | Fire Pit Flatbreads with Creamy Burrata Salad | 4 | 40 | lunch | | Fire-grilled garlic flatbreads with cured heritage tomatoes, burrata and anchovies.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-fire-pit-flatbreads-with-creamy-burrata-salad
+- 300 g tomatoes | 300g mixed heritage tomatoes
+- 75.0 g red-onion | ½ red onion peeled and thinly sliced
+- 4 clove garlic | 2 cloves of garlic peeled and thinly sliced; 2 cloves of garlic, grated
+- 1.5 tsp salt | 1 tsp flaky salt; ½ table salt
+- 400 g mozzarella | 2 large burrata
+- 185 ml olive-oil | 3 tbsp olive oil; 4 tbsp olive oil; 80ml olive oil
+- 0.1 tsp hot-sauce | 3 drops of Tabasco
+- 0.5 each lemon | Zest of ½ lemon
+- 2 g basil | 6 leaves of basil or 1 handful of basil cress
+- 96.0 g anchovies | 12 smoked anchovies; 12 pickled anchovies
+- 30 g watercress | 1 handful watercress leaves
+- 60 g arugula | 1 bunch of rocket leaves
+- 250 g bread-flour | 250g strong bread flour plus a little extra for kneading
+- 1 tbsp parsley | 1 tbsp chopped flat leaf parsley
+
+## tom-kerridge-ultimate-bbq-rib-eye-steak | Ultimate BBQ Rib Eye Steak | 2 | 40 | dinner | | Chargrilled côte de boeuf finished in brown butter, with new potatoes, asparagus and blue cheese sauce.
+chef: Tom Kerridge
+citation: Food Network UK | https://foodnetwork.co.uk/recipes/tom-kerridges-ultimate-bbq-rib-eye-steak
+- 500 g steak | 1 x 600g cote de boeuf (bone in) at room temperature
+- 3.3 tbsp vegetable-oil | 20ml vegetable oil; 2 tbsp vegetable oil
+- 150 g butter | 150g butter
+- 2 clove garlic | 2 cloves of garlic, lightly smashed
+- 2 g rosemary | 2 sprigs of rosemary
+- 2 g thyme | 2 sprigs of thyme
+- 1 tsp salt | Good pinch of salt; 2 tsp salt; Pinch of salt
+- 1 each lemon | 1 lemon for juicing
+- 125 g blue-cheese | 125g gorgonzola (or any soft blue cheese)
+- 100 ml sour-cream | 100ml crème fraiche
+- 50 g mayonnaise | 50g mayonnaise
+- 0.25 tsp cayenne | Pinch of cayenne pepper
+- 1 tbsp chives | 1 tbsp chopped chives
+- 300 g potatoes | 300g large new potatoes (approx 8 new potatoes)
+- 8 each asparagus | 8 spears grilled asparagus
+- 60 g watercress | 1 bunch of washed watercress
