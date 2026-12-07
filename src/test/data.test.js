@@ -76,3 +76,17 @@ describe('regions', () => {
     expect(tags).not.toContain('nut-free')
   })
 })
+
+describe('USDA data', () => {
+  it('backs most ingredients with USDA nutrition', () => {
+    const backed = INGREDIENTS.filter((i) => i.usda).length
+    expect(backed).toBeGreaterThan(440)
+    for (const i of INGREDIENTS) {
+      for (const v of Object.values(i.nutrition)) expect(Number.isFinite(v), i.id).toBe(true)
+    }
+  })
+  it('has sensible calories for whole foods', () => {
+    expect(INGREDIENT_BY_ID.butter.nutrition.kcal).toBe(717)
+    expect(INGREDIENT_BY_ID.elk.nutrition.protein).toBeGreaterThan(20)
+  })
+})

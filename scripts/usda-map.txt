@@ -1,0 +1,186 @@
+# ingredient id | regex matching exactly one USDA SR28 long description
+asparagus|^Asparagus, raw
+rhubarb|^Rhubarb, raw
+peas|^Peas, green, raw
+tomatoes|^Tomatoes, red, ripe, raw, year round average
+zucchini|^Squash, summer, zucchini, includes skin, raw
+cucumber|^Cucumber, with peel, raw
+green-beans|^Beans, snap, green, raw
+sweet-corn|^Corn, sweet, yellow, raw
+bell-pepper|^Peppers, sweet, red, raw
+eggplant|^Eggplant, raw
+winter-squash|^Squash, winter, butternut, raw
+pumpkin|^Pumpkin, raw
+potatoes|^Potatoes, flesh and skin, raw
+carrots|^Carrots, raw
+beets|^Beets, raw
+onions|^Onions, raw
+garlic|^Garlic, raw
+shallots|^Shallots, raw
+leeks|^Leeks, \(bulb and lower leaf-portion\), raw
+kale|^Kale, raw
+chard|^Chard, swiss, raw
+spinach|^Spinach, raw
+lettuce|^Lettuce, green leaf, raw
+arugula|^Arugula, raw
+cabbage|^Cabbage, raw
+brussels-sprouts|^Brussels sprouts, raw
+broccoli|^Broccoli, raw
+cauliflower|^Cauliflower, raw
+parsnips|^Parsnips, raw
+celeriac|^Celeriac, raw
+radishes|^Radishes, raw
+fennel|^Fennel, bulb, raw
+ginger|^Ginger root, raw
+strawberries|^Strawberries, raw
+cherries|^Cherries, sweet, raw
+raspberries|^Raspberries, raw
+blueberries|^Blueberries, raw
+peaches|^Peaches, yellow, raw
+plums|^Plums, raw
+apples|^Apples, raw, with skin
+pears|^Pears, raw$
+cranberries|^Cranberries, raw
+lemon|^Lemons, raw, without peel
+avocado|^Avocados, raw, all commercial varieties
+basil|^Basil, fresh
+dill|^Dill weed, fresh
+parsley|^Parsley, fresh
+mint|^Peppermint, fresh
+chives|^Chives, raw
+thyme|^Thyme, fresh
+rosemary|^Rosemary, fresh
+oyster-mushrooms|^Mushrooms, oyster, raw
+mushrooms-cremini|^Mushrooms, brown, italian, or crimini, raw
+nettles|^Stinging Nettles, blanched
+fiddleheads|^Fiddlehead ferns, raw
+dandelion-greens|^Dandelion greens, raw
+purslane|^Purslane, raw
+watercress|^Watercress, raw
+kelp|^Seaweed, kelp, raw
+rose-hips|^Rose Hips, wild
+elderberries|^Elderberries, raw
+huckleberries|^Huckleberries, raw
+blackberries|^Blackberries, raw
+salmonberries|^Salmonberries, raw
+salmon|^Fish, salmon, chinook, raw
+halibut|^Fish, halibut, Atlantic and Pacific, raw
+rockfish|^Fish, rockfish, Pacific, mixed species, raw
+sablefish|^Fish, sablefish, raw
+crab|^Crustaceans, crab, dungeness, raw
+spot-prawns|^Crustaceans, shrimp, raw
+oysters|^Mollusks, oyster, Pacific, raw
+razor-clams|^Mollusks, clam, mixed species, raw
+chicken-breast|^Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw
+chicken-thigh|^Chicken, broilers or fryers, dark meat, thigh, meat only, raw
+eggs|^Egg, whole, raw, fresh
+ground-beef|^Beef, ground, 85% lean meat / 15% fat, raw
+pork|^Pork, fresh, loin, tenderloin, separable lean and fat, raw
+lamb|^Lamb, ground, raw
+bacon|^Pork, cured, bacon, unprepared
+tofu|^Tofu, raw, firm, prepared with calcium sulfate
+chickpeas|^Chickpeas \(garbanzo beans, bengal gram\), mature seeds, cooked, boiled, without salt
+white-beans|^Beans, white, mature seeds, cooked, boiled, without salt
+lentils|^Lentils, raw
+rice|^Rice, white, long-grain, regular, raw, enriched
+quinoa|^Quinoa, uncooked
+pasta|^Pasta, dry, enriched
+sourdough|^Bread, french or vienna \(includes sourdough\)
+flour|^Wheat flour, white, all-purpose, enriched, bleached
+oats|^Oats$
+corn-tortillas|^Tortillas, ready-to-bake or -fry, corn$
+almond-flour|^Nuts, almonds, blanched
+hazelnuts|^Nuts, hazelnuts or filberts$
+walnuts|^Nuts, walnuts, english$
+almonds|^Nuts, almonds$
+butter|^Butter, without salt
+heavy-cream|^Cream, fluid, heavy whipping
+milk|^Milk, whole, 3.25% milkfat, with added vitamin D
+greek-yogurt|^Yogurt, Greek, plain, whole milk
+parmesan|^Cheese, parmesan, hard
+goat-cheese|^Cheese, goat, soft type
+feta|^Cheese, feta
+cheddar|^Cheese, cheddar$
+olive-oil|^Oil, olive, salad or cooking
+coconut-milk|^Nuts, coconut milk, canned
+almond-milk|^Beverages, almond milk, unsweetened, shelf stable
+stock|^Soup, stock, chicken, home-prepared
+veg-stock|^Soup, vegetable broth, ready to serve
+white-wine|^Alcoholic beverage, wine, table, white$
+apple-cider-vinegar|^Vinegar, cider
+dijon|^Mustard, prepared, yellow
+soy-sauce|^Soy sauce made from soy and wheat \(shoyu\)$
+honey|^Honey$
+maple-syrup|^Syrups, maple
+sugar|^Sugars, granulated
+salt|^Salt, table
+orange|^Oranges, raw, navels
+grapefruit|^Grapefruit, raw, pink and red, all areas
+lime|^Limes, raw
+mango|^Mangos, raw
+pineapple|^Pineapple, raw, all varieties
+banana|^Bananas, raw
+figs|^Figs, raw
+pomegranate|^Pomegranates, raw
+grapes|^Grapes, red or green
+watermelon|^Watermelon, raw
+melon|^Melons, cantaloupe, raw
+apricots|^Apricots, raw
+dates|^Dates, medjool
+sweet-potato|^Sweet potato, raw, unprepared
+artichokes|^Artichokes, \(globe or french\), raw
+okra|^Okra, raw
+collard-greens|^Collards, raw
+bok-choy|^Cabbage, chinese \(pak-choi\), raw
+celery|^Celery, raw
+chiles|^Peppers, jalapeno, raw
+scallions|^Onions, spring or scallions \(includes tops and bulb\), raw
+spaghetti-squash|^Squash, winter, spaghetti, raw
+shiitake|^Mushrooms, shiitake, raw
+cilantro|^Coriander \(cilantro\) leaves, raw
+sage|^Spices, sage, ground
+oregano|^Spices, oregano, dried
+shrimp|^Crustaceans, shrimp, raw
+cod|^Fish, cod, Atlantic, raw
+scallops|^Mollusks, scallop, mixed species, raw
+turkey|^Ground turkey, raw$
+steak|^Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw
+pork-shoulder|^Pork, fresh, shoulder, whole, separable lean and fat, raw
+duck|^Duck, domesticated, meat only, raw
+tempeh|^Tempeh$
+black-beans|^Beans, black, mature seeds, cooked, boiled, without salt
+edamame|^Edamame, frozen, unprepared
+peanut-butter|^Peanut butter, smooth style, without salt
+brown-rice|^Rice, brown, long-grain, raw
+rice-noodles|^Rice noodles, dry
+couscous|^Couscous, dry
+barley|^Barley, pearled, raw
+polenta|^Cornmeal, whole-grain, yellow
+flour-tortillas|^Tortillas, ready-to-bake or -fry, flour, refrigerated
+panko|^Bread crumbs, dry, grated, plain$
+pecans|^Nuts, pecans$
+pistachios|^Nuts, pistachio nuts, raw
+cashews|^Nuts, cashew nuts, raw
+tahini|^Seeds, sesame butter, tahini, from roasted and toasted kernels
+chia-seeds|^Seeds, chia seeds, dried
+mozzarella|^Cheese, mozzarella, whole milk$
+ricotta|^Cheese, ricotta, whole milk
+sour-cream|^Cream, sour, cultured
+cream-cheese|^Cheese, cream$
+canned-tomatoes|^Tomatoes, red, ripe, canned, packed in tomato juice$
+tomato-paste|^Tomato products, canned, paste, without salt added
+miso|^Miso
+fish-sauce|^Sauce, fish, ready-to-serve
+sesame-oil|^Oil, sesame, salad or cooking
+coconut-oil|^Oil, coconut
+balsamic|^Vinegar, balsamic
+red-wine-vinegar|^Vinegar, red wine
+mayonnaise|^Salad dressing, mayonnaise, regular
+dark-chocolate|^Chocolate, dark, 70-85% cacao solids
+vanilla|^Vanilla extract$
+cumin|^Spices, cumin seed
+paprika|^Spices, paprika
+cinnamon|^Spices, cinnamon, ground
+curry-powder|^Spices, curry powder
+chili-flakes|^Spices, pepper, red or cayenne
+black-pepper|^Spices, pepper, black

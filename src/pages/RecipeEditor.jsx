@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { INGREDIENTS, CATEGORIES } from '../data/ingredients.js'
+import { INGREDIENTS, INGREDIENT_BY_ID } from '../data/ingredients.js'
 import { UNIT_OPTIONS } from '../lib/units.js'
 import { recipeNutrition } from '../lib/nutrition.js'
 import { dietTags } from '../lib/diets.js'
@@ -9,7 +9,8 @@ import DietTags from '../components/DietTags.jsx'
 import NutritionPanel from '../components/NutritionPanel.jsx'
 
 const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'side', 'appetizer', 'dessert']
-const BY_CAT = Object.entries(CATEGORIES).map(([c, label]) => ({ label, items: INGREDIENTS.filter((i) => i.cat === c).sort((a, b) => a.name.localeCompare(b.name)) }))
+const SORTED = [...INGREDIENTS].sort((a, b) => a.name.localeCompare(b.name))
+const BY_NAME = Object.fromEntries(INGREDIENTS.map((i) => [i.name.toLowerCase(), i.id]))
 
 const blank = () => ({ title: '', description: '', servings: 4, minutes: 30, meal: ['dinner'], styles: [], shared: false, ingredients: [{ ingredientId: '', qty: 1, unit: 'g', prep: '' }], steps: [] })
 
@@ -46,6 +47,7 @@ function RecipeEditorInner() {
     e.preventDefault()
     const errs = []
     if (!r.title.trim()) errs.push('Add a title.')
+    if (r.ingredients.some((x) => x.text && !x.ingredientId)) errs.push('Pick each ingredient from the list.')
     const ingredients = r.ingredients.filter((x) => x.ingredientId).map((x) => ({ ingredientId: x.ingredientId, qty: Number(x.qty) || 0, unit: x.unit, prep: x.prep || '' }))
     if (!ingredients.length) errs.push('Add at least one ingredient.')
     setErrors(errs)
@@ -89,15 +91,20 @@ function RecipeEditorInner() {
                   <select value={row.unit} onChange={(e) => setRow(i, { unit: e.target.value })} aria-label="Unit">
                     {UNIT_OPTIONS.map((u) => <option key={u} value={u}>{u}</option>)}
                   </select>
-                  <select value={row.ingredientId} onChange={(e) => setRow(i, { ingredientId: e.target.value })} aria-label="Ingredient">
-                    <option value="">Choose ingredient…</option>
-                    {BY_CAT.map((g) => <optgroup key={g.label} label={g.label}>{g.items.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}</optgroup>)}
-                  </select>
+                  <input
+                    list="ingredient-options"
+                    placeholder="Search ingredients…"
+                    aria-label="Ingredient"
+                    className={row.text && !row.ingredientId ? 'invalid' : ''}
+                    value={row.text ?? (INGREDIENT_BY_ID[row.ingredientId]?.name || '')}
+                    onChange={(e) => setRow(i, { text: e.target.value, ingredientId: BY_NAME[e.target.value.trim().toLowerCase()] || '' })}
+                  />
                   <input placeholder="prep (optional)" value={row.prep} onChange={(e) => setRow(i, { prep: e.target.value })} aria-label="Preparation" />
                   <button type="button" className="icon-button" onClick={() => removeRow(i)} aria-label="Remove ingredient">×</button>
                 </div>
               ))}
             </div>
+            <datalist id="ingredient-options">{SORTED.map((x) => <option key={x.id} value={x.name} />)}</datalist>
             <button type="button" className="button secondary" onClick={addRow}>+ Ingredient</button>
             <p className="tiny muted">Can't find an ingredient? Pick the closest match so nutrition stays accurate.</p>
           </section>
