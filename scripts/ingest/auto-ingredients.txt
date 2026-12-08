@@ -25,3 +25,7 @@ lamb-hearts|Lamb hearts|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, he
 fruit-syrup|Fruit syrup|pantry|all|0|1|0|sugar;sweetener||^Fruit syrup$|Added by the recipe importer; nutrition from USDA SR28.
 brick-cheese|Brick cheese|dairy|all|0|1|0|dairy||^Cheese, brick$|Added by the recipe importer; nutrition from USDA SR28.
 lamb-sweetbreads|Lamb sweetbreads|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, sweetbread, raw$|Added by the recipe importer; nutrition from USDA SR28.
+salsify|Salsify|vegetable|all|0|0|0|||^Salsify, \(vegetable oyster\), raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
+squash|Squash|vegetable|6-9|0|0|0|||^Squash, summer, scallop, raw$|Added by the recipe importer; nutrition from USDA SR28.
+nut-milk|Nut milk|nut|all|0|1|0|nut||^Nuts, coconut milk, raw \(liquid expressed from grated meat and water\)$|Added by the recipe importer; nutrition from USDA SR28.
+acorn-flour|Acorn flour|nut|all|0|1|0|nut||^Nuts, acorn flour, full fat$|Added by the recipe importer; nutrition from USDA SR28.

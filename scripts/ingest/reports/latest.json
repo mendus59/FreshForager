@@ -1,217 +1,232 @@
 {
- "finishedAt": "2026-12-07T19:59:48+00:00",
- "minutes": 20.6,
+ "finishedAt": "2026-12-08T22:30:39+00:00",
+ "minutes": 7.8,
  "dryRun": false,
- "target": 400,
- "added": 156,
- "fetched": 529,
- "totalImported": 5261,
+ "target": 150,
+ "added": 150,
+ "fetched": 911,
+ "totalImported": 5411,
  "outcomes": {
-  "host-skipped": 596,
-  "unmapped": 199,
-  "accepted": 156,
-  "no-recipe-data": 140,
-  "http-429": 8,
-  "implausible-calories": 2,
-  "no-ingredients": 1
+  "below-rating": 457,
+  "accepted": 150,
+  "no-recipe-data": 90,
+  "unmapped": 60,
+  "http-403": 3,
+  "no-ingredients": 1,
+  "implausible-calories": 1
  },
  "sites": {
   "foragerchef": {
-   "host-skipped": 596,
-   "tried": 506,
-   "unmapped": 199,
-   "accepted": 156,
-   "no-recipe-data": 140,
-   "http-429": 8,
-   "implausible-calories": 2,
+   "tried": 199,
+   "no-recipe-data": 75,
+   "accepted": 73,
+   "unmapped": 51
+  },
+  "langdoncook": {
+   "tried": 20,
+   "accepted": 20
+  },
+  "allrecipes": {
+   "tried": 3,
+   "http-403": 3
+  },
+  "bbcgoodfood": {
+   "tried": 180,
+   "below-rating": 180
+  },
+  "budgetbytes": {
+   "tried": 180,
+   "below-rating": 106,
+   "accepted": 49,
+   "no-recipe-data": 15,
+   "unmapped": 9,
    "no-ingredients": 1
+  },
+  "tasteofhome": {
+   "tried": 180,
+   "below-rating": 171,
+   "accepted": 8,
+   "implausible-calories": 1
   }
  },
  "addedBySite": {
-  "foragerchef": 156
+  "foragerchef": 73,
+  "langdoncook": 20,
+  "budgetbytes": 49,
+  "tasteofhome": 8
  },
  "newIngredients": [
-  "beef-fat",
-  "fireweed",
-  "cardoon",
-  "white-pepper",
-  "onion",
-  "lamb-hearts",
-  "vegetable",
-  "fruit-syrup",
-  "brick-cheese",
-  "cooked-beans",
-  "spices",
-  "lamb-sweetbreads"
+  "salsify",
+  "squash",
+  "nut-milk",
+  "acorn-flour"
  ],
  "topUnmapped": [
   [
-   "pinch of salt",
-   6
+   "boneless",
+   4
   ],
   [
-   "pinch of kosher salt",
-   5
-  ],
-  [
-   "dried",
-   3
-  ],
-  [
-   "flavorful oil",
-   3
-  ],
-  [
-   "chopped",
-   3
-  ],
-  [
-   "fresh",
-   3
-  ],
-  [
-   "young",
-   3
-  ],
-  [
-   "worchesterchire",
-   3
-  ],
-  [
-   "ramp leaves",
-   3
-  ],
-  [
-   "fresh ramp leaves",
-   3
-  ],
-  [
-   "sunchokes",
+   "fresh black truffle slices",
    2
   ],
   [
-   "chopped fresh ramp bulbs",
+   "morton kosher salt",
    2
   ],
   [
-   "purslane tips",
+   "dried dandelion roots",
    2
   ],
   [
-   "gal water",
-   2
+   "minced fresh tumeric",
+   1
   ],
   [
-   "birch syrup",
-   2
+   "garum masala",
+   1
   ],
   [
-   "mild tasting oil",
-   2
+   "1 medium clove (5 grams garlic)",
+   1
   ],
   [
-   "tobasco",
-   2
+   "1 2 stick unsalted butter",
+   1
   ],
   [
-   "cracks of the pepper mill",
-   2
+   "equal parts toasted and ground cinnamon",
+   1
   ],
   [
-   "a few small",
-   2
+   "kosher or sea salt",
+   1
   ],
   [
-   "1 stick unsalted butter",
-   2
+   "fresh serviceberries",
+   1
   ],
   [
-   "strong",
-   2
+   "tiny pinch of fine salt",
+   1
+  ],
+  [
+   "dried sweet gale or sweet fern nutlets",
+   1
+  ],
+  [
+   "green sunflower head",
+   1
+  ],
+  [
+   "tiny pinch kosher salt",
+   1
+  ],
+  [
+   "oil for pan frying",
+   1
+  ],
+  [
+   "finishing salt",
+   1
+  ],
+  [
+   "shredded taco blend cheese",
+   1
+  ],
+  [
+   "milkweed buds",
+   1
+  ],
+  [
+   "clean pluteus caps",
+   1
   ],
   [
    "fresh black truffle",
-   2
-  ],
-  [
-   "heart",
    1
   ],
   [
-   "fine mesh strainer",
+   "crushed bergamot",
    1
   ],
   [
-   "10 oz chunk of bone with meat attached",
+   "black truffle butter",
    1
   ],
   [
-   "diced meat",
+   "fresh truffles",
    1
   ],
   [
-   "onion finely chopped",
+   "fresh black truffle or 5 grams alba white truffle",
    1
   ],
   [
-   "1 teaspoon pink curing salt",
+   "1 5 sticks",
    1
   ],
   [
-   "1 tablespoon kosher salt",
+   "dried kasuri methi",
    1
   ],
   [
-   "black or white pepper",
+   "wisteria flowers or black locust flowers",
    1
   ],
   [
-   "elderbrry juice",
+   "fresh wisteria or locust flowers",
    1
   ],
   [
-   "tellicherry black peppercorns",
+   "fresh tender dock leaves",
    1
   ],
   [
-   "ft natural hog casings",
+   "1 medium onion diced small",
    1
   ],
   [
-   "waterpepper leaves and seeds",
+   "chipilin leaves fresh or frozen",
    1
   ],
   [
-   "hickory nut oil",
+   "th tsp cloves",
    1
   ],
   [
-   "poaching liquid",
+   "fresh truffle",
    1
   ],
   [
-   "inch piece of cinnamon stick",
+   "fresh milkweed flowers",
    1
   ],
   [
-   "rue ram leaves",
+   "citric acid",
    1
   ],
   [
-   "unopened flower buds",
+   "5 grams kosher salt",
    1
   ],
   [
-   "powdered ramp leaves",
+   "total",
+   1
+  ],
+  [
+   "powdered",
+   1
+  ],
+  [
+   "dried timpsila",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 429": 24
+  "HTTP 403": 11
  },
- "hostsSkipped": [
-  "foragerchef.com"
- ],
+ "hostsSkipped": [],
  "settings": {
   "minRating": 4.5,
   "minRatingCount": 25,

@@ -1,0 +1,1057 @@
+# Recipes from Budget Bytes, added by scripts/ingest/ingest.py. Each links to its source.
+
+## budgetbytes-cabbage-soup-recipe | Cabbage Soup Recipe | 6 | 70 | lunch | | Rated 4.9 from 134 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/can-eat-cabbage-soup/
+rating: 4.86 | 134
+- 4 clove garlic | 4 cloves garlic ($0.20)
+- 1 each onions | 1 yellow onion ($0.78)
+- 4 each carrots | 4 carrots ($0.36)
+- 4 each celery | 4 ribs celery ($0.60)
+- 120 g green-bell-pepper | 1 green bell pepper ($0.86)
+- 6 cup cabbage | 6 cups chopped cabbage (½ head) ($1.51)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.19)
+- 1 can canned-tomatoes | 1 28 oz. can diced tomatoes* ($1.48)
+- 15 g tomato-sauce | 1 8 oz. can tomato sauce** ($0.48)
+- 226.8 g green-beans | 1/2 lb. frozen green beans ($0.64)
+- 0.25 cup parsley | 1/4 cup chopped parsley ($0.23)
+- 0.5 tbsp paprika | 1/2 Tbsp smoked paprika ($0.15)
+- 1 tsp oregano | 1 tsp dried oregano ($0.10)
+- 0.5 tsp dried-thyme | 1/2 tsp dried thyme ($0.05)
+- 0.25 tsp black-pepper | 1/4 tsp freshly cracked black pepper ($0.05)
+- 6 cup veg-stock | 6 cups vegetable broth ($0.54)
+- 1 tsp salt | 1 tsp salt ($0.01)
+- 1 tbsp lemon | 1 Tbsp lemon juice*** ($0.05)
+> Mince your garlic cloves, dice the onion, peel and slice the carrots, slice the celery, dice the bell pepper, and chop the cabbage into 1-inch pieces.
+> Add the prepared garlic, onion, carrots, celery, bell pepper, and olive oil to a pot with over medium heat. Sauté until the onions soften.
+> Add the diced tomatoes (with juices), tomato sauce, frozen green beans, chopped parsley, smoked paprika, oregano, thyme, and pepper. Continue to stir and cook for 1-2 more minutes.
+> Add the cabbage to the pot along with the vegetable broth and stir to combine.
+> Place a lid on the pot, turn the heat up to medium-high, and allow the soup to come to a boil. Once boiling, reduce the heat to medium-low and allow it to continue to simmer, stirring occasionally, for about 40 minutes or until the cabbage is to your desired tenderness.
+> Once the cabbage is tender, season the soup with salt, starting with ½ tsp and adding more to your liking. Finish the soup by adding the lemon juice and stirring to combine. Serve hot with crusty bread for dipping.
+
+## budgetbytes-15-minute-vegetable-curry | 15-Minute Vegetable Curry | 5 | 15 | lunch | | Rated 4.7 from 40 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/15-minute-vegetable-curry/
+rating: 4.68 | 40
+- 680.4 g mixed-vegetables | 24 oz. frozen mixed vegetables* ($3.20)
+- 2 cup veg-stock | 2 cups vegetable broth ($0.18)
+- 1 can coconut-milk | 1 13.5oz. can coconut milk ($1.64)
+- 1 tbsp curry-powder | 1 Tbsp curry powder ($0.30)
+- 0.5 tsp ground-ginger | 1/2 tsp dried ground ginger ($0.05)
+- 0.25 tsp salt | salt and pepper to taste ($0.05)
+> Add the frozen vegetables and broth to a soup pot (it's okay if the broth does not fully cover the vegetables). Place a lid on top and turn the heat on to high. Bring the broth up to a boil.
+> Give the vegetables a good stir, turn the heat down to low, then add the coconut milk, curry powder, and ginger. Stir to combine, then let simmer for just a few more minutes.
+> Taste the broth and add salt and pepper to your liking.
+> Serve hot with bread or rice.
+
+## budgetbytes-smoky-roasted-sweet-potatoes | Smoky Roasted Sweet Potatoes | 6 | 60 | side | | Rated 4.6 from 25 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/smoky-roasted-sweet-potatoes/
+rating: 4.64 | 25
+- 2 each sweet-potato | 2 medium sweet potatoes, about 2 lbs. ($2.50)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.32)
+- 1 tbsp brown-sugar | 1 Tbsp brown sugar ($0.03)
+- 1 tsp paprika | 1 tsp smoked paprika ($0.10)
+- 0.125 tsp garlic-powder | 1/8 tsp garlic powder ($0.02)
+- 0.125 tsp cayenne | 1/8 tsp cayenne pepper, optional ($0.02)
+- 0.25 tsp salt | 1/4 tsp salt ($0.02)
+- 0.25 tsp black-pepper | Freshly cracked pepper, 10-15 cranks of a pepper mill ($0.03)
+> Preheat the oven to 400 degrees. Wash and peel the sweet potatoes, then cut them into 1/8-inch thick slices.
+> In a small bowl, stir together the brown sugar, smoked paprika, garlic powder, cayenne pepper, salt, and some freshly cracked pepper.
+> Place the sweet potato slices in a large bowl and drizzle the olive oil over top. Sprinkle the spice mix over the sweet potatoes, then toss until the potatoes are evenly coated in oil and spices.
+> Arrange the seasoned sweet potato slices in a casserole dish, stacked in a row like a deck of cards. They don't have to be perfect.
+> Cover the dish with foil and roast in the preheated oven for 30 minutes. Remove the foil and let cook for an additional 15 minutes. Test the sweet potatoes with a fork for doneness. If they're still firm, allow them to roast for an additional 10-15 minutes. If they become too brown during that time, simply cover the dish with foil to prevent further browning.
+
+## budgetbytes-pasta-with-5-ingredient-butter-tomato-sauce | Pasta with 5 Ingredient Butter Tomato Sauce | 4 | 50 | side | | Rated 4.7 from 61 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/pasta-5-ingredient-butter-tomato-sauce/
+rating: 4.71 | 61
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.44)
+- 0.5 cup bread-crumbs | ½ cup breadcrumbs ($0.24*)
+- 0.25 tsp salt | ¼ tsp salt ($0.02)
+- 0.5 tsp oregano | ½ tsp dried oregano ($0.05)
+- 0.25 tsp black-pepper | black pepper (freshly cracked, $0.05)
+- 4 tbsp butter | 4 Tbsp salted butter ($0.40)
+- 3 each garlic | 3 garlic cloves (minced, $0.12)
+- 793.8 g canned-tomatoes | 28 oz. can whole peeled tomatoes ($1.48**)
+- 0.5 tsp salt | ½ tsp salt (or to taste, $0.02)
+- 0.25 tsp black-pepper | black pepper (freshly cracked, $0.05)
+- 226.8 g pasta | 8 oz. pasta (uncooked, $0.37)
+> To make the toasted bread crumbs, heat the olive oil in a large skillet over medium heat. Once the oil is shimmering, add the bread crumbs, salt, oregano, and some freshly cracked pepper. Cook and stir the bread crumbs continuously until they achieve a deep golden color. Remove them from the skillet and let cool until ready to use.
+> To make the sauce, mince the garlic and add it to a large deep skillet with the butter. Sauté the garlic in the butter over medium heat for about a minute, or just until it becomes fragrant.
+> Add the can of tomatoes, along with all the juices, and some freshly cracked pepper. Break the tomatoes up into a few chunks with your spoon (they should be soft and easily crushed).
+> Stir the ingredients in the skillet, then let it come up to a simmer. Once it reaches a simmer, reduce the heat to medium-low and let it continue to simmer, without a lid, for about 30 minutes. Stir the sauce occasionally as it simmers, breaking the tomatoes into smaller pieces as you stir.
+> While the sauce simmers, cook the pasta according to the package directions. Save about ½ cup of the starchy cooking water before draining the pasta in a colander.
+> After simmering for 30 minutes, the sauce should have thickened and become slightly less acidic and slightly more sweet. Season the sauce with a final ½ tsp of salt (or to your liking).
+> Add the cooked and drained pasta to the sauce and toss to coat. Use some of the reserved starchy cooking water to loosen the pasta if it becomes too dry. Top the pasta and sauce with a generous sprinkle of toasted bread crumbs, then serve.
+
+## budgetbytes-creamy-mushroom-herb-pasta | Creamy Mushroom Herb Pasta | 4 | 30 | dinner | | Rated 4.8 from 45 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/creamy-mushroom-herb-pasta/
+rating: 4.76 | 45
+- 226.8 g white-mushrooms | 8 oz mushrooms ($1.99)
+- 340.2 g pasta | 12 oz fettuccine ($0.75)
+- 2 clove garlic | 2 cloves garlic, minced ($0.16)
+- 3 tbsp butter | 3 Tbsp butter ($0.33)
+- 3 tbsp flour | 3 Tbsp all-purpose flour ($0.03)
+- 1.5 cup veg-stock | 1.5 cups vegetable broth ($0.19)
+- 3 g thyme | 3 sprigs fresh thyme (or 1/4 tsp dried) ($0.32)
+- 1 tsp sage | 1 tsp rubbed sage ($0.10)
+- 0.5 cup half-and-half | 1/2 cup half and half ($0.62)
+- 0.25 tsp salt | Salt and pepper to taste ($0.05)
+> Wash the mushrooms to remove any dirt or debris, then thinly slice them.
+> Begin cooking the fettuccine according to the package directions. Cook the pasta just until al dente, then drain in a colander. The pasta will continue to soften slightly once it's in the creamy mushroom herb sauce, so do not overcook it.
+> While the pasta is cooking, add the butter and minced garlic to a large skillet. Sauté the garlic over medium heat for 1-2 minutes, or just until fragrant and tender. Do not let the butter or garlic turn brown.
+> Add the sliced mushrooms and continue to cook until the mushrooms have turned dark brown and all of the moisture they release has evaporated (5-7 minutes). Turn the heat down slightly to medium-low, add the flour, and continue to sauté until the flour begins to coat the bottom of the skillet and turns golden brown (about 2-3 minutes).
+> Whisk the vegetable broth into the skillet with the flour and mushrooms. Whisk until all the flour has dissolved off the bottom of the skillet. Add the thyme, sage, and some freshly cracked pepper. Turn the heat up to medium and allow the sauce to come to a simmer, at which point it will thicken.
+> Stir the half and half into the sauce and allow it to return to a gentle simmer. Taste the sauce and adjust the salt or pepper as needed (the amount of salt needed will depend on the type of broth used. I added approximately 1/4 tsp).
+> Add the drained pasta to the sauce in the skillet. Toss to coat and allow the pasta to heat through over medium-low heat. The pasta will absorb some of the liquid and flavors, and further thicken the sauce. Serve hot.
+
+## budgetbytes-apple-cranberry-baked-oatmeal | Apple Cranberry Baked Oatmeal | 6 | 60 | dessert | | Rated 4.8 from 42 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/cranberry-apple-baked-oatmeal/
+rating: 4.81 | 42
+- 1.5 cup applesauce | 1½ cups unsweetened applesauce ($1.18)
+- 2 each eggs | 2 large eggs ($0.36)
+- 0.25 cup brown-sugar | ¼ cup brown sugar ($0.12)
+- 0.5 tsp vanilla | ½ tsp vanilla extract ($0.25)
+- 0.5 tsp cinnamon | ½ tsp cinnamon ($0.05)
+- 0.5 tsp salt | ½ tsp salt ($0.02)
+- 0.75 tsp baking-powder | ¾ tsp baking powder ($0.04)
+- 1 cup milk | 1 cup milk ($0.21)
+- 1 cup cranberries | 1 cup cranberries (frozen or fresh, $0.67*)
+- 2 cup oats | 2 cups old-fashioned rolled oats ($0.68**)
+> Preheat the oven to 375ºF. Add the applesauce, eggs, brown sugar, vanilla, cinnamon, salt, and baking powder to a large bowl and whisk together until smooth. Add the milk and whisk until smooth again.
+> Slice the cranberries in half (no need to thaw if frozen) and add them to the bowl of wet ingredients along with the rolled oats. Stir until everything is evenly combined.
+> Pour the oat mixture into a 2-quart casserole dish. Bake the oatmeal in the preheated oven for 45 minutes, or until the surface is a light golden brown and it is no longer sticky in the center. Serve hot or refrigerate until ready to eat.
+
+## budgetbytes-sweet-potato-tortilla-soup | Sweet Potato Tortilla Soup | 6 | 55 | lunch | | Rated 4.9 from 52 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/sweet-potato-tortilla-soup/
+rating: 4.93 | 52
+- 2 tbsp vegetable-oil | 2 Tbsp cooking oil ($0.04)
+- 1 each onions | 1 yellow onion ($0.33)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 2 tbsp chili-powder | 2 Tbsp chili powder* ($0.30)
+- 1 tsp cumin | 1 tsp ground cumin ($0.10)
+- 0.25 tsp cayenne | 1/4 tsp cayenne pepper ($0.03)
+- 0.5 cup cornmeal | 1/2 cup masa harina or cornmeal** ($0.12)
+- 6 cup veg-stock | 6 cups vegetable broth ($0.63)
+- 2 tbsp tomato-paste | 2 Tbsp tomato paste ($0.19)
+- 1 can canned-tomatoes | 1 15oz. can diced tomatoes ($0.72)
+- 1 can black-beans | 1 15oz. can black beans ($0.68)
+- 1 each sweet-potato | 1 sweet potato (about 1 lb.) ($0.44)
+- 1 cup sweet-corn | 1 cup frozen corn kernels ($0.37)
+- 0.25 tsp cilantro | Optional toppings: cilantro, avocado, shredded cheddar, sour cream, crispy tortilla strips, fresh lime
+> Dice the onion and mince the garlic. Sauté both in a large pot with the cooking oil over medium heat for 3-5 minutes, or until transparent.
+> Add the chile powder, cumin, and cayenne to the pot. Continue to sauté for one minute to toast the spices. Add the masa harina or cornmeal and continue to sauté for 2-3 minutes to toast the starch. The corn will stick to the bottom of the pot as you sauté, so turn the heat down slightly if needed to prevent it from burning.
+> Whisk the vegetable broth into the corn mixture and allow it to come up to a simmer. The liquid will begin to thicken slightly when it starts to simmer. Add the tomato paste and stir until it dissolves in.
+> Add the can of diced tomatoes (with juices), black beans (drained and rinsed), and frozen corn kernels. Peel and cut the sweet potato into 1/2 inch cubes, then add it to the pot.
+> Cover the pot and allow the soup to come up to a simmer over medium heat. Once it begins to simmer, turn the heat down to low and let simmer for 30 minutes, or until the sweet potatoes have softened. Stir the soup occasionally as it simmers to keep the corn from sticking to the bottom of the pot. Taste the soup and adjust the salt if needed (this will depend on the brand of broth you use and the canned goods).
+
+## budgetbytes-sriracha-chickpea-salad-wraps | Sriracha Chickpea Salad Wraps | 2 | 15 | lunch | | Rated 4.9 from 33 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/sriracha-chickpea-salad-wraps/
+rating: 4.91 | 33
+- 1 can chickpeas | 1 15oz. can chickpeas ($0.59)
+- 0.333 cup mayonnaise | 1/3 cup mayonnaise ($0.55)
+- 1.5 tbsp hot-sauce | 1.5 Tbsp sriracha (or to taste) ($0.09)
+- 2 tbsp cilantro | 2 Tbsp chopped cilantro ($0.25)
+- 1 tsp lemon | 1 tsp lemon juice ($0.04)
+- 0.125 tsp salt | 1/8 tsp salt ($0.01)
+- 2 each flour-tortillas | 2 large flour tortillas ($0.48)
+- 2 cup spinach | 2 cups spinach ($0.50)
+- 1 each carrots | 1 carrot, thinly sliced or shredded ($0.11)
+- 0.5 each bell-pepper | 1/2 bell pepper ($0.75)
+> Drain the chickpeas, then add them to a bowl with the mayonnaise, sriracha, cilantro, lemon juice, and salt. (You may want to start with less sriracha and add more to taste if you are sensitive to heat). Mash the chickpeas until they are fairly broken down and the dressing ingredients have combined.
+> To build the wraps, place the tortillas on a work surface and add half of the spinach, carrot sticks, bell pepper, and sriracha chickpea salad to each one. Fold the sides in toward the center, then roll from the bottom up, like a burrito. Serve immediately or refrigerate until ready to eat.
+
+## budgetbytes-tuscan-orzo | Tuscan Orzo | 4 | 30 | dinner | | Rated 4.9 from 41 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/tuscan-orzo/
+rating: 4.93 | 41
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.18)
+- 2 tbsp butter | 2 Tbsp butter ($0.20)
+- 0.5 each onions | 1/2 medium onion, chopped ($0.48)
+- 4 clove garlic | 4 cloves garlic, minced ($0.24)
+- 1 tsp spice-blend | 1 tsp Italian seasoning ($0.10)
+- 1 can canned-tomatoes | 1 14.5oz. can roasted petite diced tomatoes* ($0.96)
+- 1 tsp lemon | 1 tsp lemon juice ($0.03)
+- 1 tsp dijon | 1 tsp Dijon mustard ($0.03)
+- 1 cup pasta | 1 cup uncooked orzo pasta ($0.51)
+- 1.5 cup veg-stock | 1 1/2 cups vegetable broth ($0.21)
+- 0.5 cup heavy-cream | 1/2 cup heavy cream, room temperature** ($0.74)
+- 0.5 cup parmesan | 1/2 cup shredded Parmesan ($1.29)
+- 1 cup spinach | 1 cup fresh baby spinach, packed ($0.31)
+- 2 tbsp parsley | 2 Tbsp minced fresh parsley ($0.25)
+- 0.25 tsp salt | Salt & pepper to taste ($0.08)
+> Add the oil, butter, and onion to a pot over medium-high heat. Sauté the onion for 3-4 minutes.
+> Add the garlic, Italian seasoning, canned tomatoes, lemon juice, Dijon mustard, and orzo. Stir often, cooking for 3 minutes.
+> Add the vegetable broth and room temperature cream. Once it starts to bubble, turn the heat down to medium-low and continue cooking for 10 minutes uncovered, stirring occasionally so the orzo doesn’t stick to the bottom of the pot. It should steadily simmer but not boil. You don’t want all of the liquid to evaporate.
+> Take the pot off the heat and stir in the parmesan, spinach, and parsley. Stir again and cover the pot for a few minutes until it has thickened up to your liking. If the orzo seems watery at the end of cooking, you can simmer it for a bit longer. It will continue to absorb the liquid and thicken.
+> Season with salt and pepper to taste. Enjoy!
+
+## budgetbytes-one-pot-sausage-and-sun-dried-tomato-pasta | One Pot Sausage and Sun Dried Tomato Pasta | 4 | 30 | dinner | | Rated 4.8 from 88 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/one-pot-sausage-sun-dried-tomato-pasta/
+rating: 4.79 | 88
+- 226.8 g italian-sausage | 8 oz sweet Italian sausage ($2.00)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.13)
+- 2 clove garlic | 2 cloves garlic, minced ($0.16)
+- 226.8 g broccoli | 1/2 lb frozen broccoli florets ($0.85)
+- 2 cup stock | 2 cups chicken broth* ($0.28)
+- 0.333 cup sun-dried-tomatoes | 1/3 cup sun dried tomatoes ($1.00)
+- 226.8 g pasta | 8 oz pasta (any small shape**) ($0.80)
+- 1 pinch chiles | Pinch of red pepper (optional) ($0.02)
+- 0.25 cup parmesan | 1/4 cup grated Parmesan ($0.41)
+> Add the olive oil and sausage to the skillet and cook over medium heat until browned. If using links, cook them until browned on the outside and firm enough to slice, then slice into medallions, return to the skillet, and brown on both sides. Transfer the cooked sausage to a clean bowl and drain off all but about 1 Tbsp fat from the skillet.
+> Add the minced garlic and frozen broccoli florets to the skillet. Sauté over medium heat for 3-5 minutes, or just until the broccoli is bright green and no longer frozen. Transfer the broccoli florets to the bowl with the sausage.
+> Add the chicken broth to the skillet and stir or whisk to dissolve the browned bits off the bottom of the skillet. Slice the sun dried tomatoes into strips and add them to the broth with the pasta and a pinch of red pepper flakes. Stir, place a lid on top, and turn the heat up to medium high. When the broth begins to boil, give the skillet a quick stir, replace the lid, and turn the heat down to low or just above low so that the broth maintains a simmer.
+> Simmer the pasta and sun dried tomatoes for about 7 minutes, stirring every couple of minutes, or until the pasta is tender and most of the liquid is absorbed. If the pasta becomes tender before all the broth has been absorbed, simply let it simmer for the last couple of minutes without the lid.
+> Once the pasta is tender and only a small amount of thickened liquid remains in the bottom of the skillet, add the cooked sausage and broccoli back to the pasta. Stir to combine and sprinkle the grated Parmesan over top. Serve immediately.
+
+## budgetbytes-curried-tofu-salad | Curried Tofu Salad | 4 | 10 | side | | Rated 4.7 from 66 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/curried-tofu-salad/
+rating: 4.66 | 66
+- 0.25 cup mayonnaise | 1/4 cup mayonnaise ($0.41)
+- 0.25 cup plain-yogurt | 1/4 cup plain Greek yogurt ($0.71)
+- 1 tsp lemon | 1 tsp lemon juice ($0.20)
+- 1 tsp dijon | 1 tsp Dijon mustard ($0.03)
+- 1 tsp honey | 1 tsp honey (0.04)
+- 0.5 tbsp curry-powder | 1/2 Tbsp curry powder ($0.15)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 0.25 cup cilantro | 1/4 cup chopped cilantro ($0.12)
+- 396.9 g tofu | 14 oz. extra firm tofu ($1.79)
+> Remove the tofu from its package and allow it to drain in a colander as you prepare the dressing.
+> In a medium bowl, stir together the mayonnaise, yogurt, lemon juice, Dijon mustard, honey, curry powder, salt, and chopped cilantro.
+> Crumble the drained tofu into the bowl with the dressing, then stir to combine. Serve immediately, or refrigerate until you're ready to eat.
+
+## budgetbytes-homemade-pizza-sauce | Homemade Pizza Sauce | 3 | 25 | side | | Rated 4.7 from 136 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/thick-rich-pizza-sauce/
+rating: 4.67 | 136
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.44)
+- 1 clove garlic | 1 clove garlic (minced, $0.04)
+- 15 g tomato-sauce | 1 28 oz. can crushed tomatoes ($1.67)
+- 15 g tomato-paste | 1 6 oz. can tomato paste ($0.94)
+- 0.5 tbsp sugar | 1/2 Tbsp sugar ($0.01)
+- 0.75 tsp salt | 3/4 tsp salt ($0.03)
+- 1 tsp dried-basil | 1 tsp dried basil ($0.10)
+- 0.5 tsp oregano | 1/2 tsp dried oregano ($0.05)
+- 0.25 tsp black-pepper | Freshly cracked black pepper ($0.08)
+- 1 pinch chili-flakes | 1 pinch crushed red pepper (optional, $0.05)
+> Add the olive oil and garlic to a sauce pot and cook over medium heat for 1-2 minutes, or just until the garlic is soft and fragrant.
+> Add the crushed tomatoes, tomato paste, sugar, salt, basil, oregano, some freshly cracked pepper (10-15 cranks of a pepper mill), and a pinch of red pepper flakes. Stir to combine.
+> Cover the pot, allow the pot to come to a simmer, then reduce the heat to low, and let simmer for 15 minutes minimum, or up to 30 minutes (I often let it simmer as I prepare my pizza dough).
+
+## budgetbytes-spinach-artichoke-grilled-cheese | Spinach Artichoke Grilled Cheese | 2 | 20 | dinner | | Rated 4.8 from 39 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/spinach-artichoke-grilled-cheese/
+rating: 4.85 | 39
+- 113.4 g spinach | 1/4 lb. frozen chopped spinach ($0.50)
+- 0.5 each artichokes | ½ 12oz. jar quartered artichoke hearts in water ($1.30)
+- 1 cup mozzarella | 1 cup shredded mozzarella ($0.85)
+- 2 tbsp parmesan | 2 Tbsp grated Parmesan ($0.22)
+- 2 tbsp mayonnaise | 2 Tbsp mayonnaise ($0.20)
+- 0.125 tsp garlic-powder | 1/8 tsp garlic powder ( $0.02)
+- 0.125 tsp chili-flakes | 1/8 tsp crushed red pepper (optional) ($0.02)
+- 0.125 tsp salt | 1/8 tsp salt ($0.02)
+- 0.25 tsp black-pepper | Freshly cracked black pepper ($0.02)
+- 2 slice white-bread | 2 pieces focaccia* ($1.19)
+- 2 tsp butter | 2 tsp butter (optional) ($0.26)
+> Thaw the spinach, then squeeze out as much water as possible. You should have about 1 cup chopped spinach before squeezing the water out and about 1/2 cup after squeezing.
+> Drain the artichoke hearts well, then chop them into small bite-sized pieces. Add the chopped artichokes to a large bowl with the spinach, mozzarella, Parmesan, mayonnaise, garlic powder, crushed red pepper, salt, and pepper. Stir the ingredients until evenly combined.
+> Spread about 1/2 tsp butter on each slice of bread. Pack about 1 cup of the cheese and vegetable mixture between two slices of bread, buttered sides facing out.
+> Place the sandwiches in a large skillet and cook over medium-low heat until the outsides are golden brown and the filling has melted. Serve immediately.
+
+## budgetbytes-pan-fried-sesame-tofu-with-broccoli | Pan Fried Sesame Tofu with Broccoli | 3 | 60 | dinner | | Rated 4.6 from 206 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/pan-fried-sesame-tofu-with-broccoli/
+rating: 4.62 | 206
+- 0.25 cup soy-sauce | 1/4 cup soy sauce ($0.20)
+- 2 tbsp water | 2 Tbsp water ($0.00)
+- 1 tbsp sesame-oil | 1 Tbsp toasted sesame oil ($0.33)
+- 2 tbsp brown-sugar | 2 Tbsp brown sugar ($0.08)
+- 2 tbsp rice-vinegar | 2 Tbsp rice vinegar ($0.22)
+- 1 tbsp ginger | 1 Tbsp grated fresh ginger ($0.10)
+- 2 clove garlic | 2 cloves garlic, minced ($0.16)
+- 2 tbsp sesame-seeds | 2 Tbsp sesame seeds ($0.15)
+- 1 tbsp cornstarch | 1 Tbsp cornstarch ($0.04)
+- 396.9 g tofu | 14 oz block extra-firm tofu ($1.99)
+- 1 pinch salt | Pinch of salt ($0.02)
+- 2 tbsp cornstarch | 2 Tbsp cornstarch ($0.08)
+- 2 tbsp vegetable-oil | 2 Tbsp neutral oil (vegetable, canola, peanut) ($0.04)
+- 226.8 g broccoli | 1/2 lb frozen broccoli florets ($1.00)
+- 3.5 each scallions | 3-4 green onions, sliced ($0.23)
+- 4 cup cooked-rice | 4 cups cooked rice ($0.88)
+> Place a few folded paper towels or a clean, lint-free dish cloth on a large plate. Remove the tofu from the package and place it on the towels. Place more towels on top, cover with a second plate, and then weigh the top plate down with a few canned goods or a pot filled with water. Press the tofu for at least 30 minutes to extract excess water (refrigerate if pressing for longer).
+> While the tofu is pressing, prepare the sauce so that the flavors have time to blend. In a small bowl combine the soy sauce, water, sesame oil, brown sugar, rice vinegar, grated ginger, minced garlic, sesame seeds, and cornstarch. Stir until the brown sugar and cornstarch are dissolved, then set the sauce aside.
+> Cut the pressed tofu into 1-inch cubes, then season with a pinch of salt. Sprinkle 1 Tbsp cornstarch over the cubes, then toss to coat. Repeat with the second tablespoon of cornstarch, or until the tofu cubes have a nice even coating of cornstarch.
+> Heat a large skillet over medium flame. Once hot, add 2 Tbsp oil and tilt the skillet until the bottom is coated in a thick layer of oil. Add the dusted tofu cubes and let cook until golden brown on the bottom. Use a spatula to turn the cubes to an uncooked side, and cook until golden brown again. Continue this process until brown and crispy on all sides, then remove the crispy tofu to a clean plate.
+> Add the frozen broccoli to the hot skillet and briefly stir fry until slightly browned on the edges. Don't worry if it's not thawed through yet, it will warm through after adding the sauce. Lower the heat to medium-low.
+> Give the bowl of sauce a good stir, then pour it into the skillet with the broccoli. Stir and cook until the sauce begins to bubble and thicken (this should happen very quickly). Once thickened, turn off the heat and stir in the cooked tofu cubes.
+> Serve the tofu and broccoli over a bed of cooked rice, topped with sliced green onions.
+
+## budgetbytes-one-pot-veggie-pasta | One Pot Veggie Pasta | 4 | 30 | dinner | | Rated 4.9 from 29 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/one-pot-veggie-pasta/
+rating: 4.94 | 29
+- 2 each garlic | 2 garlic cloves ($0.16)
+- 1 each onions | 1 yellow onion ($0.70)
+- 2 each carrots | 2 carrots ($0.20)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.44)
+- 226.8 g white-mushrooms | 8 oz. mushrooms ($1.94)
+- 1 each zucchini | 1 zucchini ($0.88)
+- 1 each bell-pepper | 1 red bell pepper ($1.50)
+- 226.8 g pasta | ½ lb. rotini (not cooked, $0.59*)
+- 0.5 tsp dried-basil | ½ tsp dried basil ($0.05**)
+- 0.5 tsp oregano | ½ tsp dried oregano ($0.05**)
+- 2 cup veg-stock | 2 cups vegetable broth ($0.26)
+- 680.4 g marinara | 24 oz. pasta sauce ($1.68)
+- 113.4 g mozzarella | 4 oz. mozzarella cheese (shredded, (optional) $0.98)
+> Mince the garlic, dice the onion, and slice the carrots. Add the garlic, onion, and carrots to a large pot with the olive oil. Sauté over medium heat until the onions are soft and translucent.
+> While the vegetables are sautéing, slice the mushrooms. Once sliced, add them to the pot with the other vegetables and continue sautéing.
+> While the rest of the vegetables are sautéing, dice the zucchini and bell pepper.
+> Once the bell pepper and zucchini are diced, add them to the pot along with the rotini, basil, oregano, and vegetable broth. Stir to combine. It's okay if the broth doesn't fully submerge the pasta.
+> Place a lid on the pot, turn the heat up to medium-high, and allow the broth to come up to a boil.
+> Once the broth reaches a full boil, give the pasta a quick stir, replace the lid, then turn the heat down to medium-low. Let the pasta simmer over medium-low, stirring occasionally and always replacing the lid, for about 10 minutes, or until the pasta is tender.
+> Once the pasta is tender, add the pasta sauce to the pot and stir to combine. Top with the shredded cheese then place the lid back on the pot. Let the pasta heat for a few minutes, or just until the cheese is melted. Serve hot!
+
+## budgetbytes-spiced-lentils-with-carrots | Spiced Lentils with Carrots | 4 | 50 | dinner | | Rated 4.8 from 109 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/spiced-lentils-with-carrots/
+rating: 4.84 | 109
+- 1 each onions | 1 yellow onion ($0.70)
+- 4 clove garlic | 4 cloves garlic ($0.16)
+- 1 tsp ginger | 1 tsp fresh grated ginger ($0.10)
+- 4 each carrots | 4 carrots (about 2 cups chopped) ($0.56)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.44)
+- 1 tsp cumin | 1 tsp ground cumin ($0.10)
+- 0.5 tsp cinnamon | 1/2 tsp cinnamon ($0.05)
+- 0.5 tsp allspice | 1/2 tsp allspice ($0.05)
+- 0.25 tsp chili-flakes | 1/4 tsp crushed red pepper ($0.02)
+- 1 cup lentils | 1 cup brown lentils* ($0.67)
+- 3 tbsp tomato-paste | 3 Tbsp tomato paste ($0.15)
+- 0.25 cup dried-apricots | 1/4 cup chopped dried apricots or raisins** ($0.75)
+- 3 cup veg-stock | 3 cups vegetable broth ($0.39)
+- 1 tbsp parsley | 1 Tbsp chopped parsley (optional) ($0.10)
+> Dice the onion, mince the garlic, grate the ginger, and peel and dice the carrots.
+> Add the onion, garlic, ginger, and olive oil to a deep skillet. Sauté over medium heat until the onions are soft and translucent (about five minutes).
+> Add the diced carrots, cumin, cinnamon, allspice, and crushed red pepper to the skillet. Continue to sauté for about two minutes more.
+> Next, add the uncooked lentils, tomato paste, raisins or chopped apricots, and broth to the skillet. Stir until the tomato paste has dissolved into the broth. Place a lid on the skillet and turn the heat up to high.
+> Allow the broth to come to a full boil. Once boiling, turn the heat down to medium-low and let the lentils simmer in the broth with the lid on for 30 minutes, stirring only occasionally.
+> After 30 minutes the lentils and carrots should be very tender. Give the lentils a taste and add salt or pepper if needed (this will depend on the salt content of your broth, I did not add any).
+> Serve the spiced lentils with crusty bread for dipping, or over a bed of polenta or mashed potatoes. Top with chopped fresh parsley if desired.
+
+## budgetbytes-slow-cooker-vegetarian-lentil-chili | Slow Cooker Vegetarian Lentil Chili | 6 | 250 | lunch | | Rated 4.9 from 116 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/slow-cooker-vegetarian-lentil-chili/
+rating: 4.86 | 116
+- 1 each onions | 1 yellow onion ($0.33)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 1 can canned-tomatoes | 1 15oz. can petite diced tomatoes (with juices) ($0.48)
+- 15 g tomato-paste | 1 6oz. can tomato paste ($0.48)
+- 1 can black-beans | 1 15oz. can black beans, drained ($0.59)
+- 100 g kidney-beans | 1 15oz. can kidney beans, drained ($0.59)
+- 1 cup lentils | 1 cup brown lentils, uncooked ($0.70)
+- 1 tbsp chili-powder | 1 Tbsp chili powder ($0.30)
+- 1 tsp paprika | 1 tsp smoked paprika ($0.10)
+- 1 tsp cumin | 1 tsp ground cumin ($0.10)
+- 0.5 tsp onion-powder | 1/2 tsp onion powder ($0.05)
+- 0.25 tsp garlic-powder | 1/4 tsp garlic powder ($0.03)
+- 0.25 tsp cayenne | 1/4 tsp cayenne pepper ($0.03)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 0.25 tsp black-pepper | freshly cracked black pepper ($0.03)
+- 2 tbsp coconut-oil | 2 Tbsp coconut oil* ($0.13)
+- 4 cup veg-stock | 4 cups vegetable broth ($0.52)
+> Dice the onion and mince the garlic. Add the onion and garlic to the slow cooker along with all the other ingredients and stir to combine.
+> Place a lid on the slow cooker and cook on high for four hours (or low for 8 hours). After cooking, the lentils should be tender. Taste the chili and add salt to taste, if needed (this will depend on the salt content of your broth).
+> Serve the chili hot, with your favorite toppings.
+
+## budgetbytes-maple-dijon-chicken-thighs | Maple Dijon Chicken Thighs | 6 | 60 | dinner | | Rated 4.8 from 107 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/maple-dijon-chicken/
+rating: 4.76 | 107
+- 0.25 cup dijon | 1/4 cup Dijon mustard ($0.36)
+- 2 tbsp maple-syrup | 2 Tbsp real maple syrup ($0.60)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.13)
+- 2 tsp soy-sauce | 2 tsp soy sauce ($0.04)
+- 1 clove garlic | 1 clove garlic ($0.08)
+- 0.5 tbsp dried-rosemary | 1/2 Tbsp dried rosemary or fresh ($0.30)
+- 6 each chicken-thigh | 6 boneless skinless chicken thighs (about 2.3 lbs.) ($5.19)
+> Preheat the oven to 375ºF. In a small bowl, stir together the Dijon mustard, maple syrup, olive oil, and soy sauce. Mince the garlic and chop the rosemary. Stir both into the marinade.
+> Arrange the chicken thighs in the dish so that they are close, but not overlapping. Pour the marinade on top and then spread it around until the thighs are completely covered.
+> Bake the chicken thighs in the preheated oven for 45-50 minutes, or until they are cooked through and the liquid around the thighs is simmering. Spoon some of the liquid over the thighs, return them to the oven, then switch the oven's setting from bake to broil. Broil for about 5 minutes, or until the top of the chicken is golden brown. Watch the chicken closely as it broils, as broilers can vary.
+
+## budgetbytes-easy-baked-ziti | Easy Baked Ziti | 8 | 65 | dinner | | Rated 4.9 from 70 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/classic-baked-ziti/
+rating: 4.88 | 70
+- 453.6 g italian-sausage | 1 lb. ground Italian sausage (sweet, mild, or hot, $4.99*)
+- 1 each onions | 1 yellow onion ($0.27)
+- 85.05 g tomato-paste | 3 oz. tomato paste ($0.50)
+- 793.8 g tomato-sauce | 28 oz. can crushed tomatoes ($1.89)
+- 1 tbsp spice-blend | 1 Tbsp Italian seasoning blend ($0.30)
+- 0.5 cup water | ½ cup water ($0.00)
+- 453.6 g pasta | 1 lb. ziti (uncooked, $1.67**)
+- 0.5 tbsp salt | ½ Tbsp salt (for pasta water, $0.05)
+- 425.25 g ricotta | 15 oz. ricotta ($3.39***)
+- 1 cup mozzarella | 1 cup Italian cheese blend ($1.24****)
+- 0.25 tsp black-pepper | ¼ tsp black pepper (freshly cracked, $0.05)
+- 2 cup mozzarella | 2 cups mozzarella cheese (shredded, $2.29)
+- 2 each garlic | 2 garlic cloves (optional) (minced, see notes)
+- 1 g parsley | 1 handful chopped parsley (optional, for garnish)
+> Brown the sausage in a large skillet or pot over medium heat, until it's brown and crispy on the edges (pork sausage contains a lot of fat, so I didn't add any extra to the skillet).
+> While the sausage is browning, finely dice the onion. Add the onion to the skillet once the sausage has browned, and continue to sauté over medium heat until the onion is soft and translucent.
+> Add the tomato paste, crushed tomatoes, Italian seasoning, and ½ cup (120ml) water to the skillet with the sausage and stir to combine. Place a lid on the skillet and allow it to come up to a simmer. Once simmering, turn the heat down and allow it to continue to simmer while you cook the ziti. Stir the sauce occasionally as it simmers.
+> After getting the sauce started, begin the ziti. Bring a large pot of water with ½ Tbsp salt to a boil over high heat. Once boiling, add the ziti, and let it continue to boil until al dente (about 7-8 minutes). Drain the pasta in a colander. Shake the colander a bit to shake excess water out of the pasta.
+> While the pasta and sauce are cooking, prepare the cheese filling. Add the ricotta, Italian cheese blend, and some freshly cracked black pepper (about 10 cranks of a pepper mill) to a bowl and stir to combine. Begin to preheat the oven to 350ºF / 180℃ / 160℃ fan or Gas Mark 4.
+> After draining the ziti, return it to the pot and add 1 cup (250ml) of the red sauce. Stir to coat the cooked pasta in sauce.
+> Pour half of the ziti to a 9x13" baking dish. Add half of the ricotta mixture on top of the pasta in small dollops. Finally, spoon half of the red sauce and sausage over the pasta and ricotta. It's okay if the ingredients don't cover in a solid layer. Repeat these layers with the second half of the pasta, ricotta mixture, and sauce. Finally, top with 2 cups (200g) shredded mozzarella.
+> Cover the baking dish with foil, making sure it's slightly tented so that it doesn't touch or stick to the melted cheese. Transfer the covered casserole to the oven and bake for 20 minutes.
+> After baking for 20 minutes, remove the foil, and turn the oven on to broil (grill) - keep the casserole on the middle rack, about 10-12 inches from the broiler. Broil (grill) for 5 minutes, or just until the cheese is slightly browned. Keep a close eye on the baked ziti as it broils (grills), because broilers can vary in intensity. Rest for 5-10 minutes, then top with chopped parsley, if desired, and serve.
+
+## budgetbytes-cilantro-lime-rice | Cilantro Lime Rice | 6 | 30 | side | | Rated 4.8 from 27 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/cilantro-lime-rice/
+rating: 4.75 | 27
+- 2 cup rice | 2 cups long grain white rice (uncooked) ($0.52)
+- 3 cup stock | 3 cups chicken broth ($0.32)
+- 75 g cilantro | 1/2 bunch fresh cilantro ($0.75)
+- 1 each lime | 1 lime ($0.59)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.32)
+> Rinse the rice in cool water then let it drain well. Add the rice and chicken broth to a sauce pot, place a lid on top, and bring it to a full boil over high heat without removing the lid or stirring.
+> Once it reaches a full boil, turn the heat down to low, or just above low, and let the rice simmer for 15 minutes (no stirring or removing the lid). After 15 minutes, turn off the heat and let the pot rest for an additional five minutes.
+> While the rice is cooking, zest and juice the lime, and finely chop the cilantro. Add 3 tablespoons of the lime juice, ½ teaspoon of the lime zest, and 1 cup of finely chopped cilantro to a bowl with the olive oil and stir to combine.
+> Once the rice has rested off of the heat for five minutes, remove the lid and fluff with a fork. Drizzle the cilantro lime mixture over the rice, then gently fold to combine. Make sure not to stir the rice vigorously, or that can cause it to become mushy and sticky.
+> Taste the rice and adjust the lime or salt to your liking, then serve with your favorite meal.
+
+## budgetbytes-kale-and-white-bean-power-bowls | Kale and White Bean Power Bowls | 4 | 55 | lunch | | Rated 5.0 from 25 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/kale-and-white-bean-power-bowls/
+rating: 5.0 | 25
+- 1 cup brown-rice | 1 cup long grain brown rice ($0.40)
+- 0.25 cup olive-oil | 1/4 cup olive oil ($0.52)
+- 3 tbsp red-wine-vinegar | 3 Tbsp red wine vinegar ($0.30)
+- 0.5 tbsp dijon | 1/2 Tbsp Dijon mustard ($0.05)
+- 0.5 tbsp spice-blend | 1/2 Tbsp Italian seasoning ($0.15)
+- 0.25 tsp garlic-powder | 1/4 tsp garlic powder ($0.02)
+- 0.25 tsp salt | 1/4 tsp salt ($0.02)
+- 0.25 tsp black-pepper | 1/4 tsp freshly cracked black pepper ($0.02)
+- 226.8 g kale | 1/2 lb. chopped fresh kale (6 cups) ($1.15)
+- 0.5 tbsp vegetable-oil | 1/2 Tbsp cooking oil ($0.02)
+- 1 clove garlic | 1 clove garlic, minced ($0.08)
+- 0.125 tsp salt | 1/8 tsp salt ($0.02)
+- 1 can white-beans | 1 15oz. can cannellini beans ($0.07)
+- 0.25 cup sun-dried-tomatoes | 1/4 cup sun dried tomatoes ($0.83)
+- 0.25 cup walnuts | 1/4 cup chopped walnuts ($0.30)
+- 56.7 g feta | 2 oz. feta ($1.14)
+> Begin cooking the rice first. The remaining bowl ingredients can be prepared while the rice is cooking. Add the rice and 2 cups water to a saucepot. Place a lid on top and bring the water up to a full boil. Once boiling, turn the heat down to low and let the rice simmer for 40 minutes. After 40 minutes, turn the heat off and let the rice sit with the lid in place for an additional 5 minutes. Fluff just before serving.
+> While the rice is cooking, make the vinaigrette so the flavors have a little time to blend. In a jar or bowl, combine the olive oil, red wine vinegar, Dijon, Italian seasoning, garlic powder, salt, and pepper. Whisk to combine, or close the jar and shake until combined. Set the dressing aside.
+> Add the cooking oil and minced garlic to a large pot or skillet. Sauté the garlic over medium heat for about one minute. Add the chopped kale and salt. Sauté for a few more minutes, or just until the kale is wilted. Set the kale aside.
+> Finally, prepare the rest of the toppings. Rinse and drain the white beans. Chop the sun dried tomatoes and walnuts. Crumble the feta.
+> When the rice has finished cooking, it's time to assemble the bowls. Add about ¾ cup rice to each bowl or container, followed by ½ cup sautéed kale, ⅓ cup beans, and a tablespoon each of sun dried tomatoes and walnuts. Sprinkle a little feta over each bowl. Divide the vinaigrette between four small containers. Refrigerate until ready to eat.
+> Reheat the bowls using a microwave just before serving, then drizzle with vinaigrette, stir, and enjoy!
+
+## budgetbytes-honey-mustard-sauce | Honey Mustard Sauce | 6 | 5 | side | | Rated 4.8 from 75 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/honey-mustard-sauce/
+rating: 4.84 | 75
+- 0.5 cup mayonnaise | ½ cup mayonnaise (113g, $0.80)
+- 1 tbsp dijon | 1 Tbsp Dijon mustard (15g, $0.06)
+- 1 tbsp yellow-mustard | 1 Tbsp yellow mustard (15g, $0.06)
+- 3 tbsp honey | 3 Tbsp honey (63g, $0.56)
+- 1 tsp apple-cider-vinegar | 1 tsp apple cider vinegar (5g, $0.02)
+- 0.125 tsp garlic-powder | ⅛ tsp garlic powder (0.25g, $0.02)
+- 0.125 tsp paprika | ⅛ tsp paprika (0.3g, $0.02)
+- 0.125 tsp salt | ⅛ tsp salt (0.75g, $0.02)
+- 0.25 tsp black-pepper | black pepper (freshly cracked (about 5 cranks of a pepper mill) $0.02)
+> Combine all the ingredients in a bowl and stir until smooth. Use immediately or refrigerate until ready to use.
+
+## budgetbytes-mexican-red-lentil-stew | Mexican Red Lentil Stew | 7 | 50 | lunch | | Rated 4.8 from 102 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/mexican-lentil-stew/
+rating: 4.85 | 102
+- 2 cup red-lentils | 2 cups dry red lentils ($3.46*)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.16)
+- 1 each onions | 1 medium onion ($0.37)
+- 3.5 each celery | 3-4 stalks celery ($0.79)
+- 4 clove garlic | 4 cloves garlic ($0.32)
+- 2 can canned-tomatoes | 2 14.5 oz cans fire roasted diced tomatoes ($2.38)
+- 0.5 tbsp chili-powder | 1/2 Tbsp chili powder ($0.15)
+- 1 tsp cumin | 1 tsp cumin ($0.10)
+- 0.5 tsp turmeric | 1/2 tsp turmeric ($0.05)
+- 4 cup veg-stock | 4 cups vegetable broth ($0.52**)
+- 12.5 pinch hot-sauce | 10-15 dashes hot sauce ($0.15)
+- 1 each lime | 1 medium lime ($0.39)
+- 75 g cilantro | 1/2 bunch cilantro ($0.50)
+> Add the dry lentils to a medium pot. Cover with water, swish to rinse, then drain off as much water as possible. Repeat this process until the water remains mostly clear. After draining off the last rinse, add four cups of water, place a lid on top, and bring the lentils to a boil over high heat. Once it reaches a boil, turn off the heat and let sit with a lid on for about 20 minutes.
+> While the lentils are cooking, begin the rest of the stew. Dice the onion and mince the garlic. Sauté both in a large pot with olive oil over medium-low heat until soft and transparent.
+> While the onions and garlic cook, rinse and dice the celery. Add the diced celery to the pot and continue to sauté for a few minutes more, or just until the celery begins to soften.
+> Add the diced tomatoes (with juices), chili powder, cumin, turmeric, and hot sauce to the pot. Stir to combine.
+> The lentils should be finished cooking at this point. Drain off as much of the cooking water as possible, then add the lentils to the pot along with the vegetable broth. Stir to combine, then allow the soup to simmer over medium-low heat for about 15 minutes. The lentils will soften and break down further as they simmer, helping to thicken the stew.
+> Pull the cilantro leaves from the stems, give them a rough chop, then stir them into the stew. Squeeze the juice of the lime into the broth and stir to combine. Taste the stew and adjust the salt or hot sauce if desired.
+
+## budgetbytes-soy-glazed-eggplant | Soy Glazed Eggplant | 4 | 20 | side | | Rated 4.9 from 51 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/soy-glazed-eggplant/
+rating: 4.89 | 51
+- 1 each eggplant | 1 eggplant (5-6 cups cubed) ($1.29)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.24)
+- 0.25 cup soy-sauce | 1/4 cup soy sauce ($0.48)
+- 0.25 cup brown-sugar | 1/4 cup brown sugar ($0.16)
+- 2 clove garlic | 2 cloves garlic, minced ($0.16)
+- 1 tbsp ginger | 1 Tbsp grated fresh ginger ($0.30)
+- 0.25 cup peanuts | 1/4 cup chopped peanuts ($0.12)
+- 2 each scallions | 2 green onions, sliced ($0.23)
+- 4 cup cooked-rice | 4 cups cooked rice ($0.60)
+- 2 tbsp mayonnaise | 2 Tbsp mayonnaise* ($0.17)
+- 1 tbsp hot-sauce | 1 Tbsp sriracha* ($0.11)
+> Cut the eggplant into 3/4-inch cubes. The easiest way to do this is to first slice the eggplant into 3/4-inch slices, then lay each slice flat and slice into 3/4-inch squares.
+> Add the olive oil to a large skillet at heat over medium. Once hot, swirl the oil to coat the surface of the skillet, then add the eggplant cubes. Cook the eggplant cubes, stirring occasionally, until they are softened (about ten minutes). If the eggplant begins to stick, add a couple tablespoons of water to the skillet to help loosen the eggplant.
+> While the eggplant is cooking, prepare the soy ginger glaze. Stir together the soy sauce, brown sugar, minced garlic, and ginger in a bowl.
+> Once the eggplant is soft, pour in the soy ginger glaze, making sure to scrape out all the sugar that may have settled to the bottom of the bowl. Continue to stir and cook the eggplant in the skillet, dissolving any browned bits off the bottom, for about 5 more minutes.
+> Top the eggplant with chopped peanuts and sliced green onion before serving. Serve over warm rice with a drizzle of sriracha mayo, if desired.
+
+## budgetbytes-one-pot-creamy-mushroom-pasta | One Pot Creamy Mushroom Pasta | 4 | 30 | dinner | | Rated 4.8 from 65 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/one-pot-creamy-mushroom-pasta/
+rating: 4.85 | 65
+- 4 clove garlic | 4 cloves garlic ($0.16)
+- 226.8 g mushrooms-cremini | 8 oz. baby bella mushrooms ($2.37)
+- 2 tbsp butter | 2 Tbsp butter ($0.20)
+- 0.125 tsp salt | 1/8 tsp salt ($0.01)
+- 0.125 tsp black-pepper | 1/8 tsp freshly cracked pepper ($0.02)
+- 226.8 g pasta | 8 oz. fettuccine* ($0.59)
+- 2.5 cup veg-stock | 2.5 cups vegetable broth ($0.20)
+- 0.333 cup heavy-cream | 1/3 cup heavy cream** ($0.98)
+- 0.25 cup parmesan | 1/4 cup grated Parmesan ($0.44)
+> Mince the garlic and slice the mushrooms.
+> Add the butter and garlic to a deep skillet and sauté over medium heat for one minute. Add the sliced mushrooms, salt, and pepper, and continue to sauté until the mushrooms have softened, all of their moisture has evaporated from the skillet, and the edges are beginning to brown.
+> Add the fettuccine to the skillet along with the vegetable broth and stir to combine. It's okay if the broth doesn't fully submerge the pasta.
+> Place a lid on the skillet, turn the heat up to medium-high, and allow the broth to come up to a boil. When it reaches a boil, give the pasta a quick stir, replace the lid, then turn the heat down to medium-low.
+> Continue to let the pasta simmer in the broth for about 10 minutes, stirring occasionally (always replacing the lid), or until the pasta is tender. There should be a little saucy liquid left in the bottom of the skillet.
+> Add the heavy cream to the skillet and stir to combine. Turn the heat off then add the Parmesan and continue to stir the pasta until the Parmesan is melted. Give the pasta a taste and add salt or pepper if needed. Serve immediately.
+
+## budgetbytes-chipotle-pumpkin-pasta | Chipotle Pumpkin Pasta | 4 | 30 | lunch | | Rated 4.9 from 34 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/chipotle-pumpkin-pasta/
+rating: 4.89 | 34
+- 1 each onions | 1 yellow onion ($0.32)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.16)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 0.5 tsp chili-powder | 1/2 tsp chipotle powder ($0.05)
+- 120 g pumpkin | 1 15oz. can pumpkin purée ($1.00)
+- 1.5 cup stock | 1.5 cups chicken broth* ($0.20)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 0.25 tsp black-pepper | freshly cracked pepper ($0.03)
+- 226.8 g pasta | 8 oz. pasta ($0.75)
+- 0.25 cup heavy-cream | 1/4 cup heavy cream ($0.21)
+- 0.25 cup parmesan | 1/4 cup grated Parmesan ($0.44)
+> Dice the onion and mince the garlic. Sauté both in a skillet with the olive oil over medium heat, until the onion is soft and transparent (about 3-5 minutes).
+> Add the chipotle powder to the onion and sauté for about one minute more. Finally, add the pumpkin purée, chicken broth, salt, and pepper to the skillet and stir until the ingredients are combined and smooth.
+> Turn the heat down to medium-low and allow the sauce to simmer for 15 minutes. During that time, cook the pasta according to the package directions, then drain in a colander.
+> Once the sauce has simmered for 15 minutes, turn the heat down to low and stir in the heavy cream. Add the cooked and drained pasta to the skillet, stir to combine with the sauce, and let it heat in the sauce over low for 2-3 minutes.
+> Finally, stir in the grated Parmesan, top with a little cracked pepper, and serve.
+
+## budgetbytes-creamy-white-bean-and-spinach-quesadillas | Creamy White Bean and Spinach Quesadillas | 4 | 20 | appetizer | | Rated 4.9 from 122 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/creamy-white-bean-and-spinach-quesadillas/
+rating: 4.93 | 122
+- 1 can white-beans | 1 15oz. can cannellini beans ($0.69)
+- 0.75 tsp chili-powder | 3/4 tsp chili powder ($0.05)
+- 0.25 tsp cumin | 1/4 tsp ground cumin ($0.03)
+- 0.125 tsp garlic-powder | 1/8 tsp garlic powder ($0.02)
+- 0.125 tsp salt | 1/8 tsp salt ($0.02)
+- 2 cup spinach | 2 cups fresh spinach ($0.87)
+- 113.4 g monterey-jack | 4 oz. pepper jack cheese, shredded ($1.00)
+- 0.5 cup sour-cream | 1/2 cup sour cream ($0.35)
+- 4 each flour-tortillas | 4 8-inch flour tortillas ($0.96)
+> Rinse and drain the cannellini beans well. Once well drained, transfer them to a bowl and add the chili powder, cumin, garlic powder, and salt. Stir to combine the beans with the spices.
+> Roughly chop the spinach into smaller pieces. Add the spinach, cheese, and sour cream to the bowl with the beans, then stir to combine.
+> Divide the spinach and bean mixture between the four tortillas, then fold them in half to close.
+> Cook the quesadillas, one or two at a time, in a skillet* over medium heat until the tortillas are brown and crispy and the filling is melted and gooey (3-5 minutes each side).
+> Cut the quesadillas in half, then serve.
+
+## budgetbytes-creamy-chicken-and-gnocchi | Creamy Chicken and Gnocchi | 4 | 25 | lunch | | Rated 4.8 from 78 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/creamy-chicken-and-gnocchi/
+rating: 4.76 | 78
+- 567 g chicken-thigh | 1.25 lbs chicken thighs (4 to 5 thighs)* ($4.23)
+- 1 tbsp spice-blend | 1 Tbsp Italian Seasoning ($0.30)
+- 0.5 tsp paprika | 1/2 tsp smoked paprika ($0.05)
+- 0.5 tsp salt | 1/2 tsp salt ($0.04)
+- 0.25 tsp black-pepper | 1/4 tsp pepper ($0.02)
+- 2 tbsp vegetable-oil | 2 Tbsp cooking oil ($0.08)
+- 1 each onions | 1 medium yellow onion, diced ($0.32)
+- 2 each garlic | 2 garlic cloves ($0.11)
+- 2 tbsp butter | 2 Tbsp salted butter, divided ($0.30)
+- 453.6 g filled-pasta | 1 lb potato gnocchi (dry)** ($1.13)
+- 2 cup spinach | 2 cups fresh spinach ($0.60)
+- 1 cup veg-stock | 1 cup vegetable broth ($0.08)
+- 0.5 cup heavy-cream | 1/2 cup heavy cream*** ($0.71)
+- 0.25 cup parmesan | 1/4 cup Parmesan**** ($0.44)
+> Dice the chicken thighs into 2-inch pieces. Add the chicken to a bowl and top it with Italian seasoning, smoked paprika, salt, and pepper. Mix until combined.
+> Place a large, deep skillet over medium heat and add the cooking oil. Once it's shimmering, add the chicken and cook undisturbed until well browned, about 3 minutes. Stir and brown on the other side, about 3 more minutes. Remove the chicken from the pan when it's cooked through and leave the fat in the pan.
+> Add the onion and garlic to the skillet. Saute until the onions have softened and the garlic is fragrant, about 2 minutes
+> Add the gnocchi and 1 tablespoon salted butter to the skillet and brown for 2 minutes.
+> Add the spinach and the broth to the skillet. Cover the pan. Cook for 1 to 2 minutes until the spinach has wilted and the gnocchi has hydrated.
+> Add the heavy cream and the remaining 1 tablespoon of salted butter to the skillet. Stir until the butter has melted and the cream is steaming hot but not boiling.
+> Take the skillet off the heat. Add the parmesan to the pan and stir until it melts, creating a velvety sauce.
+> Finally, return the cooked diced chicken to the skillet. Mix gently into the gnocchi and cream sauce. If desired, garnish with parsley.
+
+## budgetbytes-creamy-lentil-vegetable-soup | Creamy Lentil Vegetable Soup | 4 | 55 | lunch | | Rated 4.8 from 34 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/creamy-lentil-vegetable-soup/
+rating: 4.8 | 34
+- 453.6 g white-mushrooms | 16 oz. mushrooms ($3.98)
+- 2 tbsp vegetable-oil | 2 Tbsp cooking oil ($0.08)
+- 3 each carrots | 3 carrots ($0.57)
+- 3 each celery | 3 ribs celery ($0.55)
+- 1 each onions | 1 yellow onion ($0.37)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 0.5 tsp dried-thyme | 1/2 tsp dried thyme ($0.05)
+- 0.5 tsp sage | 1/2 tsp rubbed sage ($0.05)
+- 0.5 tsp dried-rosemary | 1/2 tsp dried rosemary ($0.05)
+- 1 cup lentils | 1 cup brown lentils ($0.61)
+- 3 cup veg-stock | 3 cups vegetable broth ($0.39)
+- 1 can coconut-milk | 1 13.5oz. can full-fat coconut milk ($2.29)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 0.25 tsp black-pepper | 1/4 tsp pepper ($0.02)
+> Rinse the mushrooms to remove any dirt or debris, then slice them into thick slices.
+> Add the mushrooms to a large soup pot or Dutch oven along with the cooking oil and a pinch of salt and pepper. Sauté the mushrooms over medium heat until the mushrooms have released all of their water and it has evaporated out of the pot.
+> Meanwhile, dice the carrots, celery, and onion, and mince the garlic. Add the carrot, celery, onion, and garlic to the soup pot along with the thyme, sage, and rosemary. Continue to sauté the vegetables until the onions are soft and translucent.
+> Add the lentils and vegetable broth to the pot. Stir to combine, then place a lid on the pot and turn the heat up to high. Allow the soup to come to a boil, then reduce the heat to medium-low and let it simmer for about 20 minutes, or until the lentils are tender.
+> Once the lentils are tender, add the coconut milk, stir to combine, and let it simmer for another five minutes.
+> Finally, taste the soup and add salt and pepper to taste. We used about ½ tsp salt and ¼ tsp pepper. Enjoy the soup hot with bread for dipping!
+
+## budgetbytes-lemon-blueberry-scones | Lemon Blueberry Scones | 8 | 30 | breakfast | | Rated 4.9 from 35 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/lemon-blueberry-scones/
+rating: 4.92 | 35
+- 1 each lemon | 1 lemon ($0.60)
+- 2 cup flour | 2 cups all-purpose flour ($0.19)
+- 2 tbsp sugar | 2 Tbsp granulated sugar ($0.02)
+- 2 tsp baking-powder | 2 tsp baking powder ($0.05)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 6 tbsp butter | 6 Tbsp cold butter (see notes, $0.66)
+- 0.5 cup blueberries | 1/2 cup blueberries (frozen or fresh, $0.89)
+- 0.25 cup milk | ¼ cup milk ($0.10)
+- 2 each eggs | 2 large eggs ($0.47)
+- 1 cup powdered-sugar | 1 cup powdered sugar ($0.07)
+> Preheat the oven to 425ºF. Zest and juice the lemon. You'll need about 1 tsp lemon zest for the dough and 2 Tbsp lemon juice for the glaze.
+> Combine the flour, baking powder, sugar, salt, and lemon zest in a large bowl. Stir until they are very well combined.
+> Grate the butter into the flour mixture and stir until the butter is well incorporated and no large lumps remain.*
+> Add the blueberries to the flour mixture and stir to combine (no need to thaw first, if frozen).
+> Whisk together the milk and eggs, then pour it into the bowl with the flour and bluberries. Stir everything together until it forms a cohesive ball of dough, with no dry flour remaining on the bottom of the bowl. If the dough is too dry to come together into a single ball of dough, add a splash more milk (1 Tbsp or so) until it comes together.
+> Press the dough out into a flat 8-inch diameter circle. Cut the circle into eight wedges. Place the cut scones on a parchment lined baking sheet.
+> Bake the scones in the preheated 425ºF oven for 15-17 minutes, or until they are golden brown. Transfer the baked scones to a wire rack to cool.
+> Allow the scones to cool completely, then combine 1 cup powdered sugar with 2 Tbsp lemon juice until it forms a thick glaze. Drizzle the glaze over the cooled scones, then enjoy!
+
+## budgetbytes-creamed-spinach-baked-eggs | Creamed Spinach Baked Eggs | 4 | 40 | dinner | | Rated 4.7 from 25 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/creamed-spinach-baked-eggs/
+rating: 4.68 | 25
+- 2 tbsp butter | 2 Tbsp butter ($0.27)
+- 2 clove garlic | 2 cloves garlic, minced ($0.16)
+- 2 tbsp flour | 2 Tbsp all-purpose flour ($0.02)
+- 1.5 cup milk | 1.5 cups whole milk ($0.57)
+- 0.25 tsp salt | 1/4 tsp salt ($0.02)
+- 0.125 tsp nutmeg | 1/8 tsp ground nutmeg ($0.02)
+- 0.25 tsp black-pepper | Freshly cracked pepper ($0.03)
+- 0.25 cup parmesan | 1/4 cup grated Parmesan ($0.41)
+- 340.2 g spinach | 3/4 lb frozen chopped spinach* ($1.27)
+- 4 each eggs | 4 large eggs ($1.08)
+- 56.7 g feta | 2 oz feta ($1.12)
+> Preheat the oven to 400ºF. Add the butter and garlic to a skillet and sauté over medium heat for about one minute. Whisk the flour into the melted butter and continue to cook and stir for about two minutes. The butter and flour should form a paste that will foam and bubble as it cooks.
+> Whisk the milk into the butter and flour mixture until there are no lumps. Stir in the salt, nutmeg, and some freshly cracked pepper (about 10 cranks of a pepper mill).
+> Allow the milk to come to a simmer, whisking often, at which point it will thicken to a gravy-like consistency. Whisk in the grated Parmesan until it has melted. Add the frozen chopped spinach (no need to thaw) and continue to stir and cook until it has heated through (about 5 minutes). Taste the creamed spinach and add more salt if needed.
+> Use a large spoon to create four wells in the creamed spinach. Crack one egg into each well. It's okay if the whites run outside of the wells. Sprinkle the crumbled feta over the entire skillet.
+> Bake the spinach and eggs for about 15 minutes in the preheated 400ºF oven, or until the whites are mostly set. Spoon the creamed spinach and an egg into a bowl and serve as is or with toast for dipping.
+
+## budgetbytes-bun-cha | Bún chả | 4 | 105 | lunch | | Rated 4.5 from 27 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/bun-cha/
+rating: 4.52 | 27
+- 453.6 g ground-pork | 1 lb. ground pork ($4.49)
+- 3 clove garlic | 3 cloves garlic, finely chopped ($0.24)
+- 0.25 cup shallots | 1/4 cup chopped shallot ($0.68)
+- 4 tbsp lemongrass | 4 Tbsp minced lemongrass ($0.60)
+- 2 tbsp honey | 2 Tbsp honey ($0.24)
+- 1 tbsp fish-sauce | 1 Tbsp fish sauce ($0.23)
+- 1 tsp salt | 1 tsp salt ($0.05)
+- 0.25 tsp black-pepper | 1/4 tsp pepper ($0.02)
+- 2 tbsp vegetable-oil | 2 Tbsp cooking oil ($0.08)
+- 0.25 cup lime | 1/4 cup lime juice (about 2 limes) ($1.20)
+- 0.75 cup water | 3/4 cup water ($0.00)
+- 3 tbsp fish-sauce | 3 Tbsp fish sauce ($0.68)
+- 1 each chiles | 1 Thai red chili pepper ($0.10)
+- 1 clove garlic | 1 clove garlic, minced ($0.08)
+- 2 tbsp sugar | 2 Tbsp sugar ($0.02)
+- 1 each carrots | 1 carrot, thinly sliced ($0.16)
+- 226.8 g rice-noodles | 8 oz. rice vermicelli noodles ($2.99)
+- 500 g butter-lettuce | 1 head butter lettuce ($1.59)
+- 0.5 g mint | 1 handful fresh mint ($2.19)
+- 1 each carrots | 1 carrot, sliced ($0.16)
+- 0.5 each cucumber | 1/2 cucumber, sliced ($0.50)
+> Chop the garlic and shallots, and mince the lemongrass.
+> In a large mixing bowl, mix together the pork, fish sauce, salt, pepper, honey, lemongrass, shallots, and garlic. Set the mixture aside for 1 to 2 hours in the fridge.
+> Shape the mixture into small meatballs (about 20 meatballs), and then gently flatten them a bit.
+> In a large skillet over medium heat, heat the oil and add the meatballs in a single layer. Cook the meatballs until they are golden and caramelized, around 2 to 3 minutes per side. Set the cooked meatballs aside.
+> Whisk the sauce ingredients together and adjust to your tastes. Optional: heat the water and whisk the sugar in to dissolve before adding the rest of the ingredients.
+> Prepare the vermicelli noodles according to package instructions (usually cook 2-3 minutes in a pot of boiling water).
+> Serve the noodles with the meatballs along with a handful of lettuce, mint, carrots, and cucumbers with the nuoc cham on the side.
+
+## budgetbytes-one-pot-chicken-with-orzo-and-olives | One Pot Chicken with Orzo and Olives | 4 | 45 | dinner | | Rated 4.8 from 40 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/skillet-chicken-with-orzo-and-olives/
+rating: 4.8 | 40
+- 4 each chicken-thigh | 4 chicken thighs (bone-in, skin on) ($5.66)
+- 1 pinch salt | 1 pinch salt and pepper ($0.05)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.12)
+- 4 clove garlic | 4 cloves garlic, minced ($0.24)
+- 1 can canned-tomatoes | 1 15oz. can diced tomatoes* ($0.89)
+- 0.333 cup olives | 1/3 cup pitted kalamata olives ($1.62)
+- 0.5 tsp oregano | 1/2 tsp dried oregano ($0.05)
+- 2 cup stock | 2 cups chicken broth** ($0.26)
+- 1.5 cup pasta | 1.5 cups orzo (uncooked) ($0.89)
+- 37.5 g parsley | 1/4 bunch parsley (optional) ($0.25)
+> Pat the chicken thighs dry with a paper towel, then sprinkle both sides with a pinch of salt and pepper. Heat the olive oil in a large, deep skillet over medium heat. Once the oil is hot and shimmering, add the chicken thighs with the skin side down. Cook the chicken thighs on each side until golden brown (about 5-7 minutes each side), then remove to a clean plate.
+> Pour off the excess fat from the skillet, leaving just enough to sauté the garlic. Turn the heat down to medium-low, add the minced garlic, and sauté for about one minute, or just until the garlic is soft and very fragrant.
+> Add the diced tomatoes (with juices), oregano, olives, and some freshly cracked pepper. Stir the tomatoes, herbs, and olives to combine and allow the juices from the tomatoes to dissolve any browned bits from the bottom of the pan. Roughly chop the kalamata olives, and add them to the skillet.
+> Add the chicken broth and orzo to the skillet, and stir to combine. Nestle the browned chicken thighs down into the skillet, place a lid on the skillet and turn the heat up to medium-high. Allow the skillet to come to a boil, then turn the heat down to low, or the lowest temperature needed to maintain a gentle simmer. Let the skillet simmer for 15 minutes with the lid in place.
+> Turn the heat off and let the skillet rest for 5 minutes. The tomatoes and olives will have risen to the top, so use a fork to gently stir or fluff the orzo, tomatoes, and olives back together. The orzo should be tender and slightly saucy. Pull the parsley leaves from the stems, roughly chop them, and sprinkle over top.
+
+## budgetbytes-sloppy-joes | Sloppy Joes | 5 | 30 | lunch | | Rated 4.7 from 55 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/sloppy-joes/
+rating: 4.68 | 55
+- 1 each onions | 1 yellow onion ($0.32)
+- 120 g green-bell-pepper | 1 green bell pepper ($0.79)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.16)
+- 453.6 g ground-beef | 1 lb. ground beef* ($5.49)
+- 15 g tomato-sauce | 1 15oz. can tomato sauce ($0.79)
+- 3 tbsp tomato-paste | 3 Tbsp tomato paste ($0.21)
+- 2 tbsp apple-cider-vinegar | 2 Tbsp apple cider vinegar ($0.12)
+- 2 tbsp brown-sugar | 2 Tbsp brown sugar ($0.08)
+- 1 tsp dijon | 1 tsp Dijon mustard ($0.06)
+- 1 tsp chili-powder | 1 tsp chili powder ($0.10)
+- 1 tsp worcestershire | 1 tsp Worcestershire sauce ($0.02)
+- 0.75 tsp salt | 3/4 tsp salt ($0.03)
+- 5 slice white-bread | 5 hamburger buns ($1.87)
+> Finely dice the onion and bell pepper, and mince the garlic.
+> Add the olive oil and beef to a skillet and cook over medium heat until the beef is cooked through. Drain off any excess fat.
+> Add the onion, garlic, and bell pepper to the skillet with the beef. Continue to sauté until the onions are soft and translucent.
+> Finally, add the tomato sauce, tomato paste, vinegar, brown sugar Dijon, chili powder, Worcestershire sauce,and salt to the skillet. Stir to combine.
+> Allow the meat and sauce to simmer over medium-low for about 5 minutes.
+> Serve over toasted buns.
+
+## budgetbytes-southwest-lentils-and-rice-skillet | Southwest Lentils and Rice Skillet | 4 | 45 | lunch | | Rated 4.9 from 64 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/southwest-lentils-and-rice-skillet/
+rating: 4.93 | 64
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.11)
+- 120 g red-onion | 1 small red onion ($0.42)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 1.5 tsp cumin | 1.5 tsp cumin ($0.15)
+- 1 tsp chili-powder | 1 tsp chili powder ($0.10)
+- 1 tsp spice-blend | 1 tsp adobo seasoning ($0.10)
+- 0.5 tsp oregano | 1/2 tsp dried oregano ($0.05)
+- 0.5 tsp salt | 1/2 tsp salt ($0.04)
+- 0.25 tsp black-pepper | 1/4 tsp freshly cracked black pepper ($0.02)
+- 0.5 cup lentils | 1/2 cup brown lentils, rinsed ($0.38)
+- 1 can black-beans | 1 15oz. can black beans, drained & rinsed ($0.79)
+- 1 can canned-tomatoes | 1 14.5oz. can fire roasted tomatoes ($1.25)
+- 1 cup sweet-corn | 1 cup frozen corn ($0.60)
+- 2 cup veg-stock | 2 cups vegetable broth ($0.34)
+- 0.75 cup rice | 3/4 cup long grain white rice, rinsed ($0.32)
+- 0.5 cup cheddar | 1/2 cup shredded cheddar cheese ($0.58)
+- 2 each scallions | 2 green onions, sliced ($0.24)
+> Dice the red onion and mince the garlic. Add olive oil and onion to a large deep skillet over medium heat and sauté until onions are translucent, approximately 2-3 minutes. Add minced garlic and sauté an additional 30 seconds or until garlic is fragrant.
+> Add the cumin, chili powder, adobo, oregano, salt, and pepper to the skillet, stir and toast spices for about 30 seconds.
+> Next add in the lentils, black beans, fire roasted tomatoes (with juices), corn, and vegetable broth. Stir everything to combine. Place a lid on the skillet, turn the heat up to medium-high, and allow the mixture to come to a full boil. Once boiling, immediately reduce the heat to medium-low and simmer for 5 minutes. This will allow the lentils to start cooking first before adding the rice.
+> After 5 minutes, remove the lid and add the rice. Stir briefly just to evenly distribute the rice, cover with a lid, bring the skillet back to a boil, then reduce the heat again and simmer for 20 minutes.
+> While the mixture is cooking, grate the cheddar cheese and slice the green onions.
+> After 20 minutes, remove the skillet from the heat and let it rest, with the lid on, for 5 minutes. After it has rested, remove the lid, fluff the rice and gently stir to redistribute the veggies.
+> Top the lentils and rice mixture with shredded cheese and sliced green onions. Serve with more of your favorite toppings and enjoy!
+
+## budgetbytes-sheet-pan-roasted-kielbasa-and-cabbage-dinner | Sheet Pan Roasted Kielbasa and Cabbage Dinner | 4 | 50 | dinner | | Rated 4.7 from 104 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/one-pan-roasted-kielbasa-cabbage-dinner/
+rating: 4.73 | 104
+- 0.25 cup olive-oil | 1/4 cup olive oil ($0.52)
+- 2 tbsp red-wine-vinegar | 2 Tbsp red wine vinegar ($0.20)
+- 1 tbsp dijon | 1 Tbsp stone ground or whole grain mustard* ($0.08)
+- 1 clove garlic | 1 small clove garlic, crushed or minced ($0.08)
+- 0.25 tsp salt | 1/4 tsp salt ($0.02)
+- 0.25 tsp black-pepper | Freshly cracked pepper ($0.03)
+- 226.8 g smoked-sausage | 1/2 lb kielbasa ($1.60)
+- 453.6 g potatoes | 1 lb baby red potatoes ($1.63)
+- 250 g cabbage | 1/2 head cabbage** ($1.02)
+- 2 tbsp olive-oil | 2 Tbsp olive oil, divided ($0.26)
+- 1 pinch salt | Pinch of salt and pepper ($0.05)
+- 1 g parsley | Handful chopped fresh parsley ($0.22)
+> Preheat the oven to 400ºF. In a small bowl whisk together the olive oil, red wine vinegar, mustard, crushed garlic, salt, and freshly cracked pepper for the vinaigrette. Set the vinaigrette aside.
+> Slice the kielbasa into 1/4-inch thick rounds. Wash the potatoes well and slice them into 1/4-inch rounds as well. Place the kielbasa and potatoes on a large baking sheet and drizzle with 1 Tbsp olive oil. Toss the kielbasa and potatoes in the oil until they are well coated and the surface of the baking sheet is also covered in oil. Sprinkle a pinch of salt and pepper over top.
+> Remove any dirty or damaged leaves from the cabbage. Cut the stem off the cabbage, then cut it in half. Reserve one half for a different recipe. Slice the remaining half into 1-inch wide slices. Cut each slice into two pieces. Place the cabbage pieces on the baking sheet with the kielbasa and potatoes, nestling them down so that they are laying flat on the baking sheet.
+> Brush the remaining 1 Tbsp olive oil over the surface of the cabbage pieces and add a final pinch of salt and pepper to each.
+> Roast the kielbasa, potatoes, and cabbage in the preheated oven for 20 minutes. Remove the baking sheet from the oven and carefully flip the kielbasa, potatoes, and cabbage pieces. The cabbage may fall apart a bit as it's flipped, which is okay. Return the baking sheet to the oven and roast for an additional 10-15 minutes, or until the cabbage is tender and the edges are slightly brown and crispy. The kielbasa and potato slices should be well browned.
+> Remove the baking sheet from the oven and top with fresh chopped parsley and a drizzle of the mustard vinaigrette. Serve warm.
+
+## budgetbytes-easy-american-goulash | Easy American Goulash | 6 | 70 | lunch | | Rated 4.8 from 107 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/goulash/
+rating: 4.76 | 107
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.22)
+- 1 each onions | 1 yellow onion ($0.70)
+- 4 clove garlic | 4 cloves garlic ($0.16)
+- 2 each bell-pepper | 2 bell peppers ($1.72)
+- 453.6 g ground-beef | 1 lb ground beef (see notes, $4.98)
+- 0.5 cup red-wine | 1/2 cup red wine (see notes, $0.72)
+- 1 can canned-tomatoes | 1 28oz. can diced tomatoes ($1.63)
+- 15 g tomato-sauce | 1 15oz. can tomato sauce ($1.06)
+- 2 tbsp soy-sauce | 2 Tbsp soy sauce ($0.05)
+- 0.4 g bay-leaves | 2 whole bay leaves (optional, $0.30)
+- 0.5 tsp oregano | 1/2 tsp dried oregano ($0.05)
+- 0.5 tsp dried-basil | 1/2 tsp dried basil ($0.05)
+- 0.25 tsp chili-flakes | 1/4 tsp crushed red pepper ($0.02)
+- 0.5 cup water | 1/2 cup water ($0.00)
+- 2 cup pasta | 2 cups elbow macaroni (about 1/2 lb. see notes, $0.59)
+- 0.25 tsp salt | salt to taste ($0.05)
+> Dice the onion and mince the garlic. Sauté both in a large soup pot with the olive oil over medium heat until the onions are translucent. While the onion and garlic are sautéing, dice the bell peppers, then add them to the pot and continue to sauté for about two minutes more.
+> Add the ground beef to the pot with the vegetables and continue to sauté over medium until the beef is cooked through. Add the red wine to the pot and stir to dissolve any browned bits off the bottom of the pot.
+> Add the diced tomatoes (with juices), tomato sauce, soy sauce, bay leaves, oregano, basil, crushed red pepper, and water to the pot. Stir to combine, place a lid on the pot, and allow it to come up to a boil. Once boiling, turn it down to low, and let the sauce simmer for 30 minutes with the lid on, stirring occasionally.
+> After the sauce has simmered for 30 minutes, add the macaroni and stir to combine. Continue to let the macaroni simmer in the sauce, with the lid on, stirring occasionally, until the pasta is tender (about 10-12 minutes).
+> Once the pasta is tender, taste the goulash and add salt to taste. Remove the bay leaves, then serve.
+
+## budgetbytes-classic-three-bean-salad | Classic Three Bean Salad | 5 | 45 | side | | Rated 4.8 from 26 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/classic-three-bean-salad/
+rating: 4.85 | 26
+- 100 g kidney-beans | 1 15 oz. can kidney beans ($0.94)
+- 1 can white-beans | 1 15 oz. can cannellini beans ($0.94)
+- 1.5 cup green-beans | 1.5 cups frozen green beans (thawed, $0.59*)
+- 0.25 cup red-onion | ¼ cup red onion (finely diced, $0.12)
+- 0.25 cup parsley | ¼ cup fresh parsley (chopped, $0.17)
+- 0.25 cup apple-cider-vinegar | ¼ cup apple cider vinegar ($0.24)
+- 0.25 cup olive-oil | ¼ cup olive oil ($0.64**)
+- 2 tbsp sugar | 2 Tbsp sugar ($0.12***)
+- 1 tsp salt | 1 tsp salt ($0.03)
+- 0.25 tsp black-pepper | ¼ tsp black pepper (freshly cracked, $0.02)
+- 1 tsp dijon | 1 tsp Dijon mustard ($0.03)
+> Rinse and drain the kidney beans and cannellini beans. Place the kidney beans, cannellini beans, and thawed green beans in a bowl.
+> Slice the red onion, then soak the onion in a bowl of ice water for about five minutes before draining and finely dicing. Chop the parsley. Add the onion and parsley to the bowl with the beans.
+> In a separate bowl, whisk together the vinegar, sugar, olive oil, salt, pepper, and Dijon.
+> Pour the dressing over the beans, onion, and parsley, then stir to combine.
+> Transfer the bean salad to the refrigerator and let the beans marinate in the dressing for about 30 minutes before serving. Give the salad a good stir just before serving to redistribute the dressing.
+
+## budgetbytes-navy-bean-soup | Navy Bean Soup | 6 | 145 | lunch | | Rated 4.7 from 25 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/navy-bean-soup/
+rating: 4.72 | 25
+- 453.6 g white-beans | 1 lb. dry navy beans ($1.28)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.44)
+- 1 each onions | 1 yellow onion ($0.58)
+- 1 each carrots | 1 carrot ($0.11)
+- 1 each celery | 1 celery stalk ($0.10)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 150 g pork-ribs | 1 ham hock ($4.39)
+- 0.5 tsp dried-thyme | ½ tsp dried thyme ($0.05)
+- 0.5 tsp oregano | ½ tsp dried oregano ($0.05)
+- 0.5 tsp dried-rosemary | ½ tsp dried rosemary ($0.05)
+- 0.5 tsp paprika | ½ tsp smoked paprika ($0.05)
+- 0.25 tsp black-pepper | ¼ tsp black pepper (freshly cracked, $0.02)
+- 6 cup stock | 6 cups chicken broth ($1.02)
+- 0.25 tsp salt | ¼ tsp salt (to taste, $0.02)
+> Start by soaking the dry navy beans overnight. Place the beans in a bowl, cover them with cold water, and place the bowl in the refrigerator. The next day, drain and rinse the beans.
+> Dice the onion, carrot, and celery stalk. Mince the garlic cloves.
+> Sauté the onion, carrot, celery, and garlic in a large soup pot or Dutch oven with olive oil over medium heat, until the onions are soft and translucent.
+> Add the soaked & drained beans, ham hock, dried thyme, dried oregano, dried rosemary, smoked paprika, black pepper, and chicken broth to the pot. Gently stir to combine all the ingredients.
+> Place a lid on the pot and bring it up to a boil. Once boiling, turn the heat down to medium-low and let the soup simmer, stirring occasionally, until the beans are tender and begin to break down (approximately 1.5 hours). Flip the ham hock over once or twice, while the soup is simmering, so that it gets even exposure to the hot liquid.
+> Once the beans are tender, remove the ham hock and pull the meat from the bone, then add the ham meat back to the soup.
+> Now mash some of the beans against the side of the pot and stir the mashed beans back into the soup. Continue to simmer the soup uncovered for about 30 minutes to reduce some of the liquid and to thicken the soup further.
+> Taste the soup and add salt, if needed. I ended up adding ¼ tsp of salt after tasting. The amount of salt needed will depend highly on the type of broth used. Serve hot with some crusty bread for dipping and enjoy!
+
+## budgetbytes-lentil-and-sausage-stew | Lentil and Sausage Stew | 8 | 75 | lunch | | Rated 4.8 from 86 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/lentil-sausage-stew/
+rating: 4.85 | 86
+- 226.8 g italian-sausage | ½ lb. Italian sausage ($1.93)
+- 1 each onions | 1 yellow onion ($0.70)
+- 3 each carrots | 3 carrots ($0.30)
+- 4 each celery | 4 ribs celery ($0.45)
+- 2 each garlic | 2 garlic cloves ($0.08)
+- 2 cup lentils | 2 cups brown lentils (uncooked, $1.18*)
+- 6 cup stock | 6 cups chicken broth ($0.78**)
+- 0.5 tsp cayenne | ½ tsp cayenne pepper ($0.05)
+- 1 tsp paprika | 1 tsp smoked paprika ($0.10)
+- 1 tsp cumin | 1 tsp ground cumin ($0.10)
+- 1 tsp oregano | 1 tsp dried oregano ($0.10)
+- 283.5 g spinach | 10 oz. frozen spinach ($1.34***)
+> Brown the sausage in a large pot over medium heat, breaking it up into pieces as it cooks.
+> While the sausage is cooking, prepare your vegetables: wash, peel and slice the carrots, slice the celery, dice the onion, and mince the garlic. Once the sausage is cooked, add the vegetables to the pot and continue to sauté until the onions are soft and transparent (about 5 min).
+> Add the lentils to the pot along with the cayenne, cumin, smoked paprika, oregano, and chicken broth.
+> Place a lid on the pot, turn the heat up to medium-high, and allow it to come up to a boil. Once it reaches a boil, reduce the heat to low and let simmer for 30 minutes or until the lentils are tender. Add more water if it gets too dry.
+> Stir in the frozen spinach and cook for about 15 minutes more. Serve with a thick slice of crusty bread!
+
+## budgetbytes-bacon-broccoli-cheddar-crustless-quiche | Bacon Broccoli Cheddar Crustless Quiche | 8 | 75 | breakfast | | Rated 4.5 from 46 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/bacon-broccoli-cheddar-crustless-quiche/
+rating: 4.53 | 46
+- 453.6 g broccoli | 1 lb. frozen broccoli florets ($2.10)
+- 113.4 g bacon | 4 oz. bacon ($1.43)
+- 4 each eggs | 4 large eggs ($1.08)
+- 1 cup milk | 1 cup milk ($0.31)
+- 0.25 cup parmesan | 1/4 cup grated Parmesan ($0.41)
+- 0.25 tsp salt | 1/4 tsp seasoning salt* ($0.03)
+- 113.4 g cheddar | 4 oz. shredded medium cheddar, divided ($0.95)
+> Take the broccoli florets out of the freezer so they can begin to thaw. Place the bacon in a skillet and cook over medium-low heat until very brown and crispy. Transfer the bacon to a paper towel lined plate to drain and pour off most of the grease out of the skillet.
+> Turn the heat under the skillet up to medium-high and add the broccoli florets. Sauté them in the residual bacon grease until they are no longer frozen. Transfer the broccoli to a cutting board. Roughly chop the florets into smaller, bite-sized pieces.
+> Begin preheating the oven to 350ºF. In a medium bowl, whisk together the eggs, milk, Parmesan, and seasoning salt.
+> Coat a 9-inch pie plate in non-stick spray (or butter, if you prefer). Place the chopped broccoli in the dish along with half of the shredded cheddar. Crumble the bacon over top. Stir the broccoli, cheddar, and bacon together.
+> Place the pie plate on a baking sheet for easy transport in and out of the oven. Pour the egg and milk mixture over the bacon, broccoli, and cheddar in the dish. Top with the remaining shredded cheddar.
+> Bake the crustless quiche for 50-55 minutes, or until the center is puffed and it is golden brown around the edges. Let the crustless quiche cool slightly before slicing into eight pieces and serving.
+
+## budgetbytes-mediterranean-farro-salad-with-spiced-chickpeas | Mediterranean Farro Salad with Spiced Chickpeas | 4 | 20 | side | | Rated 4.8 from 89 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/mediterranean-farro-salad-with-spiced-chickpeas/
+rating: 4.77 | 89
+- 0.333 cup tahini | 1/3 cup tahini ($1.13)
+- 0.333 cup water | 1/3 cup water ($0.00)
+- 0.25 cup lemon | 1/4 cup lemon juice ($0.18)
+- 2 clove garlic | 2 cloves garlic, minced ($0.16)
+- 0.5 tsp cumin | 1/2 tsp ground cumin ($0.05)
+- 0.25 tsp cayenne | 1/4 tsp cayenne pepper ($0.03)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 1 can chickpeas | 1 15oz. can chickpeas ($1.15)
+- 1 tbsp olive-oil | 1 Tbsp olive oil ($0.12)
+- 0.5 tsp paprika | 1/2 tsp smoked paprika ($0.05)
+- 0.25 tsp garlic-powder | 1/4 tsp garlic powder ($0.03)
+- 0.125 tsp cayenne | 1/8 tsp cayenne pepper (optional) ($0.02)
+- 0.25 tsp black-pepper | Freshly cracked black pepper (10-15 cranks of a mill) ($0.03)
+- 0.25 tsp salt | Salt to taste ($0.02)
+- 3 cup farro | 3 cups cooked farro (or other grain) ($1.49)
+- 2 each tomatoes | 2 Roma tomatoes ($1.39)
+- 1 each cucumber | 1 cucumber ($0.99)
+- 37.5 g parsley | 1/4 bunch fresh parsley ($0.79)
+> To make the dressing, combine the tahini, water, lemon juice, minced garlic, cumin, cayenne, and salt in a blender. Blend until smooth. Set the dressing aside until ready to use (keep in the refrigerator for up to 5 days).
+> Rinse and drain the chickpeas in a colander. Heat the olive oil in a non-stick skillet over medium heat. Once hot add the drained chick peas. Sprinkle the smoked paprika, garlic powder, cayenne pepper (if using), and some freshly cracked pepper over top. Stir the chickpeas to coat in the spices, then continue to sauté for about five minutes, or until the outside of the chickpeas are slightly browned and blistered. Season with salt to taste.
+> Chop the tomatoes, cucumber, and parsley. Place about 3/4 cup cooked farro in each bowl, then top with chopped tomato, chopped cucumber, spiced chickpeas, and a large pinch of chopped parsley. Drizzle the dressing over top and serve.
+
+## budgetbytes-slow-cooker-coconut-curry-lentils | Slow Cooker Coconut Curry Lentils | 10 | 270 | dinner | | Rated 4.7 from 187 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/slow-cooker-coconut-curry-lentils/
+rating: 4.65 | 187
+- 1 each onions | 1 yellow onion ($0.37)
+- 2 clove garlic | 2 cloves garlic ($0.16)
+- 2 cup lentils | 2 cups brown lentils ($1.36)
+- 1 each sweet-potato | 1 sweet potato (about 3/4 lb.) ($0.98)
+- 2 each carrots | 2 carrots ($0.22)
+- 3 tbsp curry-powder | 3 Tbsp curry powder (hot or mild) ($0.45)
+- 0.25 tsp cloves | 1/4 tsp ground cloves (optional) ($0.03)
+- 1 can canned-tomatoes | 1 15oz. can petite diced tomatoes ($0.65)
+- 15 g tomato-sauce | 1 15oz. can tomato sauce ($0.99)
+- 3 cup veg-stock | 3 cups vegetable broth* ($0.39)
+- 1 can coconut-milk | 1 14oz. can coconut milk (full fat) ($2.47)
+- 10 cup cooked-rice | 10 cups cooked rice ($0.99)
+- 60 g red-onion | 1/2 red onion ($0.40)
+- 75 g cilantro | 1/2 bunch fresh cilantro or green onions ($0.40)
+> Dice the onion and mince the garlic. Peel the sweet potato and carrots. Dice the sweet potato (1/4-1/2 inch cubes) and slice the carrots.
+> Add the onion, garlic, sweet potato, carrots, lentils, curry powder, cloves, diced tomatoes, tomato sauce, and vegetable broth to the slow cooker. Stir to combine. Place the lid on the slow cooker and cook on high for 4 hours or low for 7-8 hours. Once cooked, the lentils should be tender and most of the liquid should be absorbed.
+> Stir the can of coconut milk into the lentils. Taste and adjust the salt or other spices as needed (the amount of salt needed will depend on the type of broth used and the salt content of the canned tomatoes).
+> To serve, add 1 cup cooked rice to a bowl followed by 1 cup of the lentil mixture. Top with finely diced red onion and fresh cilantro.
+
+## budgetbytes-bean-and-cheese-burritos | Bean and Cheese Burritos | 8 | 50 | lunch | | Rated 4.6 from 60 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/make-ahead-bean-and-cheese-burritos/
+rating: 4.64 | 60
+- 1 tbsp vegetable-oil | 1 Tbsp cooking oil ($0.04)
+- 1 clove garlic | 1 clove garlic, minced ($0.08)
+- 1 tsp chili-powder | 1 tsp chili powder ($0.10)
+- 0.25 tsp cumin | 1/4 tsp ground cumin ($0.02)
+- 0.25 tsp oregano | 1/4 tsp oregano ($0.02)
+- 1 cup rice | 1 cup long grain white rice ($0.53)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 1.5 cup water | 1.5 cups water ($0)
+- 2 can black-beans | 2 15oz. cans black beans ($1.18)
+- 2 cup cheddar | 2 cups shredded cheddar ($1.50)
+- 2 each scallions | 2 green onions ($0.17)
+- 0.5 cup salsa | 1/2 cup taco sauce ($0.88)
+- 8 each flour-tortillas | 8 large flour tortillas ($2.39)
+> Begin making the seasoned rice first, so you can prepare the rest of the ingredients as the rice cooks. Add the cooking oil and minced garlic to a sauce pot and sauté over medium for about one minute, just to take the raw edge off the garlic.
+> Add the chili powder, cumin, oregano, and rice to the pot. Continue to sauté, stirring continuously, for about two more minutes to toast the rice and spices.
+> Carefully add the water and salt to the pot, place a lid on top, and turn the heat up to high. Allow the pot to come up to a boil, then turn the heat down to low. Allow the pot to simmer on low for 15 minutes. After 15 minutes, turn the heat off, and let the rice rest undisturbed for five more minutes. Finally, fluff the rice with a fork.
+> While the rice is cooking, rinse and drain the black beans well. Slice the green onions.
+> When the rice is finished cooking and you're ready to assemble the burritos, stack four tortillas on a large plate and place a damp paper towel over top. Microwave for 30 seconds to steam the tortillas, to make them more pliable and easy to roll. Steam the next four tortillas only when you're ready to begin working with them.
+> To each tortilla add about 1/3 cup rice, 1/3 cup beans, 1 Tbsp taco sauce, 1/4 cup shredded cheddar, and a few slices of green onion. Roll the burritos up tightly, making sure to fold in the sides first to hold in the the filling.
+> Store the burritos in an air-tight container in the refrigerator for 4-5 days, or wrap each burrito individually in parchment paper or plastic wrap, then place in a freezer bag, and store for up to three months.
+> To Cook from Refrigerated: Place the burrito in a skillet or on a grill pan and cook over medium-low heat until the outside is brown and crispy and the cheese is melted on the inside.
+> To Cook from Frozen in Microwave: Set the microwave to the defrost setting for approximately 9 minutes, or the defrost by weight setting, programmed to one pound.
+> To Cook from Frozen in the Oven: Wrap the burrito in foil and bake in a preheated 350ºF oven for approximately 40 minutes.
+
+## budgetbytes-bowties-and-broccoli | Bowties and Broccoli | 6 | 15 | dinner | | Rated 4.7 from 47 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/bowties-and-broccoli/
+rating: 4.73 | 47
+- 340.2 g pasta | 12 oz. pasta ($1.00)
+- 453.6 g broccoli | 1 lb. frozen broccoli florets ($1.69)
+- 3 tbsp butter | 3 Tbsp butter ($0.30)
+- 3 tbsp parmesan | 3 Tbsp grated Parmesan ($0.31)
+- 0.25 tsp salt | Salt to taste ($0.05)
+- 0.25 tsp black-pepper | Freshly cracked pepper to taste ($0.10)
+- 1 pinch chili-flakes | 1 pinch crushed red pepper (optional) ($0.05)
+> Bring a pot of water to a boil, then add the pasta. Boil until the pasta is al dente (7-10 minutes). Add the frozen broccoli florets to the boiling pasta water, turn off the heat, and let sit for 1-2 minutes, or until the broccoli is tender-crisp. Drain the pasta and broccoli in a colander.
+> Transfer the pasta and broccoli back to the pot (with the heat off) or to a bowl and add the butter. Toss until the butter has melted and coated everything. Add the Parmesan, salt, freshly cracked pepper, and red pepper flakes, then toss to coat again. Taste and adjust seasoning as needed. Serve immediately.
+
+## budgetbytes-spiced-chickpea-tostadas | Spiced Chickpea Tostadas | 6 | 20 | lunch | | Rated 4.8 from 25 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/spiced-chickpea-tostadas/
+rating: 4.84 | 25
+- 226.8 g sour-cream | 8 oz. sour cream ($1.69)
+- 1 each lime | 1 lime ($0.19)
+- 1 clove garlic | 1 clove garlic, minced ($0.08)
+- 0.25 tsp salt | 1/4 tsp salt ($0.02)
+- 1 can chickpeas | 1 15oz. can chickpeas ($0.55)
+- 1 tbsp vegetable-oil | 1 Tbsp cooking oil ($0.04)
+- 0.5 tbsp chili-powder | 1/2 Tbsp chili powder ($0.15)
+- 0.5 tsp paprika | 1/2 tsp smoked paprika ($0.05)
+- 0.5 tsp cumin | 1/2 tsp ground cumin ($0.05)
+- 0.125 tsp cayenne | 1/8 tsp cayenne pepper ($0.02)
+- 0.25 tsp oregano | 1/4 tsp dried oregano ($0.03)
+- 0.125 tsp garlic-powder | 1/8 tsp garlic powder ($0.02)
+- 0.25 tsp salt | 1/4 tsp salt ($0.03)
+- 0.25 tsp black-pepper | freshly cracked black pepper ($0.02)
+- 90 g chips | 6 tostadas ($0.45)
+- 226.8 g avocado | 8 oz. guacamole ($1.65)
+- 3 each radishes | 3 radishes ($0.33)
+- 1 g cilantro | 1 handful fresh cilantro ($0.20)
+> Prepare the lime crema first, so the flavors have a few minutes to blend. Zest the lime, then squeeze the juice into a small bowl. Add about 1 tsp zest, 1 Tbsp juice, the minced garlic, and 1/4 tsp salt to an 8oz. container of sour cream and stir to combine. Set the lime crema aside until ready to use.
+> Rinse and drain the can of chickpeas. Heat 1 Tbsp cooking oil in a large skillet over medium. Once hot, add the chickpeas and the spices (chili powder, smoked paprika, cumin, cayenne, oregano, garlic powder, salt, and some freshly cracked pepper). Stir and cook the chickpeas in the oil and spices for about five minutes, or until you begin to see and hear them gently pop. Remove them from the heat.
+> Wash and slice the radishes VERY THINLY. Pull the cilantro leaves from their stems.
+> To assemble the tostadas, smear a thin layer of guacamole over each tostada shell, then top with a scoop of chickpeas, a few slices of radish, a drizzle or dollop of the lime crema, and a sprinkle of fresh cilantro.
+
+## budgetbytes-homemade-naan-recipe | Homemade Naan Recipe | 8 | 115 | side | | Rated 4.7 from 363 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/naan/
+rating: 4.66 | 363
+- 2 tsp yeast | 2 tsp dry active yeast (or instant yeast, $0.64)
+- 1 tsp sugar | 1 tsp granulated sugar ($0.01)
+- 0.5 cup water | ½ cup warm water (105°-115°F, $0.00)
+- 2.75 cup flour | 2.5-3 cups all-purpose flour (divided, $0.44*)
+- 0.5 tsp salt | ½ tsp salt ($0.02)
+- 0.25 cup olive-oil | ¼ cup olive oil ($0.18)
+- 0.333 cup plain-yogurt | ⅓ cup plain yogurt ($0.22**)
+- 1 each eggs | 1 large egg ($0.12***)
+- 2 tbsp butter | 2 Tbsp butter (melted, (optional) $0.19****)
+> Gather and prepare all ingredients.
+> In a small bowl, combine the yeast, sugar, and warm water. Stir to dissolve, then let sit for a few minutes or until it is frothy on top, about 5 minutes. Once frothy, whisk in the oil, yogurt, and egg until evenly combined.
+> In a separate medium bowl, combine 1 cup (140g) of the flour with the salt. Next, pour the bowl of wet ingredients into the flour/salt mixture and stir until well combined. Continue adding flour, a half cup (70g) at a time, until you can no longer stir it with a spoon (about 1-1.5 cups later).
+> At that point, turn the ball of dough out onto a lightly floured surface and knead the ball of dough for about 3 minutes, adding small amounts of flour as necessary to keep the dough from sticking. You'll end up using between 2.5 cups (350g) to 3 cups (420g) flour total. The dough should be smooth and very soft but not sticky. Avoid adding excessive amounts of flour as you knead, as this can make the dough too dry and stiff.
+> Loosely cover the dough and let it rise until doubled in size (about 1 hour). After it rises, gently flatten the dough into a disc and cut it into 8 equal pieces. Shape each piece into a small ball.
+> Heat a large, heavy-bottomed skillet over medium heat. Working with one ball at a time, roll it out until it is about 1/4 inch thick or approximately 6 inches in diameter. Place the rolled-out dough onto the hot skillet and cook until the bottom is golden brown and large bubbles have formed on the surface (see photos below), about 2 minutes per side. Flip the dough and cook the other side until golden brown as well. Stack the cooked flat bread on a plate and cover with a towel to keep warm as you cook the remaining pieces.
+> Serve plain or brushed with melted butter and sprinkled with herbs (both optional!) Enjoy.
+
+## budgetbytes-the-best-homemade-chicken-noodle-soup | The Best Homemade Chicken Noodle Soup | 8 | 105 | lunch | | Rated 4.8 from 337 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/chicken-noodle-soup/
+rating: 4.79 | 337
+- 1 each onions | 1 medium yellow onion ($0.99)
+- 3 each garlic | 3 garlic cloves ($0.12)
+- 4 each carrots | 4 carrots ($0.65)
+- 2 each celery | 2 ribs celery ($0.70)
+- 1 tbsp parsley | 1 Tbsp fresh parsley ($0.08)
+- 2 tbsp olive-oil | 2 Tbsp olive oil ($0.38)
+- 1 tsp dried-basil | 1 tsp dried basil ($0.25)
+- 0.5 tsp dried-thyme | ½ tsp dried thyme ($0.24)
+- 0.2 g bay-leaves | 1 bay leaf ($0.12)
+- 0.25 tsp black-pepper | ¼ tsp black pepper (freshly cracked, $0.02)
+- 2 tsp salt | 1-3 tsp salt (divided, $0.02)
+- 2 each chicken-breast | 2 chicken breasts (boneless, skinless $6.21*)
+- 8 cup stock | 8 cups chicken broth ($0.72**)
+- 170.1 g egg-noodles | 6 oz. egg noodles (uncooked, $0.61)
+> Gather your ingredients.
+> Dice onion, mince garlic, peel and dice carrots, dice celery, and mince the fresh parsley. Set the parsley aside.
+> Add olive oil, onion, carrots, and celery to a large soup pot and cook on medium heat until vegetables have softened, about 6 minutes, stirring occasionally.
+> Add the minced garlic, dried basil, dried thyme, bay leaf, black pepper, and 1 tsp salt to the pot. Stir and cook an additional 5 minutes.
+> Add chicken breasts to pot and cover with the chicken broth.
+> Cover the pot with a lid, bring it to a boil over high heat, then reduce the heat to low and simmer for one hour. Make sure the pot continues to simmer for the whole hour. If the heat is turned down too low and it is not bubbling away, the chicken will not shred easily.
+> After an hour of simmering, remove the chicken from the pot. Using two forks, pull the meat and shred it. Set the chicken aside for now. Taste the broth and season with additional salt, if needed. Begin with one teaspoon and add more to your liking. I didn't need to add much salt because there’s already plenty in the bouillon I used to make the broth.
+> Add the egg noodles to the pot, turn the heat up to high, and boil the noodles until tender (about 7 minutes). Return the shredded chicken to the pot. Taste and season again with salt if needed (I didn’t need to).
+> Finish with fresh parsley and serve hot!
+
+## budgetbytes-chicken-sausage-white-bean-skillet | Chicken Sausage White Bean Skillet | 4 | 25 | lunch | | Rated 4.8 from 53 ratings on Budget Bytes.
+citation: Budget Bytes | https://www.budgetbytes.com/chicken-sausage-white-bean-skillet/
+rating: 4.8 | 53
+- 600 g cooked-chicken | 4 fully-cooked chicken sausage links (about 12 oz.) ($4.99)
+- 2 tbsp vegetable-oil | 2 Tbsp cooking oil, divided ($0.08)
+- 1 each onions | 1 small yellow onion, diced ($0.42)
+- 2 clove garlic | 2 cloves of garlic, minced ($0.16)
+- 2 can white-beans | 2 15oz. cans cannellini beans, drained ($2.00)
+- 0.5 tsp salt | 1/2 tsp salt ($0.02)
+- 0.5 tsp oregano | 1/2 tsp dried oregano ($0.05)
+- 0.25 tsp paprika | 1/4 tsp smoked paprika ($0.02)
+- 0.25 tsp black-pepper | 1/4 tsp freshly cracked black pepper ($0.02)
+- 1 cup stock | 1 cup chicken broth ($0.17)
+- 2 cup spinach | 2 cups spinach, roughly chopped ($0.76)
+> Slice the chicken sausage into round medallions about ¼ - ½ inch thick.
+> Heat a large skillet over medium heat and add 1 Tbsp of oil. Add the sliced chicken sausage to the skillet and brown on both sides. It will only take about 1-2 minutes on each side. So be careful not to burn the sausage. Once the chicken sausage is browned, remove it from the skillet onto a separate plate and set aside.
+> In the same skillet, add the remaining 1 Tbsp of oil along with the diced onion and minced garlic. Sauté for about 3 minutes or until the onion is translucent and the garlic is fragrant.
+> Add the drained canned beans to the skillet (do not rinse the beans, the residual starchy liquid helps create the sauce), along with the salt, dried oregano, smoked paprika, and cracked black pepper. Then pour in the chicken broth.
+> Gently stir everything together and bring the skillet up to a simmer. Simmer for 4-5 minutes.
+> Add the chopped spinach to the skillet, allowing the heat to wilt the spinach, then add the browned chicken sausage. Gently stir with the beans to combine.
+> Serve hot with crusty bread and some freshly cracked black pepper or red pepper flakes on top. Enjoy!
+
