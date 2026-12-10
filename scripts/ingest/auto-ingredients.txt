@@ -29,3 +29,6 @@ salsify|Salsify|vegetable|all|0|0|0|||^Salsify, \(vegetable oyster\), raw$|Added
 squash|Squash|vegetable|6-9|0|0|0|||^Squash, summer, scallop, raw$|Added by the recipe importer; nutrition from USDA SR28.
 nut-milk|Nut milk|nut|all|0|1|0|nut||^Nuts, coconut milk, raw \(liquid expressed from grated meat and water\)$|Added by the recipe importer; nutrition from USDA SR28.
 acorn-flour|Acorn flour|nut|all|0|1|0|nut||^Nuts, acorn flour, full fat$|Added by the recipe importer; nutrition from USDA SR28.
+lamb-shoulder|Lamb shoulder|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, square-cut shoulder, separable lean only, raw$|Added by the recipe importer; nutrition from USDA SR28.
+chrysanthemum|Chrysanthemum|vegetable|all|0|0|0|||^Chrysanthemum, garland, raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
+soup|Soup|pantry|all|0|1|0|||^Soup, onion, dry, mix$|Added by the recipe importer; nutrition from USDA SR28.

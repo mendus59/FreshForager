@@ -1,129 +1,163 @@
 {
- "finishedAt": "2026-12-08T22:30:39+00:00",
- "minutes": 7.8,
+ "finishedAt": "2026-12-10T01:34:55+00:00",
+ "minutes": 4.8,
  "dryRun": false,
  "target": 150,
  "added": 150,
- "fetched": 911,
- "totalImported": 5411,
+ "fetched": 820,
+ "totalImported": 5561,
  "outcomes": {
-  "below-rating": 457,
+  "below-rating": 482,
   "accepted": 150,
-  "no-recipe-data": 90,
-  "unmapped": 60,
+  "unmapped": 100,
+  "no-recipe-data": 31,
   "http-403": 3,
-  "no-ingredients": 1,
-  "implausible-calories": 1
+  "implausible-calories": 2
  },
  "sites": {
   "foragerchef": {
-   "tried": 199,
-   "no-recipe-data": 75,
-   "accepted": 73,
-   "unmapped": 51
-  },
-  "langdoncook": {
-   "tried": 20,
-   "accepted": 20
+   "tried": 192,
+   "unmapped": 97,
+   "accepted": 91,
+   "no-recipe-data": 3,
+   "implausible-calories": 1
   },
   "allrecipes": {
    "tried": 3,
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 180,
-   "below-rating": 180
+   "tried": 191,
+   "below-rating": 191
   },
   "budgetbytes": {
-   "tried": 180,
-   "below-rating": 106,
-   "accepted": 49,
-   "no-recipe-data": 15,
-   "unmapped": 9,
-   "no-ingredients": 1
+   "tried": 191,
+   "below-rating": 119,
+   "accepted": 42,
+   "no-recipe-data": 28,
+   "unmapped": 2
   },
   "tasteofhome": {
-   "tried": 180,
-   "below-rating": 171,
-   "accepted": 8,
+   "tried": 191,
+   "below-rating": 172,
+   "accepted": 17,
+   "unmapped": 1,
    "implausible-calories": 1
   }
  },
  "addedBySite": {
-  "foragerchef": 73,
-  "langdoncook": 20,
-  "budgetbytes": 49,
-  "tasteofhome": 8
+  "foragerchef": 91,
+  "budgetbytes": 42,
+  "tasteofhome": 17
  },
  "newIngredients": [
-  "salsify",
-  "squash",
-  "nut-milk",
-  "acorn-flour"
+  "lamb-shoulder",
+  "chrysanthemum",
+  "soup"
  ],
  "topUnmapped": [
   [
-   "boneless",
-   4
+   "instacure no 2",
+   3
   ],
   [
-   "fresh black truffle slices",
+   "italian chestnut flour",
    2
   ],
   [
-   "morton kosher salt",
+   "all purpose or high gluten flour",
    2
-  ],
-  [
-   "dried dandelion roots",
-   2
-  ],
-  [
-   "minced fresh tumeric",
-   1
-  ],
-  [
-   "garum masala",
-   1
-  ],
-  [
-   "1 medium clove (5 grams garlic)",
-   1
-  ],
-  [
-   "1 2 stick unsalted butter",
-   1
-  ],
-  [
-   "equal parts toasted and ground cinnamon",
-   1
-  ],
-  [
-   "kosher or sea salt",
-   1
-  ],
-  [
-   "fresh serviceberries",
-   1
-  ],
-  [
-   "tiny pinch of fine salt",
-   1
-  ],
-  [
-   "dried sweet gale or sweet fern nutlets",
-   1
-  ],
-  [
-   "green sunflower head",
-   1
   ],
   [
    "tiny pinch kosher salt",
+   2
+  ],
+  [
+   "about 1 2 a whole nutmeg ground or grated nutmeg",
+   2
+  ],
+  [
+   "mixed",
+   2
+  ],
+  [
+   "boneless",
+   2
+  ],
+  [
+   "fresh",
+   2
+  ],
+  [
+   "handful of dried galium leaves",
+   2
+  ],
+  [
+   "meat",
    1
   ],
   [
-   "oil for pan frying",
+   "aromatic",
+   1
+  ],
+  [
+   "pumpkinseed oil",
+   1
+  ],
+  [
+   "th teaspoon kosher salt",
+   1
+  ],
+  [
+   "chestnut flour see note",
+   1
+  ],
+  [
+   "pinch of kosher salt",
+   1
+  ],
+  [
+   "chestnut flour",
+   1
+  ],
+  [
+   "cooked",
+   1
+  ],
+  [
+   "fresh sumac seeds or whole cut up clusters",
+   1
+  ],
+  [
+   "unrefined palm oil",
+   1
+  ],
+  [
+   "fufu flour",
+   1
+  ],
+  [
+   "hierba mora leaves",
+   1
+  ],
+  [
+   "berkeley's polypore tender edges",
+   1
+  ],
+  [
+   "fresh dandelion greens see note",
+   1
+  ],
+  [
+   "shavings of fresh",
+   1
+  ],
+  [
+   "dandlelion flower",
+   1
+  ],
+  [
+   "chopped herbs of your choice",
    1
   ],
   [
@@ -131,95 +165,55 @@
    1
   ],
   [
-   "shredded taco blend cheese",
+   "blanched greens without too many stems",
    1
   ],
   [
-   "milkweed buds",
+   "mica caps",
    1
   ],
   [
-   "clean pluteus caps",
+   "all purpose flouror equivalent",
    1
   ],
   [
-   "fresh black truffle",
+   "one inch piece of cinnamon stick",
    1
   ],
   [
-   "crushed bergamot",
+   "ft hog casings or lamb casings",
    1
   ],
   [
-   "black truffle butter",
+   "chicken scrap",
    1
   ],
   [
-   "fresh truffles",
+   "baked chicken skin",
    1
   ],
   [
-   "fresh black truffle or 5 grams alba white truffle",
+   "hot chili crisp",
    1
   ],
   [
-   "1 5 sticks",
+   "finishing",
    1
   ],
   [
-   "dried kasuri methi",
+   "goat chops",
    1
   ],
   [
-   "wisteria flowers or black locust flowers",
+   "roughly 6 cups blackcurrants",
    1
   ],
   [
-   "fresh wisteria or locust flowers",
+   "ripe chokecherries or 4 cups chokecherry juice",
    1
   ],
   [
-   "fresh tender dock leaves",
-   1
-  ],
-  [
-   "1 medium onion diced small",
-   1
-  ],
-  [
-   "chipilin leaves fresh or frozen",
-   1
-  ],
-  [
-   "th tsp cloves",
-   1
-  ],
-  [
-   "fresh truffle",
-   1
-  ],
-  [
-   "fresh milkweed flowers",
-   1
-  ],
-  [
-   "citric acid",
-   1
-  ],
-  [
-   "5 grams kosher salt",
-   1
-  ],
-  [
-   "total",
-   1
-  ],
-  [
-   "powdered",
-   1
-  ],
-  [
-   "dried timpsila",
+   "two inch cinnamon stick",
    1
   ]
  ],

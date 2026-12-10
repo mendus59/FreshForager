@@ -2950,3 +2950,1228 @@ rating: 5.0 | 5
 - 15 g white-wine | 1 Splash Dry white wine
 - 0.5 cup stock | 1/2 Cup Chicken stock (preferably homemade )
 
+## foragerchef-acorn-grits | Acorn Grits | 4 | 95 | breakfast | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/acorn-grits/
+rating: 5.0 | 2
+- 0.333 cup acorn-flour | 1/3 cup cold-leached acorn flour
+- 0.667 cup cornmeal | 2/3 cup coarse-ground corn grits (like flint corn)
+- 4 cup water | 4 cups water
+- 0.25 tsp salt | Kosher salt (to taste)
+- 1 tsp butter | Butter (maple syrup, or other garnishes, to taste)
+
+## foragerchef-mezze-maniche-pasta-with-walnut-sauce | Mezze Maniche Pasta with Walnut Sauce | 2 | 20 | appetizer | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/mezze-maniche-pasta-with-walnut-sauce/
+- 1 clove garlic | 1 small clove garlic (thinly sliced or minced)
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 0.333 cup water | 1/3 cup water (plus more as needed (don’t use pasta water) )
+- 15 g white-wine | Splash of dry white wine
+- 85.05 g pasta | 3 oz dried pasta (scant cup of penne, ziti, etc (weighing the pasta is ideal for the right result here))
+- 3 tbsp walnuts | 3 tablespoons ground walnuts, raw & un-toasted
+- 2 tbsp heavy-cream | 2 tablespoons heavy cream
+- 0.25 cup parmesan | ¼ cup finely ground parmesan cheese, separated (like parmigiano reggiano or grana padano)
+- 0.25 tsp salt | Kosher salt (to taste)
+- 4 g walnuts | A few toasted coarsely chopped walnuts (to garnish)
+- 30 g parmesan | Extra parmesan cheese (to garnish)
+
+## foragerchef-bonet-piemontese-italian-amaretti-and-chocolate-flan | Bonet Piemontese: Italian Amaretti & Chocolate Flan | 6 | 90 | dessert | | Rated 4.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/bonet-dessert/
+rating: 4.0 | 2
+- 2 cup sugar | 2 cups white sugar
+- 0.333 cup water | 1/3 cup water
+- 2.5 cup heavy-cream | 2.5 cups Heavy cream
+- 1 each eggs | 1 large Egg
+- 5 each eggs | 5 large Egg yolks
+- 0.25 cup cocoa-powder | 1/4 cup Unsweetened cocoa powder
+- 0.5 cup sugar | 1/2 cup white sugar (divided in half)
+- 1 cup cookies | 1 cup crushed amaretti cookies (plus extra for garnishing)
+- 1 tsp vanilla | 1 Teaspoon Vanilla extract (or wild vanilla extract )
+- 1 tbsp spirits | 1 Tablespoon Rum (optional )
+- 0.5 cup coffee | 1/2 Cup Very strong coffee or espresso (*see note )
+- 6 g cinnamon | 2 Cinnamon sticks
+- 0.25 cup walnuts | 1/4 cup Toasted nuts, chopped (of the same type used for the amaretti, optional )
+- 1 cup whipped-topping | 1 cup Whipped cream
+
+## foragerchef-italian-braised-escarole-and-beans-with-sausage | Italian Braised Escarole and Beans with Sausage | 6 | 505 | side | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/escarole-and-beans/
+rating: 5.0 | 2
+- 340.2 g white-beans | 12 oz (2 cups) Dried cannellini or great northern beans
+- 2 each carrots | 2 Medium Carrots (peeled and cut in half )
+- 1 each onions | 1 Medium Yellow onion (Studded with 10 cloves )
+- 0.4 g bay-leaves | 2 Dried Bay leaves
+- 0.5 tsp salt | 1/2 Teaspoon Kosher salt
+- 1 clove garlic | 1 Large clove Garlic
+- 2 tbsp olive-oil | 2 TBSP Olive oil (light olive oil )
+- 2 cup stock | 2 Cups Chicken stock (preferably homemade )
+- 283.5 g escarole | 10 oz Escarole, cut into 1 inch pieces (1 large head *see note )
+- 340.2 g italian-sausage | 12 oz Mild Italian Sausage (roughly 3 large links, or use bulk sausage )
+- 0.25 tsp black-pepper | Fresh ground black pepper (to taste )
+- 1 slice white-bread | Slices of toasted Italian bread or sourdough (for serving, optional )
+
+## foragerchef-caramelized-dried-porcini-ravioli | Caramelized Dried Porcini Ravioli | 6 | 140 | appetizer | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/porcini-ravioli/
+rating: 5.0 | 5
+- 170.1 g ricotta | 6 oz ricotta cheese (preferably Belgioioso or Calabro brand )
+- 113.4 g pecorino | 4 oz grated pecorino or parmesan cheese
+- 141.75 g porcini | 5 oz dried porcini or other dried mushrooms
+- 85.05 g shallots | 3 oz 1 large shallot, finely diced
+- 2 tbsp oregano | 2 Tablespoons fresh oregano chopped (optional)
+- 2 tbsp vegetable-oil | 2 tablespoons cooking oil
+- 226.8 g flour | 8 oz all purpose flour or high gluten flour (plus another spoonful for kneading and rolling out the dough )
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 5 each eggs | 5 large egg yolks
+- 0.25 cup water | ¼ cup water (separated)
+- 0.25 cup cornmeal | 1/4 cup Coarse cornmeal or semolina flour (for sprinkling on the baking sheet )
+- 2 tbsp cornmeal | 2 Tbsp Cornmeal or semolina flour (for dusting the baking sheet )
+- 3 tbsp butter | 3 Tbsp unsalted butter (separated )
+- 0.25 cup white-wine | 1/4 cup Dry white wine
+- 0.25 cup stock | 1/4 cup Chicken stock (optional )
+- 1 bunch spinach | 1 small handful Fresh spinach leaves
+- 113.4 g white-mushrooms | 4 oz Sauteed fresh mushrooms (optional )
+- 2 tbsp pecorino | 2 Tbsp Grated pecorino or parmigiano reggiano cheese
+
+## foragerchef-homemade-wintergreen-or-teaberry-ice-cream | Homemade Wintergreen or Teaberry Ice Cream | 10 | 20 | dessert | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/teaberry-ice-cream/
+rating: 5.0 | 1
+- 2 cup heavy-cream | 2 cups cream
+- 1 cup milk | 1 cup milk
+- 5 each eggs | 5 large egg yolks
+- 0.25 tsp salt | ¼ teaspoon kosher salt
+- 0.5 cup sugar | ½ cup sugar
+- 2 tsp flavoring | 2 teaspoons wintergreen extract (see note )
+- 15 g mixed-berries | 15 grams 3 Tablespoons minced fresh wintergreen leaves and berries (generous tablespoons )
+- 170.1 g raspberries | 6 oz fresh raspberries or 3 oz blackberries (for color, optional)
+
+## foragerchef-pearamel-all-natural-pear-syrup-caramel-molasses | Pearamel: All Natural Pear Syrup Caramel / Molasses | 16 | 65 | side | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/pear-syrup-caramel/
+rating: 5.0 | 4
+- 1892.5 ml pears | 1/2 Gallon Pear juice (not from concentrate )
+- 3 g cinnamon | 1 small Cinnamon stick
+- 600 g mixed-berries | 5 each Allspice berries
+- 1 g flavoring | 1/2 each Vanilla bean
+
+## foragerchef-roasted-parsley-root-and-carrots | Roasted Parsley Root and Carrots | 6 | 35 | appetizer | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/parsley-root-recipe/
+- 453.6 g parsley | 1 lb Parsley roots
+- 453.6 g carrots | 1 lb Carrots
+- 1 tbsp vegetable-oil | 1 Tbsp Cooking oil
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper (to taste )
+
+## foragerchef-lovage-sauce-garlic-and-herb-aioli | Lovage Sauce (Garlic & Herb Aioli) | 16 | 10 | side | | Rated 5.0 from 10 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/lovage-recipe/
+rating: 5.0 | 10
+- 56.7 g parsley | 2 oz fresh lovage leaves and tender stems (blanched frozen leaves work too. )
+- 1 each eggs | 1 large Egg yolk (see note )
+- 3 tbsp lemon | 3 Tablespoons Lemon or Lime juice (see note )
+- 0.5 tsp salt | 1/2 tsp Kosher salt (to taste )
+- 1 clove garlic | 1 medium Clove of garlic (only use fresh garlic here)
+- 2 tbsp water | 2 Tbsp Cold water (or an ice cube or two)
+- 226.8 g vegetable-oil | 8 oz Mild flavored salad oil (add an extra 1/3-1/2 cup to make a dip/spread )
+- 1 tbsp dijon | 1 Tbsp Dijon or other mustard (optional )
+- 15 g ginger | 1 1 inch Piece of fresh ginger (optional )
+- 1 tsp chiles | 1 tsp Fresh hot pepper, like habanero (optional )
+
+## foragerchef-creamy-parsley-root-soup | Creamy Parsley Root Soup | 6 | 35 | appetizer | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/parsley-root-soup/
+- 453.6 g parsley | 1 lb parsley root (scrubbed clean and cut into half inch coins)
+- 1 each onions | 1 medium yellow onion (diced)
+- 1 each leeks | 1 small leek (washed and diced)
+- 4 cup stock | 4 cups chicken stock
+- 1 cup heavy-cream | 1 cup heavy cream
+- 4 tbsp butter | 4 tablespoons unsalted butter (separated)
+
+## foragerchef-classic-caramelized-onions-and-mushrooms | Classic Caramelized Onions and Mushrooms | 6 | 45 | side | | Rated 5.0 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/caramelized-onions-and-mushrooms/
+rating: 5.0 | 8
+- 453.6 g sweet-onions | 1 lb yellow sweet onions
+- 453.6 g white-mushrooms | 1 lb mushrooms
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 1 tbsp thyme | 1 tablespoon chopped fresh thyme
+- 1 cup water | 1 cup water (divided)
+- 3 tbsp vegetable-oil | 3 tablespoons cooking oil, like grapeseed. light olive oil or duck fat (divided)
+
+## foragerchef-parsley-root-puree | Parsley Root Puree | 12 | 35 | side | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/parsley-root-puree/
+- 907.2 g parsley | 2 lbs Parsley root (scrubbed or peeled )
+- 226.8 g heavy-cream | 8 oz heavy cream
+- 2 tbsp butter | 2 tablespoons unsalted butter
+- 0.5 tsp salt | ½ teaspoon kosher salt (plus more to taste)
+- 2 g thyme | 2 Small sprigs of fresh thyme
+- 2 each sage | 2 Fresh sage leaves
+
+## foragerchef-plant-based-tacos-or-quesadillas | Plant Based Tacos or Quesadillas | 8 | 60 | appetizer | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/plant-based-tacos-quesadillas/
+rating: 5.0 | 5
+- 453.6 g lettuce | 1 lb mixed leafy greens (like spinach, kale, amaranth and purslane)
+- 1 each onions | 1 medium white onion diced 1/2 inch ((4-5oz chopped onion) )
+- 2 each garlic | 2 large garlic cloves (finely chopped)
+- 907.2 g canned-tomatoes | 32 oz can whole peeled tomatoes (or a similar substitute )
+- 1.5 tsp cumin | 1.5 teaspoons fresh ground cumin seed (or to taste)
+- 4 each chiles | 4 guajillo chilis (or 3 tablespoons mild chili powder)
+- 3 tbsp vegetable-oil | 3 tablespoons cooking oil (or lard)
+- 0.5 cup cilantro | ½ cup roughly chopped cilantro (basil, mint, epazote, or a mix, to taste)
+- 0.5 tsp salt | 1/2 teaspoon kosher salt plus more to taste
+- 170.1 g potatoes | 6 oz russet potato (peeled and diced )
+- 1 cup walnuts | 1 cup lightly toasted nuts or ground pumpkinseeds (coarsely chopped)
+- 1 cup poblano | 1 cup poblano peppers (roasted, seeded and diced )
+- 1 each corn-tortillas | Corn tortillas or flour tortillas (as needed)
+- 28 g cheddar | Mexican cheese like cotija or queso Oaxaca for quesadillas
+- 0.25 tsp parsley | Edible flowers and leaves such as nasturtiums
+- 0.25 tsp parsley | Fresh herbs like cilantro leaves and flowers
+- 1 each avocado | Diced avocado
+- 1 each onions | Finely chopped white onion
+- 15 g hot-sauce | Hot Sauce
+- 30 g sour-cream | Sour cream
+
+## foragerchef-creamy-mushroom-dip-with-herbs | Creamy Mushroom Dip with Herbs | 6 | 20 | appetizer | | Rated 5.0 from 10 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/mushroom-dip/
+rating: 5.0 | 10
+- 226.8 g white-mushrooms | 8 oz Fresh mushrooms (washed and cleaned if needed )
+- 1 tbsp vegetable-oil | 1 tablespoon Cooking oil (such as grapeseed or avocado )
+- 1 each shallots | 1 Small shallot (1 oz of diced shallot)
+- 1 clove garlic | 1 clove Garlic (1/2 T minced)
+- 2 tbsp white-wine | 2 T Dry white wine, (a splash) (marsala or brandy can work too)
+- 1 tsp thyme | 1 teaspoon Chopped fresh thyme (plus more to taste)
+- 0.25 tsp salt | 1/4 tsp Kosher salt (to taste )
+- 3 tbsp sour-cream | 3 Tablespoons Sour cream (mayonnaise or thick yogurt can be used too)
+
+## foragerchef-sweet-and-sour-blueberry-compote-sauce-aigre-doux | Sweet and Sour Blueberry Compote (Sauce Aigre Doux) | 8 | 35 | side | | Rated 5.0 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/blueberry-compote-sauce-aigre-doux/
+rating: 5.0 | 6
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil
+- 28.35 g shallots | 1 oz shallot (1 small shallot or two tablespoons) (optional-omit for a sweet sauce)
+- 2 cup blueberries | 2 cups (8oz) wild blueberries (fresh or frozen )
+- 0.5 cup rice-vinegar | ½ cup rice wine vinegar (or homemade fruit vinegar )
+- 1 cup red-wine | 1 cup dry red wine (use blueberry juice for a sweet compote )
+- 1 pinch salt | 1 pinch of kosher salt
+- 0.8 g black-pepper | 5-10 grinds of fresh black pepper
+- 1 tsp ginger | 1 teaspoon Grated fresh ginger
+- 1 each lemon | 1 whole Lemon, orange, or both (for zest and juice )
+- 1 pinch allspice | 1 pinch ground allspice (1/8th teaspoon )
+- 0.25 cup maple-syrup | 1/4 cup maple syrup (honey or brown sugar )
+
+## foragerchef-homemade-black-raspberry-ice-cream | Homemade Black Raspberry Ice Cream | 6 | 60 | dessert | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/black-raspberry-ice-cream/
+rating: 5.0 | 5
+- 340.2 g raspberries | 12 oz fresh black raspberries
+- 0.75 cup maple-syrup | ¾ cup maple syrup or 1/2 -3/4 cup sugar *see note
+- 2 cup heavy-cream | 2 cups heavy whipping cream
+- 1 cup half-and-half | 1 cup half and half or milk
+- 5 each eggs | 5 large egg yolks
+- 1 pinch salt | Pinch of kosher salt
+- 1 each lemon | A few scrapes of Meyer lemon zest (optional)
+- 2 tsp vanilla | 2 teaspoons wild vanilla extract (optional)
+
+## foragerchef-pickled-chanterelles-with-wild-juniper | Pickled Chanterelles with Wild Juniper | 6 | 15 | appetizer | | Rated 4.7 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/pickled-chanterelles/
+rating: 4.67 | 3
+- 198.45 g chanterelles | 7 oz chanterelle buttons
+- 0.5 cup water | 1/2 cup water
+- 0.5 cup red-wine-vinegar | ½ cup white wine vinegar (or apple cider vinegar )
+- 1.5 tsp salt | 1.5 teaspoons salt
+- 3 tbsp sugar | 3 Tablespoons sugar
+- 0.75 tsp mixed-berries | ½-1 teaspoon juniper berries (lightly crushed)
+- 1 clove garlic | 1 clove garlic (thinly sliced)
+- 14.175 g celery | ½ oz celery (thinly sliced)
+- 1 pinch chili-flakes | Pinch of crushed red pepper flakes
+- 0.25 tsp thyme | Few sprigs of fresh thyme
+
+## foragerchef-fresh-stinging-nettle-tea-with-mint | Fresh Stinging Nettle Tea with Mint | 8 | 6 | drink | | Rated 5.0 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/nettle-tea/
+rating: 5.0 | 6
+- 56.7 g nettles | 2 oz fresh stinging nettle leaves or tender tops
+- 1.5 g mint | 3 5 inch sprigs (5 g) fresh mint
+- 15 g maple-syrup | Maple syrup or honey (to taste, optional )
+- 8 cup water | 8 cups water
+- 1 each lemon | lemon wedges (optional )
+- 8 cup water | 8 cups water
+- 0.333 cup nettles | 1/3 cup dried nettle leaves
+- 1 tbsp mint | 1 TBSP dried mint leaves
+
+## foragerchef-fermented-dandelion-or-prickly-lettuce-kimchi | Fermented Dandelion or Prickly Lettuce Kimchi | 12 | 2880 | appetizer | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/fermented-dandelion-kimchi/
+rating: 5.0 | 5
+- 453.6 g lettuce | 1 pound fresh dandelion greens (or wild lettuce tops )
+- 85.05 g scallions | 3 ounces sliced green onions (or ramp leaves )
+- 3 tsp salt | 3 tsp Kosher salt
+- 0.5 cup water | ½ cup water
+- 1 tbsp maple-syrup | 1 tablespoon maple syrup or equivalent
+- 3 tbsp fish-sauce | 3 tablespoons fish sauce (preferably Red Boat Brand )
+- 1 tbsp rice-flour | 1 tablespoon white rice flour (or grind white rice as finely as possible in a coffee grinder)
+- 0.25 cup chili-flakes | ¼ cup Korean gochugaru chili flakes (coarse) (30 grams or roughly 1 ounce, or more to taste )
+- 3 clove garlic | 3 large cloves garlic (minced or grated )
+- 15 g ginger | 1 inch cube fresh ginger root (minced or grated )
+
+## foragerchef-how-to-cook-dandelion-greens | How to Cook Dandelion Greens | 4 | 35 | side | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/how-to-cook-dandelion-greens/
+- 453.6 g lettuce | 1 lb wild or cultivated dandelion greens
+- 0.25 tsp salt | Kosher salt (to taste )
+- 3785 ml water | 1 gallon Water (for blanching )
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil or bacon grease
+- 120 g sweet-onions | 1 small yellow sweet onion, diced 1/4 inch ((3oz) optional )
+- 1 clove garlic | 1 large clove of garlic (optional )
+- 0.5 cup stock | 1/2 cup chicken stock
+- 1 pinch chili-flakes | 1 pinch crushed red pepper flakes (optional )
+- 1 each lemon | 1 fresh lemon
+- 1 tbsp olive-oil | 1 TBSP extra virgin olive oil (for finishing )
+
+## foragerchef-old-fashioned-turnip-green-soup-with-black-eyed-peas | Old Fashioned Turnip Green Soup with Black Eyed Peas | 4 | 150 | lunch | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/turnip-green-soup/
+rating: 5.0 | 4
+- 150 g pork-ribs | 1 smoked ham hock, around 1-1.5 lbs (or a smoked turkey leg, smoked bones, etc )
+- 12 cup water | 12 cups water or more to cover
+- 1 each onions | 1 small onion (halved)
+- 0.2 g bay-leaves | 1 bay leaf
+- 1 each leeks | 1 small leek (washed and diced ½ inch)
+- 1 each onions | 1 small yellow onion (diced ½ inch)
+- 2 each celery | 2 ribs of celery (diced ½ inch)
+- 3 clove garlic | 3 large cloves garlic (finely chopped )
+- 4 tbsp olive-oil | 4 tablespoons of cooking olive oil or bacon grease (separated)
+- 2 tbsp tomato-paste | 2 tablespoons tomato paste
+- 1 each potatoes | 1 small russet potato (3 oz) (peeled and diced ½ inch )
+- 150 g turnip-greens | 1 bunch (12oz) turnip greens (you can add up to 1 lb of greens)
+- 0.75 cup black-eyed-peas | 3/4 cup dried black eyed peas (great northern beans or white beans )
+- 1 tsp dried-thyme | 1 teaspoon dried thyme or 1 tablespoon fresh (roughly chopped)
+- 226.8 g smoked-sausage | 8 oz sliced andouille sausage (optional )
+- 8 cup stock | 8 cups chicken broth or smoked meat stock
+- 1 each chiles | Hot pepper vinegar
+- 85.05 g chiles | 3 oz very hot peppers
+- 2 cup red-wine-vinegar | 2 cups white wine vinegar
+
+## foragerchef-mushroom-tempura | Mushroom Tempura | 4 | 25 | appetizer | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/mushroom-tempura/
+rating: 5.0 | 4
+- 340.2 g white-mushrooms | 8-16 oz Fresh mushrooms ( morels, puffballs, shiitakes, etc. )
+- 3 tbsp vegetable-oil | 2 cups Frying oil (like rice bran oil, grapeseed, or peanut oil. )
+- 1 each eggs | 1 large Egg (chilled )
+- 1 cup flour | 1 cup All purpose flour (plus a pinch for coating the mushrooms. )
+- 200 ml water | 200 ml ice cold water, ideally soda water ((3/4 cup plus 4 teaspoons) )
+- 0.5 tsp paprika | 1/2 tsp sweet paprika (for color)
+- 2 tbsp white-wine | 2 Tbsp Mirin
+- 2 tbsp soy-sauce | 2 Tbsp Soy sauce
+- 2 tbsp maple-syrup | 2 Tbsp Maple syrup
+- 2 tbsp veg-stock | 2 Tbsp Dashi (vegetable stock or even water can be used in a pinch. )
+
+## foragerchef-ramp-dip | Ramp Dip | 8 | 35 | appetizer | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/ramp-dip/
+rating: 5.0 | 1
+- 340.2 g scallions | 12 oz ramp leaves (separated)
+- 2 tbsp butter | 2 Tablespoons unsalted butter
+- 226.8 g cream-cheese | 8 oz cream cheese or goat cheese
+- 1 pinch cayenne | Pinch of cayenne pepper (to taste)
+- 1.5 each chiles | 1-2 large jalapenos (optional, pickled jalapenos or similar can be substituted )
+- 0.25 cup sour-cream | ¼ cup sour cream
+- 2 tbsp mayonnaise | 2 tablespoons mayonnaise
+- 1 each lemon | 1 large lemon (for zest and juice )
+- 1 tbsp lemon | 1 tablespoon fresh lemon juice
+- 0.25 tsp black-pepper | ¼ teaspoon fresh ground black pepper
+- 0.5 cup parmesan | ½ cup parmesan cheese
+- 2 tbsp dill | 2 tablespoons chopped fresh dill (or mint, basil, cilantro, etc. )
+
+## foragerchef-how-to-cook-poke-salad | How to Cook Poke Salad | 4 | 30 | breakfast | | Rated 5.0 from 23 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/pokeweed/
+rating: 4.96 | 23
+- 453.6 g lettuce | 1 lb pokeweed greens and shoots or large, peeled pokeweed shoots
+- 5677.5 ml water | 1.5 gallons water (as needed )
+- 0.25 tsp salt | Kosher salt (to taste )
+- 3 tbsp lard | 3 tablespoons bacon grease, butter, or cooking oil
+- 1 each lemon | lemon wedges (for serving, optional)
+
+## foragerchef-homemade-aronia-berry-juice | Homemade Aronia Berry Juice | 8 | 5 | drink | | Rated 4.9 from 10 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/how-to-make-aronia-berry-juice/
+rating: 4.91 | 10
+- 453.6 g mixed-berries | 1 lb Fresh or frozen aronia berries (See note )
+- 4 cup water | 4 cups Filtered water
+
+## foragerchef-malabar-spinach-stir-fry-with-shiitake-mushrooms | Malabar Spinach Stir Fry with Shiitake Mushrooms | 2 | 10 | appetizer | | Rated 5.0 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/malabar-spinach-recipe/
+rating: 5.0 | 8
+- 1 each shiitake | 1 Large Shiitake mushroom
+- 1 tbsp vegetable-oil | 1 tbsp Cooking oil (such as grapeseed )
+- 1 tsp ginger | 1 tsp Minced fresh ginger
+- 1 tsp garlic | 1 tsp Minced fresh garlic (1 small clove )
+- 170.1 g spinach | 6 oz Malabar spinach leaves
+- 2 tsp soy-sauce | 2 tsp Soy sauce (a splash )
+- 1 pinch chili-flakes | 1 pinch Crushed red pepper flakes (or a small handful of dried red chili )
+- 1 tsp sesame-oil | 1 tsp Toasted sesame oil (or to taste )
+- 1 tsp sesame-seeds | 1 tsp Toasted sesame seeds (to garnish, optional )
+
+## foragerchef-southern-style-polk-salad-with-scrambled-eggs-and-bacon | Southern Style-Polk Salad with Scrambled Eggs and Bacon | 4 | 37 | breakfast | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/poke-sallet-recipe-polk-salad-with-eggs/
+rating: 5.0 | 2
+- 113.4 g bacon | 4 oz Sliced bacon (I prefer homemade bacon )
+- 4 tbsp lard | 4 tablespoons bacon grease (saved from rendering bacon )
+- 453.6 g lettuce | 1 lb Poke salad greens ((2 cups after boiling and squeezing dry) )
+- 5 each eggs | 4-6 large eggs
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper
+- 15 g hot-sauce | Hot sauce or hot pepper vinegar (to taste )
+
+## foragerchef-smoked-pork-brisket-with-honey-mustard-bbq-sauce | Smoked Pork Brisket with Honey Mustard BBQ Sauce | 6 | 255 | dinner | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/pork-brisket/
+rating: 5.0 | 1
+- 150 g brisket | 1 4lb Pork brisket
+- 3 tsp salt | 3 teaspoons Kosher salt (Roughly 3/4 teaspoon per pound of meat )
+- 3 tbsp spice-blend | 3 Tablespoons Dry rub or your favorite seasoning (recipe follows )
+- 0.5 cup paprika | 1/2 cup Sweet paprika
+- 1 tsp cayenne | 1 teaspoon Cayenne pepper
+- 1 tbsp cumin | 1 tablespoon Ground cumin
+- 1 tbsp dried-thyme | 1 Tablespoons Dried thyme
+- 2 tbsp onion-powder | 2 Tablespoons Onion Powder
+- 1 tbsp garlic-powder | 1 Tablespoon Garlic powder
+- 1 tbsp black-pepper | 1 Tablespoon Fresh ground black pepper
+- 3 each chiles | 3 large Dried guajillo chilis (or 1 tablespoon medium chili powder )
+- 1 tsp garlic-powder | 1 tsp Garlic powder (or 1 tsp minced fresh garlic )
+- 0.25 cup honey | 1/4 cup Honey or maple syrup
+- 2 tsp onion-powder | 2 teaspoons Onion powder
+- 0.5 cup olive-oil | 1/2 cup Light olive oil or cooking oil
+- 1 cup yellow-mustard | 1 cup Spicy dijon mustard or brown mustard
+- 1 cup water | 1 cup hot water
+
+## foragerchef-dried-porcini-pasta | Dried Porcini Pasta | 2 | 30 | appetizer | | Rated 5.0 from 12 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/porcini-pasta/
+rating: 5.0 | 12
+- 42.525 g porcini | 1.5 oz dried porcini mushrooms (or king boletes )
+- 2 cup stock | 2 cup meat stock (such as chicken stock, preferably homemade )
+- 0.25 tsp salt | Kosher salt, to taste
+- 56.7 g shallots | 2 oz shallot (1 small) (finely diced or minced )
+- 56.7 g bacon | 2 oz pancetta or bacon (cut into tiny cubes or finely chopped )
+- 1 clove garlic | 1 large clove garlic (finely chopped )
+- 1 tbsp butter | 1 tbsp unsalted butter
+- 4 tbsp parmesan | 4 tbsp grated parmesan cheese (to taste )
+- 1 tbsp vegetable-oil | 1 tbsp cooking oil (like light olive oil )
+- 141.75 g pasta | 5 oz dried pasta (such as spaghetti or tagliatelle )
+- 15 g white-wine | 1 splash dry white wine
+- 0.5 cup heavy-cream | 1/2 cup heavy cream
+- 1 tbsp chives | 1 tbsp chives, sliced (or chopped parsley. )
+- 1 bunch spinach | 1 small handful fresh spinach leaves (stems removed )
+
+## foragerchef-chokecherry-pit-liqueur-recipe | Chokecherry Pit Liqueur Recipe | 16 | 5 | drink | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chokecherry-pit-liqueur/
+- 2 cup cherries | 2 cups Dried wild cherry pits and seeds (leftover from sifting )
+- 4 cup spirits | 4 cups Brandy, rum or vodka
+- 0.5 cup maple-syrup | 1/2 cup Maple syrup or granulated sugar
+- 0.25 cup dried-cherries | 1/4 cup Ground whole dried cherries (optional, for color and extra flavor )
+
+## foragerchef-buffalo-chicken-of-the-woods-nuggets | Buffalo Chicken of the Woods Nuggets | 4 | 35 | appetizer | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chicken-of-the-woods-nuggets/
+rating: 5.0 | 4
+- 226.8 g chicken-of-the-woods | 8 oz fresh young chicken of the woods
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 0.5 cup water | ½ cup water
+- 1 cup buttermilk | 1 cup buttermilk
+- 3 tbsp vegetable-oil | 1-2 cups frying oil (such as peanut or grapeseed)
+- 0.667 cup flour | 2/3 cup all purpose flour (GF is ok too)
+- 0.333 cup cornstarch | 1/3 cup cornstarch or potato starch
+- 1 tsp onion-powder | 1 teaspoon onion powder
+- 0.5 tsp garlic-powder | ½ teaspoon garlic powder
+- 1 tbsp paprika | 1 tablespoon sweet paprika
+- 0.333 cup hot-sauce | 1/3 cup Franks Red Hot or your favorite hot sauce
+- 1 tbsp butter | 1 tablespoon unsalted butter
+- 15 g ranch-dressing | Blue cheese dressing
+- 1 each celery | Celery sticks (peeled with a vegetable peeler and cut on the bias into 2-3 inch pieces.)
+- 1 head lettuce | Fresh greens (for garnishing the plate, such as nasturtiums (optional but makes it feel less like bar food))
+
+## foragerchef-homemade-wild-grape-jelly | Homemade Wild Grape Jelly | 80 | 60 | breakfast | | Rated 5.0 from 11 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-grape-jelly/
+rating: 5.0 | 11
+- 907.2 g grapes | 32 oz (4 cups) wild grape juice (you’ll need about 5 lbs of grapes)
+- 1 cup water | 1 cup water
+- 8 tsp cornstarch | 8 teaspoons powdered apple pectin (full strength, such as Ball Classic Fruit Pectin )
+- 793.8 g sugar | 28 oz (4 cups) sugar
+- 2 tsp lemon | 2 teaspoons fresh lemon juice (or from concentrate )
+- 0.5 tsp butter | 1/2 tsp unsalted butter (to reduce foam )
+
+## foragerchef-homemade-honey-and-wild-rosehip-syrup | Homemade Honey and Wild Rosehip Syrup | 48 | 20 | side | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/rosehip-syrup/
+rating: 5.0 | 4
+- 453.6 g rose-hips | 1 lb rosehips (any kind)
+- 907.2 g honey | 2 lb mild wildflower honey or raw honey (2 ¾ cups)
+- 3 cup water | 3 cups water
+- 0.5 cup apple-cider-vinegar | ½ cup apple cider vinegar or homemade vinegar
+- 30 g ginger | 2 slices of fresh ginger
+- 2 tsp lemon | 2 teaspoons lemon juice
+
+## foragerchef-chicken-of-the-woods-risotto-with-peas-and-basil | Chicken of the Woods Risotto with Peas and Basil | 4 | 25 | appetizer | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chicken-of-the-woods-risotto/
+rating: 5.0 | 3
+- 1 cup rice | 1 cup carnaroli or other risotto rice
+- 4 cup stock | 4 cups hot chicken stock *see note
+- 3 tbsp butter | 3 tablespoons unsalted butter
+- 2 tbsp olive-oil | 2 tablespoon light olive oil
+- 0.25 tsp basil | Small handful of torn basil leaves
+- 0.5 cup peas | ½ cup peas or a handful of spinach
+- 0.417 cup parmesan | 1/3-1/2 cup grated parmesan cheese or pecorino
+- 0.25 tsp salt | Kosher salt (to taste)
+- 0.25 tsp black-pepper | Fresh ground black pepper
+- 141.75 g chicken-of-the-woods | 4-6 oz chicken of the woods mushrooms
+- 0.25 cup white-wine | 1/4 cup dry white wine
+- 0.25 tsp basil | A small handful of torn basil leaves
+- 1 each lemon | A few scrapes of fresh lemon zest
+- 2 tsp lemon | 2 teaspoons fresh lemon juice (or more to taste)
+- 56.7 g onions | 2 oz finely chopped yellow onion or shallot
+
+## foragerchef-smoked-venison-bone-broth | Smoked Venison Bone Broth | 16 | 1455 | drink | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/venison-bone-broth/
+rating: 5.0 | 4
+- 2268 g venison | 5 lbs Venison bones (Ideally including 4 venison feet/shins, leg bones, and a few ribs.)
+- 5677.5 ml water | 1.5 gallons cold water
+- 1 each onions | 1 large white onion (halved )
+- 2 each celery | 2 ribs celery (roughly chopped )
+- 3 clove garlic | 3 cloves garlic (whole )
+- 4 tsp salt | 4 teaspoons kosher salt (to taste )
+- 0.3 g bay-leaves | 1-2 dried bay leaves
+- 0.25 tsp thyme | Sprigs of fresh thyme, sage, or rosemary
+- 1 each lemon | 1 whole lemon, cut into wedges
+- 1 tsp olive-oil | Extra virgin olive oil (to garnish, optional )
+- 1 cup tomato-sauce | 1 cup tomato sauce
+- 1 cup red-wine | 1 cup dry red wine
+- 5677.5 ml water | 1.5 gallons water
+- 1 each onions | 1 large white onion
+- 3 clove garlic | 3 cloves garlic
+
+## foragerchef-acorn-flour-pancakes-with-pine-nuts | Acorn Flour Pancakes with Pine Nuts | 4 | 35 | breakfast | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/acorn-pancakes/
+rating: 5.0 | 2
+- 0.5 cup flour | ½ cup all purpose flour or gluten free flour ((2.5 oz))
+- 0.5 cup cornstarch | ½ cup cornflour or fine cornmeal ((2.5 oz) )
+- 0.5 cup acorn-flour | ½ cup acorn flour ((2.5 oz) )
+- 1 tbsp sugar | 1 Tablespoon sugar (optional)
+- 1 tsp salt | 1 teaspoon kosher salt
+- 1 tsp baking-powder | 1 teaspoon baking powder
+- 1.25 cup buttermilk | 1 ¼ cups buttermilk, at room temperature ((10 oz) warm nut milk can be substituted )
+- 2 tbsp butter | 2 Tablespoons melted butter (unsalted) ((1 oz) plus a little extra for greasing the skillet. Bacon grease can be substituted. )
+- 1 each eggs | 1 large egg (at room temperature )
+- 3 tbsp pine-nuts | 3 Tablespoons pine nuts
+
+## foragerchef-mulled-crab-apple-cider | Mulled Crab Apple Cider | 8 | 90 | drink | | Rated 5.0 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/crab-apple-cider/
+rating: 5.0 | 8
+- 5 cup apples | 5 cups crab apple juice (from about 5 lbs of crab apples)
+- 0.5 cup maple-syrup | ½ cup maple syrup
+- 1.5 cup water | 1-2 cups water ( *see note)
+- 3 g cinnamon | 1 inch piece of cinnamon (preferably Ceylon cinnamon )
+- 1 tsp mixed-berries | 1 teaspoon spicebush berries (optional )
+- 1 each orange | 1 inch strip of orange zest
+- 10 each apples | 10 small crab apples (as a garnish)
+
+## foragerchef-hedgehog-mushroom-pasta | Hedgehog Mushroom Pasta | 2 | 20 | lunch | | Rated 5.0 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/hedgehog-mushroom-pasta/
+rating: 5.0 | 8
+- 255.15 g hedgehog-mushroom | 8-10 oz fresh hedgehog mushrooms
+- 113.4 g pasta | 4 oz dried pasta (such as fettucine or spaghetti )
+- 2 tbsp vegetable-oil | 2 Tbsp cooking oil
+- 3 tbsp butter | 3 Tbsp unsalted butter
+- 1 tsp thyme | 1 teaspoon chopped fresh thyme
+- 0.25 cup white-wine | 1/4 cup dry white wine
+- 0.25 cup stock | 1/4 cup chicken stock
+- 0.25 cup parmesan | 1/4 cup grated parmesan cheese
+- 1 tbsp chives | 1 Tbsp fresh cut chives (to garnish )
+- 3 each lemon | 3 scrapes fresh lemon zest (a small amount to taste )
+- 2 tsp lemon | 2 teaspoon fresh lemon juice (to taste )
+- 1 each shallots | 1 large shallot, thinly sliced (roughly 2 oz )
+- 1 clove garlic | 1 large clove garlic (thinly sliced )
+
+## foragerchef-homemade-apple-molasses-boiled-cider-syrup | Homemade Apple Molasses (Boiled Cider Syrup) | 18 | 65 | side | | Rated 5.0 from 34 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/apple-molasses/
+rating: 5.0 | 34
+- 1892.5 ml apples | 1/2 gallon high quality apple cider (non-alcoholic, unfiltered apple juice, See note )
+- 1.5 g cinnamon | 1/2 inch piece of cinnamon
+- 360 g mixed-berries | 3 ea allspice berries
+- 600 g mixed-berries | 5 ea spicebush berries
+
+## foragerchef-white-mulberry-vinegar | White Mulberry Vinegar | 64 | 2880 | side | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/white-mulberry-vinegar/
+rating: 5.0 | 2
+- 567 g red-wine-vinegar | 20 oz White wine vinegar
+- 396.9 g honey | 14 oz Mild honey
+- 0.5 tsp salt | 1/2 teaspoon Kosher salt
+- 1 g tarragon | 1 large Sprig of fresh tarragon (optional )
+- 340.2 g mulberries | 12 oz (~2.5 cups) Fresh mulberries
+
+## foragerchef-chicken-forestiere | Chicken Forestière | 2 | 45 | dinner | | Rated 5.0 from 10 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chicken-forestiere/
+rating: 5.0 | 10
+- 2 each chicken-thigh | 2 chicken leg quarters (or two boneless, skinless chicken breasts)
+- 2 tsp thyme | 2 teaspoons chopped fresh thyme
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper (to taste)
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil or chicken fat (for browning)
+- 141.75 g white-mushrooms | 5 ounces fresh wild mushrooms (or a mix of fresh and dried mushrooms)
+- 1 cup stock | 1 cup chicken stock (preferably homemade)
+- 0.25 cup spirits | ¼ cup brandy or cognac
+- 85.05 g shallots | 3 ounces shallot (two small, thinly sliced)
+- 1 clove garlic | 1 large clove garlic (finely chopped)
+- 0.5 cup heavy-cream | ½ cup heavy cream or crème fraiche
+- 2 tsp soy-sauce | 2 teaspoons soy sauce (optional)
+- 2 tsp flour | 2 teaspoons all purpose flour
+- 2 tsp vegetable-oil | 2 teaspoons cooking oil
+
+## foragerchef-italian-style-porcini-mushrooms-fungi-trifolati | Italian-Style Porcini Mushrooms (Fungi Trifolati) | 2 | 17 | appetizer | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/funghi-trifolati/
+rating: 5.0 | 2
+- 226.8 g porcini | 8 oz porcini or other mushrooms
+- 0.25 tsp salt | ¼ teaspoon kosher salt
+- 0.25 tsp parsley | Generous pinch of chopped Italian parsley
+- 1 clove garlic | 1 small clove garlic (optional)
+- 1 pinch chili-flakes | Pinch of crushed red pepper flakes to taste
+- 3 tbsp olive-oil | 3 tablespoons olive oil (separated, see note)
+
+## foragerchef-chanterelle-toast | Chanterelle Toast | 2 | 15 | appetizer | | Rated 5.0 from 9 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chanterelle-toast/
+rating: 5.0 | 9
+- 1 tbsp vegetable-oil | 1 tablespoon flavorless cooking oil
+- 85.05 g chanterelles | 3 oz fresh chanterelle mushrooms
+- 56.7 g shallots | 2 oz thinly sliced shallot (cut into 1 inch julienne)
+- 2 tbsp butter | 2 tbsp unsalted butter (plus more for the bread )
+- 0.25 cup white-wine | 1/4 cup dry white wine (or a splash of ice wine )
+- 1 tbsp spice-blend | 1 tbsp sliced mixed herbs (tarragon, parsley, and chives. )
+- 0.25 tsp salt | kosher salt and pepper (to taste )
+- 50 g sorrel | 1 handful fresh wood sorrel
+- 0.25 tsp parsley | edible flowers, to garnish (such as creeping bell flower or nasturtiums )
+- 1 slice white-bread | 1 thick slice of good bread (such as a French boule )
+- 0.25 cup heavy-cream | 1/4 cup heavy cream ((optional) )
+
+## foragerchef-sauteed-chicken-of-the-woods | Sauteed Chicken of the Woods | 2 | 25 | appetizer | | Rated 5.0 from 14 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/sauteed-chicken-of-the-woods/
+rating: 5.0 | 14
+- 141.75 g chicken-of-the-woods | 5 oz chicken of the woods mushrooms
+- 56.7 g shallots | 2 oz 1 small shallot
+- 1 clove garlic | 1 large clove garlic
+- 0.25 cup water | ¼ cup water
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper
+- 0.5 tsp thyme | ½ teaspoon Fresh chopped thyme (or a small handful of thyme sprigs)
+
+## foragerchef-mulberry-pie | Mulberry Pie | 8 | 90 | dessert | | Rated 5.0 from 44 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/mulberry-pie/
+rating: 5.0 | 44
+- 5 cup mulberries | 5 cups fresh or frozen mulberries (this is 1.5 lbs )
+- 2 g vanilla | 1 splash vanilla extract (roughly 1 teaspoon)
+- 0.25 cup cornstarch | 1/4 cup cornstarch (or an equivalent, like acorn starch)
+- 0.5 cup brown-sugar | ½ cup brown sugar (or substitute maple sugar)
+- 0.5 cup sugar | 1/2 cup white sugar
+- 0.25 tsp cinnamon | 1/4 teaspoon cinnamon
+- 1.5 tbsp lemon | 1.5 Tablespoons fresh lemon juice
+- 1 each lemon | zest of half a lemon, grated
+- 1 each eggs | 1 whole egg beaten very well (without water, for brushing the crust)
+- 2 cup flour | 2 cups all purpose flour
+- 1 tsp salt | 1 teaspoon kosher salt (omit this if you use salted butter )
+- 1 tbsp sugar | 1 tablespoon granulated sugar
+- 226.8 g butter | 8 oz (2 sticks) unsalted butter (cold)
+- 0.5 cup sour-cream | 1/2 cup full fat sour cream (do not use low fat sour cream )
+
+## foragerchef-classic-french-sorrel-sauce | Classic French Sorrel Sauce | 4 | 7 | side | | Rated 5.0 from 7 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/sorrel-sauce/
+rating: 5.0 | 7
+- 226.8 g stock | 8 oz 1 cup fish stock, fumet or chicken stock
+- 0.25 cup white-wine | ¼ cup dry white wine
+- 0.5 tsp black-pepper | 1/2 tsp black peppercorns
+- 0.2 g bay-leaves | 1 dried bay leaf
+- 1 each shallots | 1 small shallot (thinly sliced )
+- 2 fillet salmon | 2 4 oz filets of salmon
+- 56.7 g sorrel | 2 oz sheep sorrel or garden sorrel (this is two large handfuls )
+- 1 pinch salt | Pinch of kosher salt
+- 1 tbsp butter | 1 Tablespoons unsalted butter
+- 0.5 cup heavy-cream | 1/2 Cup heavy cream
+
+## foragerchef-ramp-salt | Ramp Salt | 25 | 5 | side | | Rated 4.8 from 17 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/ramp-salt/
+rating: 4.77 | 17
+- 226.8 g scallions | 8 oz fresh ramp leaves
+- 85.05 g salt | 3 oz kosher salt
+
+## foragerchef-asparagus-ends-soup | Asparagus Ends Soup | 4 | 40 | appetizer | | Rated 4.7 from 17 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/asparagus-end-soup-what-to-do-with-asparagus-ends/
+rating: 4.71 | 17
+- 680.4 g asparagus | 1½ pounds asparagus ends, roughly chopped
+- 5 cup whole-chicken | 5 cups chicken or vegetable stock
+- 85.05 g onions | 3 ounces diced onion (1 small onion)
+- 85.05 g leeks | 3 ounces leek or fennel, washed, cleaned, and chopped
+- 85.05 g celery | 3 ounces celery, chopped
+- 2 tbsp olive-oil | 2 tablespoons mild olive oil plus ½ cup ((you can use half evoo half cooking oil))
+- 5 tbsp rice | 5 tablespoons white rice ((soaked in cool water for 10 minutes and rinsed.))
+- 0.5 cup white-wine | ½ cup dry white wine
+- 0.5 cup heavy-cream | ½ cup heavy cream
+- 0.25 tsp salt | Kosher salt and fresh ground white pepper, to taste
+- 56.7 g parsley | 2 oz 1 bunch Italian parsley leaves
+- 30 g sour-cream | Sour cream thinned with a splash of cream (See note )
+- 120 g mixed-vegetables | Small blanched vegetables (See note )
+
+## foragerchef-orecchiette-alla-barese | Orecchiette alla Barese | 4 | 40 | side | | Rated 5.0 from 10 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/orecchiette-alla-barese/
+rating: 5.0 | 10
+- 113.4 g pasta | 4 oz dried orecchiette pasta
+- 170.1 g italian-sausage | 6 oz Italian sausage
+- 0.5 cup panko | 1/2 cup panko breadcrumbs
+- 0.25 cup vegetable-oil | 1/4 cup oil (I like to use a 50/50 blend of extra virgin olive oil to grapeseed)
+- 85.05 g broccoli-rabe | 3 ounces broccoli rabe/rapini ( or wild raabs like garlic mustard )
+- 0.25 tsp chili-flakes | Crushed red pepper flakes (to taste (it should be quite spicy) )
+- 0.25 tsp salt | Kosher salt (as needed)
+- 24 g anchovies | 6 anchovy filets preserved in oil (patted dry on a paper towel )
+
+## foragerchef-grilled-ramps | Grilled Ramps | 4 | 15 | side | | Rated 5.0 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/grilled-ramps/
+rating: 5.0 | 8
+- 226.8 g scallions | 8 oz fresh ramps
+- 15 g vegetable-oil | 1 drizzle of cooking oil (such as grapeseed, roughly 2 teaspoons )
+- 0.25 tsp salt | 1/4 teaspoon kosher salt (to taste )
+
+## foragerchef-wild-garlic-soup | Wild Garlic Soup | 4 | 30 | appetizer | | Rated 5.0 from 12 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-garlic-soup/
+rating: 5.0 | 12
+- 56.7 g celery | 2 oz celery (1 large stick)
+- 56.7 g scallions | 2 oz shallot ((1 large) you can also use ramp bulbs or garlic cloves. )
+- 3 tbsp butter | 3 tablespoons unsalted butter
+- 3 tbsp rice | 3 tablespoons long grain rice
+- 0.25 tsp salt | Kosher salt and ground white pepper
+- 3 cup stock | 3 cups chicken broth (or vegetable stock)
+- 0.25 cup heavy-cream | ¼ cup heavy cream
+- 0.25 cup white-wine | ¼ cup dry white wine
+- 85.05 g garlic | 3 oz fresh wild garlic leaves (such as ramps or bear garlic (roughly 2.5 cups chopped leaves, loosely packed) )
+- 1 tbsp olive-oil | 1 tablespoon extra virgin olive oil (optional)
+
+## foragerchef-maple-black-walnut-ice-cream | Maple Black Walnut Ice Cream | 6 | 515 | dessert | | Rated 5.0 from 9 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/black-walnut-ice-cream/
+rating: 5.0 | 9
+- 2 cup half-and-half | 2 cups half and half
+- 1 cup heavy-cream | 1 cup cream
+- 0.5 cup maple-syrup | ½ cup real maple syrup ( or black walnut syrup, grade B is ok )
+- 0.25 cup corn-syrup | ¼ cup organic corn syrup
+- 0.5 tsp vanilla | ½ teaspoon vanilla extract (optional)
+- 5 each eggs | 5 Large Egg Yolks (or 2 Tablespoons cornstarch)
+- 0.5 tsp salt | ½ teaspoon salt
+- 4 g walnuts | Generous ½ cup black walnuts, (roughly chopped. )
+
+## foragerchef-whole-roasted-celeriac-steak | Whole Roasted Celeriac Steak | 4 | 185 | dinner | | Rated 5.0 from 12 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/celeriac-steak/
+rating: 5.0 | 12
+- 1 each celeriac | 1 large celery root (about 1 lb)
+- 3 tbsp water | 3 Tablespoons cold water
+- 1 tbsp vegetable-oil | 1 Tablespoon cooking oil
+- 2 tsp salt | 2 teaspoon fine salt
+- 1 cup flour | 1 cup flour
+- 0.25 cup parsley | ¼ cup chopped herbs (like rosemary, sage and thyme )
+- 1 tsp black-pepper | 1 teaspoon fresh ground black pepper
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil or light olive oil
+- 4 tbsp butter | 4 tablespoon unsalted butter
+- 2 clove garlic | 2 large cloves garlic
+- 1 each shallots | 1 medium shallot (chopped)
+- 1 g thyme | Handful of fresh thyme sprigs
+
+## foragerchef-italian-mushroom-soup-zuppa-di-funghi | Italian Mushroom Soup (Zuppa di Funghi) | 6 | 75 | lunch | | Rated 5.0 from 22 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/italian-mushroom-soup-zuppa-di-funghi/
+rating: 5.0 | 22
+- 42.525 g shiitake | 1.5 oz mixed dried mushrooms ( See recipe notes for substitutions)
+- 6 cup stock | 6 cups (48 oz) chicken stock or vegetable stock (See recipe notes )
+- 170.1 g onions | 6 oz white onion (*see note )
+- 85.05 g leeks | 3 oz leek
+- 56.7 g shallots | 2 oz shallot
+- 14.175 g garlic | ½ oz 1 tablespoon chopped garlic (two medium cloves)
+- 113.4 g celery | 4 oz 1 stalk celery
+- 2 tbsp olive-oil | 2 tablespoons olive oil
+- 85.05 g bacon | 3 oz diced pancetta or bacon (Omit if you will puree the soup )
+- 226.8 g potatoes | 8 oz potatoes (Finely diced into 1/4 inch cubes )
+- 2 tsp tomato-paste | 2 teaspoons tomato paste
+- 0.25 cup white-wine | ¼ cup dry sherry (or marsala )
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper
+- 1 tbsp oregano | 1 tablespoon fresh oregano, marjoram or nepitella (or a pinch of dried oregano or thyme )
+- 170.1 g pasta | 6 oz cooked small pasta like ditalini or croutons *see note
+- 30 g heavy-cream | Crème fraiche or a comparable substitute
+- 30 g parmesan | Grated Parmigiano Reggiano (Grana Padano, or your favorite parmesan )
+
+## foragerchef-lacto-fermented-turnips-sauerruben | Lacto-Fermented Turnips (Sauerruben) | 4 | 2880 | side | | Rated 5.0 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/lacto-fermenting-turnips/
+rating: 5.0 | 6
+- 1360.8 g turnips | 3 lbs purple top turnips
+- 0.25 tsp salt | Kosher salt or sea salt (as needed )
+- 1 each lemon | 1 Meyer lemon (optional )
+- 0.5 cup water | Filtered water (Optional )
+
+## foragerchef-ham-and-mushroom-pizza-bianca | Ham and Mushroom Pizza Bianca | 4 | 60 | appetizer | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/ham-and-mushroom-pizza/
+rating: 5.0 | 5
+- 1.5 tbsp flour | 1.5 TBSP all purpose flour
+- 1.5 tbsp butter | 1.5 tablespoons unsalted butter
+- 2 tbsp white-wine | 2 tbsp dry white wine
+- 1 cup half-and-half | 1 cup half and half
+- 3 tbsp parmesan | 3 tbsp grated parmesan cheese
+- 1 pinch salt | 1 pinch kosher salt
+- 0.25 tsp black-pepper | Fresh ground white pepper (to taste (optional))
+- 1 tbsp garlic | 1 tablespoon mashed roasted garlic (see note )
+- 2.25 cup flour | 2 ¼ cups all purpose flour (or bread flour or 00 flour)
+- 0.75 cup water | 3/4 cup lukewarm water
+- 1 tsp salt | 1 teaspoon salt
+- 2 tsp yeast | 2 teaspoon instant yeast
+- 1 tbsp olive-oil | 1 tablespoon extra virgin olive oil
+- 1.5 tsp sugar | 1.5 teaspoons sugar
+- 141.75 g white-mushrooms | 5 oz cooked or raw mushrooms (or more to taste)
+- 0.25 tsp chili-flakes | Crushed red pepper flakes (to taste)
+- 0.25 tsp basil | Torn leaves of fresh basil (optional)
+- 2 slice prosciutto | 2 slices prosciutto or other high quality ham
+- 70.875 g mozzarella | 2-3 ounces fresh mozzarella cheese
+
+## foragerchef-aronia-wild-berry-cider | Aronia Wild Berry Cider | 8 | 10 | drink | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-berry-cider/
+rating: 5.0 | 3
+- 1892.5 ml apples | 1/2 gallon apple cider (preferably from a local source. )
+- 2 cup mixed-berries | 2 cups aronia berries (frozen or fresh )
+
+## foragerchef-hickory-nut-tea | Hickory Nut Tea | 4 | 20 | drink | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/hickory-nut-tea/
+rating: 5.0 | 1
+- 56.7 g walnuts | 2 oz shagbark hickory nuts
+- 680.4 g water | 24 oz water
+- 15 g maple-syrup | Maple syrup (to taste)
+- 30 g heavy-cream | Splash of heavy cream (optional)
+- 0.25 tsp cinnamon | Tiny pinch of cinnamon
+
+## foragerchef-capellini-pasta-alla-checca-with-mushrooms | Capellini Pasta alla Checca with Mushrooms | 2 | 25 | dinner | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-mushroom-capellini/
+rating: 5.0 | 2
+- 1.5 tbsp vegetable-oil | 1.5 tablespoons cooking oil
+- 85.05 g white-mushrooms | 3 oz wild mushrooms (preferably with some black trumpets)
+- 0.25 tsp salt | ¼ teaspoon kosher salt
+- 1.5 clove garlic | 1-2 large cloves garlic (thinly sliced)
+- 1 pinch chili-flakes | Pinch of crushed red pepper flakes
+- 1 pinch oregano | Pinch of dried oregano (I use dried bee balm )
+- 170.1 g tomatoes | 6 oz (2 medium) roma tomatoes (diced )
+- 170.1 g tomato-sauce | 6 oz 3/4 cup homemade tomato sauce
+- 1.5 g basil | 3 large leaves of fresh basil (torn)
+- 1 tbsp olive-oil | 1 tablespoon extra virgin olive oil
+- 28.35 g mozzarella | 1 oz fresh mozzarella (diced)
+- 1 tbsp parmesan | 1 tablespoon grated parmesan
+- 85.05 g pasta | 3 oz dried capellini, capellini di angelo, or spaghetti (or 6 oz cooked pasta )
+
+## foragerchef-brown-butter-sage-hen-of-the-woods-mushrooms | Brown Butter-Sage Hen of the Woods Mushrooms | 4 | 30 | side | | Rated 5.0 from 15 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/brown-butter-sage-hen-of-the-woods/
+rating: 5.0 | 15
+- 113.4 g butter | 4 oz unsalted butter
+- 255.15 g maitake | 8-10 oz fresh hen of the woods
+- 2 each garlic | 2 large garlic cloves (finely chopped or grated )
+- 1.5 tbsp sage | 1.5 Tablespoons fresh sage leaves (sliced, about 5-6 large leaves)
+- 0.25 cup white-wine | ¼ cup dry white wine
+- 0.25 cup stock | 1/4 cup chicken stock or water
+- 0.5 tsp salt | ½ teaspoon kosher salt (plus more to taste)
+- 0.25 tsp black-pepper | A few cracks of the peppermill (to taste)
+- 1 each lemon | A squeeze of fresh lemon juice (to taste)
+
+## foragerchef-wild-mushroom-chebureki | Wild Mushroom Chebureki | 6 | 120 | appetizer | | Rated 4.8 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-mushroom-chebureki-crimean-fried-pastries/
+rating: 4.84 | 6
+- 4 cup flour | 4 cups (510 grams) all purpose flour, plus more for rolling out the dough
+- 1 tsp salt | 1 teaspoon kosher salt
+- 1 cup water | 1 cup (224 g) water
+- 453.6 g white-mushrooms | 1 lb fresh wild mushrooms
+- 170.1 g onions | 6 oz 1 large white onion, diced ½ inch
+- 3 clove garlic | 3 large cloves garlic (crushed with the back of a knife and minced)
+- 0.25 cup vegetable-oil | ¼ cup cooking oil (such as grapeseed)
+- 1 g black-pepper | 10 cracks of the peppermill (roughly ¼ teaspoon)
+- 2 tsp salt | 2 teaspoons kosher salt
+- 226.8 g potatoes | 8 oz (1 packed cup) mashed potatoes (such as russets or Yukon gold)
+- 56.7 g scallions | 2 oz scallions (sliced)
+- 0.5 cup cilantro | ½ cup chopped cilantro (preferably bolted (Hmong cilantro) A smaller amount of fresh mint can be substituted to taste )
+- 0.25 tsp chili-flakes | Crushed red pepper flakes (to taste, about ¼ teaspoon)
+- 15 g white-wine | Splash of dry sherry (mushroom stock, or another liquid (about ¼ cup))
+- 1.5 cup peanuts | 1.5 cups peanut or other frying oil (or as needed)
+- 0.25 tsp parsley | Sour cream seasoned to taste with chopped fresh herbs
+
+## foragerchef-green-pumpkin-mock-apple-pie | Green Pumpkin Mock Apple Pie | 8 | 60 | dessert | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/green-pumpkin-pie/
+rating: 5.0 | 3
+- 2 cup flour | 2 cups (240 g) all-purpose flour
+- 1 tsp salt | 1 teaspoon salt
+- 1 tsp sugar | 1 teaspoon sugar
+- 226.8 g butter | 8 ounces (225 g) unsalted butter, cold
+- 0.5 cup sour-cream | ½ cup (125 g) full-fat sour cream
+- 1 tsp vanilla | 1 teaspoon Galium Vanilla Extract (page XX or vanilla extract (optional))
+- 1 each eggs | 1 whole egg (beaten very well without water, for brushing the crust)
+- 120 g pumpkin | 1 small green pumpkin (about 6 pounds (2.6 kg))
+- 283.5 g maple-sugar | 10 ounces 1.5 cups (285 g) maple sugar or brown sugar
+- 0.5 cup apple-cider-vinegar | ½ cup (135 ml) apple cider vinegar
+- 4 tbsp cornstarch | 4 tablespoons cornstarch
+- 0.75 tsp cinnamon | ¾ teaspoon ground cinnamon
+- 0.125 tsp cloves | ⅛ teaspoon ground cloves or allspice
+- 0.5 tsp nutmeg | ½ teaspoon ground nutmeg
+- 0.5 tsp ground-ginger | ½ teaspoon ground ginger
+- 0.25 tsp salt | ¼ teaspoon salt
+- 1 each eggs | Beaten egg white (for the crust)
+- 15 g sugar | Coarse sugar (for the crust (optional))
+
+## foragerchef-warm-mushroom-wild-rice-salad | Warm Mushroom Wild Rice Salad | 4 | 60 | side | | Rated 5.0 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/warm-chanterelle-and-wild-rice-salad/
+rating: 5.0 | 6
+- 1 each fennel | 1 3 oz fennel, diced small (1/4 inch dice )
+- 1 each carrots | 1 small carrot, peeled and thinly sliced (1/4 inch slices )
+- 56.7 g garlic-scapes | 2 oz garlic scapes, thinly sliced
+- 1 bunch scallions | 1 bunch scallions, thinly sliced, tops and bottoms trimmed
+- 1 clove garlic | 1 large clove garlic (grated or minced)
+- 283.5 g chanterelles | 10 oz chanterelles (preferably smaller buttons)
+- 113.4 g bacon | 4 oz thinly sliced or diced bacon (optional )
+- 4 tbsp butter | 4 tablespoons unsalted butter or oil (use butter if you’ll serve it hot or warm, oil if you’ll serve it as a salad)
+- 56.7 g walnuts | 2 oz 1/4 cup lightly toasted black walnuts, optional
+- 1 cup wild-rice | 1 cup natural wild rice
+- 2 cup stock | 2 cups chicken stock or water
+- 0.25 tsp parsley | Generous handful of roughly shredded herbs
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper
+- 0.25 tsp dill | Dill flowers, optional
+
+## foragerchef-fermented-green-ramp-seeds | Fermented Green Ramp Seeds | 4 | 2880 | side | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/fermented-ramp-seeds/
+rating: 5.0 | 1
+- 1 tbsp salt | 1 Tablespoon kosher salt
+- 3.5 cup scallions | 3.5 cups Green ramp seeds, as needed
+- 0.5 cup water | Water, as needed to fill the jar
+
+## foragerchef-wild-chicken-mushroom-thai-red-curry | Wild Chicken Mushroom Thai Red Curry | 2 | 40 | lunch | | Rated 4.9 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chicken-of-the-woods-curry/
+rating: 4.88 | 8
+- 198.45 g chicken-of-the-woods | 6-8 oz fresh tender chicken of the woods
+- 425 g coconut-milk | 1 can high fat coconut milk
+- 1 cup veg-stock | 1 cup vegetable stock or water
+- 1 tbsp coconut-oil | 1 tablespoon coconut oil
+- 1 each onions | 1 small yellow onion
+- 1 tsp ginger | 1 teaspoon minced ginger
+- 1 tsp lemongrass | 1 teaspoon minced lemongrass
+- 3.8 g ginger | ¼ inch slice of fresh galangal (optional but recommended)
+- 2 g parsley | 2 fresh or frozen kaffir lime leaves (optional but recommended)
+- 1 clove garlic | 1 large clove garlic
+- 1.5 tbsp spice-blend | 1.5 Tablespoons canned red curry paste (add this to taste, some may want more )
+- 1 pinch fish-sauce | Dash of fish sauce (optional)
+- 1.5 tsp maple-syrup | 1-2 teaspoons maple syrup or sugar (optional)
+- 0.25 tsp basil | A small handful of Thai basil (cilantro, or culantro to finish, to taste, optional)
+- 1.5 tsp lime | 1-2 teaspoons fresh lime juice (to finish)
+- 30 g cooked-rice | Cooked rice (see note)
+- 120 g mixed-vegetables | Freshly cooked vegetables
+
+## foragerchef-wild-spinach-cake-with-lambs-quarters | Wild Spinach Cake (With Lambs Quarters) | 4 | 20 | appetizer | | Rated 4.9 from 10 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-spinach-cake/
+rating: 4.91 | 10
+- 283.5 g lettuce | 10 oz fresh lambs quarters or other greens such as nettles (You want mostly greens here. Any large stems should be discarded. )
+- 4 tbsp flour | 4 Tablespoons flour
+- 0.5 tsp salt | 1/2 teaspoon kosher salt
+- 0.5 tbsp paprika | 1/2 tablespoon sweet paprika or smoked paprika
+- 0.25 tsp cayenne | Knife tip of cayenne pepper
+- 0.5 tsp cumin | 1/2 teaspoon ground cumin (optional)
+- 4 tbsp vegetable-oil | 4 Tablespoons cooking oil (plus more as needed)
+
+## foragerchef-ramp-leaf-garum-vegan-fish-sauce | Ramp Leaf Garum (Vegan Fish Sauce) | 20 | 2880 | side | | Rated 5.0 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/ramp-leaf-garum-vegan-fish-sauce/
+rating: 5.0 | 6
+- 400 g scallions | 400 grams fresh ramp leaves
+- 240 g salt | 240 grams salt
+- 1300 g scallions | 1300 grams strained ramp juice (from roughly 2000 grams of ramp leaves)
+- 120 g rice | 120 grams koji rice
+
+## foragerchef-preboggion-genoese-wild-greens-with-garlic-olive-oil-and-l | Preboggion Genoese (Wild Greens with Garlic, Olive Oil and Lemon) | 2 | 20 | appetizer | | Rated 5.0 from 8 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/preboggion-the-wild-edible-plants-of-liguria/
+rating: 5.0 | 8
+- 170.1 g lettuce | 6 oz Mixed wild greens (aim for at least 7 different species, preferably including some borage and asters. )
+- 1 tbsp olive-oil | 1 tablespoon extra virgin olive oil
+- 0.25 tsp salt | Kosher salt
+- 0.25 tsp black-pepper | Fresh ground black pepper
+- 0.25 tsp chili-flakes | Crushed red pepper, to taste (optional )
+- 1 clove garlic | 1 large clove garlic
+
+## foragerchef-turkish-nettle-salad-isirgan-salatasi | Turkish Nettle Salad (Isirgan Salatasi) | 4 | 15 | appetizer | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/nettle-salad-isirgan-salatasi/
+rating: 5.0 | 2
+- 170.1 g nettles | 6 oz fresh young nettles
+- 85.05 g feta | 3 oz good feta cheese (a thick slice stored in its whey, Bulgarian if you can find it)
+- 141.75 g tomatoes | 5 oz 1 medium tomato, diced ½ inch
+- 113.4 g cucumber | 4 oz roughly half a cup English cucumber, quartered, seeds removed and diced ½ inch
+- 0.25 tsp salt | ¼ teaspoon kosher salt (plus more to taste)
+- 0.25 tsp black-pepper | fresh ground black pepper
+- 1 tbsp vegetable-oil | 1 Tablespoon good tasting salad oil (like extra virgin or Smude’s Sunflower)
+- 0.25 tsp mint | Sliced fresh mint (optional)
+- 1 each lemon | Fresh lemon juice (to taste)
+
+## foragerchef-cheremsha-fermented-wild-onion-leaves | Cheremsha: Fermented Wild Onion Leaves (Черемша) | 8 | 2880 | appetizer | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/cheremsha-siberian-style-fermented-ramp-leaves-%d1%87%d0%b5%d1%80%d0%b5%d0%bc%d1%88%d0%b0/
+rating: 5.0 | 5
+- 450 g scallions | 450 grams (1 lb) ramp or other wild allium leaves
+- 13 g salt | 13 grams (two teaspoons) kosher salt
+- 30 g sour-cream | Sour cream or creme fraiche (creme fraiche will make a stiffer version, sour cream will be spreadable.)
+
+## foragerchef-fermented-ramp-leaf-soy-sauce | Fermented Ramp Leaf Soy Sauce | 40 | 2880 | side | | Rated 5.0 from 11 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/fermented-ramp-leaf-soy-sauce/
+rating: 5.0 | 11
+- 15 g soy-sauce | 1 15 oz bottle of soy sauce-your favorite brand (Avoid any that contain caramel coloring, hydrolized soy protein, or corn syrup. )
+- 226.8 g scallions | 8 oz fresh ramp leaves, washed, cleaned and dried
+
+## foragerchef-erbazzone-italian-foraged-greens-pie | Erbazzone: Italian Foraged Greens Pie | 8 | 105 | lunch | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/erbazzone-italian-wild-greens-pie/
+rating: 5.0 | 3
+- 226.8 g butter | 8 ounces (225 g) unsalted butter, chilled
+- 2 cup flour | 2 cups (240 g) flour
+- 0.5 tsp salt | ½ teaspoon kosher salt
+- 0.5 cup water | Cold water ( as needed to bring the dough together)
+- 56.7 g bacon | 2 ounces (55 g) slab or thick-cut bacon (diced in ¼- inch (6 mm) dice)
+- 85.05 g scallions | 3 ounces (85 g) green onions or ramp leaves (sliced in ½- inch (1.25 cm) slices)
+- 680.4 g lettuce | 1 ½ lbs (680 g) mixed wild greens (washed and dried)
+- 0.25 tsp salt | Kosher salt and pepper to taste
+- 0.25 tsp spice-blend | ¼ teaspoon pumpkin pie spice, nutmeg, or equivalent
+- 0.5 cup pecorino | ½ cup (50 g) grated Pecorino Romano cheese (or parmigiano reggiano cheese )
+- 3 each eggs | 3 egg yolks
+- 1 each eggs | 1 beaten egg, for brushing the top
+
+## foragerchef-amaranth-callaloo | Amaranth Callaloo | 2 | 25 | appetizer | | Rated 4.7 from 7 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/callaloo/
+rating: 4.72 | 7
+- 226.8 g amaranth | 8 oz amaranth (look for plants with lots of thick, tender stems )
+- 28.35 g onions | 1 oz yellow onion, thinly sliced
+- 28.35 g bell-pepper | 1 oz bell pepper, any color but green, sliced
+- 1 clove garlic | 1 large clove garlic (5 g) finely chopped
+- 1 pinch chili-flakes | Pinch Crushed red pepper flakes (to taste)
+- 2 tbsp vegetable-oil | 2 Tablespoons flavorless cooking oil
+- 1 tsp thyme | 1 teaspoon chopped fresh thyme
+- 60 g allspice | 4 large allspice berries (use the largest you can find as you’ll be picking them out)
+- 0.25 tsp salt | Kosher salt, to taste
+- 0.5 tsp paprika | 1/2 teaspoon paprika ((optional, this is mostly cosmetic to mimic the color of the chili oil the chef used) )
+
+## foragerchef-south-african-creamed-spinach-steakhouse-style | South African Creamed Spinach: Steakhouse Style | 4 | 25 | side | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/creamed-watercress/
+rating: 5.0 | 3
+- 453.6 g spinach | 1 lb fresh spinach ( washed and dried )
+- 0.25 tsp salt | Kosher salt and pepper, to taste
+- 56.7 g shallots | 2 oz shallot
+- 1 clove garlic | 1 large clove garlic
+- 2 tbsp butter | 2 Tablespoons unsalted butter
+- 0.25 cup heavy-cream | ¼ cup heavy cream
+- 28.35 g bacon | 1 oz bacon or a piece of smoked meat (optional)
+- 1 each chiles | 1 small jalapeno
+
+## foragerchef-wild-fennel-green-cakes | Wild Fennel Green Cakes | 6 | 45 | appetizer | | Rated 5.0 from 20 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wild-fennel-cakes/
+rating: 5.0 | 20
+- 226.8 g fennel | 8 oz fennel fronds from wild fennel (or the leafy green stalks of two cultivated fennel bulbs)
+- 2 each eggs | 2 eggs
+- 0.5 cup parmesan | 1/2 cup finely grated parmesan
+- 0.5 tsp salt | ½ teaspoon salt
+- 0.5 tsp fennel-seed | 1/2 teaspoon toasted ground wild or cultivated fennel seed
+- 1 each lemon | Suggestion of lemon zest
+- 0.5 cup bread-crumbs | ½ cup breadcrumbs
+- 2 tbsp heavy-cream | 2 tablespoons heavy cream
+- 0.25 tsp black-pepper | Fresh ground black pepper (to taste)
+- 1 tsp vegetable-oil | Cooking oil (as needed)
+- 0.5 cup mayonnaise | 1/2 cup Aioli, preferably homemade, to taste
+- 1 head lettuce | Shaved fennel salad
+- 1 each orange | Sliced oranges, skin removed
+- 50 g watercress | a handful of fresh watercress
+
+## foragerchef-traditional-green-borscht | Traditional Green Borscht | 6 | 90 | lunch | | Rated 5.0 from 5 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/the-original-borscht/
+rating: 5.0 | 5
+- 113.4 g carrots | 4 oz 3/4 cup diced carrot
+- 226.8 g potatoes | 8 oz 1.5 cups diced potato
+- 141.75 g celery | 5 oz 1 cup diced celery
+- 141.75 g onions | 5 oz 1 cup diced onion
+- 113.4 g celeriac | 4 oz 3/4 cup diced celery root (optional)
+- 2 clove garlic | 2 large cloves garlic (finely chopped or grated on a microplane)
+- 2 tbsp butter | 2 tablespoons butter
+- 198.45 g parsnips | 6-8 oz or Roughly 3-4 cups chopped cow parsnip leaves and stems, preferably more stems than leaves
+- 5 cup veg-stock | 5 cups meat or vegetable stock (such as chicken)
+- 0.5 cup sour-cream | ½ cup sour cream
+- 0.25 cup heavy-cream | 1/4 cup heavy cream
+- 4 tbsp flour | 4 tablespoons all purpose flour
+- 1 tbsp dill | 1 tablespoon chopped fresh dill
+- 2 tbsp parsley | 2 tablespoons chopped Italian parsley
+- 0.25 cup sauerkraut | ¼ cup sauerkraut juice (or to taste, or lemon juice to taste in a pinch)
+- 0.25 tsp salt | Kosher salt (to taste)
+- 0.25 tsp dill | Fresh chopped dill
+- 1 each eggs | Chopped hard-boiled egg
+- 30 g sour-cream | Extra sour cream (optional)
+
+## foragerchef-wild-mushroom-taco-meat-vegetarian | Wild Mushroom Taco Meat (Vegetarian) | 4 | 60 | lunch | | Rated 5.0 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/mushroom-taco-meat/
+rating: 5.0 | 4
+- 226.8 g maitake | 8 oz hen of the woods or other wild mushrooms (Huitlacoche works good too )
+- 0.5 tsp salt | 1/2 teaspoon kosher salt (plus more to taste )
+- 0.25 tsp oregano | good pinch dried oregano (crumbled between your fingers )
+- 3 tbsp chili-powder | 3 T chili powder (preferably made from freshly toasted and ground, dried chilis, such as guajillos)
+- 1 tsp cumin | 1 teaspoon ground cumin
+- 1 each garlic | 1 large garlic clove
+- 1 each onions | 1 small onion
+- 4 tbsp butter | 4 tablespoons unsalted butter
+- 0.5 tsp paprika | ½ teaspoon smoked paprika
+- 0.375 tsp cayenne | ¼-1/2 teaspoon cayenne pepper (to taste (you may not need this if you make your own chili powder))
+- 1 cup veg-stock | 1 cup meat or vegetable stock
+- 1 each chiles | Guajillo broth
+- 3 each chiles | 3 dried guajillo chilis
+- 3 cup white-mushrooms | 3 cups mushroom (vegetable or meat stock)
+- 1 tsp vegetable-oil | Cooking oil (as needed)
+- 28 g cheddar | Grated cheese (such as queso chihuahua or mozzarella)
+- 120 g red-onion | Pickled red onions
+- 0.25 tsp cilantro | Chopped cilantro
+- 30 g sour-cream | Sour cream
+- 15 g salsa | Your favorite salsa
+
+## foragerchef-marinated-feta-cheese-recipe-with-herbs | Marinated Feta Cheese Recipe with Herbs | 6 | 5 | appetizer | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/marinated-feta-with-golpar-and-herbs/
+rating: 5.0 | 1
+- 226.8 g feta | 8 oz High quality feta cheese, preferably Bulgarian or Israeli
+- 1 each parsnips | Finely ground cow parsnip seed, to taste
+- 0.25 tsp cumin | Finely ground toasted cumin, to taste
+- 1 clove garlic | 1 small clove garlic
+- 1 each lemon | Fresh lemon zest, a few scrapes to taste
+- 15 g coriander-seed | Fresh green coriander seeds (optional)
+- 2 tbsp olive-oil | 2 Tbsp Extra virgin olive oil, or to taste
+- 0.25 tsp black-pepper | Fresh ground black pepper, to taste
+- 1 pinch chili-flakes | 1 pinch crushed red pepper flakes, optional
+
+## foragerchef-authentic-pasta-fagioli-soup-with-sausage-and-pesto | Authentic Pasta Fagioli Soup with Sausage and Pesto | 4 | 65 | appetizer | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/authentic-pasta-fagioli/
+rating: 5.0 | 1
+- 1.5 cup white-beans | 1.5 cup cannellini beans (cooked (this is one 15.5 oz can))
+- 1 cup mixed-vegetables | 1 cup each mirepoix
+- 425 g canned-tomatoes | 1 can whole peeled tomatoes (with juice)
+- 6 cup stock | 6 cups chicken broth or vegetable broth
+- 0.5 tsp oregano | ½ teaspoon dried oregano
+- 141.75 g italian-sausage | 5 oz sausage link
+- 2 clove garlic | 2 large cloves garlic
+- 1 tbsp olive-oil | 1 tablespoon extra virgin olive oil
+- 0.5 cup nettles | ½ cup blanched or steamed nettles (about 3-4 oz, roughly chopped)
+- 1 cup pasta | 1 cup small pasta, cooked (such as shells, macaroni, or rings)
+- 30 g parmesan | Grated parmesan cheese, to taste
+- 50 g nettles | Nettle pesto, about 1 tablespoon per person
+- 1 tsp olive-oil | Extra virgin olive oil, to garnish
+- 15 g chili-flakes | 1 tiny pinch red pepper flakes
+- 1 slice white-bread | Italian bread slices (preferably grilled )
+
+## foragerchef-isirgan-corbasi-with-mushrooms-and-wild-onion-butter | Isirgan Corbasi, with Mushrooms and Wild Onion Butter | 4 | 50 | appetizer | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/wood-nettle-soup-with-pickled-chanterelles-and-ramp-butter/
+rating: 5.0 | 2
+- 15 g soup | Soup
+- 170.1 g potatoes | 6 oz peeled russet potatoes
+- 170.1 g nettles | 6 oz wood nettles
+- 1 each carrots | 1 small carrot (3oz)
+- 1 each onions | 1 small onion (4oz)
+- 1 each celery | 1 rib celery (2oz)
+- 2 tbsp butter | 2 tablespoons unsalted butter or cooking oil
+- 4 cup stock | 4 cups chicken stock
+- 1 cup canned-tomatoes | 1 cup chopped peeled tomatoes (optional)
+- 0.5 cup white-wine | ½ cup dry white wine
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper
+- 6 tbsp scallions | 6 tablespoons ramp butter or similar
+- 0.5 cup chanterelles | ½ cup preserved chanterelle or other mushrooms
+- 0.25 tsp chives | Chive flowers
+
+## foragerchef-vacuum-fermented-lemons | Vacuum Fermented Lemons | 20 | 2880 | side | | Rated 4.5 from 6 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/fermented-lemons/
+rating: 4.5 | 6
+- 907.2 g lemon | 2 lbs Organic lemons or meyer lemons (don't use regular lemons)
+- 27 g salt | 27 Grams Kosher salt or sea salt
+
+## foragerchef-creamy-baked-chanterelle-frittata | Creamy Baked Chanterelle Frittata | 8 | 60 | side | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/chanterelle-pudding/
+rating: 5.0 | 2
+- 567 g white-mushrooms | 20 oz wild mushrooms (especially chanterelles)
+- 1 tbsp butter | 1 tablespoon unsalted butter or oil
+- 0.5 tsp salt | ½ teaspoon kosher salt (plus more to taste)
+- 0.25 cup white-wine | ¼ cup dry white wine
+- 0.25 cup shallots | ¼ cup minced shallots
+- 1 clove garlic | 1 large clove garlic, finely chopped
+- 3 tbsp butter | 3 tablespoons unsalted butter or oil
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil or light olive oil
+- 1 cup half-and-half | 1 cup half and half
+- 3 tbsp flour | 3 Tablespoons all purpose flour or equivalent
+- 0.25 tsp nutmeg | Fresh grated nutmeg (to taste)
+- 2 each eggs | 2 large eggs
+- 113.4 g parmesan | 4 oz good parmesan cheese (or shredded fontina )
+- 0.5 tsp thyme | 1/2 teaspoon chopped fresh thyme
+- 2 tbsp parsley | 2 Tablespoons chopped fresh parsley
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper (to taste)
+
+## foragerchef-spicebush-cream-cheese-frosting | Spicebush Cream Cheese Frosting | 10 | 25 | dessert | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/spicebush-cream-cheese-frosting/
+rating: 5.0 | 3
+- 453.6 g cream-cheese | 16 oz cream cheese (at room temperature/softened)
+- 113.4 g butter | 4 oz unsalted butter (at room temperature/softened)
+- 113.4 g powdered-sugar | 4 oz powdered sugar (this is roughly 1 cup of powdered sugar )
+- 1.5 tsp mixed-berries | 1-2 tsp finely ground fresh or frozen dried spicebush berries
+- 0.25 tsp salt | 1/4 tsp kosher salt ( a good pinch )
+
+## foragerchef-black-trumpet-potato-puree | Black Trumpet Potato Puree | 6 | 60 | side | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/black-trumpet-potato-puree/
+rating: 5.0 | 3
+- 1134 g potatoes | 40 oz russet potatoes (or yukon golds )
+- 28.35 g chanterelles | 1 oz dried black trumpets mushrooms
+- 1.5 cup water | 1.5 cups water
+- 1 cup heavy-cream | 1 cup heavy cream
+- 1 each shallots | 1 small shallot (2 oz)
+- 1 clove garlic | 1 large clove garlic (grated or minced)
+- 1 tsp salt | 1 teaspoon salt (plus more to taste)
+- 113.4 g butter | 4 oz unsalted butter (or extra virgin olive oil )
+- 0.25 tsp chives | Fresh slices chives or green onions (to garnish)
+
+## foragerchef-balsamic-blue-cheese-sauce-for-venison | Balsamic Blue Cheese Sauce for Venison | 4 | 15 | side | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/balsamic-blue-cheese-sauce-for-venison-game-and-vegetables/
+rating: 5.0 | 3
+- 0.25 cup balsamic | ¼ cup balsamic vinegar
+- 113.4 g blue-cheese | 4 oz good blue cheese
+- 0.5 cup heavy-cream | ½ cup heavy cream
+- 0.25 tsp dried-thyme | ¼ teaspoon dried thyme
+
+## foragerchef-slow-cooked-honey-mushrooms-and-entolomas | Slow-Cooked Honey Mushrooms and Entolomas | 4 | 45 | appetizer | | Rated 4.8 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/slow-cooked-honeys-and-entolomas/
+rating: 4.75 | 4
+- 170.1 g white-mushrooms | 6 oz honey mushrooms (stems removed)
+- 170.1 g white-mushrooms | 6 oz aborted entoloma mushrooms / shrimp of the woods
+- 0.25 cup water | ¼ cup water
+- 1 tbsp butter | 1 tablespoon unsalted butter (plus more to taste)
+- 1 clove garlic | 1 large clove of garlic (minced or grated)
+- 0.25 tsp dill | Fresh chopped dill or your favorite fresh herb (to taste)
+- 1 each chiles | Hot chili (to taste, optional)
+- 141.75 g onions | 5 oz finely diced onion (optional)
+- 0.25 tsp salt | Kosher salt (to taste)
+
+## foragerchef-venison-and-bear-fat-nduja | Venison and Bear Fat N’duja | 10 | 255 | appetizer | | Rated 5.0 from 1 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/venison-bear-fat-nduja/
+rating: 5.0 | 1
+- 907.2 g venison | 2 lbs lean venison
+- 0.5 tsp salt | ½ teaspoon pink salt (sodium nitrite)
+- 18 g salt | 18 grams kosher salt (2% by weight)
+- 3 tbsp paprika | 3 tablespoons smoked paprika
+- 2 tsp cayenne | 2 teaspoons cayenne (or another hot pepper you like, such as Calabrian chilis, to taste)
+- 0.75 cup lard | ¾ cup-1 cup bear lard
+
+## foragerchef-vegetarian-puffball-mushroom-parmesan | Vegetarian Puffball Mushroom Parmesan | 4 | 60 | dinner | | Rated 5.0 from 2 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/puffball-parmesan/
+rating: 5.0 | 2
+- 18 g white-mushrooms | slices of fried puffball mushrooms (see recipe )
+- 15 g tomato-sauce | 1 recipe basic tomato sauce (see recipe, or use your favorite sauce )
+- 30 g alfredo-sauce | 1 recipe basic bechamel sauce (optional but recommended) (see recipe)
+- 113.4 g mozzarella | 4 oz grated mozzarella cheese
+- 56.7 g parmesan | 2 oz grated parmesan cheese
+
+## foragerchef-the-ultimate-berry-infused-vinegar | The Ultimate Berry-Infused Vinegar | 4 | 5 | side | | Rated 4.9 from 24 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/ultimate-berry-vinegar/
+rating: 4.92 | 24
+- 0.25 cup spirits | ¼ cup cognac or brandy (*See note )
+- 680.4 g mixed-berries | 1.5 lbs fresh berries, such as blackcap raspberries, preferably overripe (*See note )
+- 5 tbsp maple-syrup | 5 tablespoons (75 grams) maple syrup, or a comparable amount of sugar
+- 2 cup red-wine-vinegar | 2 cups high quality white wine vinegar
+
+## foragerchef-nettle-frittata-richard-olney | Nettle Frittata Richard Olney | 6 | 35 | breakfast | | Rated 4.8 from 4 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/nettle-frittata-richard-olney/
+rating: 4.75 | 4
+- 453.6 g nettles | 1 lb tender nettle tops or young nettles
+- 4 each eggs | 4 large eggs
+- 0.25 cup heavy-cream | ¼ cup cream (warmed)
+- 3 tbsp butter | 3 tablespoons unsalted butter (melted)
+- 1 tbsp vegetable-oil | 1 tablespoon cooking oil or bacon grease (lard, etc)
+- 0.1 g salt | ¼ Kosher salt plus more to taste
+- 0.25 tsp black-pepper | Fresh ground black pepper (to taste)
+- 0.25 tsp nutmeg | Suggestion of grated nutmeg
+- 3 tbsp parmesan | 3 tablespoons grated parmesan cheese
+
+## foragerchef-baked-morels-with-garlic-butter-escargot | Baked Morels with Garlic Butter (Escargot) | 6 | 35 | appetizer | | Rated 5.0 from 3 ratings on Forager Chef.
+citation: Forager Chef | https://foragerchef.com/morel-escargot/
+rating: 5.0 | 3
+- 453.6 g morels | 1 lb large blonde morels
+- 0.5 cup bread-crumbs | ½ cup breadcrumbs (lightly toasted, preferably sourdough )
+- 28.35 g parsley | 1 oz wild chervil (parsley, or another mild herb, like chervil or cilantro)
+- 113 g butter | 1 stick unsalted butter at room temperature
+- 0.25 tsp black-pepper | ¼ teaspoon fresh ground black pepper
+- 15 g caraway | Tiny pinch of ground caraway (fresh ground only, optional)
+- 0.5 tsp salt | ½ teaspoon salt
+- 1 clove garlic | 1 small clove garlic
+- 1 each lemon | A few gratings of fresh lemon zest and a dash of juice
+
