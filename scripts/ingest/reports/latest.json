@@ -1,219 +1,225 @@
 {
- "finishedAt": "2026-12-10T01:34:55+00:00",
- "minutes": 4.8,
+ "finishedAt": "2026-12-11T04:29:31+00:00",
+ "minutes": 5.8,
  "dryRun": false,
  "target": 150,
  "added": 150,
- "fetched": 820,
- "totalImported": 5561,
+ "fetched": 925,
+ "totalImported": 5711,
  "outcomes": {
-  "below-rating": 482,
+  "below-rating": 559,
   "accepted": 150,
-  "unmapped": 100,
-  "no-recipe-data": 31,
+  "unmapped": 99,
+  "no-recipe-data": 59,
+  "implausible-calories": 5,
   "http-403": 3,
-  "implausible-calories": 2
+  "duplicate": 3,
+  "no-ingredients": 1
  },
  "sites": {
-  "foragerchef": {
-   "tried": 192,
-   "unmapped": 97,
-   "accepted": 91,
-   "no-recipe-data": 3,
-   "implausible-calories": 1
-  },
   "allrecipes": {
    "tried": 3,
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 191,
-   "below-rating": 191
+   "tried": 219,
+   "below-rating": 219
   },
   "budgetbytes": {
-   "tried": 191,
-   "below-rating": 119,
-   "accepted": 42,
-   "no-recipe-data": 28,
-   "unmapped": 2
+   "tried": 219,
+   "below-rating": 142,
+   "accepted": 54,
+   "no-recipe-data": 18,
+   "unmapped": 5
   },
   "tasteofhome": {
-   "tried": 191,
-   "below-rating": 172,
-   "accepted": 17,
-   "unmapped": 1,
+   "tried": 219,
+   "below-rating": 198,
+   "accepted": 16,
+   "implausible-calories": 4,
+   "unmapped": 1
+  },
+  "foragerchef": {
+   "tried": 219,
+   "unmapped": 93,
+   "accepted": 80,
+   "no-recipe-data": 41,
+   "duplicate": 3,
+   "no-ingredients": 1,
    "implausible-calories": 1
   }
  },
  "addedBySite": {
-  "foragerchef": 91,
-  "budgetbytes": 42,
-  "tasteofhome": 17
+  "foragerchef": 80,
+  "budgetbytes": 54,
+  "tasteofhome": 16
  },
  "newIngredients": [
-  "lamb-shoulder",
-  "chrysanthemum",
-  "soup"
+  "animal-fat",
+  "smoked-meat",
+  "lamb-fat",
+  "high-fat",
+  "lamb-tongues"
  ],
  "topUnmapped": [
   [
-   "instacure no 2",
-   3
-  ],
-  [
-   "italian chestnut flour",
-   2
-  ],
-  [
-   "all purpose or high gluten flour",
-   2
-  ],
-  [
-   "tiny pinch kosher salt",
-   2
-  ],
-  [
-   "about 1 2 a whole nutmeg ground or grated nutmeg",
-   2
-  ],
-  [
-   "mixed",
-   2
-  ],
-  [
    "boneless",
+   5
+  ],
+  [
+   "virginia bluebell shoots",
    2
   ],
   [
-   "fresh",
+   "dried timpsila",
    2
   ],
   [
-   "handful of dried galium leaves",
+   "morton kosher salt",
    2
   ],
   [
-   "meat",
+   "tasting oil",
+   2
+  ],
+  [
+   "fresh lilac flowers",
+   2
+  ],
+  [
+   "pigeons",
+   2
+  ],
+  [
+   "sliced fresh truffles",
+   2
+  ],
+  [
+   "truffle butter",
+   2
+  ],
+  [
+   "fresh black truffle",
+   2
+  ],
+  [
+   "very young pine cones",
    1
   ],
   [
-   "aromatic",
+   "goldenrod shoots",
    1
   ],
   [
-   "pumpkinseed oil",
+   "trimmed and cleaned dandelion hearts crowns",
    1
   ],
   [
-   "th teaspoon kosher salt",
+   "bean puree",
    1
   ],
   [
-   "chestnut flour see note",
+   "wild flowers",
    1
   ],
   [
-   "pinch of kosher salt",
+   "acorn oil or evoo",
    1
   ],
   [
-   "chestnut flour",
+   "dried bergamot leaves",
    1
   ],
   [
-   "cooked",
+   "4 5 tablespoons kosher salt",
    1
   ],
   [
-   "fresh sumac seeds or whole cut up clusters",
+   "xanthum gum",
    1
   ],
   [
-   "unrefined palm oil",
+   "roots",
    1
   ],
   [
-   "fufu flour",
+   "1 large (2oz shallot, minced)",
    1
   ],
   [
-   "hierba mora leaves",
+   "blackening spice",
    1
   ],
   [
-   "berkeley's polypore tender edges",
+   "recipe blackening spice",
    1
   ],
   [
-   "fresh dandelion greens see note",
+   "timpsila flour",
    1
   ],
   [
-   "shavings of fresh",
+   "strong fruit juice",
    1
   ],
   [
-   "dandlelion flower",
+   "tiny pinch of salt",
    1
   ],
   [
-   "chopped herbs of your choice",
+   "455 g hosta shoots",
    1
   ],
   [
-   "finishing salt",
+   "3 4 ounce",
    1
   ],
   [
-   "blanched greens without too many stems",
+   "135 ml water",
    1
   ],
   [
-   "mica caps",
+   "hosta shoots",
    1
   ],
   [
-   "all purpose flouror equivalent",
+   "flavorful nut oil",
    1
   ],
   [
-   "one inch piece of cinnamon stick",
+   "tiny pinch of kosher salt",
    1
   ],
   [
-   "ft hog casings or lamb casings",
+   "plus 2 tablespoons box elder syrup",
    1
   ],
   [
-   "chicken scrap",
+   "dried sweetfern nutlets or 1-2 teaspoons crushed dried nutlets",
    1
   ],
   [
-   "baked chicken skin",
+   "oil for the grill",
    1
   ],
   [
-   "hot chili crisp",
+   "fresh or frozen pork blood",
    1
   ],
   [
-   "finishing",
+   "pine or other pollen",
    1
   ],
   [
-   "goat chops",
+   "pollen",
    1
   ],
   [
-   "roughly 6 cups blackcurrants",
+   "pine or cattail pollen",
    1
   ],
   [
-   "ripe chokecherries or 4 cups chokecherry juice",
-   1
-  ],
-  [
-   "two inch cinnamon stick",
+   "pine cone mugolio or spruce tip syrup",
    1
   ]
  ],

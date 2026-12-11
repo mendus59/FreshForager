@@ -32,3 +32,8 @@ acorn-flour|Acorn flour|nut|all|0|1|0|nut||^Nuts, acorn flour, full fat$|Added b
 lamb-shoulder|Lamb shoulder|protein|all|0|0|0|meat||^Lamb, New Zealand, imported, square-cut shoulder, separable lean only, raw$|Added by the recipe importer; nutrition from USDA SR28.
 chrysanthemum|Chrysanthemum|vegetable|all|0|0|0|||^Chrysanthemum, garland, raw$|Added by the recipe importer; nutrition from USDA SR28. Season unknown, listed for review.
 soup|Soup|pantry|all|0|1|0|||^Soup, onion, dry, mix$|Added by the recipe importer; nutrition from USDA SR28.
+animal-fat|Animal fat|pantry|all|0|1|0|||^Animal fat, bacon grease$|Added by the recipe importer; nutrition from USDA SR28.
+smoked-meat|Smoked meat|protein|all|0|0|0|poultry||^Turkey, light or dark meat, smoked, cooked, with skin, bone removed$|Added by the recipe importer; nutrition from USDA SR28.
+lamb-fat|Lamb fat|protein|all|0|0|0|meat||^Lamb, Australian, ground,  85% lean / 15% fat, raw$|Added by the recipe importer; nutrition from USDA SR28.
+high-fat|High fat|nut|all|0|1|0|nut||^Seeds, sesame flour, high-fat$|Added by the recipe importer; nutrition from USDA SR28.
+lamb-tongues|Lamb tongues|protein|all|0|0|0|meat||^Lamb, variety meats and by-products, tongue, raw$|Added by the recipe importer; nutrition from USDA SR28.
