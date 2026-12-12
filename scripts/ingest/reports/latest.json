@@ -1,20 +1,19 @@
 {
- "finishedAt": "2026-12-11T04:29:31+00:00",
- "minutes": 5.8,
+ "finishedAt": "2026-12-12T04:21:04+00:00",
+ "minutes": 10.1,
  "dryRun": false,
  "target": 150,
- "added": 150,
- "fetched": 925,
- "totalImported": 5711,
+ "added": 147,
+ "fetched": 1500,
+ "totalImported": 5858,
  "outcomes": {
-  "below-rating": 559,
-  "accepted": 150,
-  "unmapped": 99,
-  "no-recipe-data": 59,
-  "implausible-calories": 5,
+  "below-rating": 1219,
+  "accepted": 147,
+  "no-recipe-data": 70,
+  "unmapped": 18,
   "http-403": 3,
-  "duplicate": 3,
-  "no-ingredients": 1
+  "implausible-calories": 2,
+  "http-404": 1
  },
  "sites": {
   "allrecipes": {
@@ -22,209 +21,80 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 219,
-   "below-rating": 219
+   "tried": 481,
+   "below-rating": 481
   },
   "budgetbytes": {
-   "tried": 219,
-   "below-rating": 142,
-   "accepted": 54,
-   "no-recipe-data": 18,
-   "unmapped": 5
+   "tried": 481,
+   "below-rating": 293,
+   "accepted": 117,
+   "no-recipe-data": 57,
+   "unmapped": 14
   },
   "tasteofhome": {
-   "tried": 219,
-   "below-rating": 198,
-   "accepted": 16,
-   "implausible-calories": 4,
-   "unmapped": 1
+   "tried": 481,
+   "below-rating": 445,
+   "accepted": 30,
+   "unmapped": 3,
+   "implausible-calories": 2,
+   "http-404": 1
   },
   "foragerchef": {
-   "tried": 219,
-   "unmapped": 93,
-   "accepted": 80,
-   "no-recipe-data": 41,
-   "duplicate": 3,
-   "no-ingredients": 1,
-   "implausible-calories": 1
+   "tried": 14,
+   "no-recipe-data": 13,
+   "unmapped": 1
   }
  },
  "addedBySite": {
-  "foragerchef": 80,
-  "budgetbytes": 54,
-  "tasteofhome": 16
+  "budgetbytes": 117,
+  "tasteofhome": 30
  },
- "newIngredients": [
-  "animal-fat",
-  "smoked-meat",
-  "lamb-fat",
-  "high-fat",
-  "lamb-tongues"
- ],
+ "newIngredients": [],
  "topUnmapped": [
   [
    "boneless",
-   5
+   9
   ],
   [
-   "virginia bluebell shoots",
-   2
-  ],
-  [
-   "dried timpsila",
-   2
-  ],
-  [
-   "morton kosher salt",
-   2
-  ],
-  [
-   "tasting oil",
-   2
-  ],
-  [
-   "fresh lilac flowers",
-   2
-  ],
-  [
-   "pigeons",
-   2
-  ],
-  [
-   "sliced fresh truffles",
-   2
-  ],
-  [
-   "truffle butter",
-   2
-  ],
-  [
-   "fresh black truffle",
-   2
-  ],
-  [
-   "very young pine cones",
+   "5 oz (1 cup) ( finely ground and sifted)",
    1
   ],
   [
-   "goldenrod shoots",
+   "chopped or shredded add-ins",
    1
   ],
   [
-   "trimmed and cleaned dandelion hearts crowns",
+   "nutmeg 0 03",
    1
   ],
   [
-   "bean puree",
+   "cranks freshly cracked pepper",
    1
   ],
   [
-   "wild flowers",
+   "hot cooked waffle-cut fries",
    1
   ],
   [
-   "acorn oil or evoo",
+   "maple glaze",
    1
   ],
   [
-   "dried bergamot leaves",
+   "adobo",
    1
   ],
   [
-   "4 5 tablespoons kosher salt",
+   "toppings of your choice",
    1
   ],
   [
-   "xanthum gum",
-   1
-  ],
-  [
-   "roots",
-   1
-  ],
-  [
-   "1 large (2oz shallot, minced)",
-   1
-  ],
-  [
-   "blackening spice",
-   1
-  ],
-  [
-   "recipe blackening spice",
-   1
-  ],
-  [
-   "timpsila flour",
-   1
-  ],
-  [
-   "strong fruit juice",
-   1
-  ],
-  [
-   "tiny pinch of salt",
-   1
-  ],
-  [
-   "455 g hosta shoots",
-   1
-  ],
-  [
-   "3 4 ounce",
-   1
-  ],
-  [
-   "135 ml water",
-   1
-  ],
-  [
-   "hosta shoots",
-   1
-  ],
-  [
-   "flavorful nut oil",
-   1
-  ],
-  [
-   "tiny pinch of kosher salt",
-   1
-  ],
-  [
-   "plus 2 tablespoons box elder syrup",
-   1
-  ],
-  [
-   "dried sweetfern nutlets or 1-2 teaspoons crushed dried nutlets",
-   1
-  ],
-  [
-   "oil for the grill",
-   1
-  ],
-  [
-   "fresh or frozen pork blood",
-   1
-  ],
-  [
-   "pine or other pollen",
-   1
-  ],
-  [
-   "pollen",
-   1
-  ],
-  [
-   "pine or cattail pollen",
-   1
-  ],
-  [
-   "pine cone mugolio or spruce tip syrup",
+   "plus 1 tablespoon sugar",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "HTTP 404": 1
  },
  "hostsSkipped": [],
  "settings": {
