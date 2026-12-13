@@ -1,19 +1,19 @@
 {
- "finishedAt": "2026-12-12T04:21:04+00:00",
- "minutes": 10.1,
+ "finishedAt": "2026-12-13T03:01:06+00:00",
+ "minutes": 9.3,
  "dryRun": false,
  "target": 150,
- "added": 147,
+ "added": 143,
  "fetched": 1500,
- "totalImported": 5858,
+ "totalImported": 6001,
  "outcomes": {
-  "below-rating": 1219,
-  "accepted": 147,
-  "no-recipe-data": 70,
-  "unmapped": 18,
+  "below-rating": 1233,
+  "accepted": 143,
+  "no-recipe-data": 72,
+  "unmapped": 15,
   "http-403": 3,
-  "implausible-calories": 2,
-  "http-404": 1
+  "duplicate": 3,
+  "implausible-calories": 1
  },
  "sites": {
   "allrecipes": {
@@ -21,33 +21,32 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 481,
-   "below-rating": 481
+   "tried": 489,
+   "below-rating": 489
   },
   "budgetbytes": {
-   "tried": 481,
+   "tried": 489,
    "below-rating": 293,
-   "accepted": 117,
-   "no-recipe-data": 57,
-   "unmapped": 14
+   "accepted": 113,
+   "no-recipe-data": 71,
+   "unmapped": 12
   },
   "tasteofhome": {
-   "tried": 481,
-   "below-rating": 445,
+   "tried": 488,
+   "below-rating": 451,
    "accepted": 30,
    "unmapped": 3,
-   "implausible-calories": 2,
-   "http-404": 1
+   "duplicate": 3,
+   "implausible-calories": 1
   },
   "foragerchef": {
-   "tried": 14,
-   "no-recipe-data": 13,
-   "unmapped": 1
+   "tried": 1,
+   "no-recipe-data": 1
   }
  },
  "addedBySite": {
-  "budgetbytes": 117,
-  "tasteofhome": 30
+  "tasteofhome": 30,
+  "budgetbytes": 113
  },
  "newIngredients": [],
  "topUnmapped": [
@@ -56,45 +55,36 @@
    9
   ],
   [
-   "5 oz (1 cup) ( finely ground and sifted)",
-   1
-  ],
-  [
-   "chopped or shredded add-ins",
-   1
-  ],
-  [
-   "nutmeg 0 03",
-   1
+   "base recipe",
+   3
   ],
   [
    "cranks freshly cracked pepper",
    1
   ],
   [
-   "hot cooked waffle-cut fries",
+   "plus 2 teaspoons sugar",
    1
   ],
   [
-   "maple glaze",
+   "dough for single-crust pie",
    1
   ],
   [
-   "adobo",
+   "2-3 cinnamon sticks",
    1
   ],
   [
-   "toppings of your choice",
+   "10 whole cloves ($0.39)",
    1
   ],
   [
-   "plus 1 tablespoon sugar",
+   "gyros",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 404": 1
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {

@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-12T04:21:04+00:00",
+ "updatedAt": "2026-12-13T03:01:06+00:00",
  "unmatched": [
   {
    "name": "boneless",
-   "recipes": 20,
+   "recipes": 29,
    "examples": [
     "https://www.budgetbytes.com/baked-spicy-chicken-sandwiches/",
     "https://www.budgetbytes.com/balsamic-chicken-and-mushrooms/",
-    "https://www.budgetbytes.com/chicken-lime-soup/"
+    "https://www.budgetbytes.com/balsamic-chicken-skillet/"
    ]
   },
   {
@@ -327,6 +327,22 @@
    "examples": [
     "https://foragerchef.com/roger-verges-morel-quiche/",
     "https://www.allrecipes.com/recipe/125394/day-before-pay-day-fried-rice/"
+   ]
+  },
+  {
+   "name": "cranks freshly cracked pepper",
+   "recipes": 2,
+   "examples": [
+    "https://www.budgetbytes.com/sun-dried-tomato-sauce/",
+    "https://www.budgetbytes.com/soy-dijon-pork-tenderloin/"
+   ]
+  },
+  {
+   "name": "dough for single-crust pie",
+   "recipes": 2,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/chocolate-raspberry-pie/",
+    "https://www.tasteofhome.com/recipes/sour-cream-lemon-pie/"
    ]
   },
   {
@@ -989,6 +1005,13 @@
    ]
   },
   {
+   "name": "10 whole cloves ($0.39)",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/golden-chai/"
+   ]
+  },
+  {
    "name": "10 whole cloves (toasted)",
    "recipes": 1,
    "examples": [
@@ -1140,6 +1163,13 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/ischnoderma-kimchi/"
+   ]
+  },
+  {
+   "name": "2-3 cinnamon sticks",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/golden-chai/"
    ]
   },
   {
@@ -1626,6 +1656,13 @@
    ]
   },
   {
+   "name": "base recipe",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/homemade-hummus/"
+   ]
+  },
+  {
    "name": "bay powder",
    "recipes": 1,
    "examples": [
@@ -2109,13 +2146,6 @@
    ]
   },
   {
-   "name": "cranks freshly cracked pepper",
-   "recipes": 1,
-   "examples": [
-    "https://www.budgetbytes.com/sun-dried-tomato-sauce/"
-   ]
-  },
-  {
    "name": "crescenza-stracchino cheese",
    "recipes": 1,
    "examples": [
@@ -2253,13 +2283,6 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/crab-apple-jelly/"
-   ]
-  },
-  {
-   "name": "dough for single-crust pie",
-   "recipes": 1,
-   "examples": [
-    "https://www.tasteofhome.com/recipes/chocolate-raspberry-pie/"
    ]
   },
   {
@@ -3086,6 +3109,13 @@
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2008/12/08/made-with-love/"
+   ]
+  },
+  {
+   "name": "gyros",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/ground-beef-gyros/"
    ]
   },
   {
@@ -4115,6 +4145,13 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/acorn-flour-crepes/"
+   ]
+  },
+  {
+   "name": "plus 2 teaspoons sugar",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/mini-apple-strudels/"
    ]
   },
   {
