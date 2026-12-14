@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-13T03:01:06+00:00",
+ "updatedAt": "2026-12-14T02:36:49+00:00",
  "unmatched": [
   {
    "name": "boneless",
-   "recipes": 29,
+   "recipes": 37,
    "examples": [
+    "https://www.budgetbytes.com/baked-pineapple-teriyaki-chicken-thighs/",
     "https://www.budgetbytes.com/baked-spicy-chicken-sandwiches/",
-    "https://www.budgetbytes.com/balsamic-chicken-and-mushrooms/",
-    "https://www.budgetbytes.com/balsamic-chicken-skillet/"
+    "https://www.budgetbytes.com/balsamic-chicken-and-mushrooms/"
    ]
   },
   {
@@ -274,6 +274,14 @@
    ]
   },
   {
+   "name": "base recipe",
+   "recipes": 2,
+   "examples": [
+    "https://www.budgetbytes.com/homemade-hummus/",
+    "https://www.budgetbytes.com/overnight-oats-base-recipe-plus-variations/"
+   ]
+  },
+  {
    "name": "black truffle",
    "recipes": 2,
    "examples": [
@@ -333,8 +341,8 @@
    "name": "cranks freshly cracked pepper",
    "recipes": 2,
    "examples": [
-    "https://www.budgetbytes.com/sun-dried-tomato-sauce/",
-    "https://www.budgetbytes.com/soy-dijon-pork-tenderloin/"
+    "https://www.budgetbytes.com/soy-dijon-pork-tenderloin/",
+    "https://www.budgetbytes.com/sun-dried-tomato-sauce/"
    ]
   },
   {
@@ -1544,6 +1552,13 @@
    ]
   },
   {
+   "name": "additional salt and pepper",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/30-minute-chicken-noodle-soup/"
+   ]
+  },
+  {
    "name": "adobo",
    "recipes": 1,
    "examples": [
@@ -1628,6 +1643,13 @@
    ]
   },
   {
+   "name": "assembly",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/artichoke-spinach-lasagna/"
+   ]
+  },
+  {
    "name": "available at most asian markets and some conventional grocers",
    "recipes": 1,
    "examples": [
@@ -1653,13 +1675,6 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/wood-ear-mushrooms-ramen/"
-   ]
-  },
-  {
-   "name": "base recipe",
-   "recipes": 1,
-   "examples": [
-    "https://www.budgetbytes.com/homemade-hummus/"
    ]
   },
   {
@@ -1936,6 +1951,13 @@
    ]
   },
   {
+   "name": "chili crisp",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/dan-dan-noodles/"
+   ]
+  },
+  {
    "name": "chili without beans",
    "recipes": 1,
    "examples": [
@@ -2143,6 +2165,13 @@
    "recipes": 1,
    "examples": [
     "https://www.allrecipes.com/recipe/21134/candied-apples-ii/"
+   ]
+  },
+  {
+   "name": "cranks freshly ground pepper",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/tuscan-white-bean-pasta/"
    ]
   },
   {
@@ -2423,6 +2452,13 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/persimmon-pudding-cake/"
+   ]
+  },
+  {
+   "name": "each salt and pepper",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/easy-sesame-chicken/"
    ]
   },
   {
@@ -4425,6 +4461,13 @@
    "recipes": 1,
    "examples": [
     "https://langdoncook.com/2014/04/29/sichuan-pickled-fiddleheads-with-ground-pork/"
+   ]
+  },
+  {
+   "name": "room temperature butter",
+   "recipes": 1,
+   "examples": [
+    "https://www.budgetbytes.com/soft-oat-nut-bars/"
    ]
   },
   {
