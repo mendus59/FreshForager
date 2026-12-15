@@ -37,3 +37,4 @@ smoked-meat|Smoked meat|protein|all|0|0|0|poultry||^Turkey, light or dark meat, 
 lamb-fat|Lamb fat|protein|all|0|0|0|meat||^Lamb, Australian, ground,  85% lean / 15% fat, raw$|Added by the recipe importer; nutrition from USDA SR28.
 high-fat|High fat|nut|all|0|1|0|nut||^Seeds, sesame flour, high-fat$|Added by the recipe importer; nutrition from USDA SR28.
 lamb-tongues|Lamb tongues|protein|all|0|0|0|meat||^Lamb, variety meats and by-products, tongue, raw$|Added by the recipe importer; nutrition from USDA SR28.
+pancakes|Pancakes|grain|all|0|1|0|grain;gluten||^Pancakes, plain, reduced fat$|Added by the recipe importer; nutrition from USDA SR28.

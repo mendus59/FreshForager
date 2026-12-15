@@ -1,18 +1,18 @@
 {
- "finishedAt": "2026-12-14T02:36:49+00:00",
- "minutes": 8.7,
+ "finishedAt": "2026-12-15T08:52:46+00:00",
+ "minutes": 14.2,
  "dryRun": false,
  "target": 150,
- "added": 150,
- "fetched": 1468,
- "totalImported": 6151,
+ "added": 49,
+ "fetched": 1500,
+ "totalImported": 6200,
  "outcomes": {
-  "below-rating": 1231,
-  "accepted": 150,
-  "no-recipe-data": 42,
-  "unmapped": 15,
-  "implausible-calories": 4,
-  "http-403": 3
+  "below-rating": 1328,
+  "accepted": 49,
+  "duplicate": 5,
+  "http-403": 3,
+  "no-recipe-data": 3,
+  "implausible-calories": 2
  },
  "sites": {
   "allrecipes": {
@@ -20,64 +20,31 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 481,
-   "below-rating": 481
+   "tried": 681,
+   "below-rating": 681
   },
   "budgetbytes": {
-   "tried": 481,
-   "below-rating": 302,
-   "accepted": 125,
-   "no-recipe-data": 41,
-   "unmapped": 13
+   "tried": 25,
+   "below-rating": 16,
+   "accepted": 6,
+   "no-recipe-data": 3
   },
   "tasteofhome": {
-   "tried": 480,
-   "below-rating": 448,
-   "accepted": 25,
-   "implausible-calories": 4,
-   "unmapped": 2,
-   "no-recipe-data": 1
+   "tried": 681,
+   "below-rating": 631,
+   "accepted": 43,
+   "duplicate": 5,
+   "implausible-calories": 2
   }
  },
  "addedBySite": {
-  "budgetbytes": 125,
-  "tasteofhome": 25
+  "budgetbytes": 6,
+  "tasteofhome": 43
  },
- "newIngredients": [],
- "topUnmapped": [
-  [
-   "boneless",
-   8
-  ],
-  [
-   "base recipe",
-   3
-  ],
-  [
-   "cranks freshly ground pepper",
-   1
-  ],
-  [
-   "additional salt and pepper",
-   1
-  ],
-  [
-   "each salt and pepper",
-   1
-  ],
-  [
-   "chili crisp",
-   1
-  ],
-  [
-   "assembly",
-   1
-  ],
-  [
-   "room temperature butter",
-   1
-  ]
+ "newIngredients": [
+  "pancakes"
  ],
+ "topUnmapped": [],
  "fetchErrors": {
   "HTTP 403": 11
  },
