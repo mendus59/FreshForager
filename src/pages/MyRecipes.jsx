@@ -11,7 +11,10 @@ export default function MyRecipes() {
     <div>
       <div className="section-head">
         <h1>My recipes</h1>
-        <Link to="/my-recipes/new" className="button">+ Add a recipe</Link>
+        <div className="actions">
+          <Link to="/my-recipes/scan" className="button secondary">📷 Scan from a cookbook</Link>
+          <Link to="/my-recipes/new" className="button">+ Add a recipe</Link>
+        </div>
       </div>
       {!user && <p className="notice small">You're not signed in, so your recipes and saves are stored on this device only.</p>}
       {myRecipes.length === 0 ? <p className="muted">You haven't added any recipes yet.</p> : (

@@ -9,8 +9,8 @@ What's in season and what to forage in the Pacific Northwest each month, what go
 - Browse produce, seafood and wild foods in season by month, with a separate forage and harvest view and safety notes.
 - Pick ingredients to get ranked pairings and recipe ideas that use your basket.
 - Over 5,000 top-rated, diet-tagged recipes from recipe sites and Michelin-starred chefs, each linked to its source.
-- See calories, macros and vitamins per serving from USDA data, and compare substitutions side by side.
-- Plan a week of meals with daily nutrition totals and an aisle-sorted grocery list, in metric or US cups.
+- See USDA nutrition per serving, compare substitutions, and plan a week of meals with an aisle-sorted grocery list.
+- Photograph a recipe in a cookbook to read it with OCR, check it, and save it to your account with the book it came from.
 - Works without an account; sign in with Google to sync recipes and plans and share them with friends.
 <!-- site-summary:end -->
 
@@ -30,6 +30,7 @@ What's in season and what to forage in the Pacific Northwest each month, what go
 - **Servings**: scale any recipe; amounts and nutrition follow.
 - **Meal planner**: plan any week, then see calories per day, macro split, daily averages, week totals and a by-day nutrient table.
 - **Grocery list**: built from the planned recipes (with your servings and swaps), grouped by aisle, with check-off.
+- **Scan cookbook recipes**: photograph a recipe page (or several), the text is read in your browser with Tesseract.js OCR and sorted into title, servings, time, ingredients (matched to the catalog with the importer's rules) and steps. Review and fix it, pick the cookbook from Open Library or Google Books (title, author, ISBN, cover, page), and it's saved to your recipes like any other.
 - **Accounts (Google sign-in via Firebase)**: sync diet preferences, saved recipes, your own recipes and meal plans; add friends by code and filter recipes to suit everyone's diets; share your recipes with friends.
 
 Without sign-in everything except friends works and is stored in the browser.
