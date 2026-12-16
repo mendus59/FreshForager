@@ -267,3 +267,31 @@ input.invalid { border-color: var(--red); }
 .admin-grid label { display: flex; flex-direction: column; gap: 4px; }
 .admin-grid h3 { margin: 0 0 4px; font-size: 1em; }
 .narrow { max-width: 680px; }
+
+/* Scan a cookbook recipe */
+.scan-page { max-width: 820px; }
+.scan-thumbs { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.75rem; }
+.scan-thumbs figure { position: relative; margin: 0; }
+.scan-thumbs img { width: 120px; height: 160px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.scan-thumbs .icon-button { position: absolute; top: 4px; right: 4px; background: #fff; }
+.scan-progress { display: flex; flex-direction: column; gap: 0.3rem; margin: 0.75rem 0; max-width: 420px; }
+.scan-progress progress { width: 100%; }
+.scan-page textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; }
+.button:disabled { opacity: 0.5; cursor: default; }
+.ing-row-wrap { display: grid; gap: 0.15rem; }
+.book-search { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr) auto; gap: 0.4rem; }
+.book-results { display: grid; gap: 0.4rem; margin-top: 0.75rem; justify-items: start; }
+.book-result {
+  display: flex; gap: 0.6rem; align-items: center; width: 100%; text-align: left; background: #fff; border: 1px solid var(--line);
+  border-radius: 8px; padding: 0.4rem 0.6rem; cursor: pointer; color: var(--ink);
+}
+.book-result:hover { border-color: var(--green-2); background: var(--green-soft); }
+.book-picked { display: flex; gap: 0.9rem; align-items: flex-start; }
+.book-page { display: flex; gap: 1rem; align-items: center; margin-top: 0.5rem; }
+.book-cover { width: 72px; border-radius: 4px; box-shadow: var(--shadow); flex: none; }
+.book-cover.small-cover { width: 40px; min-height: 56px; background: var(--green-soft); }
+.book-citation { display: flex; gap: 0.6rem; align-items: center; }
+.badge-book { background: #ece6f6; color: #4b3a78; }
+@media (max-width: 640px) {
+  .book-search { grid-template-columns: 1fr; }
+}

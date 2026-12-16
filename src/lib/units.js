@@ -9,7 +9,7 @@ export const DEFAULT_UNIT_GRAMS = {
 // Units whose weight does not depend on what the ingredient is.
 const MASS_UNITS = new Set(['g', 'kg', 'oz', 'lb'])
 
-export const UNIT_OPTIONS = ['g', 'kg', 'oz', 'lb', 'ml', 'tsp', 'tbsp', 'cup', 'each', 'clove', 'can', 'slice', 'bunch', 'pinch']
+export const UNIT_OPTIONS = ['g', 'kg', 'oz', 'lb', 'ml', 'tsp', 'tbsp', 'cup', 'each', 'clove', 'can', 'slice', 'bunch', 'head', 'fillet', 'pinch']
 
 export function gramsPerUnit(ingredientId, unit) {
   if (MASS_UNITS.has(unit)) return DEFAULT_UNIT_GRAMS[unit]

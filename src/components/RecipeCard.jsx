@@ -29,6 +29,7 @@ export default function RecipeCard({ recipe, month, required = [], matched = [],
         {usesForaged(recipe) && <span className="badge badge-forage">foraged</span>}
         {recipe.chef && <span className="badge badge-chef" title="Recipe by a Michelin-starred chef">{recipe.chef}</span>}
         {recipe.source === 'user' && <span className="badge">mine</span>}
+        {recipe.book?.title && <span className="badge badge-book" title={`From ${recipe.book.title}`}>cookbook</span>}
         {recipe.source === 'friend' && <span className="badge">from {recipe.ownerName || 'a friend'}</span>}
       </div>
       {season && (

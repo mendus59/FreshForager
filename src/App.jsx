@@ -1,3 +1,4 @@
+import { Suspense, lazy } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { DataProvider } from './state/DataContext.jsx'
 import Layout from './components/Layout.jsx'
@@ -13,6 +14,9 @@ import Friends from './pages/Friends.jsx'
 import Settings from './pages/Settings.jsx'
 import Admin from './pages/Admin.jsx'
 
+// The scanner pulls in the OCR engine and ingredient rules, so it loads on demand.
+const ScanRecipe = lazy(() => import('./pages/ScanRecipe.jsx'))
+
 export default function App() {
   return (
     <DataProvider>
@@ -26,6 +30,7 @@ export default function App() {
             <Route path="chef-recipes" element={<Navigate to="/recipes" replace />} />
             <Route path="my-recipes" element={<MyRecipes />} />
             <Route path="my-recipes/new" element={<RecipeEditor />} />
+            <Route path="my-recipes/scan" element={<Suspense fallback={<p className="muted">Loading…</p>}><ScanRecipe /></Suspense>} />
             <Route path="my-recipes/:id/edit" element={<RecipeEditor />} />
             <Route path="planner" element={<Planner />} />
             <Route path="grocery" element={<Grocery />} />

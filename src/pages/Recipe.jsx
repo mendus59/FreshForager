@@ -204,6 +204,22 @@ function SubTable({ original, options, servings, current, onPick, system }) {
 
 function Citation({ recipe }) {
   const c = recipe.citation
+  const b = recipe.book
+  if (b?.title) {
+    return (
+      <div className="small citation book-citation">
+        {b.cover && <img src={b.cover} alt="" className="book-cover small-cover" onError={(e) => { e.currentTarget.hidden = true }} />}
+        <span>
+          From the cookbook{' '}
+          {b.url ? <a href={b.url} target="_blank" rel="noopener noreferrer"><strong>{b.title}</strong></a> : <strong>{b.title}</strong>}
+          {b.authors?.length > 0 && <> by {b.authors.join(' and ')}</>}
+          {b.year && <> ({b.year})</>}
+          {b.page && <>, page {b.page}</>}.
+          {b.isbn && <span className="tiny muted"> ISBN {b.isbn}</span>}
+        </span>
+      </div>
+    )
+  }
   if (recipe.chef && c?.url) {
     return (
       <p className="small citation">
