@@ -1,20 +1,18 @@
 {
- "finishedAt": "2026-12-16T05:15:43+00:00",
- "minutes": 14.0,
+ "finishedAt": "2026-12-16T20:31:10+00:00",
+ "minutes": 14.5,
  "dryRun": false,
  "target": 150,
- "added": 33,
+ "added": 45,
  "fetched": 1500,
- "totalImported": 6233,
+ "totalImported": 6278,
  "outcomes": {
-  "below-rating": 1393,
-  "accepted": 33,
-  "duplicate": 8,
-  "unmapped": 7,
-  "http-403": 3,
-  "implausible-calories": 2,
-  "http-404": 1,
-  "no-recipe-data": 1
+  "below-rating": 1376,
+  "accepted": 45,
+  "duplicate": 7,
+  "unmapped": 6,
+  "implausible-calories": 4,
+  "http-403": 3
  },
  "sites": {
   "allrecipes": {
@@ -22,57 +20,54 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 723,
-   "below-rating": 722,
-   "http-404": 1
+   "tried": 719,
+   "below-rating": 719
+  },
+  "budgetbytes": {
+   "tried": 1,
+   "below-rating": 1
   },
   "tasteofhome": {
-   "tried": 722,
-   "below-rating": 671,
-   "accepted": 33,
-   "duplicate": 8,
-   "unmapped": 7,
-   "implausible-calories": 2,
-   "no-recipe-data": 1
+   "tried": 718,
+   "below-rating": 656,
+   "accepted": 45,
+   "duplicate": 7,
+   "unmapped": 6,
+   "implausible-calories": 4
   }
  },
  "addedBySite": {
-  "tasteofhome": 33
+  "tasteofhome": 45
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "plus 1 2 cup butter",
+   "dough for single-crust pie",
    1
   ],
   [
-   "to 2 cups sugar",
+   "plus 2 tablespoons water",
    1
   ],
   [
-   "additional milk",
+   "toppings butter",
    1
   ],
   [
-   "maple glaze",
+   "additional melted butter",
    1
   ],
   [
-   "plus 2 tablespoons sugar",
+   "plus 1 cup butter",
    1
   ],
   [
-   "additional sugar",
-   1
-  ],
-  [
-   "bugles",
+   "1 2 teaspoons salt",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 404": 1
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {
