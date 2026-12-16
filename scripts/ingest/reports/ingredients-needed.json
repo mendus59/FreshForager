@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:52:46+00:00",
+ "updatedAt": "2026-12-16T05:15:43+00:00",
  "unmatched": [
   {
    "name": "boneless",
@@ -503,6 +503,14 @@
    "examples": [
     "https://foragerchef.com/pickled-angelica/",
     "https://foragerchef.com/the-best-pickled-ramp-recipe/"
+   ]
+  },
+  {
+   "name": "maple glaze",
+   "recipes": 2,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/vermont-maple-cookies/",
+    "https://www.tasteofhome.com/recipes/chewy-maple-cookies/"
    ]
   },
   {
@@ -1552,10 +1560,24 @@
    ]
   },
   {
+   "name": "additional milk",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/baked-oatmeal/"
+   ]
+  },
+  {
    "name": "additional salt and pepper",
    "recipes": 1,
    "examples": [
     "https://www.tasteofhome.com/recipes/30-minute-chicken-noodle-soup/"
+   ]
+  },
+  {
+   "name": "additional sugar",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/crisp-peanut-butter-cookies/"
    ]
   },
   {
@@ -1822,6 +1844,13 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/wild-szechuan-peppercorn-jerky/"
+   ]
+  },
+  {
+   "name": "bugles",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/ranch-snack-mix/"
    ]
   },
   {
@@ -3617,13 +3646,6 @@
    ]
   },
   {
-   "name": "maple glaze",
-   "recipes": 1,
-   "examples": [
-    "https://www.tasteofhome.com/recipes/vermont-maple-cookies/"
-   ]
-  },
-  {
    "name": "maple sap",
    "recipes": 1,
    "examples": [
@@ -4156,6 +4178,13 @@
    ]
   },
   {
+   "name": "plus 1 2 cup butter",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/butter-pecan-fudge/"
+   ]
+  },
+  {
    "name": "plus 1 tablespoon sugar",
    "recipes": 1,
    "examples": [
@@ -4181,6 +4210,13 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/acorn-flour-crepes/"
+   ]
+  },
+  {
+   "name": "plus 2 tablespoons sugar",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/gingersnaps/"
    ]
   },
   {
@@ -5000,6 +5036,13 @@
    "recipes": 1,
    "examples": [
     "https://foragerchef.com/wild-blueberries-with-creme-fraiche/"
+   ]
+  },
+  {
+   "name": "to 2 cups sugar",
+   "recipes": 1,
+   "examples": [
+    "https://www.tasteofhome.com/recipes/aunt-frances-lemonade/"
    ]
   },
   {

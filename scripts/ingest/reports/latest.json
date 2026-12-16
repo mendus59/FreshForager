@@ -1,18 +1,20 @@
 {
- "finishedAt": "2026-12-15T08:52:46+00:00",
- "minutes": 14.2,
+ "finishedAt": "2026-12-16T05:15:43+00:00",
+ "minutes": 14.0,
  "dryRun": false,
  "target": 150,
- "added": 49,
+ "added": 33,
  "fetched": 1500,
- "totalImported": 6200,
+ "totalImported": 6233,
  "outcomes": {
-  "below-rating": 1328,
-  "accepted": 49,
-  "duplicate": 5,
+  "below-rating": 1393,
+  "accepted": 33,
+  "duplicate": 8,
+  "unmapped": 7,
   "http-403": 3,
-  "no-recipe-data": 3,
-  "implausible-calories": 2
+  "implausible-calories": 2,
+  "http-404": 1,
+  "no-recipe-data": 1
  },
  "sites": {
   "allrecipes": {
@@ -20,33 +22,57 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 681,
-   "below-rating": 681
-  },
-  "budgetbytes": {
-   "tried": 25,
-   "below-rating": 16,
-   "accepted": 6,
-   "no-recipe-data": 3
+   "tried": 723,
+   "below-rating": 722,
+   "http-404": 1
   },
   "tasteofhome": {
-   "tried": 681,
-   "below-rating": 631,
-   "accepted": 43,
-   "duplicate": 5,
-   "implausible-calories": 2
+   "tried": 722,
+   "below-rating": 671,
+   "accepted": 33,
+   "duplicate": 8,
+   "unmapped": 7,
+   "implausible-calories": 2,
+   "no-recipe-data": 1
   }
  },
  "addedBySite": {
-  "budgetbytes": 6,
-  "tasteofhome": 43
+  "tasteofhome": 33
  },
- "newIngredients": [
-  "pancakes"
+ "newIngredients": [],
+ "topUnmapped": [
+  [
+   "plus 1 2 cup butter",
+   1
+  ],
+  [
+   "to 2 cups sugar",
+   1
+  ],
+  [
+   "additional milk",
+   1
+  ],
+  [
+   "maple glaze",
+   1
+  ],
+  [
+   "plus 2 tablespoons sugar",
+   1
+  ],
+  [
+   "additional sugar",
+   1
+  ],
+  [
+   "bugles",
+   1
+  ]
  ],
- "topUnmapped": [],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "HTTP 404": 1
  },
  "hostsSkipped": [],
  "settings": {
