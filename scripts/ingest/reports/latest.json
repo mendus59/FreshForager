@@ -1,18 +1,19 @@
 {
- "finishedAt": "2026-12-16T20:31:10+00:00",
- "minutes": 14.5,
+ "finishedAt": "2026-12-17T17:27:56+00:00",
+ "minutes": 14.6,
  "dryRun": false,
  "target": 150,
- "added": 45,
+ "added": 31,
  "fetched": 1500,
- "totalImported": 6278,
+ "totalImported": 6309,
  "outcomes": {
-  "below-rating": 1376,
-  "accepted": 45,
-  "duplicate": 7,
-  "unmapped": 6,
-  "implausible-calories": 4,
-  "http-403": 3
+  "below-rating": 1393,
+  "accepted": 31,
+  "unmapped": 10,
+  "duplicate": 8,
+  "http-403": 3,
+  "no-recipe-data": 2,
+  "implausible-calories": 1
  },
  "sites": {
   "allrecipes": {
@@ -20,29 +21,38 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 719,
-   "below-rating": 719
-  },
-  "budgetbytes": {
-   "tried": 1,
-   "below-rating": 1
+   "tried": 723,
+   "below-rating": 723
   },
   "tasteofhome": {
-   "tried": 718,
-   "below-rating": 656,
-   "accepted": 45,
-   "duplicate": 7,
-   "unmapped": 6,
-   "implausible-calories": 4
+   "tried": 722,
+   "below-rating": 670,
+   "accepted": 31,
+   "unmapped": 10,
+   "duplicate": 8,
+   "no-recipe-data": 2,
+   "implausible-calories": 1
   }
  },
  "addedBySite": {
-  "tasteofhome": 45
+  "tasteofhome": 31
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "dough for single-crust pie",
+   "additional salt and pepper",
+   2
+  ],
+  [
+   "1 2 teaspoons salt",
+   1
+  ],
+  [
+   "each sesame",
+   1
+  ],
+  [
+   "dip of your choice",
    1
   ],
   [
@@ -50,19 +60,19 @@
    1
   ],
   [
-   "toppings butter",
+   "oil for deep-fat frying",
    1
   ],
   [
-   "additional melted butter",
+   "dough for double-crust pie",
    1
   ],
   [
-   "plus 1 cup butter",
+   "plus 1 teaspoon sugar",
    1
   ],
   [
-   "1 2 teaspoons salt",
+   "nutter butter bites",
    1
   ]
  ],
