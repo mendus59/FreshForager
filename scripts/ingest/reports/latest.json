@@ -1,19 +1,18 @@
 {
- "finishedAt": "2026-12-17T17:27:56+00:00",
- "minutes": 14.6,
+ "finishedAt": "2026-12-18T17:01:38+00:00",
+ "minutes": 15.8,
  "dryRun": false,
  "target": 150,
- "added": 31,
+ "added": 24,
  "fetched": 1500,
- "totalImported": 6309,
+ "totalImported": 6333,
  "outcomes": {
-  "below-rating": 1393,
-  "accepted": 31,
-  "unmapped": 10,
+  "below-rating": 1390,
+  "accepted": 24,
   "duplicate": 8,
+  "unmapped": 6,
   "http-403": 3,
-  "no-recipe-data": 2,
-  "implausible-calories": 1
+  "implausible-calories": 3
  },
  "sites": {
   "allrecipes": {
@@ -21,46 +20,33 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 723,
-   "below-rating": 723
+   "tried": 715,
+   "below-rating": 715
+  },
+  "budgetbytes": {
+   "tried": 2,
+   "below-rating": 2
   },
   "tasteofhome": {
-   "tried": 722,
-   "below-rating": 670,
-   "accepted": 31,
-   "unmapped": 10,
+   "tried": 714,
+   "below-rating": 673,
+   "accepted": 24,
    "duplicate": 8,
-   "no-recipe-data": 2,
-   "implausible-calories": 1
+   "unmapped": 6,
+   "implausible-calories": 3
   }
  },
  "addedBySite": {
-  "tasteofhome": 31
+  "tasteofhome": 24
  },
  "newIngredients": [],
  "topUnmapped": [
   [
    "additional salt and pepper",
-   2
-  ],
-  [
-   "1 2 teaspoons salt",
    1
   ],
   [
-   "each sesame",
-   1
-  ],
-  [
-   "dip of your choice",
-   1
-  ],
-  [
-   "plus 2 tablespoons water",
-   1
-  ],
-  [
-   "oil for deep-fat frying",
+   "dough for single-crust pie",
    1
   ],
   [
@@ -68,16 +54,21 @@
    1
   ],
   [
-   "plus 1 teaspoon sugar",
+   "plus 1 tablespoon sugar",
    1
   ],
   [
-   "nutter butter bites",
+   "additional pepper",
+   1
+  ],
+  [
+   "each pepper and ground nutmeg",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "TimeoutError": 1
  },
  "hostsSkipped": [],
  "settings": {
