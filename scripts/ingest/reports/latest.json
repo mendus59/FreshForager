@@ -1,18 +1,21 @@
 {
- "finishedAt": "2026-12-18T17:01:38+00:00",
- "minutes": 15.8,
+ "finishedAt": "2026-12-19T16:30:33+00:00",
+ "minutes": 36.8,
  "dryRun": false,
  "target": 150,
- "added": 24,
+ "added": 35,
  "fetched": 1500,
- "totalImported": 6333,
+ "totalImported": 6368,
  "outcomes": {
-  "below-rating": 1390,
-  "accepted": 24,
-  "duplicate": 8,
-  "unmapped": 6,
+  "below-rating": 1404,
+  "accepted": 35,
+  "duplicate": 7,
+  "unmapped": 5,
   "http-403": 3,
-  "implausible-calories": 3
+  "implausible-calories": 3,
+  "http-429": 2,
+  "http-301": 1,
+  "http-404": 1
  },
  "sites": {
   "allrecipes": {
@@ -20,29 +23,32 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 715,
-   "below-rating": 715
-  },
-  "budgetbytes": {
-   "tried": 2,
-   "below-rating": 2
+   "tried": 729,
+   "below-rating": 729
   },
   "tasteofhome": {
-   "tried": 714,
-   "below-rating": 673,
-   "accepted": 24,
-   "duplicate": 8,
-   "unmapped": 6,
-   "implausible-calories": 3
+   "tried": 728,
+   "below-rating": 675,
+   "accepted": 35,
+   "duplicate": 7,
+   "unmapped": 4,
+   "implausible-calories": 3,
+   "http-429": 2,
+   "http-301": 1,
+   "http-404": 1
+  },
+  "foragerchef": {
+   "tried": 1,
+   "unmapped": 1
   }
  },
  "addedBySite": {
-  "tasteofhome": 24
+  "tasteofhome": 35
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "additional salt and pepper",
+   "white peppercorns",
    1
   ],
   [
@@ -50,25 +56,24 @@
    1
   ],
   [
-   "dough for double-crust pie",
+   "plus 2 teaspoons sugar",
    1
   ],
   [
-   "plus 1 tablespoon sugar",
+   "additional salt and pepper",
    1
   ],
   [
-   "additional pepper",
-   1
-  ],
-  [
-   "each pepper and ground nutmeg",
+   "plus 2 tablespoons butter",
    1
   ]
  ],
  "fetchErrors": {
   "HTTP 403": 11,
-  "TimeoutError": 1
+  "HTTP 301": 5,
+  "HTTP 429": 2,
+  "HTTP 504": 1,
+  "HTTP 404": 1
  },
  "hostsSkipped": [],
  "settings": {
