@@ -1,21 +1,18 @@
 {
- "finishedAt": "2026-12-19T16:30:33+00:00",
- "minutes": 36.8,
+ "finishedAt": "2026-12-20T16:22:14+00:00",
+ "minutes": 15.0,
  "dryRun": false,
  "target": 150,
- "added": 35,
+ "added": 36,
  "fetched": 1500,
- "totalImported": 6368,
+ "totalImported": 6404,
  "outcomes": {
-  "below-rating": 1404,
-  "accepted": 35,
-  "duplicate": 7,
-  "unmapped": 5,
-  "http-403": 3,
-  "implausible-calories": 3,
-  "http-429": 2,
-  "http-301": 1,
-  "http-404": 1
+  "below-rating": 1410,
+  "accepted": 36,
+  "duplicate": 9,
+  "implausible-calories": 5,
+  "unmapped": 4,
+  "http-403": 3
  },
  "sites": {
   "allrecipes": {
@@ -23,57 +20,42 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 729,
-   "below-rating": 729
+   "tried": 732,
+   "below-rating": 732
   },
   "tasteofhome": {
-   "tried": 728,
-   "below-rating": 675,
-   "accepted": 35,
-   "duplicate": 7,
-   "unmapped": 4,
-   "implausible-calories": 3,
-   "http-429": 2,
-   "http-301": 1,
-   "http-404": 1
-  },
-  "foragerchef": {
-   "tried": 1,
-   "unmapped": 1
+   "tried": 732,
+   "below-rating": 678,
+   "accepted": 36,
+   "duplicate": 9,
+   "implausible-calories": 5,
+   "unmapped": 4
   }
  },
  "addedBySite": {
-  "tasteofhome": 35
+  "tasteofhome": 36
  },
  "newIngredients": [],
  "topUnmapped": [
-  [
-   "white peppercorns",
-   1
-  ],
   [
    "dough for single-crust pie",
    1
   ],
   [
-   "plus 2 teaspoons sugar",
+   "mousse",
    1
   ],
   [
-   "additional salt and pepper",
+   "plus 1 2 cup butter",
    1
   ],
   [
-   "plus 2 tablespoons butter",
+   "french onion dip",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 301": 5,
-  "HTTP 429": 2,
-  "HTTP 504": 1,
-  "HTTP 404": 1
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {
