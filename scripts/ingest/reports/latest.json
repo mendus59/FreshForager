@@ -1,18 +1,18 @@
 {
- "finishedAt": "2026-12-20T16:22:14+00:00",
- "minutes": 15.0,
+ "finishedAt": "2026-12-21T20:27:22+00:00",
+ "minutes": 13.2,
  "dryRun": false,
  "target": 150,
- "added": 36,
+ "added": 46,
  "fetched": 1500,
- "totalImported": 6404,
+ "totalImported": 6450,
  "outcomes": {
-  "below-rating": 1410,
-  "accepted": 36,
-  "duplicate": 9,
-  "implausible-calories": 5,
+  "below-rating": 1400,
+  "accepted": 46,
+  "duplicate": 16,
   "unmapped": 4,
-  "http-403": 3
+  "http-403": 3,
+  "implausible-calories": 2
  },
  "sites": {
   "allrecipes": {
@@ -20,29 +20,31 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 732,
-   "below-rating": 732
+   "tried": 734,
+   "below-rating": 734
+  },
+  "budgetbytes": {
+   "tried": 1,
+   "below-rating": 1
   },
   "tasteofhome": {
-   "tried": 732,
-   "below-rating": 678,
-   "accepted": 36,
-   "duplicate": 9,
-   "implausible-calories": 5,
-   "unmapped": 4
+   "tried": 733,
+   "below-rating": 665,
+   "accepted": 46,
+   "duplicate": 16,
+   "unmapped": 4,
+   "implausible-calories": 2
   }
  },
  "addedBySite": {
-  "tasteofhome": 36
+  "tasteofhome": 46
  },
- "newIngredients": [],
+ "newIngredients": [
+  "chili-beans"
+ ],
  "topUnmapped": [
   [
-   "dough for single-crust pie",
-   1
-  ],
-  [
-   "mousse",
+   "additional salt and pepper",
    1
   ],
   [
@@ -50,7 +52,11 @@
    1
   ],
   [
-   "french onion dip",
+   "plus 1 tablespoon sugar",
+   1
+  ],
+  [
+   "plus 1 2 cup cold water",
    1
   ]
  ],

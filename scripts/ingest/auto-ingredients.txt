@@ -38,3 +38,4 @@ lamb-fat|Lamb fat|protein|all|0|0|0|meat||^Lamb, Australian, ground,  85% lean /
 high-fat|High fat|nut|all|0|1|0|nut||^Seeds, sesame flour, high-fat$|Added by the recipe importer; nutrition from USDA SR28.
 lamb-tongues|Lamb tongues|protein|all|0|0|0|meat||^Lamb, variety meats and by-products, tongue, raw$|Added by the recipe importer; nutrition from USDA SR28.
 pancakes|Pancakes|grain|all|0|1|0|grain;gluten||^Pancakes, plain, reduced fat$|Added by the recipe importer; nutrition from USDA SR28.
+chili-beans|Chili beans|legume|all|0|1|0|legume||^Chili with beans, canned$|Added by the recipe importer; nutrition from USDA SR28.
