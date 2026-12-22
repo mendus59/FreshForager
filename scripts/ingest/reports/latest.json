@@ -1,18 +1,18 @@
 {
- "finishedAt": "2026-12-21T20:27:22+00:00",
- "minutes": 13.2,
+ "finishedAt": "2026-12-22T18:12:30+00:00",
+ "minutes": 14.7,
  "dryRun": false,
  "target": 150,
- "added": 46,
+ "added": 38,
  "fetched": 1500,
- "totalImported": 6450,
+ "totalImported": 6488,
  "outcomes": {
-  "below-rating": 1400,
-  "accepted": 46,
-  "duplicate": 16,
-  "unmapped": 4,
-  "http-403": 3,
-  "implausible-calories": 2
+  "below-rating": 1331,
+  "accepted": 38,
+  "unmapped": 7,
+  "duplicate": 6,
+  "implausible-calories": 4,
+  "http-403": 3
  },
  "sites": {
   "allrecipes": {
@@ -20,43 +20,49 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 734,
-   "below-rating": 734
-  },
-  "budgetbytes": {
-   "tried": 1,
-   "below-rating": 1
+   "tried": 693,
+   "below-rating": 693
   },
   "tasteofhome": {
-   "tried": 733,
-   "below-rating": 665,
-   "accepted": 46,
-   "duplicate": 16,
-   "unmapped": 4,
-   "implausible-calories": 2
+   "tried": 693,
+   "below-rating": 638,
+   "accepted": 38,
+   "unmapped": 7,
+   "duplicate": 6,
+   "implausible-calories": 4
   }
  },
  "addedBySite": {
-  "tasteofhome": 46
+  "tasteofhome": 38
  },
- "newIngredients": [
-  "chili-beans"
- ],
+ "newIngredients": [],
  "topUnmapped": [
   [
-   "additional salt and pepper",
-   1
-  ],
-  [
-   "plus 1 2 cup butter",
-   1
+   "plus 2 tablespoons sugar",
+   2
   ],
   [
    "plus 1 tablespoon sugar",
    1
   ],
   [
-   "plus 1 2 cup cold water",
+   "french onion dip",
+   1
+  ],
+  [
+   "2 cans (one 28 ounces, one 15 ounces) crushed tomatoes",
+   1
+  ],
+  [
+   "fudge filling",
+   1
+  ],
+  [
+   "plus 1 4 cup butter",
+   1
+  ],
+  [
+   "streusel",
    1
   ]
  ],
