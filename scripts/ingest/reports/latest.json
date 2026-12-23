@@ -1,18 +1,19 @@
 {
- "finishedAt": "2026-12-22T18:12:30+00:00",
- "minutes": 14.7,
+ "finishedAt": "2026-12-23T18:07:49+00:00",
+ "minutes": 14.2,
  "dryRun": false,
  "target": 150,
- "added": 38,
+ "added": 34,
  "fetched": 1500,
- "totalImported": 6488,
+ "totalImported": 6522,
  "outcomes": {
-  "below-rating": 1331,
-  "accepted": 38,
-  "unmapped": 7,
-  "duplicate": 6,
-  "implausible-calories": 4,
-  "http-403": 3
+  "below-rating": 1400,
+  "accepted": 34,
+  "duplicate": 13,
+  "implausible-calories": 5,
+  "http-403": 3,
+  "unmapped": 3,
+  "http-404": 1
  },
  "sites": {
   "allrecipes": {
@@ -20,54 +21,40 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 693,
-   "below-rating": 693
+   "tried": 728,
+   "below-rating": 727,
+   "http-404": 1
   },
   "tasteofhome": {
-   "tried": 693,
-   "below-rating": 638,
-   "accepted": 38,
-   "unmapped": 7,
-   "duplicate": 6,
-   "implausible-calories": 4
+   "tried": 728,
+   "below-rating": 673,
+   "accepted": 34,
+   "duplicate": 13,
+   "implausible-calories": 5,
+   "unmapped": 3
   }
  },
  "addedBySite": {
-  "tasteofhome": 38
+  "tasteofhome": 34
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "plus 2 tablespoons sugar",
+   "dough for single-crust pie",
    2
   ],
   [
-   "plus 1 tablespoon sugar",
+   "streusel topping",
    1
   ],
   [
-   "french onion dip",
-   1
-  ],
-  [
-   "2 cans (one 28 ounces, one 15 ounces) crushed tomatoes",
-   1
-  ],
-  [
-   "fudge filling",
-   1
-  ],
-  [
-   "plus 1 4 cup butter",
-   1
-  ],
-  [
-   "streusel",
+   "2 packages (one 16 ounces, one 10 ounces) frozen corn",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "HTTP 404": 1
  },
  "hostsSkipped": [],
  "settings": {
