@@ -1,19 +1,18 @@
 {
- "finishedAt": "2026-12-23T18:07:49+00:00",
- "minutes": 14.2,
+ "finishedAt": "2026-12-24T17:56:01+00:00",
+ "minutes": 13.1,
  "dryRun": false,
  "target": 150,
- "added": 34,
+ "added": 35,
  "fetched": 1500,
- "totalImported": 6522,
+ "totalImported": 6557,
  "outcomes": {
-  "below-rating": 1400,
-  "accepted": 34,
-  "duplicate": 13,
+  "below-rating": 1420,
+  "accepted": 35,
+  "unmapped": 6,
+  "duplicate": 5,
   "implausible-calories": 5,
-  "http-403": 3,
-  "unmapped": 3,
-  "http-404": 1
+  "http-403": 3
  },
  "sites": {
   "allrecipes": {
@@ -21,40 +20,54 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 728,
-   "below-rating": 727,
-   "http-404": 1
+   "tried": 736,
+   "below-rating": 736
   },
   "tasteofhome": {
-   "tried": 728,
-   "below-rating": 673,
-   "accepted": 34,
-   "duplicate": 13,
-   "implausible-calories": 5,
-   "unmapped": 3
+   "tried": 735,
+   "below-rating": 684,
+   "accepted": 35,
+   "unmapped": 6,
+   "duplicate": 5,
+   "implausible-calories": 5
   }
  },
  "addedBySite": {
-  "tasteofhome": 34
+  "tasteofhome": 35
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "dough for single-crust pie",
-   2
-  ],
-  [
-   "streusel topping",
+   "coating",
    1
   ],
   [
-   "2 packages (one 16 ounces, one 10 ounces) frozen corn",
+   "each salt and pepper",
+   1
+  ],
+  [
+   "2 cans (one 28 ounces, one 15 ounces) crushed tomatoes",
+   1
+  ],
+  [
+   "1 2 teaspoons salt",
+   1
+  ],
+  [
+   "plus 1 4 cup butter",
+   1
+  ],
+  [
+   "plus 2 cups butter",
+   1
+  ],
+  [
+   "dough for single-crust pie",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 404": 1
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {
