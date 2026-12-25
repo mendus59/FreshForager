@@ -1,18 +1,19 @@
 {
- "finishedAt": "2026-12-24T17:56:01+00:00",
- "minutes": 13.1,
+ "finishedAt": "2026-12-25T17:56:41+00:00",
+ "minutes": 14.4,
  "dryRun": false,
  "target": 150,
- "added": 35,
+ "added": 30,
  "fetched": 1500,
- "totalImported": 6557,
+ "totalImported": 6587,
  "outcomes": {
-  "below-rating": 1420,
-  "accepted": 35,
-  "unmapped": 6,
-  "duplicate": 5,
-  "implausible-calories": 5,
-  "http-403": 3
+  "below-rating": 1413,
+  "accepted": 30,
+  "duplicate": 10,
+  "unmapped": 7,
+  "http-403": 3,
+  "implausible-calories": 2,
+  "http-404": 1
  },
  "sites": {
   "allrecipes": {
@@ -20,54 +21,52 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 736,
-   "below-rating": 736
+   "tried": 732,
+   "below-rating": 731,
+   "http-404": 1
   },
   "tasteofhome": {
-   "tried": 735,
-   "below-rating": 684,
-   "accepted": 35,
-   "unmapped": 6,
-   "duplicate": 5,
-   "implausible-calories": 5
+   "tried": 731,
+   "below-rating": 682,
+   "accepted": 30,
+   "duplicate": 10,
+   "unmapped": 7,
+   "implausible-calories": 2
   }
  },
  "addedBySite": {
-  "tasteofhome": 35
+  "tasteofhome": 30
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "coating",
-   1
-  ],
-  [
-   "each salt and pepper",
-   1
-  ],
-  [
-   "2 cans (one 28 ounces, one 15 ounces) crushed tomatoes",
-   1
-  ],
-  [
-   "1 2 teaspoons salt",
-   1
-  ],
-  [
-   "plus 1 4 cup butter",
-   1
-  ],
-  [
-   "plus 2 cups butter",
-   1
-  ],
-  [
    "dough for single-crust pie",
+   2
+  ],
+  [
+   "plus 2 teaspoons sugar",
+   1
+  ],
+  [
+   "plus 1 cup butter",
+   1
+  ],
+  [
+   "plus 1 3 cup sugar",
+   1
+  ],
+  [
+   "additional butter",
+   1
+  ],
+  [
+   "sweet-and-sour sauce",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "HTTP 404": 1
  },
  "hostsSkipped": [],
  "settings": {
