@@ -5269,3 +5269,36 @@ rating: 5.0 | 1
 - 0.5 cup red-wine | 1/2 Cup dry red wine (optional )
 - 1 tbsp tomato-paste | 1 Tbsp tomato paste
 
+## foragerchef-crayfish-bisque | Crayfish Bisque | 8 | 90 | appetizer | | From Forager Chef.
+citation: Forager Chef | https://foragerchef.com/crayfish-bisque/
+- 453.6 g crawfish | 1 lb whole crayfish (cooked and previously frozen, or fresh, unseasoned )
+- 1 tbsp tomato-paste | 1 tablespoon tomato paste
+- 1 each onions | Onion and vegetable scraps
+- 0.2 g bay-leaves | 1 bay leaf (fresh or dried)
+- 1 tbsp paprika | 1 tablespoon sweet paprika
+- 0.25 tsp thyme | Thyme
+- 2 each garlic | 2 garlic cloves
+- 6 cup water | 6 cups water
+- 4 tbsp butter | 4 T unsalted butter
+- 0.333 cup rice | 1/3 cup rice
+- 1 cup celery | 1 cup celery
+- 1 cup onions | 1 cup onion
+- 1 cup leeks | 1 cup leek
+- 0.25 cup spirits | ¼ cup brandy
+- 4 cup crawfish | 4 cups crayfish stock
+- 425 g canned-tomatoes | 1 small can whole peeled tomatoes (pureed and strained)
+- 1 cup heavy-cream | 1 cup heavy cream
+- 15 g hot-sauce | Hot sauce (a dash to taste, optional )
+- 1 pinch spice-blend | 1 pinch Old Bay Seasoning
+- 0.25 tsp salt | Kosher salt (to taste)
+- 1 tsp vegetable-oil | 1 teaspoon mild flavored cooking oil
+- 56.7 g scallions | 2 oz scallions (two each )
+- 150 g crawfish | Reserved crayfish tails
+- 56.7 g leeks | 2 oz leek (diced 1/4 inch )
+- 56.7 g fennel | 2 oz fennel (diced ¼ inch)
+- 56.7 g celery | 2 oz celery (diced 1/4 inch )
+- 1 tsp chives | 1 teaspoon finely sliced chives
+- 1 pinch tarragon | pinch of fresh or dried tarragon (optional)
+- 0.25 tsp salt | Kosher salt and fresh ground black pepper (to taste)
+- 2 tsp vegetable-oil | 2 teaspoons flavorful oil (like extra virgin olive oil)
+
