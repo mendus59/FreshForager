@@ -1,19 +1,18 @@
 {
- "finishedAt": "2026-12-26T17:04:49+00:00",
- "minutes": 13.5,
+ "finishedAt": "2026-12-27T17:35:40+00:00",
+ "minutes": 13.2,
  "dryRun": false,
  "target": 150,
  "added": 35,
  "fetched": 1500,
- "totalImported": 6622,
+ "totalImported": 6657,
  "outcomes": {
-  "below-rating": 1414,
+  "below-rating": 1420,
   "accepted": 35,
   "duplicate": 14,
-  "implausible-calories": 5,
+  "unmapped": 4,
   "http-403": 3,
-  "unmapped": 2,
-  "http-404": 1
+  "implausible-calories": 2
  },
  "sites": {
   "allrecipes": {
@@ -21,41 +20,38 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 735,
-   "below-rating": 734,
-   "http-404": 1
+   "tried": 738,
+   "below-rating": 738
   },
   "tasteofhome": {
-   "tried": 735,
-   "below-rating": 680,
-   "accepted": 34,
+   "tried": 737,
+   "below-rating": 682,
+   "accepted": 35,
    "duplicate": 14,
-   "implausible-calories": 5,
-   "unmapped": 2
-  },
-  "foragerchef": {
-   "tried": 1,
-   "accepted": 1
+   "unmapped": 4,
+   "implausible-calories": 2
   }
  },
  "addedBySite": {
-  "foragerchef": 1,
-  "tasteofhome": 34
+  "tasteofhome": 35
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "mousse layers",
+   "oil for deep-fat frying",
+   2
+  ],
+  [
+   "biscuit topping",
    1
   ],
   [
-   "basic rub",
+   "plus 1 cup butter",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 404": 1
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {
