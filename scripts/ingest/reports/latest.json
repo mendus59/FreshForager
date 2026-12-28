@@ -1,18 +1,19 @@
 {
- "finishedAt": "2026-12-27T17:35:40+00:00",
- "minutes": 13.2,
+ "finishedAt": "2026-12-28T21:42:49+00:00",
+ "minutes": 13.6,
  "dryRun": false,
  "target": 150,
- "added": 35,
+ "added": 28,
  "fetched": 1500,
- "totalImported": 6657,
+ "totalImported": 6685,
  "outcomes": {
-  "below-rating": 1420,
-  "accepted": 35,
+  "below-rating": 1397,
+  "accepted": 28,
   "duplicate": 14,
+  "implausible-calories": 8,
   "unmapped": 4,
   "http-403": 3,
-  "implausible-calories": 2
+  "no-recipe-data": 2
  },
  "sites": {
   "allrecipes": {
@@ -20,33 +21,43 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 738,
-   "below-rating": 738
+   "tried": 726,
+   "below-rating": 726
+  },
+  "budgetbytes": {
+   "tried": 2,
+   "below-rating": 1,
+   "no-recipe-data": 1
   },
   "tasteofhome": {
-   "tried": 737,
-   "below-rating": 682,
-   "accepted": 35,
+   "tried": 725,
+   "below-rating": 670,
+   "accepted": 28,
    "duplicate": 14,
+   "implausible-calories": 8,
    "unmapped": 4,
-   "implausible-calories": 2
+   "no-recipe-data": 1
   }
  },
  "addedBySite": {
-  "tasteofhome": 35
+  "tasteofhome": 28
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "oil for deep-fat frying",
-   2
-  ],
-  [
-   "biscuit topping",
+   "2 cans (one 28 ounces, one 15 ounces) crushed tomatoes",
    1
   ],
   [
    "plus 1 cup butter",
+   1
+  ],
+  [
+   "dough for single-crust pie",
+   1
+  ],
+  [
+   "additional salt and pepper",
    1
   ]
  ],
