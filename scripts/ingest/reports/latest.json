@@ -1,19 +1,19 @@
 {
- "finishedAt": "2026-12-28T21:42:49+00:00",
- "minutes": 13.6,
+ "finishedAt": "2026-12-29T19:04:38+00:00",
+ "minutes": 16.3,
  "dryRun": false,
  "target": 150,
- "added": 28,
+ "added": 31,
  "fetched": 1500,
- "totalImported": 6685,
+ "totalImported": 6716,
  "outcomes": {
-  "below-rating": 1397,
-  "accepted": 28,
-  "duplicate": 14,
-  "implausible-calories": 8,
-  "unmapped": 4,
+  "below-rating": 1329,
+  "accepted": 31,
+  "duplicate": 15,
   "http-403": 3,
-  "no-recipe-data": 2
+  "implausible-calories": 3,
+  "unmapped": 2,
+  "http-404": 1
  },
  "sites": {
   "allrecipes": {
@@ -21,48 +21,40 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 726,
-   "below-rating": 726
-  },
-  "budgetbytes": {
-   "tried": 2,
-   "below-rating": 1,
-   "no-recipe-data": 1
+   "tried": 691,
+   "below-rating": 691
   },
   "tasteofhome": {
-   "tried": 725,
-   "below-rating": 670,
-   "accepted": 28,
-   "duplicate": 14,
-   "implausible-calories": 8,
-   "unmapped": 4,
-   "no-recipe-data": 1
+   "tried": 690,
+   "below-rating": 638,
+   "accepted": 31,
+   "duplicate": 15,
+   "implausible-calories": 3,
+   "unmapped": 2,
+   "http-404": 1
   }
  },
  "addedBySite": {
-  "tasteofhome": 28
+  "tasteofhome": 31
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "2 cans (one 28 ounces, one 15 ounces) crushed tomatoes",
+   "oil for deep-fat frying",
    1
   ],
   [
-   "plus 1 cup butter",
+   "brine",
    1
   ],
   [
-   "dough for single-crust pie",
-   1
-  ],
-  [
-   "additional salt and pepper",
+   "sandwiches",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "HTTP 404": 1
  },
  "hostsSkipped": [],
  "settings": {
