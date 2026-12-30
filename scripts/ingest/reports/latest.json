@@ -1,19 +1,18 @@
 {
- "finishedAt": "2026-12-29T19:04:38+00:00",
- "minutes": 16.3,
+ "finishedAt": "2026-12-30T18:40:13+00:00",
+ "minutes": 13.8,
  "dryRun": false,
  "target": 150,
- "added": 31,
+ "added": 36,
  "fetched": 1500,
- "totalImported": 6716,
+ "totalImported": 6752,
  "outcomes": {
-  "below-rating": 1329,
-  "accepted": 31,
+  "below-rating": 1393,
+  "accepted": 36,
   "duplicate": 15,
   "http-403": 3,
   "implausible-calories": 3,
-  "unmapped": 2,
-  "http-404": 1
+  "unmapped": 3
  },
  "sites": {
   "allrecipes": {
@@ -21,40 +20,42 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 691,
-   "below-rating": 691
+   "tried": 725,
+   "below-rating": 725
+  },
+  "budgetbytes": {
+   "tried": 1,
+   "below-rating": 1
   },
   "tasteofhome": {
-   "tried": 690,
-   "below-rating": 638,
-   "accepted": 31,
+   "tried": 724,
+   "below-rating": 667,
+   "accepted": 36,
    "duplicate": 15,
    "implausible-calories": 3,
-   "unmapped": 2,
-   "http-404": 1
+   "unmapped": 3
   }
  },
  "addedBySite": {
-  "tasteofhome": 31
+  "tasteofhome": 36
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "oil for deep-fat frying",
+   "additional sugar",
    1
   ],
   [
-   "brine",
+   "prepared angel food cakes",
    1
   ],
   [
-   "sandwiches",
+   "dough for double-crust pie",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 404": 1
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {
