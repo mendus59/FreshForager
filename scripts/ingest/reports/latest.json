@@ -1,17 +1,18 @@
 {
- "finishedAt": "2026-12-31T18:56:00+00:00",
- "minutes": 13.9,
+ "finishedAt": "2027-01-01T19:04:28+00:00",
+ "minutes": 13.6,
  "dryRun": false,
  "target": 150,
- "added": 42,
+ "added": 33,
  "fetched": 1500,
- "totalImported": 6794,
+ "totalImported": 6827,
  "outcomes": {
-  "below-rating": 1400,
-  "accepted": 42,
-  "duplicate": 20,
+  "below-rating": 1406,
+  "accepted": 33,
+  "duplicate": 17,
+  "implausible-calories": 4,
   "http-403": 3,
-  "implausible-calories": 2,
+  "http-404": 3,
   "unmapped": 1
  },
  "sites": {
@@ -20,30 +21,33 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 733,
-   "below-rating": 733
+   "tried": 732,
+   "below-rating": 731,
+   "http-404": 1
   },
   "tasteofhome": {
    "tried": 732,
-   "below-rating": 667,
-   "accepted": 42,
-   "duplicate": 20,
-   "implausible-calories": 2,
+   "below-rating": 675,
+   "accepted": 33,
+   "duplicate": 17,
+   "implausible-calories": 4,
+   "http-404": 2,
    "unmapped": 1
   }
  },
  "addedBySite": {
-  "tasteofhome": 42
+  "tasteofhome": 33
  },
  "newIngredients": [],
  "topUnmapped": [
   [
-   "plus 1-1 2 teaspoons cold butter",
+   "additional pepper",
    1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11
+  "HTTP 403": 11,
+  "HTTP 404": 3
  },
  "hostsSkipped": [],
  "settings": {
