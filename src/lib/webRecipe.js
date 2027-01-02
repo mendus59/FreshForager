@@ -2,7 +2,8 @@
 // Recipe data (JSON-LD) for search engines, and that is what this reads; blog posts without it
 // are read from the longest run of ingredient-like lines. A port of the extraction half of
 // scripts/ingest/ingest.py, so a recipe added by link reads the same as an imported one.
-import { parseIngredientLine } from './ingredientParse.js'
+import { buildParts, isGroupHeading } from './componentParse.js'
+import { words } from './components.js'
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', hellip: '…', deg: '°', frac12: '½', frac14: '¼', frac34: '¾', frac13: '⅓', frac23: '⅔', frac18: '⅛', times: '×', bull: '•', eacute: 'é', egrave: 'è', ecirc: 'ê', agrave: 'à', acirc: 'â', ccedil: 'ç', ntilde: 'ñ', ouml: 'ö', uuml: 'ü', auml: 'ä', iacute: 'í', oacute: 'ó', aacute: 'á', uacute: 'ú', icirc: 'î', ocirc: 'ô', reg: '®', trade: '™', copy: '©' }
 
@@ -82,13 +83,14 @@ function jsonLdRecipe(html) {
   return null
 }
 
-function stepsOf(x) {
+// Steps as { text, group }; a HowToSection's name is the group.
+function stepsOf(x, group = '') {
   if (typeof x === 'string') {
     return decode(x).replace(/<\/(?:p|li|div)>|<br\s*\/?>/gi, '\n').split(/\n+/).map(clean)
-      .map((s) => s.replace(/^(?:step\s*)?\d{1,2}\s*[.):]\s+/i, '')).filter((s) => s.length > 2)
+      .map((s) => s.replace(/^(?:step\s*)?\d{1,2}\s*[.):]\s+/i, '')).filter((s) => s.length > 2).map((text) => ({ text, group }))
   }
-  if (Array.isArray(x)) return x.flatMap(stepsOf)
-  if (x && typeof x === 'object') return x.itemListElement ? stepsOf(x.itemListElement) : stepsOf(x.text || x.name || '')
+  if (Array.isArray(x)) return x.flatMap((y) => stepsOf(y, group))
+  if (x && typeof x === 'object') return x.itemListElement ? stepsOf(x.itemListElement, clean(x.name) || group) : stepsOf(x.text || x.name || '', group)
   return []
 }
 
@@ -164,11 +166,11 @@ function inlineRecipe(html) {
     const run = []
     let j = i
     for (; j < lines.length; j++) {
-      if (ingredientLike(lines[j])) run.push(lines[j])
-      else if (!(lines[j].endsWith(':') && lines[j].length < 50)) break // "For the sauce:"
+      if (isGroupHeading(lines[j]) || ingredientLike(lines[j])) run.push(lines[j])
+      else break
     }
     // leading lines without an amount are usually the title or a heading
-    while (run.length && !QTY_START.test(run[0])) run.shift()
+    while (run.length && !QTY_START.test(run[0]) && !isGroupHeading(run[0])) run.shift()
     const measured = run.filter((l) => QTY_START.test(l)).length
     const method = []
     for (const l of lines.slice(j, j + 30)) {
@@ -187,21 +189,127 @@ function inlineRecipe(html) {
   return { recipeIngredient: best.run, recipeInstructions: best.method, recipeYield: yieldText?.[1] }
 }
 
+// ---- headings in the recipe card ----
+//
+// schema.org has no place for ingredient groups ("Dough", "Sauce"), but recipe cards show them
+// as headings. So the card's HTML is read as a run of headings and list items, and the groups
+// are matched back to the schema.org lines.
+
+const CARD_ING = /class="[^"]*\b(?:tasty-recipes-ingredients|wprm-recipe-ingredients-container|mv-create-ingredients|(?:mm-recipes-)?structured-ingredients|recipe-ingredients?|ingredients?-list)\b/gi
+const CARD_STEPS = /class="[^"]*\b(?:tasty-recipes-instructions|wprm-recipe-instructions-container|mv-create-instructions|recipe-instructions?|recipe-directions?|recipe-method)\b/i
+const CARD_END = /class="[^"]*\b(?:tasty-recipes-(?:notes|nutrition|equipment|other-details|entry-footer)|wprm-recipe-(?:notes|nutrition|video)-?\w*|mv-create-(?:notes|nutrition|products)|comments-area|entry-footer)\b|<footer\b/i
+const HEAD = (rx) => new RegExp(`<(h[1-6]|p|strong|b|div|span)\\b[^>]*>(?:\\s|<(?:strong|b|span|em)\\b[^>]*>)*(?:${rx})\\s*:?\\s*<`, 'gi')
+const firstAt = (html, from, ...rxs) => {
+  const found = rxs.map((rx) => html.slice(from).search(rx)).filter((i) => i >= 0)
+  return found.length ? from + Math.min(...found) : -1
+}
+
+// Headings and items in one stretch of HTML: [{ text, group, href }]
+function cardItems(html, tags, pageUrl) {
+  const src = html.replace(/<(script|style|noscript|svg|button|label|input)\b[^>]*>(?:[\s\S]*?<\/\1>)?/gi, (m, tag) => (/^(?:label)$/i.test(tag) ? m.replace(/<\/?label\b[^>]*>/gi, ' ') : ' '))
+    .replace(/<(\w+)\b[^>]*class="[^"]*(?:group-name|group-header|list-heading|ingredient-heading|subheading)[^"]*"[^>]*>([\s\S]*?)<\/\1>/gi, '<h4>$2</h4>')
+  const out = []
+  let group = ''
+  for (const m of src.matchAll(new RegExp(`<(h[2-6]|p|li|dt|strong|b)\\b[^>]*>([\\s\\S]*?)<\\/\\1>`, 'gi'))) {
+    const tag = m[1].toLowerCase()
+    const text = clean(m[2]).replace(/^[•·*▪◦●▢□☐]\s*/, '')
+    if (!text) continue
+    const bold = /^(?:strong|b)$/.test(tag) || /^\s*<(strong|b)\b[^>]*>[^<]*<\/\1>\s*:?\s*$/i.test(m[2])
+    if (/^h/.test(tag) || tag === 'dt' || isGroupHeading(text) || (bold && tag !== 'li' && text.length < 60 && !/[.!]$/.test(text))) {
+      group = text.length < 70 ? text : ''
+      continue
+    }
+    if (!tags.includes(tag)) continue
+    let href = m[2].match(/<a\b[^>]*href\s*=\s*["']([^"']+)["']/i)?.[1] || ''
+    try {
+      href = href ? new URL(decode(href), pageUrl).href : ''
+    } catch {
+      href = ''
+    }
+    out.push({ text, group, ...(/^https?:/.test(href) ? { href } : {}) })
+  }
+  return out
+}
+
+// For each text, the card item it came from (or null), each item used once.
+function align(texts, items) {
+  const bags = items.map((i) => new Set(words(i.text)))
+  const used = new Set()
+  return texts.map((t) => {
+    const w = [...new Set(words(t))]
+    let best = -1, bestScore = 0.6
+    bags.forEach((b, i) => {
+      if (used.has(i) || !w.length) return
+      const both = w.filter((x) => b.has(x)).length
+      const score = both / w.length + both / Math.max(b.size, 1) / 10
+      if (score > bestScore) { best = i; bestScore = score }
+    })
+    if (best < 0) return null
+    used.add(best)
+    return items[best]
+  })
+}
+
+// The recipe card's ingredient lines and steps with their headings.
+function readCard(html, pageUrl, known) {
+  const starts = [...html.matchAll(CARD_ING), ...html.matchAll(HEAD('ingredients?'))].map((m) => m.index)
+  const stepHead = HEAD('instructions?|directions?|method|preparation|steps')
+  let best = null
+  for (const at of [...new Set(starts)].sort((a, b) => a - b).slice(0, 20)) {
+    const mid = firstAt(html, at + 10, CARD_STEPS, stepHead)
+    const stop = (from) => firstAt(html, from + 10, CARD_END, HEAD("notes?|nutrition[^<]*|equipment|did you make[^<]*|comments?|video|tips[^<]*"))
+    const ingEnd = mid > 0 ? mid : stop(at) > 0 ? stop(at) : html.length
+    const lines = cardItems(html.slice(at, ingEnd), ['li'], pageUrl)
+    const score = known.length ? align(known, lines).filter(Boolean).length : lines.length
+    if (!score || (best && score <= best.score)) continue
+    const end = mid > 0 && stop(mid) > 0 ? stop(mid) : html.length
+    const part = mid > 0 ? html.slice(mid, end) : ''
+    best = { score, lines, steps: cardItems(part, /<li\b/i.test(part) ? ['li'] : ['p'], pageUrl) }
+  }
+  return best
+}
+
+// schema.org ingredient lines with the card's headings. Headings that a site puts in the
+// schema.org list itself ("For the sauce:") work too.
+function groupedLines(texts, card) {
+  let group = ''
+  const own = []
+  for (const t of texts) {
+    if (isGroupHeading(t)) group = t
+    else own.push({ text: t, group })
+  }
+  if (!card) return own
+  const found = align(own.map((l) => l.text), card.lines)
+  const enough = found.filter(Boolean).length >= own.length * 0.8
+  return own.map((l, i) => {
+    const near = found[i] || found.slice(0, i).reverse().find(Boolean)
+    return { ...l, group: l.group || (enough ? near?.group || '' : ''), ...(found[i]?.href ? { href: found[i].href } : {}) }
+  })
+}
+
 // ---- page -> draft ----
 
-// { title, description, servings, minutes, meal, ingredients, steps, citation }, or null when
+// { title, description, servings, minutes, meal, ingredients, steps, citation } plus the
+// component fields from components.js when the recipe has parts, or null when
 // the page has no recipe this can read.
 export function parseRecipePage(html, url) {
   const data = jsonLdRecipe(html)
   const usable = data && list(data.recipeIngredient || data.ingredients).some((x) => clean(x))
-  const r = usable ? data : inlineRecipe(html)
+  const known = usable ? list(data.recipeIngredient || data.ingredients).flatMap((x) => String(x).split(/\n+/)).map(clean).filter((l) => /[a-z]/i.test(l)) : []
+  const card = readCard(html, url, known)
+  const r = usable ? data : card?.lines.length >= 3 && card.steps.length ? { ...data } : inlineRecipe(html)
   if (!r) return null
   const site = metaTag(html, 'og:site_name') || clean(list(r.publisher)[0]?.name) || siteFromUrl(url)
   const title = clean(r.name || r.headline) || pageTitle(html, site)
-  const ingredients = list(r.recipeIngredient || r.ingredients)
-    .flatMap((x) => String(x).split(/\n+/)).map(clean).filter((l) => /[a-z]/i.test(l))
-    .map(parseIngredientLine).filter((x) => !x.skip)
-  if (!ingredients.length) return null
+  const lines = known.length ? groupedLines(known, card) : r.recipeIngredient ? groupedLines(r.recipeIngredient, null) : card.lines
+  let steps = stepsOf(r.recipeInstructions)
+  if (!steps.length && card) steps = card.steps
+  else if (card && !steps.some((s) => s.group)) {
+    const found = align(steps.map((s) => s.text), card.steps)
+    if (found.filter(Boolean).length >= steps.length * 0.8) steps = steps.map((s, i) => ({ ...s, group: (found[i] || found.slice(0, i).reverse().find(Boolean))?.group || '' }))
+  }
+  const parts = buildParts({ title, lines, steps })
+  if (!parts.ingredients.length) return null
   const description = clean(r.description) || metaTag(html, 'og:description')
   return {
     title,
@@ -209,8 +317,7 @@ export function parseRecipePage(html, url) {
     servings: servingsOf(r.recipeYield || r.yield),
     minutes: isoMinutes(r.totalTime) || isoMinutes(r.prepTime) + isoMinutes(r.cookTime),
     meal: [mealOf(list(r.recipeCategory).map(clean), title)],
-    ingredients,
-    steps: stepsOf(r.recipeInstructions),
+    ...parts,
     citation: { name: site, url },
   }
 }

@@ -69,7 +69,7 @@ export default function Planner() {
                             cook <input type="number" min="1" value={e.servings} onChange={(ev) => updateEntry(e.id, { servings: Math.max(1, Number(ev.target.value) || 1) })} />
                           </label>
                           <span>{Math.round(per.kcal)} kcal/serv</span>
-                          {Object.keys(e.subs || {}).length > 0 && <span title="Has substitutions">⇄</span>}
+                          {(Object.keys(e.subs || {}).length > 0 || Object.keys(e.parts || {}).length > 0) && <span title="Has your changes">⇄</span>}
                           <button type="button" className="icon-button" onClick={() => removeEntry(e.id)} aria-label="Remove">×</button>
                         </div>
                       </div>

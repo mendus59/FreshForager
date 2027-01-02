@@ -135,7 +135,10 @@ export function DataProvider({ children }) {
   const diets = cloud ? profile?.diets || [] : local.diets
   const displayName = cloud ? profile?.displayName || authUser.displayName || '' : local.displayName
   const saved = cloud ? userDoc?.saved || [] : local.saved
-  const myRecipes = cloud ? cloudRecipes : local.myRecipes
+  // Saved components are stored with the person's recipes, marked kind: 'component'.
+  const own = cloud ? cloudRecipes : local.myRecipes
+  const myRecipes = useMemo(() => own.filter((r) => r.kind !== 'component'), [own])
+  const myComponents = useMemo(() => own.filter((r) => r.kind === 'component'), [own])
   const plans = cloud ? cloudPlans : local.plans
   const grocery = cloud ? userDoc?.grocery || {} : local.grocery
   const unitSystem = (cloud ? userDoc?.units : local.units) || 'recipe'
@@ -213,6 +216,7 @@ export function DataProvider({ children }) {
     displayName,
     saved,
     myRecipes,
+    myComponents,
     plans,
     grocery,
     unitSystem,

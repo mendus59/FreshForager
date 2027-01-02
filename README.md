@@ -10,7 +10,7 @@ What's in season and what to forage in the Pacific Northwest each month, what go
 - Pick ingredients to get ranked pairings and recipe ideas that use your basket.
 - Over 5,000 top-rated, diet-tagged recipes from recipe sites and Michelin-starred chefs, each linked to its source.
 - See USDA nutrition per serving, compare substitutions, and plan a week of meals with an aisle-sorted grocery list.
-- Add your own recipes from a website link or a photo of a cookbook page, check what was read, and save them with their source.
+- Add recipes from a website link or cookbook photo, split into parts like dough and sauce that you can skip, replace or reuse.
 - Works without an account; sign in with Google to sync recipes and plans and share them with friends.
 <!-- site-summary:end -->
 
@@ -32,6 +32,7 @@ What's in season and what to forage in the Pacific Northwest each month, what go
 - **Grocery list**: built from the planned recipes (with your servings and swaps), grouped by aisle, with check-off.
 - **Scan cookbook recipes**: photograph a recipe page (or several), the text is read in your browser with Tesseract.js OCR and sorted into title, servings, time, ingredients (matched to the catalog with the importer's rules) and steps. Review and fix it, pick the cookbook from Open Library or Google Books (title, author, ISBN, cover, page), and it's saved to your recipes like any other.
 - **Add a recipe from a link**: paste a recipe page's address and its title, servings, time, ingredients and steps are read from the page's schema.org Recipe data (or the post's text when there is none) into the editor to check before saving, with a link back to the source. Browsers can't read most other sites directly, so the page is fetched through a public reader (Jina Reader, then AllOrigins), which is sent only the address. If a site blocks that, paste the recipe's text instead.
+- **Components**: recipes you add are split into their parts (dough, sauce, toppings) using the headings in the source's recipe card. Fix the split in the editor, then skip a part, replace it with one you've saved, or save it to My components and combine saved parts into a new recipe. Nutrition, diet tags, meal plans and groceries follow. See `src/lib/components.js`.
 - **Accounts (Google sign-in via Firebase)**: sync diet preferences, saved recipes, your own recipes and meal plans; add friends by code and filter recipes to suit everyone's diets; share your recipes with friends.
 
 Without sign-in everything except friends works and is stored in the browser.

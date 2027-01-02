@@ -76,3 +76,46 @@ describe('fetchRecipe', () => {
     await expect(fetchRecipe(URL_, { fetchFn: async () => page('', 500) })).rejects.toMatchObject({ code: 'unreachable' })
   })
 })
+
+// Laid out like a Tasty Recipes card, with the structure of a real morel pizza recipe.
+const LINES = {
+  'Fried shallots': ['3 shallots, sliced into rings', 'vegetable oil for frying (about 1 cup)', 'kosher salt'],
+  'Morel cream sauce': ['3 oz dried morels', '3 tbsp butter', '1 garlic clove, smashed', '1 cup white wine', '2 cups heavy cream'],
+  'Morel pizza': ['1 recipe <a href="/blog/pizza-dough/">artisan pizza dough</a> (2 dough balls)', 'morel cream sauce (full recipe above)', '8 oz fontina, grated', 'full batch of fried shallots'],
+}
+const STEPS = {
+  'Fried shallots': ['Place shallots in a cold pan with the oil and heat.', 'Use a slotted spoon to lift them out.'],
+  'Morel cream sauce': ['Soak the morels in hot water.', 'Melt butter and cook the morels.'],
+  'Morel pizza': ['Stretch the dough.', 'Spread with sauce, top with fontina and bake.'],
+}
+const strip = (s) => s.replace(/<[^>]+>/g, '')
+const card = (schema) => `<html><body><h2>Ingredients</h2><p>You need morels and a few other things.</p>
+<div class="tasty-recipes-ingredients"><h3>Ingredients</h3><div>${Object.entries(LINES).map(([g, l]) => `<h4>${g}</h4><ul>${l.map((x) => `<li><span class="c"><input type="checkbox"></span>${x}</li>`).join('')}</ul>`).join('')}</div></div>
+<div class="tasty-recipes-instructions"><h3>Instructions</h3>${Object.entries(STEPS).map(([g, l]) => `<h4>${g}</h4><ol>${l.map((x) => `<li>${x}</li>`).join('')}</ol>`).join('')}</div>
+<div class="tasty-recipes-notes"><h3>Notes</h3><ul><li>Any cheese works.</li></ul></div>
+${schema ? `<script type="application/ld+json">${JSON.stringify({ '@type': 'Recipe', name: 'Morel pizza with fontina', recipeIngredient: Object.values(LINES).flat().map(strip), recipeInstructions: Object.values(STEPS).flat().map((text) => ({ '@type': 'HowToStep', text })) })}</script>` : '<title>Morel pizza with fontina</title>'}</body></html>`
+
+describe('recipes with components', () => {
+  it.each([['with schema.org data', true], ['from the card alone', false]])('splits a recipe card %s', (_n, schema) => {
+    const r = parseRecipePage(card(schema), URL_)
+    expect(r.components.map((c) => [c.name, c.type])).toEqual([['Artisan pizza dough', 'dough'], ['Fried shallots', 'topping'], ['Morel cream sauce', 'sauce'], ['Morel pizza', 'assembly']])
+    const [dough, shallots, sauce, pizza] = r.components
+    expect(dough).toMatchObject({ link: 'https://www.example.com/blog/pizza-dough/', amount: 1 })
+    expect(new Set(pizza.uses)).toEqual(new Set([dough.id, shallots.id, sauce.id]))
+    expect(r.ingredients.filter((i) => i.comp === pizza.id).map((i) => i.original)).toEqual(['8 oz fontina, grated'])
+    expect(r.ingredients.filter((i) => i.comp === sauce.id)).toHaveLength(5)
+    expect(r.steps).toEqual(Object.values(STEPS).flat())
+    expect(r.stepComps).toEqual([shallots, shallots, sauce, sauce, pizza, pizza].map((c) => c.id))
+  })
+  it('uses headings inside the schema.org list and HowToSection names', () => {
+    const r = parseRecipePage(ld({ '@type': 'Recipe', name: 'Tart', recipeIngredient: ['For the crust:', '1 cup flour', 'For the filling:', '2 eggs', '1 cup milk'],
+      recipeInstructions: [{ '@type': 'HowToSection', name: 'Make the crust', itemListElement: [{ text: 'Mix it.' }] }, { '@type': 'HowToSection', name: 'Filling', itemListElement: [{ text: 'Whisk.' }] }] }), URL_)
+    expect(r.components.map((c) => c.name)).toEqual(['Crust', 'Filling'])
+    expect(r.stepComps).toEqual(['c1', 'c2'])
+  })
+  it('leaves recipes without parts alone', () => {
+    const r = parseRecipePage(ld({ '@type': 'Recipe', name: 'Soup', recipeIngredient: ['1 onion', '2 cups water'], recipeInstructions: 'Boil.' }), URL_)
+    expect(r.components).toEqual([])
+    expect(r.ingredients[0].comp).toBe(undefined)
+  })
+})
