@@ -17,14 +17,14 @@ citation: Langdon Cook | https://langdoncook.com/2024/03/01/khao-soi-with-chicke
 
 ## langdoncook-creamy-polenta-with-wild-mushrooms | Creamy Polenta with Wild Mushrooms | 2 | 0 | dinner | | From Langdon Cook.
 citation: Langdon Cook | https://langdoncook.com/2019/10/30/creamy-polenta-with-wild-mushrooms/
-- 30 g cornmeal | For polenta:
+@ c1 | Polenta | assembly
 - 1 cup water | 1 cup water (plus more as it cooks)
 - 0.5 cup milk | 1/2 cup milk
 - 0.5 cup polenta | 1/2 cup polenta
 - 0.5 tsp salt | 1/2 tsp salt
 - 1 tbsp butter | 1 tbsp butter
 - 30 g parmesan | Parmesan cheese, grated (optional)
-- 18 g white-mushrooms | For mushrooms:
+@ c2 | Mushrooms | main
 - 113.4 g white-mushrooms | 1/4 lb (or more) wild mushrooms, roughly cut into pieces
 - 2 tbsp butter | 2 tbsp butter, divided
 - 2 clove garlic | 2 cloves garlic, minced

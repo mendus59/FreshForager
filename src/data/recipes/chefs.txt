@@ -28,12 +28,14 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/roast-beef-
 ## gordon-ramsay-holiday-lemon-herb-chicken-thighs-with-a-crispy-bacon-gr | Holiday Lemon-Herb Chicken Thighs with a Crispy Bacon Gravy | 4 | 45 | dinner | | Crisp-skinned chicken thighs roasted in a bacon, cider and lemon-herb gravy.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/chickenthighswithbacongravy/
+@ c1 | Lemon-Herb Chicken Thighs | main
 - 1100 g chicken-thigh | 8 each bone-in chicken thighs (about 3-4 pounds; bone weight excluded)
 - 0.25 tsp salt | Flaky sea salt and fresh cracked pepper, to taste
 - 2 tbsp olive-oil | Olive oil, as needed
 - 2.5 tbsp flour | 2-3 tablespoons all-purpose flour
 - 0.25 tsp chili-flakes | Pinch of chili flakes, to taste
 - 3 each lemon | 1 lemon, zested; 2 lemons, divided
+@ c2 | Bacon-Apple Cider Gravy | sauce
 - 120 g bacon | 4 slices, thick cut bacon, sliced into ½ inch pieces
 - 0.5 cup onions | ½ cup diced yellow onion
 - 2 clove garlic | 2 garlic cloves, chopped
@@ -45,6 +47,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/chickenthig
 ## gordon-ramsay-stuffed-lamb-with-spinach-and-pine-nuts | Stuffed Lamb with Spinach and Pine Nuts | 6 | 96 | dinner | | Boned saddle of lamb stuffed with spinach, feta and pine nuts, with cucumber mint yoghurt.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/stuffed-lamb-with-spinach-and-pine-nuts/
+@ c1 | Main recipe | assembly
 - 1 each onions | 1 small onion, peeled and chopped
 - 2 clove garlic | 2 garlic cloves, peeled and sliced
 - 3 tbsp olive-oil | Olive oil, for frying
@@ -54,6 +57,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/stuffed-lam
 - 1800 g lamb-leg | 1 boned saddle of lamb, about 1.75-2kg (ask your butcher to bone it for you)
 - 1 tsp paprika | 1-2 tsp sumac, to taste
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
+@ c2 | Dressing | dressing
 - 0.5 each cucumber | ½ large cucumber, peeled, deseeded and sliced into rings
 - 150 g plain-yogurt | 150ml natural yoghurt
 - 10 g mint | Small bunch of mint, shredded
@@ -64,11 +68,13 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/stuffed-lam
 ## gordon-ramsay-pan-seared-scallops-with-butternut-squash-puree-and-pome | Pan-Seared Scallops with Butternut Squash Purée & Pomegranate-Quince Slaw | 4 | 90 | dinner | | Seared scallops on roasted butternut purée with a cabbage, pomegranate and hazelnut slaw in quince dressing.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pan-seared-scallops-with-butternut-squash-puree-and-pomegranate-quince-slaw/
+@ c1 | Butternut Squash Puree | assembly
 - 1360 g winter-squash | 1 butternut squash (about 3 pounds) seeded and halved
 - 4 tbsp butter | 4 tablespoons unsalted butter, divided
 - 3 g thyme | 2-4 sprigs of fresh herbs (thyme or rosemary)
 - 4 clove garlic | 4 cloves of garlic, crushed
 - 0.25 tsp salt | Flaky sea salt and fresh cracked pepper, to taste
+@ c2 | Pomegranate-Quince Slaw | topping
 - 2 tbsp jam | 2 tablespoons quince paste
 - 2 tbsp shallots | 2 tablespoons minced shallot
 - 1 tbsp apple-cider-vinegar | 1 tablespoon apple cider vinegar
@@ -78,6 +84,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pan-seared-
 - 0.25 cup hazelnuts | ¼ cup toasted and chopped hazelnuts
 - 10 g mint | Handful of fresh mint, chopped
 - 1 each lemon | 1 lemon, zested; Lemon juice, to taste
+@ c3 | Pan-Seared Scallops | assembly
 - 8 each scallops | 8 large sea Scallops, cleaned
 
 ## gordon-ramsay-roasted-root-vegetables-with-crushed-pepitas | Roasted Root Vegetables with Crushed Pepitas | 4 | 50 | side | | Caramelised roast parsnips, carrots, turnips and onion finished with herb butter and lemon.
@@ -115,13 +122,16 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/miso-maple-
 ## gordon-ramsay-caramelized-onion-everything-dip | Caramelized Onion Everything Dip | 8 | 120 | snack | | Whipped cream cheese dip with slow-cooked onions and homemade everything-bagel seasoning.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/everythingdip/
+@ c1 | Everything Seasoning | seasoning
 - 5 tsp sesame-seeds | 1 tablespoon white sesame seeds; 2 teaspoons black sesame seeds
 - 2 tsp poppy-seeds | 2 teaspoons poppy seeds
 - 2 tsp garlic-powder | 2 teaspoons dried minced garlic
 - 2 tsp onion-powder | 2 teaspoons dried minced onion
 - 1 tsp salt | 1 teaspoon flaky sea salt, such as Maldon; Kosher salt
+@ c2 | Caramelized Onions | assembly
 - 1 tbsp canola-oil | Canola oil (or other neutral oil)
 - 2 each onions | 2 medium yellow onions, sliced (about 4 cups), caramelized
+@ c3 | Dip | sauce
 - 227 g cream-cheese | 1 cup (8 ounces) cream cheese
 - 65 g sour-cream | ¼ cup (65g) crème fraîche
 - 1 tbsp buttermilk | 1 tablespoon (17ml) buttermilk
@@ -130,11 +140,13 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/everythingd
 ## gordon-ramsay-crisp-butter-leaf-salad-with-apple-vinaigrette-and-tangy | Crisp Butter Leaf Salad with Apple Vinaigrette and Tangy Blue Cheese | 4 | 20 | side,lunch | | Butter lettuce and spinach with grated apple, toasted walnuts and blue cheese in a shallot cider vinaigrette.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crispbutterleafsalad/
+@ c1 | Apple Cider Vinaigrette | dressing
 - 1 tbsp shallots | 1 tablespoon chopped shallot
 - 2 tbsp apple-cider-vinegar | 2 tablespoons apple cider vinegar
 - 3.5 tbsp olive-oil | 3-4 tablespoons olive oil
 - 1 each lemon | 1 lemon, for juicing
 - 0.25 tsp salt | Flaky sea salt and fresh cracked pepper, to taste
+@ c2 | Butter Leaf and Spinach Salad | sauce
 - 300 g butter-lettuce | 2 heads of butter leaf, cleaned and leaves separated
 - 3 cup spinach | 3 cups baby spinach
 - 1 each apples | 1 chilled honeycrisp apple
@@ -144,15 +156,18 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crispbutter
 ## gordon-ramsay-vanilla-infused-panna-cotta-with-pomegranate-glaze | Vanilla-Infused Panna Cotta with Pomegranate Glaze | 4 | 90 | dessert | | Vanilla panna cotta finished with a syrupy pomegranate glaze.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pannacottawithpomegranateglaze/
+@ c1 | Vanilla-Infused Panna cotta | assembly
 - 2 cup heavy-cream | 2 cups (250 ml) heavy cream
 - 0.5 cup milk | ½ cup (50 ml) whole milk
 - 0.75 cup sugar | ½ cup (50 gr) granulated sugar; ¼ cup sugar
-- 4.0 g gelatin | 2 sheets of gelatin, soaked in cold water and squeezed dry
+- 4 g gelatin | 2 sheets of gelatin, soaked in cold water and squeezed dry
+@ c2 | Pomegranate Glaze | frosting
 - 1 cup pomegranate | 1 cup of pomegranate juice
 
 ## gordon-ramsay-puerto-rican-style-steak-sandwich | Puerto Rican Style Steak Sandwich | 2 | 40 | lunch,dinner | | Grilled New York strip in a crusty loaf with mojo rojo, charred peppers and cilantro.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/prsteaksandwich/
+@ c1 | Mojo Rojo | other
 - 0.5 each onions | ½ yellow onion, chopped
 - 1 clove garlic | 1 garlic clove, smashed
 - 1 cup cherry-tomatoes | 1 cup cherry tomatoes
@@ -162,6 +177,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/prsteaksand
 - 0.25 tsp salt | Kosher Salt, to taste
 - 1 each lemon | 1 lemon, juiced
 - 0.25 cup olive-oil | ¼ cup Extra-Virgin Olive Oil
+@ c2 | Sandwich | assembly
 - 340 g steak | 1 New York strip, fat cap removed
 - 1 each onions | 1 white onion, sliced
 - 200 g sourdough | 1 soft sandwich loaf, about 6-8 inches long, sliced in half lengthwise
@@ -186,14 +202,16 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crawfishome
 ## gordon-ramsay-roast-turkey-with-lemon-parsley-and-garlic | Roast Turkey with Lemon, Parsley & Garlic | 8 | 240 | dinner | | Roast turkey under a lemon, parsley and garlic butter with a bacon-covered breast.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/roast-turkey-with-lemon-parsley-and-garlic/
+@ c1 | Serves 8–10 | other
 - 3150 g turkey | 1 free-range turkey (ideally Norfolk Black or Bronze), about 5–5.5kg (meat estimated at 60%)
 - 0.25 tsp salt | sea salt and freshly ground black pepper
 - 2 each onions | 2 onions, peeled and halved
-- 3 each lemon | 1 lemon, halved; finely grated zest and juice of 2 small lemons
 - 13 clove garlic | 1 head of garlic, halved horizontally; 3 garlic cloves, peeled and crushed
 - 1 g bay-leaves | 6 bay leaves
-- 2 tbsp olive-oil | olive oil, to drizzle; 1 tbsp olive oil
 - 200 g bacon | 8 rashers of smoked streaky bacon
+@ c2 | Lemon, parsley and garlic butter | sauce
+- 3 each lemon | 1 lemon, halved; finely grated zest and juice of 2 small lemons
+- 2 tbsp olive-oil | olive oil, to drizzle; 1 tbsp olive oil
 - 375 g butter | 375g butter, at room temperature
 - 15 g parsley | small bunch of flat leaf parsley, leaves only, chopped
 
@@ -212,19 +230,22 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mexicantlay
 ## gordon-ramsay-sheet-pan-focaccia-pizza-with-crushed-san-marzanos-and-m | Sheet Pan Focaccia Pizza with Crushed San Marzanos & Mozzarella | 8 | 265 | lunch,dinner | | A sheet-pan focaccia pizza with crushed San Marzano tomatoes, mozzarella, burrata pearls and grated cheeses.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/sheetpanfocacciapizza/
+@ c1 | Focaccia Dough | dough
 - 250 g bread-flour | 1 cup (250g) bread flour
 - 250 g flour | 1 cup (250g) all-purpose flour
 - 1 tbsp flour | 1 tablespoon coarse semolina (optional)
-- 4.25 tsp salt | 3½ teaspoons kosher salt; ¾ teaspoon kosher sea salt; flaky maldon sea salt
 - 2 tsp honey | 2 teaspoons honey
 - 80 ml olive-oil | 3 tablespoons (50ml) extra-virgin olive oil; 2 tablespoons extra-virgin olive oil
 - 3 g rosemary | Fresh chopped rosemary or thyme, optional
 - 6 tbsp butter | 6 tablespoons salted butter
+@ c2 | Crushed San Marzano Sauce | sauce
+- 4.25 tsp salt | 3½ teaspoons kosher salt; ¾ teaspoon kosher sea salt; flaky maldon sea salt
 - 10 clove garlic | 4 garlic cloves, minced or grated fine; 2 tablespoons roasted garlic paste
 - 800 g canned-tomatoes | 28-ounce can of whole San Marzano tomatoes, drained
-- 1 cup cherry-tomatoes | 1 cup cherry tomatoes
 - 0.5 cup basil | ½ cup fresh basil leaves (½-ounce clamshell)
 - 2 tsp balsamic | 2 teaspoons balsamic vinegar
+@ c3 | Pizza | assembly
+- 1 cup cherry-tomatoes | 1 cup cherry tomatoes
 - 226 g mozzarella | 1 cup grated mozzarella (low-moisture); 4 ounces fresh mozzarella ciliegine or burrata pearls, torn in half
 - 1 cup pecorino | 1 cup grated Asiago or Romano cheese
 - 0.33 cup parmesan | ⅓ cup Parmigiano Reggiano
@@ -263,11 +284,13 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/reindeerbur
 ## gordon-ramsay-pimento-dip | Pimento Dip | 8 | 15 | snack | | Cheddar and pimento dip under crisp smoked paprika breadcrumbs.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/pimento-dip/
+@ c1 | Crispy Paprika Breadcrumbs | topping
 - 1 tbsp olive-oil | 1 tablespoon olive oil
 - 1 tbsp butter | 1 tablespoon unsalted butter
 - 0.75 tsp paprika | ½ teaspoon smoked paprika; Smoked paprika (pinch, to taste)
 - 0.5 cup panko | ½ cup panko breadcrumbs
 - 0.25 tsp salt | Kosher salt (to taste)
+@ c2 | Pimento Dip | sauce
 - 170 g cheddar | 1½ cup (6 oz) finely shredded cheddar
 - 56 g cream-cheese | 2 ounces (56g) cream cheese, at room temperature
 - 130 g bell-pepper | 4 ounce jar diced pimentos, drained (about 130g)
@@ -297,15 +320,17 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/texassteakt
 ## gordon-ramsay-kicked-up-portuguese-bifana-from-ramsay-around-the-world | Kicked-Up Portuguese Bifana from Ramsay Around The World | 2 | 50 | lunch,dinner | | A Portuguese-style pork sandwich with mostarda, grilled peppers and onion, prosciutto and sheep's cheese.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/portuguesebifana/
+@ c1 | Pork Marinade | marinade
 - 200 g pork-chops | 1 thinly sliced pork chop
 - 3 tbsp jam | 3 tablespoons mostarda
 - 2 clove garlic | 2 cloves garlic, thinly sliced
 - 3 tbsp olive-oil | Olive oil
+@ c2 | Bifana | assembly
 - 1 tbsp paprika | 1 tablespoon smoked paprika
 - 400 g sourdough | 1 large loaf crusty bread, ends trimmed and sliced in half lengthwise
 - 0.25 tsp salt | Kosher salt
 - 1 each bell-pepper | 1 large red bell pepper, thickly sliced
-- 150.0 g red-onion | 1 red onion, thickly sliced
+- 150 g red-onion | 1 red onion, thickly sliced
 - 2 each chiles | 2 chiles, preferably 1 red and 1 green, sliced
 - 0.5 cup cilantro | ½ cup chopped cilantro
 - 0.5 each lemon | ½ lemon
@@ -317,6 +342,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/portugueseb
 ## gordon-ramsay-maine-lobster-blt-from-ramsay-around-the-world | Maine Lobster BLT from Ramsay Around The World | 1 | 60 | lunch | | A lobster, bacon, egg and tomato sandwich with seaweed butter and seaweed mayo.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/lobsterblt/
+@ c1 | Seaweed Butter | sauce
 - 30 g butter | ½ cup (115g) unsalted butter, room temperature (seaweed butter; about a quarter used)
 - 4 tbsp kelp | 2 tablespoons edible seaweed, such as red wakame or dulse, rehydrated and chopped
 - 2 tbsp tarragon | 2 tablespoons tarragon leaves, finely chopped
@@ -324,6 +350,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/lobsterblt/
 - 1 clove garlic | 1 teaspoon minced garlic
 - 1 tsp paprika | 1 teaspoon smoked paprika
 - 0.25 tsp salt | ¼ teaspoon salt
+@ c2 | Maine BLT | assembly
 - 120 g bacon | 4 slices extra thick-cut bacon
 - 2 each eggs | 2 eggs
 - 150 g lobster | 1 whole lobster, blanched and meat removed in-tact
@@ -337,6 +364,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/lobsterblt/
 ## gordon-ramsay-creamy-mushroom-toast-with-soft-egg-and-gruyere | Creamy Mushroom Toast with Soft Egg & Gruyère | 2 | 25 | breakfast,lunch | | Toast topped with garlic-thyme creamed mushrooms, dressed arugula and a soft poached egg.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mushroomtoast/
+@ c1 | Main recipe | assembly
 - 2 tbsp butter | 2 tablespoons unsalted butter, more as needed
 - 1 tbsp olive-oil | Olive oil
 - 227 g mushrooms-cremini | 8 ounces mushrooms, ends trimmed and sliced into even pieces
@@ -346,6 +374,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/mushroomtoa
 - 0.25 tsp salt | Kosher salt and freshly ground black pepper
 - 1 tsp red-wine-vinegar | Sherry vinegar
 - 3 tbsp sour-cream | 3 tablespoons crème fraîche
+@ c2 | To Serve | assembly
 - 120 g sourdough | 2 thick slices sourdough or country bread, toasted in a pan with butter
 - 30 g arugula | Handful of arugula, tossed with olive oil, lemon juice and salt
 - 2 each eggs | 2 soft-poached eggs, topped with flaky salt and black pepper
@@ -367,6 +396,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/rootvegetab
 ## gordon-ramsay-vegan-summer-blt-with-basil-aioli | Vegan Summer Blt with Basil Aioli | 4 | 45 | lunch | | A vegan BLT with smoky rice paper and tofu bacon and a basil aioli.
 chef: Gordon Ramsay
 citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/veganblt/
+@ c1 | Crispy Bacon Strips | topping
 - 2 tbsp hot-sauce | 2 tablespoons Sriracha
 - 3 tbsp nutritional-yeast | 3 tablespoons nutritional yeast, divided
 - 1.5 tbsp garlic-powder | 1½ tablespoons granulated garlic
@@ -379,6 +409,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/veganblt/
 - 85 g tofu | 3 ounces (85g) extra-firm tofu, pressed overnight
 - 90 g rice | 9 sheets of square rice paper
 - 1 tsp vegetable-oil | Vegetable (or avocado) cooking spray
+@ c2 | Summer Basil “Aioli” | sauce
 - 54 g silken-tofu | ¼ cup (54g) of Vegan Egg Yolks
 - 200 ml olive-oil | 1¼ cup (200ml) avocado or grapeseed oil
 - 2 tsp dijon | 2 teaspoons dijon mustard
@@ -386,6 +417,7 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/veganblt/
 - 2 tbsp basil | 2 tablespoons chopped fresh basil
 - 1 each lemon | 1 lemon for zesting and juicing
 - 0.25 tsp salt | Kosher salt and freshly cracked black pepper, to taste
+@ c3 | Sandwiches | other
 - 8 slice whole-wheat-bread | Loaf of pain de mie bread or brioche, for slicing
 - 150 g butter-lettuce | 1 head of butter leaf lettuce, cleaned and leaves separated
 - 2 each tomatoes | 2 vine-ripened heirloom tomatoes
@@ -2862,9 +2894,9 @@ citation: GordonRamsay.com | https://www.gordonramsay.com/gr/recipes/crazy-stick
 ## marcus-wareing-white-bean-soup-with-mackerel-red-peppers-and-sherry-on | White Bean Soup with Mackerel, Red Peppers and Sherry on Toast | 3 | 40 | lunch | | A velvety white bean soup with grilled bread, roasted red peppers and pan-crisped mackerel.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-white-bean-soup-with-mackerel-red-peppers-and-sherry-on-toast
+@ c1 | Soup | assembly
 - 1 each onions | 1 white onion, diced
 - 2 clove garlic | 2 garlic cloves, finely sliced
-- 6 tbsp olive-oil | 50ml olive oil; 2 tbsp olive oil; 2 tbsp olive oil
 - 800 g white-beans | 2 tins of white beans (400g each), drained
 - 50 ml white-wine | 50ml white wine
 - 1 tsp thyme | 1 tsp thyme
@@ -2873,8 +2905,11 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-wh
 - 190 ml stock | 190ml chicken stock (or vegetable stock)
 - 50 ml heavy-cream | 50ml cream
 - 100 g butter | 100g unsalted butter, cubed
+@ c2 | Bread | other
+- 6 tbsp olive-oil | 50ml olive oil; 2 tbsp olive oil; 2 tbsp olive oil
 - 200 g sourdough | Loaf of crusty white bread (counted at 200g)
 - 200 g mackerel | 1 mackerel, gutted (fillets estimated at 200g)
+@ c3 | Fish | main
 - 300 g bell-pepper | Small jar of roasted red peppers (approx. 300g)
 - 1 each lemon | 1 lemon, juiced
 - 50 ml white-wine | 50ml sherry
@@ -2883,6 +2918,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-wh
 ## marcus-wareing-zesty-meatballs-in-citrus-tomato-sauce | Zesty Meatballs in Citrus Tomato Sauce | 4 | 45 | dinner | | Pork meatballs fried golden, then simmered in a tangy orange and lemon tomato sauce.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-zesty-meatballs-in-citrus-tomato-sauce
+@ c1 | Tomato sauce | sauce
 - 1 each onions | 1 onion, finely chopped
 - 1 g bay-leaves | 3 bay leaves
 - 1 each orange | 1 orange
@@ -2896,6 +2932,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ze
 - 0.25 tsp red-wine-vinegar | Dash sherry vinegar
 - 0.5 tsp oregano | Pinch mixed green herbs; Pinch mixed herbs
 - 0.25 tsp chili-flakes | Pinch chilli flakes
+@ c2 | Meatballs | main
 - 500 g ground-pork | 500g pork mince
 - 100 g panko | 100g breadcrumbs
 - 1 each eggs | 1 egg
@@ -2907,6 +2944,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ze
 ## marcus-wareing-white-asparagus-with-spanish-ham-and-a-warm-hazelnut-dr | White Asparagus with Spanish Ham and a Warm Hazelnut Dressing | 2 | 30 | lunch | | Blanched and charred white asparagus with Serrano ham, croutons and a warm hazelnut dressing.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-white-asparagus-with-spanish-ham-and-a-warm-hazelnut-dressing
+@ c1 | Main recipe | assembly
 - 220 g asparagus | 10-12 stalks of white asparagus
 - 3 tbsp olive-oil | Extra virgin olive oil; Drizzle of virgin olive oil
 - 1 each lemon | 1 lemon (optional)
@@ -2914,6 +2952,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-wh
 - 0.25 tsp black-pepper | Black pepper
 - 40 g prosciutto | Serrano ham
 - 100 g sourdough | 1 fresh white baguette (croutons, counted at 100g)
+@ c2 | Hazelnut dressing | dressing
 - 50 g hazelnuts | 50g hazelnuts
 - 1 tsp white-vinegar | 1 tsp white wine vinegar
 - 1 tsp dijon | 1 tsp Wholegrain mustard
@@ -2924,10 +2963,12 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-wh
 ## marcus-wareing-mediterranean-veg-bbq-with-tomato-salad-and-harissa-yog | Mediterranean Veg BBQ with Tomato Salad and Harissa Yoghurt | 4 | 60 | dinner | | Charred Mediterranean vegetables with a tomato salad and spicy harissa yogurt for dipping.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-mediterranean-veg-bbq-with-tomato-salad-and-harissa-yoghurt
+@ c1 | Main recipe | assembly
 - 3 tbsp olive-oil | Extra virgin olive oil
 - 0.25 tsp salt | Sea salt and black pepper
 - 0.25 tsp black-pepper | Sea salt and black pepper
 - 1 tbsp balsamic | Balsamic vinegar
+@ c2 | Veggie BBQ | other
 - 300 g carrots | 4 purple carrots, unpeeled, sliced in half lengthways
 - 3 g rosemary | A few sprigs fresh rosemary
 - 2 g thyme | Thyme or oregano (optional)
@@ -2937,9 +2978,11 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-me
 - 450 g green-bell-pepper | 3 medium green peppers, whole
 - 1 each lemon | 1 fresh lemon
 - 1 each eggplant | 1 aubergine, sliced in half lengthways and scored diagonally
+@ c3 | Tomato salad | side
 - 400 g cherry-tomatoes | 400g cherry vine tomatoes
 - 2 each shallots | 2 shallots, finely sliced
 - 1 tsp capers | 1 tsp capers
+@ c4 | Harissa yoghurt | assembly
 - 500 g greek-yogurt | 500g natural yoghurt
 - 2.5 tbsp chili-powder | 2-3 tbsp harissa paste
 
@@ -2963,6 +3006,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-to
 ## marcus-wareing-baked-eggs-and-creamed-spinach-chorizo-and-parmesan | Baked Eggs and Creamed Spinach, Chorizo and Parmesan | 4 | 40 | breakfast | | Eggs baked in a cheesy spinach béchamel with chorizo, served with garlicky grilled baguette.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-baked-eggs-and-creamed-spinach-chorizo-and-parmesan
+@ c1 | Béchamel | other
 - 200 ml milk | 200ml milk
 - 1 tsp nutmeg | ½ nutmeg, for grating
 - 50 g butter | 50g unsalted butter
@@ -2972,8 +3016,10 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ba
 - 120 g sour-cream | 120g crème fraîche
 - 30 g parmesan | 30g Parmesan cheese
 - 2 tsp dijon | 2 tsp Dijon mustard
+@ c2 | Spinach | assembly
 - 1 tbsp olive-oil | 1 tbsp olive oil, plus extra for drizzling
 - 300 g spinach | 300g baby leaf spinach, washed
+@ c3 | Baked eggs | assembly
 - 4 each eggs | 4 eggs
 - 60 g chorizo | ¼ Chorizo sausage, or to taste
 - 0.5 each shallots | ½ shallot, finely sliced
@@ -2984,13 +3030,16 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ba
 ## marcus-wareing-apple-and-membrillo-tart-and-spanish-iced-coffee | Apple and Membrillo Tart and Spanish Iced Coffee | 2 | 45 | dessert | | Quince-glazed apple tart on puff pastry, served with a spiced Spanish iced coffee.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-apple-and-membrillo-tart-and-spanish-iced-coffee
+@ c1 | Pastry | dough
 - 160 g flour | 1 pack ready-rolled all-butter puff pastry (half used; counted at 160g)
 - 1 each eggs | 1 egg yolk
 - 1 tbsp ghee | 1 tbsp pork fat or butter
+@ c2 | Filling | filling
 - 50 g jam | 50g membrillo (quince purée)
 - 25 ml sake | 25ml brandy
 - 20 g butter | 20g butter, cubed
 - 2 each apples | 2 Braeburn or Pink lady apples, halved and cored
+@ c3 | Spanish Iced coffee | assembly
 - 30 ml coffee | 1 espresso shot
 - 1 tbsp milk | 1 dash semi-skimmed milk
 - 1 tbsp heavy-cream | Condensed milk
@@ -3069,6 +3118,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pa
 ## marcus-wareing-almond-olive-oil-and-rosemary-cake | Almond, Olive Oil and Rosemary Cake | 12 | 55 | dessert | | A citrus and rosemary almond cake with polenta and olive oil, topped with an orange glaze and candied fruit.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-almond-olive-oil-and-rosemary-cake
+@ c1 | Cake | dough
 - 4 each eggs | 4 eggs
 - 350 g sugar | 200g caster sugar (plus sugar for the glaze)
 - 2 each lemon | Grated zest and juice of 2 lemons
@@ -3081,12 +3131,14 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-al
 - 2 tsp rosemary | 2 tsp finely chopped rosemary leaves
 - 100 g cherries | 100g glace cherries, cut in half
 - 100 g raisins | 100g glace fruit such as orange, lemon, mandarin slices
+@ c2 | Glaze | frosting
 - 2 each orange | 2 oranges, juice and zest
 - 2 tbsp honey | 2 tbsp honey
 
 ## marcus-wareing-sobrasada-sausage-rolls-with-sun-dried-tomato-ketchup | Sobrasada Sausage Rolls with Sun-dried Tomato Ketchup | 4 | 30 | snack | | Flaky pork and sobrasada sausage rolls served with a tangy sun-dried tomato ketchup.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-sobrasada-sausage-rolls-with-sun-dried-tomato-ketchup
+@ c1 | Main recipe | assembly
 - 400 g ground-pork | 400g pork mince
 - 100 g chorizo | 100g Sobrasada sausage (spicy or mild)
 - 1 tsp fennel-seed | 1 tsp fennel seeds
@@ -3097,6 +3149,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-so
 - 0.25 tsp salt | Fresh sea salt
 - 0.25 tsp black-pepper | Freshly cracked black pepper
 - 150 g tomatoes | 1 jar sundried tomatoes, keep the oil (ketchup makes extra; counted at 150g)
+@ c2 | Sun-dried tomato ketchup | assembly
 - 300 g bell-pepper | 4 roasted red peppers, jarred
 - 1 tbsp balsamic | 1 glug balsamic vinegar
 - 1 tbsp olive-oil | 1 splash olive oil
@@ -3104,6 +3157,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-so
 ## marcus-wareing-roasted-red-pepper-rocket-cashew-and-burrata-flatbreads | Roasted Red Pepper, Rocket, Cashew and Burrata Flatbreads | 4 | 60 | lunch,dinner | | Homemade flatbreads topped with roasted peppers, cashews, creamy burrata and rocket.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-roasted-red-pepper-rocket-cashew-and-burrata-flatbreads
+@ c1 | Main recipe | assembly
 - 160 g bell-pepper | 160g roasted red peppers or piquillo peppers, drained and roughly chopped
 - 50 g cashews | 50g cashew nuts, roasted and roughly chopped
 - 150 g mozzarella | 150g burrata cheese
@@ -3112,6 +3166,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ro
 - 0.75 tsp salt | Sea salt and freshly ground black pepper; ½ tsp table salt
 - 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
 - 40 g arugula | 40g rocket
+@ c2 | Flatbread dough | dough
 - 250 g flour | 250g strong white bread flour, plus extra for dusting
 - 1 tsp sugar | 1 tsp caster sugar
 - 2 tbsp olive-oil | 2 tbsp olive oil, plus extra for greasing and drizzling
@@ -3119,6 +3174,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ro
 ## marcus-wareing-stuffed-courgette-flowers-with-light-prawn-mousse | Stuffed Courgette Flowers with Light Prawn Mousse | 2 | 25 | lunch,dinner | | Courgette flowers filled with a light prawn mousse, steamed and served on soft cheese with honey.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-stuffed-courgette-flowers-with-light-prawn-mousse
+@ c1 | Main recipe | assembly
 - 30 g zucchini | 6 courgette flowers
 - 280 g ricotta | 280g cow cheese / 280g fresco soft cheese
 - 150 ml heavy-cream | 75ml cream; 75ml cream
@@ -3126,6 +3182,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st
 - 1 tbsp honey | Honey
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
+@ c2 | Mousse | assembly
 - 200 g shrimp | 200g raw tiger prawns, peeled and deveined
 - 1 each egg-whites | 1 egg white
 - 1 tsp lemon | Lemon juice
@@ -3133,11 +3190,13 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st
 ## marcus-wareing-steak-pintxos-with-green-olive-sauce | Steak Pintxos with Green Olive Sauce | 2 | 25 | snack,lunch | | Seared steak on toasted bread with green olive sauce, finished with skewered pickles and chillies.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-steak-pintxos-with-green-olive-sauce
+@ c1 | Main recipe | assembly
 - 4 tbsp olive-oil | 2 tbsp olive oil; 2 tbsp of olive oil
 - 400 g steak | 2 beef steaks (estimated at 200g each)
 - 20 g butter | 2 knobs of butter
 - 100 g sourdough | 2 slices of rustic bread
-- 75.0 g red-onion | 1/2 red onion, diced
+@ c2 | Sauce | sauce
+- 75 g red-onion | 1/2 red onion, diced
 - 150 g olives | 150g green olives, pitted; Olives, pitted
 - 0.25 tsp chili-flakes | Chilli flakes
 - 1 tsp red-wine-vinegar | Splash of red wine vinegar
@@ -3146,12 +3205,14 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-st
 - 2 g parsley | Sprig of parsley
 - 2 g mint | Sprig of mint
 - 2 g cilantro | Sprig of coriander
+@ c3 | Toothpick garnish | topping
 - 30 g pickles | Pickles
 - 20 g chiles | Chillies
 
 ## marcus-wareing-spanish-tortilla-with-alioli | Spanish Tortilla with Alioli | 6 | 70 | lunch,dinner | | A thick Spanish potato and pepper omelette served with a garlicky egg-yolk alioli.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-spanish-tortilla-with-alioli
+@ c1 | Tortilla | dough
 - 2 each onions | 2 white onions, peeled and finely sliced
 - 4 tbsp olive-oil | 250ml of olive oil (mostly for confit and alioli; counted at 4 tbsp)
 - 650 g potatoes | 3 potatoes (650g) peeled and finely sliced
@@ -3162,6 +3223,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-sp
 - 1 tsp oregano | Dried herbs
 - 0.25 tsp salt | Salt and pepper
 - 0.25 tsp black-pepper | Salt and pepper
+@ c2 | Alioli | assembly
 - 2 clove garlic | 2 garlic cloves
 - 2 each eggs | 2 egg yolks
 - 1 tsp dijon | 1 tsp Dijon mustard
@@ -3169,11 +3231,13 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-sp
 ## marcus-wareing-chargrilled-squid-with-courgettes-white-beans-and-lemon | Chargrilled Squid with Courgettes, White Beans and Lemon Dressing | 4 | 30 | lunch,dinner | | Chargrilled squid on courgettes and white beans with a bright lemon dressing.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-chargrilled-squid-with-courgettes-white-beans-and-lemon-dressing
+@ c1 | Lemon dressing & marinade | dressing
 - 2 each lemon | 2 lemons, zested and juiced
 - 5 tbsp olive-oil | 4 tbsp extra virgin olive oil, plus extra for drizzling
 - 1 tsp black-pepper | Mixed peppercorns, crushed
 - 2 clove garlic | 2 garlic cloves, finely grated
 - 0.5 tsp fennel-seed | Pastis or ½ tsp fennel seeds, toasted and finely crushed
+@ c2 | Squid | assembly
 - 500 g squid | 5 squid tubes, cleaned
 - 400 g zucchini | 2 courgettes, cut into 5 mm-thick diagonal slices
 - 400 g white-beans | 400g white beans, drained
@@ -3185,6 +3249,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ch
 ## marcus-wareing-whole-roasted-john-dory-with-potato-salad | Whole Roasted John Dory with Potato Salad | 4 | 40 | dinner | | Whole John Dory cooked over fire with fennel and lemon, served with a tangy potato salad.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-whole-roasted-john-dory-with-potato-salad
+@ c1 | Main recipe | assembly
 - 2 each fennel | 2 fennel, with fronds and roots
 - 4 clove garlic | 4 garlic cloves
 - 2 g rosemary | Sprig of rosemary
@@ -3193,6 +3258,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-wh
 - 2 each lemon | 2 lemons, one sliced into rounds and one cut into wedges
 - 0.25 tsp salt | Sea salt and freshly ground black pepper
 - 0.25 tsp black-pepper | Sea salt and freshly ground black pepper
+@ c2 | Potato salad | side
 - 800 g potatoes | 800g cooked potatoes, quartered
 - 40 g pickles | Handful of gherkins, chopped
 - 2 tsp capers | 2 tsp capers
@@ -3213,13 +3279,16 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-pa
 ## marcus-wareing-honey-glazed-poussin-with-mallorca-inspired-salad | Honey-Glazed Poussin with Mallorca-Inspired Salad | 2 | 50 | dinner | | Honey-glazed spiced barbecued poussin with a crisp Mallorcan-style salad and mustard vinaigrette.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-honey-glazed-poussin-with-mallorca-inspired-salad
+@ c1 | Main recipe | assembly
 - 540 g chicken-thigh | 2 poussins (meat estimated at 60%)
 - 75 g honey | 75g honey
+@ c2 | Dry rub | seasoning
 - 1 tbsp black-pepper | Mixed peppercorns
-- 0.5 tsp salt | Orange and chilli salt; Pinch of orange and chilli salt
 - 0.25 tsp chili-flakes | Orange and chilli salt (chilli part)
 - 2 tsp oregano | Dried mixed herbs; Mixed herbs
 - 1 tbsp paprika | Paprika
+@ c3 | Salad | side
+- 0.5 tsp salt | Orange and chilli salt; Pinch of orange and chilli salt
 - 300 g romaine | 1 Romaine lettuce, shredded
 - 300 g cucumber | 1 Cucumber, roughly chopped
 - 300 g green-bell-pepper | 2 Green Peppers, roughly chopped
@@ -3227,6 +3296,7 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ho
 - 1 each onions | 1 small onion, sliced
 - 150 g tomatoes | 1 large tomato
 - 5 g chives | ½ bunch of chives, finely chopped
+@ c4 | Vinaigrette dressing | dressing
 - 2 tsp dijon | 2 tsp wholegrain mustard
 - 1 tbsp white-vinegar | 1 tbsp white wine vinegar
 - 75 ml olive-oil | 75ml extra virgin olive oil
@@ -3235,31 +3305,36 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ho
 ## marcus-wareing-bbqd-pork-chops-with-spring-onions-and-salsa-verde | BBQ'd Pork Chops with Spring Onions and Salsa Verde | 2 | 30 | dinner | | Barbecued pork chops on a wine broth with charred spring onions, chickpeas, artichokes and salsa verde.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-bbqd-pork-chops-with-spring-onions-and-salsa-verde
+@ c1 | Main recipe | assembly
 - 400 g pork-chops | 2 large pork chops (meat estimated at 400g)
 - 7 each scallions | 6-8 spring onions, whole
 - 150 g artichokes | Artichokes (cooked), sliced in half
 - 240 g chickpeas | Chickpeas, tinned or bottled
 - 10 g anchovies | Some sliced anchovies to garnish
 - 4 tbsp olive-oil | Olive oil (marinade, stock, salsa verde and garnish)
+@ c2 | Marinade | marinade
 - 2 tbsp dijon | 2 tbsp dijon mustard
-- 1.5 each lemon | Juice of 1 lemon; Juice of ½ lemon
-- 0.5 tsp salt | Salt and pepper; Generous pinch of sea salt
 - 0.25 tsp black-pepper | Salt and pepper; a twist of pepper
 - 0.25 tsp fennel-seed | Pinch fennel seeds
-- 1 each onions | 1 small white onion, or 1/2 large white onion, sliced
-- 3 clove garlic | 3 cloves garlic, sliced
-- 2 g rosemary | 2 sprigs fresh rosemary
-- 140 ml white-wine | 125ml white wine; Splash white wine
-- 125 ml stock | 125ml chicken stock
+@ c3 | Fresh herbs of your choice, we used | other
+- 1.5 each lemon | Juice of 1 lemon; Juice of ½ lemon
+- 0.5 tsp salt | Salt and pepper; Generous pinch of sea salt
 - 10 g mint | Mint
 - 5 g oregano | Oregano
 - 10 g parsley | Parsley
 - 10 g basil | Basil
 - 1 tbsp capers | 1 tbsp capers in brine
+@ c4 | Stock | other
+- 1 each onions | 1 small white onion, or 1/2 large white onion, sliced
+- 3 clove garlic | 3 cloves garlic, sliced
+- 2 g rosemary | 2 sprigs fresh rosemary
+- 140 ml white-wine | 125ml white wine; Splash white wine
+- 125 ml stock | 125ml chicken stock
 
 ## marcus-wareing-chilled-tomato-soup-with-crab-and-quick-pickled-cucumbe | Chilled Tomato Soup with Crab and Quick Pickled Cucumber | 8 | 30 | lunch | | A chilled tomato and almond soup topped with crab and a quick pickled cucumber salad.
 chef: Marcus Wareing
 citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-chilled-tomato-soup-with-crab-and-quick-pickled-cucumber
+@ c1 | Soup | assembly
 - 900 g tomatoes | 2 ripe plum tomatoes, chopped; 4 large heritage tomatoes, chopped
 - 100 ml tomatoes | 100ml tomato juice
 - 1 tbsp tomato-paste | 1 tbsp tomato puree
@@ -3270,12 +3345,14 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/marcus-wareings-ch
 - 10 g basil | Small bunch basil, chopped
 - 105 ml olive-oil | 75ml olive oil; 1 tbsp olive oil; Glug of extra virgin olive oil
 - 0.25 tsp salt | Salt and pepper
+@ c2 | Cucumber salad | side
 - 0.25 tsp black-pepper | Salt and pepper
 - 300 g cucumber | 1 cucumber, finely sliced
 - 2 each shallots | 2 shallots, peeled and finely sliced (or 1 red onion)
 - 2 clove garlic | 2 garlic cloves, finely sliced
 - 1 tbsp white-vinegar | Glug white wine vinegar
 - 10 g cilantro | Small bunch of coriander, chopped
+@ c3 | Crab | assembly
 - 100 g crab | 100g white crab meat
 - 10 g chiles | Few slices of red chilli
 - 0.25 tsp chili-flakes | Pinch of chilli flakes
@@ -3806,22 +3883,27 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/coconu
 ## marcus-wareing-manchester-tart | Manchester Tart | 6 | 190 | dessert | | A Manchester tart of jam and custard with rum-caramelised banana between the layers and a coconut top.
 chef: Marcus Wareing
 citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/manchester-tart-recipe
+@ c1 | Manchester tart filling | filling
 - 178 g butter | 150g of unsalted butter; 2 tbsp of unsalted butter
 - 175 g sugar | 100g of caster sugar; 2 tbsp of caster sugar; 4 tbsp of caster sugar
-- 1 each eggs | 1 free-range egg, beaten
-- 4 each eggs | 4 free-range egg yolks
-- 175 g flour | 175g of plain flour
-- 1 tsp baking-powder | 1 tsp baking powder
 - 200 g jam | 200g of raspberry jam
 - 2 tbsp sake | 2 tbsp of rum
 - 4 each banana | 4 bananas, ripened and sliced
+@ c2 | Manchester tart base | dough
+- 1 each eggs | 1 free-range egg, beaten
+- 175 g flour | 175g of plain flour
+- 1 tsp baking-powder | 1 tsp baking powder
+@ c3 | Custard | filling
+- 4 each eggs | 4 free-range egg yolks
 - 750 ml milk | 750ml of semi-skimmed milk
 - 5 tbsp cornstarch | 5 tbsp of custard powder
+@ c4 | Topping | topping
 - 50 g coconut-flakes | 50g of desiccated coconut
 
 ## marcus-wareing-custard-tart | Custard Tart | 8 | 75 | dessert | | A classic custard tart in a lemon-scented pastry shell with a nutmeg-dusted creamy egg filling.
 chef: Marcus Wareing
 citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/marcus-wareing-custard-tart-recipe
+@ c1 | Tart pastry | dough
 - 225 g flour | 225g of flour
 - 1 each lemon | 1 lemon
 - 150 g butter | 150g of butter
@@ -3829,6 +3911,7 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/marcus
 - 1 each eggs | 1 egg
 - 10 each eggs | 1 egg yolk; 9 egg yolks
 - 0.25 tsp salt | 1 pinch of salt
+@ c2 | Custard Filling | filling
 - 500 ml heavy-cream | 500ml of whipping cream
 - 1 tsp nutmeg | 2 nutmeg (grated)
 
@@ -3902,6 +3985,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/can
 ## michel-roux-jr-roasted-octopus-salad-with-chilli-mayonnaise | Roasted Octopus Salad with Chilli Mayonnaise | 4 | 115 | dinner | | Simmered then pan-roasted octopus with charred gem lettuce, crisp new potatoes and a sweet chili mayonnaise.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/roasted-octopus-salad-with-chilli-mayonnaise-recipe-by-michel-roux-jr-287119/
+@ c1 | Mayonnaise | sauce
 - 1 each eggs | 1 egg yolk
 - 1 tsp dijon | 1 tsp. Dijon mustard
 - 0.5 each lemon | Juice of half a lemon
@@ -3909,12 +3993,14 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/roa
 - 1 tbsp hot-sauce | 1 tbsp. sweet chilli sauce
 - 0.5 tsp salt | 1 tbsp. rock salt (cooking water); A pinch of salt and pepper
 - 0.25 tsp black-pepper | A pinch of salt and pepper; 4 peppercorns
+@ c2 | Salad | side
 - 300 g lettuce | 3 small gem lettuce hearts
 - 2 each chiles | 2 green chillies (or baby green peppers)
 - 250 g potatoes | 250g new potatoes
 - 3 each scallions | 2 large spring onions cut in half; 1 thinly sliced spring onion
 - 2.5 tbsp butter | 1 1/2 tbsp. butter; 1 tsp. butter; 1 tbsp. butter
 - 6 tbsp olive-oil | 4 tbsp. olive oil; 2 tbsp. olive oil (step 6)
+@ c3 | Cooking the Octopus | other
 - 1200 g octopus | 1 whole octopus (approx. 2 kg) (cleaned weight estimated)
 - 1 each carrots | 1 roughly chopped carrot
 - 1 each onions | 1 roughly chopped white onion
@@ -3944,6 +4030,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/lob
 ## michel-roux-jr-rillettes-of-mackerel | Rillettes of Mackerel | 6 | 90 | snack,lunch | | Herby mackerel rillettes with crème fraîche and mustard, served on toasted homemade Irish soda bread.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/rillettes-mackerel-toasted-irish-soda-bread-330237/
+@ c1 | To prepare the rillettes | other
 - 1000 g mackerel | 1kg (or 6 fillets) of deboned mackerel
 - 10 g chives | 1 bunch of chopped chives
 - 10 g parsley | ½ bunch of chopped flat parsley
@@ -3951,6 +4038,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/rillettes-macke
 - 200 g sour-cream | 200g crème fraiche
 - 1 tsp dijon | 1 tsp Dijon mustard
 - 1 tsp olive-oil | A drizzle of olive oil
+@ c2 | To prepare the Escabeche | other
 - 1 each scallions | 1 spring onion
 - 1 each carrots | 1 carrot
 - 100 ml white-wine | 400ml white wine (poaching liquor; mostly discarded)
@@ -3959,6 +4047,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/rillettes-macke
 - 0.5 g bay-leaves | 1 bay leaf
 - 0.5 tsp black-pepper | 1 tsp crushed black peppercorn
 - 100 g whole-wheat-flour | 200g wholemeal flour (loaf makes extra; half counted)
+@ c3 | To prepare the Irish Soda bread | other
 - 100 g flour | 200g plain white flour (half counted)
 - 25 g oats | 50g porridge oats (half counted)
 - 0.5 tsp baking-soda | 1 tsp bicarbonate
@@ -4034,18 +4123,22 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux-jr-
 ## michel-roux-jr-individual-cherry-rolls | Individual Cherry Rolls | 4 | 105 | dessert | | Flaky pastry rolls filled with syrupy vanilla cherries, served with a rum-spiked whipped cream.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/individual-cherry-rolls-297705/
+@ c1 | To prepare the pastry | dough
 - 240 g flour | 240g white flour
 - 3 tbsp sugar | 2 tbsps. white caster sugar (+ one extra for sprinkling)
 - 200 g butter | 200g cubed butter
 - 0.1 tsp salt | A pinch of sea salt
+@ c2 | To prepare the filling | filling
 - 280 g cherries | 280g fresh pitted cherries
 - 4 tbsp brown-sugar | 4 tbsp. Demerara sugar
 - 0.5 each lemon | ½ the juice of a lemon
 - 1 tsp cornstarch | 1 tsp. corn flour
 - 0.5 tsp vanilla | ½ a scraped vanilla pod
+@ c3 | Rum Chantilly | other
 - 1 tbsp sake | 1 tbsp. dark rum
 - 2 tbsp powdered-sugar | 2 tbsps. icing sugar
 - 150 ml heavy-cream | 150ml whipping cream
+@ c4 | Egg wash | other
 - 2 each eggs | 2 egg yolk
 - 1 tbsp milk | 1 tbsp. milk
 
@@ -4102,16 +4195,19 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/who
 ## michel-roux-jr-squid-ink-linguine | Squid Ink Linguine | 4 | 165 | dinner | | Fresh squid-ink linguine with squid, sugar snaps and a tomato and fish stock sauce.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/squid-ink-linguine-wines-match-michel-roux-jr-327648/
+@ c1 | Main recipe | assembly
 - 250 g squid | 250g squid
 - 75 g snow-peas | A handful of sliced sugar snaps
 - 1 tbsp parsley | 1 tbsp chopped flat parsley
 - 0.25 tsp black-pepper | Salt, pepper and chilli flakes
 - 0.25 tsp chili-flakes | Salt, pepper and chilli flakes
+@ c2 | To prepare the squid ink linguine | other
 - 1 tsp salt | 1 tsp fine salt
 - 300 g flour | 300g flour (00)
 - 3 each eggs | 3 large egg
+@ c3 | To prepare the salsa | sauce
 - 4 each tomatoes | 4 chopped tomatoes
-- 150.0 g red-onion | 1 red onion
+- 150 g red-onion | 1 red onion
 - 1 clove garlic | 1 garlic clove
 - 2 tbsp white-wine | 2 tbsps white wine
 - 200 ml stock | 200ml fish stock
@@ -4120,10 +4216,12 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/squ
 ## michel-roux-jr-passion-fruit-pavlova | Passion Fruit Pavlova | 15 | 60 | dessert | | Crisp little meringue nests filled with a vanilla and passion fruit cream.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/pavlova-with-wine-326495/
+@ c1 | To prepare the meringue | other
 - 4 each egg-whites | 4 egg whites
 - 200 g sugar | 200g caster sugar
-- 3 tbsp powdered-sugar | 3 tbsps icing sugar
 - 1 tbsp cornstarch | 1 tbsp cornflour
+@ c2 | To prepare the filling | filling
+- 3 tbsp powdered-sugar | 3 tbsps icing sugar
 - 200 ml heavy-cream | 200ml whipping cream
 - 6 each passion-fruit | 6 passion fruits
 - 1 tsp vanilla | 1 scraped vanilla pod
@@ -4132,6 +4230,7 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/pav
 ## michel-roux-jr-crab-and-vermicelli-salad | Crab and Vermicelli Salad | 2 | 25 | lunch,dinner | | White crab meat over rice vermicelli with mango, red chili and herbs in a lime, soy and fish sauce dressing.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/crab-vermicelli-salad-mango-red-chilli-319549/
+@ c1 | Main recipe | assembly
 - 200 g rice-noodles | 200g vermicelli rice noodles
 - 200 g crab | 200g picked white crab meat
 - 1 each chiles | 1 red chilli
@@ -4139,6 +4238,7 @@ citation: Decanter | https://www.decanter.com/learn/crab-vermicelli-salad-mango-
 - 1 each mango | 1 firm mango
 - 1 tbsp cilantro | 1 tbsp picked coriander leaves
 - 1 tbsp mint | 1 tbsp finely sliced mint leaves
+@ c2 | To prepare the dressing | dressing
 - 1 tsp sesame-oil | A drizzle of sesame oil
 - 1.25 tbsp olive-oil | 1 tbsp olive oil (+ a drizzle)
 - 1 tbsp hot-sauce | 1 tbsp sweet chilli sauce
@@ -4152,14 +4252,17 @@ citation: Decanter | https://www.decanter.com/learn/crab-vermicelli-salad-mango-
 ## michel-roux-jr-crispy-sweetbreads-asparagus-and-almond-puree | Crispy Sweetbreads, Asparagus and Almond Purée | 4 | 55 | dinner | | Crisp pan-fried veal sweetbreads with roast asparagus, cherry tomatoes, olives, an almond purée and a light tomato jus.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/crispy-sweetbreads-with-wine-asparagus-almond-puree-315389/
+@ c1 | Main recipe | assembly
 - 800 g beef-liver | 800g raw veal sweetbreads
 - 180 g asparagus | 12 thin green asparagus
 - 200 g cherry-tomatoes | 1 bunch of cherry tomatoes
 - 2 tbsp olive-oil | 2 tbsps olive oil (+ a drizzle for baking)
+@ c2 | To prepare the almond pur é e | other
 - 100 g almonds | 100g Blanched almonds
 - 200 ml milk | 200ml milk
 - 100 ml heavy-cream | 100ml cream
 - 250 ml beef-broth | 500ml veal stock (reduced; counted at half)
+@ c3 | To prepare the jus | sauce
 - 200 ml tomatoes | 200ml tomato juice
 - 30 g olives | 30g black olives
 - 0.25 tsp salt | Salt and pepper
@@ -4168,8 +4271,11 @@ citation: Decanter | https://www.decanter.com/learn/crispy-sweetbreads-with-wine
 ## michel-roux-jr-quinoa-tartelettes | Quinoa Tartelettes | 5 | 20 | lunch | | Mini quinoa-crust tartlets each topped with a baked egg, peas, spinach and feta.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/307429-307429/
+@ c1 | Main recipe | assembly
 - 100 g quinoa | 300g cooked quinoa (about 100g dry)
+@ c2 | To prepare the quinoa crust | dough
 - 6 each eggs | 1 whole egg / 5 whole eggs
+@ c3 | To prepare the filling | filling
 - 160 g peas | 160g fresh garden peas
 - 150 g spinach | 150g baby spinach
 - 80 g feta | 80g feta
@@ -4184,48 +4290,56 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/307
 ## michel-roux-jr-brownie-raspberry-sorbet-and-creme-anglaise | Brownie, Raspberry Sorbet and Crème Anglaise | 8 | 60 | dessert | | A rich nutty chocolate brownie served with a sharp raspberry sorbet and vanilla crème anglaise.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/brownie-raspberry-sorbet-creme-anglaise-recipe-michel-roux-jr-306288/
+@ c1 | Brownie | assembly
 - 65 g chocolate-chips | 65g milk chocolate
 - 135 g chocolate-chips | 135g dark chocolate
 - 150 g butter | 150g diced butter
-- 180 g sugar | 100g sugar; 50g caster sugar; 30g caster sugar
 - 50 g flour | 50g flour
 - 3 each eggs | 3 eggs
 - 0.5 tsp baking-powder | ½ Tsp. of baking powder
 - 15 g pecans | 15g of toasted pecan nuts
 - 15 g pistachios | 15g pistachio nuts
 - 0.1 tsp salt | A pinch of salt
+@ c2 | Crème anglaise | assembly
+- 180 g sugar | 100g sugar; 50g caster sugar; 30g caster sugar
 - 1 tsp vanilla | 1 Scraped vanilla pod
 - 3 each eggs | 3 egg yolks
 - 250 ml milk | 250ml whole milk
+@ c3 | Raspberry sorbet | assembly
 - 300 g raspberries | 300g frozen raspberries
 - 10 ml sake | 10ml gin
 
 ## michel-roux-jr-white-chocolate-and-mascarpone-mousse | White Chocolate and Mascarpone Mousse | 4 | 45 | dessert | | White chocolate and mascarpone mousse on an almond financier base, with strawberries and a basil coulis.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/white-chocolate-mascarpone-mousse-recipe-michel-roux-jr-305776/
+@ c1 | To prepare the financier | other
 - 155 g powdered-sugar | 130g of icing sugar / 25g icing sugar
 - 2 each egg-whites | 70g egg whites
 - 70 g butter | 70g butter
 - 45 g almond-flour | 45g almond powder
 - 45 g flour | 45g flour
+@ c2 | To prepare the mousse | other
 - 100 ml heavy-cream | 100ml whipped cream
 - 100 g cream-cheese | 100g mascarpone
 - 80 g chocolate-chips | 80g white chocolate
 - 370 g strawberries | 300g strawberries / 70g rinsed and chopped strawberries
+@ c3 | To prepare the coulis | sauce
 - 3 g basil | 8 large basil leaves
 - 1 tbsp lemon | 1 tbsp lemon juice
 
 ## michel-roux-jr-roasted-rabbit-with-cherry-tomatoes-and-artichokes | Roasted Rabbit with Cherry Tomatoes and Artichokes | 2 | 70 | dinner | | Roast saddle of rabbit with baby artichokes, cherry tomatoes, olives and a sweet roasted red pepper sauce.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/roasted-rabbit-with-wine-michel-roux-jr-300866/
+@ c1 | Main recipe | assembly
 - 300 g rabbit | 1 long saddle and rack of rabbit preferably with kidneys and liver (optional) (meat estimated)
 - 200 g artichokes | 4 baby artichokes
 - 1 tbsp olives | 1 tbsp pitted Kalamata olives
-- 170.0 g cherry-tomatoes | 10 Cherry tomatoes
+- 170 g cherry-tomatoes | 10 Cherry tomatoes
 - 1 tbsp butter | 1 tbsp butter
 - 20 g arugula | A handful of Rocket cress
+@ c2 | To prepare the roast pepper sauce | sauce
 - 1 each bell-pepper | 1 Large Red pepper
-- 4.0 g anchovies | 1 Salted anchovy
+- 4 g anchovies | 1 Salted anchovy
 - 1 tbsp olive-oil | 1 tbsp olive oil
 - 0.1 tsp chili-powder | A pinch of piment d'espelette (chilli powder)
 - 0.25 tsp salt | Salt and pepper
@@ -4234,23 +4348,29 @@ citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/roa
 ## michel-roux-jr-chocolate-and-salted-caramel-tart-with-pecans | Chocolate and Salted Caramel Tart with Pecans | 8 | 105 | dessert | | A cocoa pastry tart with a soft salted caramel layer, dark chocolate ganache and sugared pecans.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/food/recipes/michel-roux/chocolate-salted-caramel-tart-pecans-300860/
+@ c1 | To prepare the pastry | dough
 - 170 g flour | 170g plain flour
 - 15 g cocoa-powder | 15g cocoa powder
-- 221 g sugar | 25g caster sugar; 160g white sugar; 3 tbsps white sugar
 - 140 g butter | 100g cubed butter; 40g unsalted butter
 - 2 each eggs | 2 egg yolks
+@ c2 | To prepare the topping (optional) | topping
+- 221 g sugar | 25g caster sugar; 160g white sugar; 3 tbsps white sugar
+- 150 g pecans | 150g pecan nuts halves
+@ c3 | To prepare the caramel filling | filling
 - 310 ml heavy-cream | 150ml double cream; 160ml double cream
 - 0.5 tsp salt | ½ teaspoon of sea salt
+@ c4 | To prepare the Chocolate Ganache | frosting
 - 140 g chocolate-chips | 140g roughly chopped dark chocolate
-- 150 g pecans | 150g pecan nuts halves
 
 ## michel-roux-jr-bucatini-and-watercress-pesto | Bucatini and Watercress Pesto | 2 | 20 | dinner | | Bucatini tossed in a peppery watercress and hazelnut pesto with spiralized zucchini and samphire.
 chef: Michel Roux Jr
 citation: Decanter | https://www.decanter.com/learn/bucatini-and-watercress-pesto-with-wines-to-match-by-michel-roux-jr-300517/
+@ c1 | Main recipe | assembly
 - 200 g pasta | 200g Bucatini
 - 1 each zucchini | 1 Courgette
 - 15 g sea-beans | 15g samphire
 - 0.5 g thyme | 1 sprig of thyme
+@ c2 | To prepare the pesto | sauce
 - 5 tbsp olive-oil | 5 tbsps olive oil
 - 1 tbsp lemon | 1 tbsp lemon juice
 - 100 g watercress | 100g baby watercress
@@ -5095,12 +5215,14 @@ citation: Food Network UK | https://foodnetwork.co.uk/recipes/michel-rouxs-steak
 ## daniel-boulud-ile-flottante | Île Flottante | 6 | 90 | dessert | | Poached meringue islands floating on vanilla custard, topped with spun caramel and pink pralines.
 chef: Daniel Boulud
 citation: Saveur | https://www.saveur.com/recipes/ile-flottante/
+@ c1 | Crème anglaise | other
 - 3 cup milk | 2 cups whole milk; 1 cup whole milk
-- 2.0 g vanilla | 1 vanilla bean, split lengthwise
+- 2 g vanilla | 1 vanilla bean, split lengthwise
 - 1.75 cup sugar | ¼ cup sugar; 1½ cups sugar, divided; ½ cup sugar (some for spun caramel; counted at 1¾ cups)
 - 0.5 tsp cornstarch | ½ tsp. cornstarch
 - 6 each eggs | 6 large egg yolks
 - 3 tbsp heavy-cream | 3 Tbsp. heavy cream
+@ c2 | Poached meringues | other
 - 10 each egg-whites | 10 large egg whites, at room temperature
 
 ## daniel-boulud-pralines-roses | Pralines Roses | 12 | 20 | snack,dessert | | Almonds candied pink with sugar, orange blossom and vanilla, the signature confection of Lyon.
@@ -5246,18 +5368,20 @@ citation: Saveur | https://www.saveur.com/article/recipes/bouchon-bistro-macaron
 ## thomas-keller-thomas-kellers-coconut-cake | Thomas Keller's Coconut Cake | 12 | 150 | dessert | | A layered coconut cake filled and frosted with glossy Italian meringue and covered in shredded coconut.
 chef: Thomas Keller
 citation: Saveur | https://www.saveur.com/article/recipes/thomas-kellers-coconut-cake/
+@ c1 | Cake | dough
 - 2 cup flour | 2 cups flour
 - 1 cup coconut-flakes | 1 cup desiccated coconut
 - 1 tsp baking-powder | 1 tsp. baking powder
 - 1 tsp salt | 1 tsp. kosher salt
-- 3.17 cup sugar | 1 1⁄2 cups sugar; 1 2⁄3 cups sugar
 - 3 each eggs | 3 eggs, separated
-- 6 each egg-whites | 6 egg whites
 - 1.25 cup mayonnaise | 1 1⁄4 cups mayonnaise
 - 0.75 cup coconut-milk | 3⁄4 cup coconut milk
 - 9 tbsp buttermilk | 1⁄2 cup plus 1 tbsp. buttermilk
 - 2 tsp vanilla | 2 tsp. coconut extract
 - 2 tsp vanilla | 2 tsp. vanilla extract
+@ c2 | Meringue | other
+- 3.17 cup sugar | 1 1⁄2 cups sugar; 1 2⁄3 cups sugar
+- 6 each egg-whites | 6 egg whites
 - 3 cup coconut-flakes | 3 cups sweetened shredded coconut
 
 ## nuno-mendes-soaked-portuguese-rice-cake | Soaked Portuguese Rice Cake | 8 | 120 | dessert | | A Portuguese rice-flour cake soaked in port and whisky syrup, served with a port caramel custard ice cream.
@@ -5298,10 +5422,12 @@ citation: FOUR Magazine | https://www.four-magazine.com/recipes/nuno-mendess-slo
 ## simon-rogan-hake-fillet-with-golden-beet-and-radish-salad | Hake Fillet with Golden Beet and Radish Salad | 4 | 60 | lunch,dinner | | Pan-fried hake on a tangy salad of golden beetroot, radish and herbs with peppery watercress.
 chef: Simon Rogan
 citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/hake-recipe-beetroot-salad-watercress
+@ c1 | Hake | assembly
 - 400 g cod | 4 hake escalopes, each weighing 100g
 - 1 tbsp canola-oil | 1 tbsp of rapeseed oil
 - 0.25 tsp salt | salt
 - 0.25 tsp black-pepper | pepper
+@ c2 | Beetroot salad | side
 - 300 g beets | 300g of golden beetroot
 - 1 tbsp apple-cider-vinegar | 1 tbsp of cider vinegar
 - 150 g radishes | 1 bunch of radishes, trimmed and sliced
@@ -5310,21 +5436,28 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/hake-r
 - 10 g parsley | 10g of parsley
 - 5 g mint | 5g of fresh mint, chopped
 - 5 g chives | 5g of chives, chopped
+@ c3 | To plate | other
 - 50 g watercress | 50g of watercress
 
 ## simon-rogan-fresh-curds-and-watercress-pickled-kohlrabi-tantan-lettuce | Fresh Curds and Watercress, Pickled Kohlrabi, Tantan Lettuce and Cobnuts | 8 | 150 | lunch,side | | Fresh milk curds with watercress purée, pickled kohlrabi, lettuce, radishes and fried cobnuts.
 chef: Simon Rogan
 citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/curds-with-watercress-recipe
+@ c1 | Fresh curds | assembly
 - 400 ml milk | 400g of whole milk
+@ c2 | Watercress purée | other
 - 309 g watercress | 309g of watercress, large stalks removed
 - 113 g spinach | 113g of baby spinach, picked
 - 78 ml heavy-cream | 78g of whipping cream
+@ c3 | Buttermilk salt | other
 - 1 tsp salt | 5g of salt
+@ c4 | Pickled kohlrabi | topping
 - 300 g kohlrabi | 1 kohlrabi
 - 40 ml white-vinegar | 150g of chardonnay vinegar (pickling liquid; counted at a quarter)
 - 25 g sugar | 100g of sugar (pickling liquid; counted at a quarter)
+@ c5 | Fried cobnuts | topping
 - 3 tbsp vegetable-oil | vegetable oil, for deep frying
 - 30 g hazelnuts | 6 cobnuts; 4 cobnuts, cracked and peeled
+@ c6 | To serve | assembly
 - 100 g radishes | 10 Cherry Belle radishes, washed
 - 150 g lettuce | 1 tantan lettuce, freshly harvested
 - 10 g watercress | 1 handful of watercress shoots
@@ -5332,21 +5465,26 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/curds-
 ## simon-rogan-venison-leg-cooked-in-hay-with-roast-celeriac-and-braised- | Venison Leg Cooked in Hay with Roast Celeriac and Braised Red Cabbage | 4 | 120 | dinner | | Venison haunch cooked in hay with roast celeriac, braised red cabbage and a rich venison sauce.
 chef: Simon Rogan
 citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/venison-leg-recipe
+@ c1 | Main recipe | assembly
 - 500 g venison | 500g of venison haunch, sinew removed (500g trimmings for the sauce are strained out)
 - 200 g butter | 100g softened; 40g; 1 knob; 120g of butter (partly for basting; counted at 200g)
+@ c2 | Venison cooked in hay | assembly
 - 2 tbsp canola-oil | 2 tbsp of groundnut oil
 - 0.25 tsp salt | salt
 - 0.25 tsp black-pepper | pepper
+@ c3 | Venison sauce | sauce
 - 50 g shallots | 50g of shallots
 - 3 clove garlic | 3 garlic cloves
 - 200 ml stock | 200ml of brown chicken stock
 - 1 tbsp horseradish | 1 tbsp of dittander, chopped
+@ c4 | Braised red cabbage | assembly
 - 1 g cloves | 1 pinch of cloves
 - 1 g anise-seed | 2 star anise
 - 2 g cinnamon | 1 cinnamon stick
 - 450 g red-cabbage | 450g of red cabbage, thinly sliced
 - 100 ml red-wine-vinegar | 100ml of raspberry vinegar
 - 135 g jam | 135g of redcurrant jelly
+@ c5 | Roast celeriac | assembly
 - 400 g celeriac | 1/2 celeriac
 - 2 tbsp canola-oil | 100ml of grapeseed oil (for roasting; counted at 2 tbsp)
 - 2 g thyme | 2 sprigs of fresh thyme
@@ -5354,38 +5492,46 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/veniso
 ## atul-kochhar-edamame-bean-stuffed-portobello-mushroom | Edamame Bean-Stuffed Portobello Mushroom | 4 | 75 | dinner | | Portobello mushrooms stuffed with spiced edamame, with coconut moilee gravy, vermicelli upma and beetroot ketchup.
 chef: Atul Kochhar
 citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/indian-stuffed-portobello-mushroom-recipe
+@ c1 | Portobello mushrooms | main
 - 480 g portobello | 8 portobello mushrooms, each weighing approximately 60g
 - 30 g butter | 30g of butter, or vegan spread
 - 9 tbsp vegetable-oil | sunflower and vegetable oil across the components (2+2+1+1+1+2 tbsp)
+@ c2 | Moilee gravy | sauce
 - 1 tbsp coconut-oil | 1 tbsp of coconut oil
 - 4 tsp mustard-seed | 1 tbsp of mustard seeds; 1/2 tsp; 1/2 tsp black mustard seeds
 - 2 g bay-leaves | 48 curry leaves across the components
+- 3 clove garlic | 3 garlic cloves, finely sliced
+- 2 each onions | 2 medium onions, finely sliced
+- 1 tsp turmeric | 1/2 tsp ground turmeric; 2g of turmeric powder
+@ c3 | Broccoli marinade | marinade
 - 40 g ginger | ginger across the components; 1 tbsp of ginger-garlic paste
 - 60 g chiles | about 10 green chillies across the components
-- 4 tsp curry-powder | 1 tsp garam masala; 1 tbsp of garam masala
-- 550 ml coconut-milk | 150g of coconut milk; 400ml of coconut milk
-- 50 g coconut-flakes | 50g of coconut milk powder
-- 0.5 tsp salt | sea salt, to taste
-- 0.5 tsp cumin | 1 pinch of cumin seeds; 1 pinch of ground cumin
-- 200 g edamame | 200g of edamame beans, shelled and blanched
 - 120 g broccoli | 8 broccoli florets, blanched
 - 100 g plain-yogurt | 100g of plain yoghurt, or soy yoghurt
 - 3 tbsp coconut | 3 tbsp of freshly grated coconut
 - 3 tbsp half-and-half | 3 tbsp of single cream, or soy cream
+@ c4 | Mushroom topping | topping
+- 4 tsp curry-powder | 1 tsp garam masala; 1 tbsp of garam masala
+- 550 ml coconut-milk | 150g of coconut milk; 400ml of coconut milk
+- 50 g coconut-flakes | 50g of coconut milk powder
+- 0.5 tsp salt | sea salt, to taste
+@ c5 | Edamame bean stuffing | filling
+- 0.5 tsp cumin | 1 pinch of cumin seeds; 1 pinch of ground cumin
+- 200 g edamame | 200g of edamame beans, shelled and blanched
+@ c6 | Vermicelli upma | other
 - 1 tbsp coriander-seed | 1 tbsp of ground coriander; 1/4 tsp ground coriander
-- 3 clove garlic | 3 garlic cloves, finely sliced
-- 5 g garlic-powder | 5g of garlic powder
-- 2 each onions | 2 medium onions, finely sliced
 - 0.5 each shallots | 1/2 shallot, finely chopped
-- 1 tsp turmeric | 1/2 tsp ground turmeric; 2g of turmeric powder
 - 0.25 tsp chili-powder | 1 pinch of red chilli powder
-- 5 g chiles | 1 red chilli, whole
 - 200 g pasta | 200g of fine wheat vermicelli, toasted
 - 100 g zucchini | 1/2 courgette, grated
+@ c7 | Lentil podi | other
+- 5 g garlic-powder | 5g of garlic powder
+- 5 g chiles | 1 red chilli, whole
+- 80 g red-lentils | 80g of yellow lentils
+@ c8 | Beetroot ketchup | other
 - 100 g beets | 100g of raw beetroot, peeled and diced
 - 1 tbsp sugar | 1 tbsp of sugar
 - 2 tbsp white-vinegar | 2 tbsp of white wine vinegar
-- 80 g red-lentils | 80g of yellow lentils
 
 ## david-everitt-matthias-bergamot-parfait-orange-jelly-and-liquorice-cre | Bergamot Parfait, Orange Jelly and Liquorice Cream | 12 | 240 | dessert | | A plated dessert of bergamot parfait with orange jelly, liquorice set cream, liquorice purée and tuile.
 chef: David Everitt-Matthias
@@ -5412,24 +5558,26 @@ citation: Great British Chefs | https://www.greatbritishchefs.com/recipes/bergam
 ## daniel-boulud-chicken-consomme | Chicken Consommé | 6 | 240 | dinner,lunch | | A crystal-clear chicken consommé, clarified with an egg-white raft and finished with sherry, mushrooms and chives.
 chef: Daniel Boulud
 citation: Saveur | https://www.saveur.com/gallery/how-to-make-consomme/
+@ c1 | Main recipe | assembly
 - 1700 g whole-chicken | one 3½–4-lb. chicken
 - 1 each onions | 1 small white onion
 - 0.4 g cloves | 4 whole cloves
-- 1.5 tsp coriander-seed | 1 tsp. toasted coriander seeds; ½ tsp. more for the raft
-- 1.5 tsp black-pepper | 1 tsp. cracked whole black peppercorns; ½ tsp. more for the raft
-- 12.0 g parsley | 6 sprigs parsley; 6 more sprigs for the raft
-- 8.0 g thyme | 6 sprigs thyme; 2 more sprigs for the raft
-- 0.4 g bay-leaves | 1 bay leaf; 1 more for the raft
-- 6 clove garlic | 4 halved garlic cloves; 2 more for the raft
-- 162.0 g white-mushrooms | 4 white button mushrooms; 3 chopped for the raft; 2 for garnish
-- 5 each carrots | 3 peeled carrots; 2 chopped for the raft
-- 2 each celery | 1 halved celery heart; 1 chopped for the raft
-- 2 each leeks | 1 halved leek; 1 chopped for the raft
+- 162 g white-mushrooms | 4 white button mushrooms; 3 chopped for the raft; 2 for garnish
 - 8 cup stock | 8 cups chicken stock
 - 7 each egg-whites | 4 egg whites; 3 more egg whites
 - 2 tbsp white-wine | 2 tbsp. dry sherry
 - 1 tbsp chives | minced chives, chervil to garnish
 - 0.25 tsp salt | Salt and freshly ground black pepper
+@ c2 | Raft | other
+- 1.5 tsp coriander-seed | 1 tsp. toasted coriander seeds; ½ tsp. more for the raft
+- 1.5 tsp black-pepper | 1 tsp. cracked whole black peppercorns; ½ tsp. more for the raft
+- 12 g parsley | 6 sprigs parsley; 6 more sprigs for the raft
+- 8 g thyme | 6 sprigs thyme; 2 more sprigs for the raft
+- 0.4 g bay-leaves | 1 bay leaf; 1 more for the raft
+- 6 clove garlic | 4 halved garlic cloves; 2 more for the raft
+- 5 each carrots | 3 peeled carrots; 2 chopped for the raft
+- 2 each celery | 1 halved celery heart; 1 chopped for the raft
+- 2 each leeks | 1 halved leek; 1 chopped for the raft
 
 ## daniel-boulud-slow-baked-sea-bass-fennel-royale-and-caramelized-figs | Slow-Baked Sea Bass, Fennel Royale & Caramelized Figs | 6 | 180 | dinner | | Slow-baked black sea bass with a fennel custard royale, fennel confit, caramelized figs and a syrah and fig butter sauce.
 chef: Daniel Boulud
@@ -8155,3 +8303,4 @@ citation: ITV This Morning | https://www.itv.com/thismorning/articles/tom-kerrid
 - 150 g green-beans | 150g green beans, steamed
 - 0.25 tsp salt | Salt and freshly ground black pepper
 - 0.25 tsp black-pepper | Salt and freshly ground black pepper
+

@@ -32,6 +32,7 @@ rating: 4.97 | 32
 ## foragerchef-french-cream-of-chestnut-soup-potage-aux-marrons | French Cream of Chestnut Soup (Potage aux Marrons) | 6 | 50 | lunch | | Rated 5.0 from 20 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/chestnut-soup/
 rating: 5.0 | 20
+@ c1 | Main recipe | assembly
 - 680.4 g chestnuts | 1.5 lbs Italian chestnuts (1 lb for the soup, 1/2 lb for garnishing. Or use 15 oz roasted, peeled chestnuts. )
 - 4 tbsp butter | 4 tbsp unsalted butter
 - 170.1 g sweet-onions | 6 oz diced yellow sweet onion (1 medium onion)
@@ -41,6 +42,7 @@ rating: 5.0 | 20
 - 0.25 tsp salt | Kosher salt (to taste )
 - 0.25 tsp nutmeg | Freshly ground or grated nutmeg (to taste )
 - 0.25 tsp chives | sliced cut chives or fresh parsley (to garnish, optional)
+@ c2 | Spice Bouquet (Optional) | seasoning
 - 0.2 g cloves | 2 cloves
 - 0.2 g bay-leaves | 1 dried bay leaf
 - 2 g thyme | 2 small fresh thyme sprigs
@@ -48,10 +50,12 @@ rating: 5.0 | 20
 ## foragerchef-classic-roast-christmas-goose-with-gravy | Classic Roast Christmas Goose with Gravy | 6 | 185 | dinner | | Rated 5.0 from 7 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/roast-christmas-goose/
 rating: 5.0 | 7
+@ c1 | Main recipe | assembly
 - 150 g goose | 1 8-10 lb Goose
 - 1 tbsp salt | 1 Tbsp Kosher salt (approximately )
 - 30 g bread-crumbs | Stuffing (See note )
 - 2 tsp vegetable-oil | 2 teaspoons Cooking oil
+@ c2 | Goose Gravy | sauce
 - 3 cup water | 3 cups Water
 - 0.5 cup red-wine | 1/2 cup Dry red wine
 - 2 tbsp cornstarch | 2 Tablespoons Cornstarch (Mixed with 2 Tablespoons of water )
@@ -97,22 +101,27 @@ rating: 5.0 | 6
 ## foragerchef-smoked-canada-goose-pastrami | Smoked Canada Goose Pastrami | 8 | 2880 | appetizer | | Rated 5.0 from 1 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/goose-pastrami/
 rating: 5.0 | 1
+@ c1 | Main recipe | assembly
 - 680.4 g goose | 1.5 lbs Canada goose breast (skinless, from one whole goose )
+@ c2 | Cure | other
 - 113.4 g brown-sugar | 4 oz brown sugar
 - 56.7 g salt | 2 oz kosher salt
 - 10 g salt | 10 grams pink curing salt / instacure no 1
 - 0.5 tsp allspice | 1/2 teaspoon allspice and nutmeg (fresh ground or grated, mixed )
+@ c3 | Coriander-Black Pepper Coating | other
 - 0.333 cup black-pepper | 1/3 cup black peppercorns
 - 0.333 cup coriander-seed | 1/3 cup whole coriander seed
 
 ## foragerchef-celeriac-gruyere-salad-with-watercress-and-chickweed | Celeriac-Gruyere Salad, with Watercress and Chickweed | 2 | 15 | appetizer | | From Forager Chef.
 citation: Forager Chef | https://foragerchef.com/greens-that-survived-winter-with-celeriac-and-cheese/
+@ c1 | Main recipe | assembly
 - 1 cup celeriac | 1 cup grated celery root
 - 1 cup gruyere | 1 cup high quality grated gruyere (or another nutty cheese, like aged gouda)
 - 50 g watercress | Fresh watercress and chickweed
 - 1 tsp vegetable-oil | Virgin sunflower oil (as needed for dressing the greens (I only use Smude's oil))
 - 1 each lemon | Fresh lemon juice (to taste)
 - 0.25 tsp salt | Kosher salt and pepper (to taste)
+@ c2 | Dressing | dressing
 - 1 each eggs | 1 large egg
 - 1 tbsp dijon | 1 tablespoon dijon mustard
 - 1 tbsp water | 1 tablespoon water
@@ -158,10 +167,12 @@ rating: 5.0 | 1
 ## foragerchef-fried-oyster-mushrooms | Fried Oyster Mushrooms | 4 | 30 | appetizer | | Rated 5.0 from 3 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/wild-mushroom-croutons/
 rating: 5.0 | 3
+@ c1 | Main recipe | assembly
 - 453.6 g oyster-mushrooms | 1 lb clean oyster mushrooms
 - 2 cup flour | 2 cups All purpose flour
 - 3 tbsp vegetable-oil | Peanut oil, or your favorite frying oil (as needed )
 - 2 tsp salt | 2 teaspoons Kosher salt (plus more to taste )
+@ c2 | Spices (optional) | seasoning
 - 1 tsp paprika | 1 teaspoon paprika
 - 1 tsp garlic-powder | 1 teaspoon garlic powder
 - 1 tsp onion-powder | 1 teaspoon onion powder
@@ -171,9 +182,11 @@ rating: 5.0 | 3
 ## foragerchef-hotch-potch | Hotch Potch | 4 | 0 | dinner | | Rated 5.0 from 2 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/hotch-potch/
 rating: 5.0 | 2
+@ c1 | Lamb | main
 - 150 g lamb-leg | 1 lamb shoulder (bone in, about 3.5 lbs)
 - 5 cup stock | 5 cups meat stock or water
 - 3 tsp salt | 3 teaspoons kosher salt
+@ c2 | Stew | other
 - 6 each radishes | 6 small radishes or baby turnips (peeled )
 - 3 cup peas | 3 cups peas (or mixed peas and fava beans )
 - 9 each scallions | 8-10 small spring onions or scallions
@@ -181,6 +194,7 @@ rating: 5.0 | 2
 - 2 cup asparagus | 2 cups asparagus
 - 1 head lettuce | 1 small head of lettuce
 - 0.25 cup vegetable-oil | ¼ cup cooking oil
+@ c3 | Serving | assembly
 - 1 tsp olive-oil | extra virgin olive oil
 - 0.25 tsp mint | Fresh mint (about 10 leaves)
 - 0.25 tsp chives | Sliced chives
@@ -214,23 +228,30 @@ rating: 5.0 | 1
 ## foragerchef-raspberry-chocolate-mousse-with-creme-fraiche | Raspberry Chocolate Mousse with Creme Fraiche | 6 | 295 | dessert | | Rated 5.0 from 1 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/smoked-chocolate-mousse-wild-cherry-sauce-and-creme-fraiche/
 rating: 5.0 | 1
+@ x1 | Wild raspberry sauce | sauce
+- 120 g raspberries | 1 recipe wild raspberry sauce (see recipe below)
+@ c1 | Raspberry Cream | sauce
 - 170.1 g raspberries | 6 oz fresh raspberries or frozen raspberries (preferably black raspberries )
 - 226.8 g heavy-cream | 8 oz heavy whipping cream
+@ c2 | Chocolate | assembly
 - 141.75 g dark-chocolate | 5 oz semi-sweet dark chocolate (you can use chocolate chips, or your favorite chocolate baking bar )
 - 56.7 g butter | 2 oz unsalted butter
+@ c3 | Eggs | other
 - 3 each eggs | 3 large eggs
 - 4 tbsp water | 4 tablespoons water
 - 70.875 g sugar | 2.5 oz white sugar (This is 1/3 cup )
+@ c4 | Serving | assembly | uses=x1
 - 0.5 cup heavy-cream | 1/2 cup crème fraiche, lightly sweetened (or use whipped cream )
-- 120 g raspberries | 1 recipe wild raspberry sauce (see recipe below)
 
 ## foragerchef-pasta-sqaures-with-potatoes-and-green-beans-mandilli-al-pe | Pasta Sqaures with Potatoes and Green Beans (Mandilli al Pesto) | 4 | 55 | lunch | | Rated 5.0 from 1 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/fazzoletti-the-handkerchief-pasta/
 rating: 5.0 | 1
+@ c1 | Pasta Dough | dough
 - 226.8 g flour | ½ lb 00 flour *see note (or all purpose flour *see note )
 - 5 each eggs | 5 large egg yolks
 - 3 tbsp water | 3 Tablespoons water
 - 1 pinch salt | 1 Pinch kosher salt
+@ c2 | Pesto Sauce and Vegetables | sauce
 - 2 tbsp olive-oil | 2 tablespoons olive oil
 - 0.5 cup heavy-cream | ½ cup heavy cream
 - 0.75 cup pesto | 3/4 cup homemade pesto (of your choice)
@@ -238,6 +259,7 @@ rating: 5.0 | 1
 - 226.8 g potatoes | 8 oz Yukon gold potatoes (peeled and cut into small cubes)
 - 340.2 g green-beans | 12 oz Green Beans (cut into rounds the same size as the potatoes)
 - 4 tbsp parmesan | 4 Tablespoons Grated Parmigiano Reggiano ((Grana Padano) plus more for serving )
+@ c3 | Serving | assembly
 - 0.25 tsp basil | Fresh basil leaves (to garnish)
 - 1 each lemon | Fresh lemon zest (Grated on a microplane, to taste )
 
@@ -261,6 +283,7 @@ citation: Forager Chef | https://foragerchef.com/violets/
 ## foragerchef-braised-pheasant-legs-in-morel-sauce | Braised Pheasant Legs in Morel Sauce | 4 | 150 | dinner | | Rated 5.0 from 1 ratings on Forager Chef.
 citation: Forager Chef | https://foragerchef.com/braised-pheasant-legs-with-morels-and-asparagus/
 rating: 5.0 | 1
+@ c1 | Pheasant legs and morel sauce | sauce
 - 42.525 g morels | 1.5 oz dried morel mushrooms* (or whatever you can manage. Assume at least 2-4 mushrooms per person.)
 - 0.25 tsp salt | Kosher salt and fresh ground black pepper
 - 1 tsp vegetable-oil | Flavorless cooking oil ( as needed for browning )
@@ -272,6 +295,7 @@ rating: 5.0 | 1
 - 2 tbsp butter | 2 tablespoons unsalted butter for finishing
 - 30 g heavy-cream | Splash of heavy cream ( optional)
 - 0.25 tsp chives | Fresh cut chives to garnish (optional)
+@ c2 | Accompaniment suggestions | other
 - 30 g cornmeal | Soft polenta 1 cup of cornmeal cooked with 4 cups of water
 - 1 each asparagus | Blanched asparagus ( Wilted greens are a good substitute especially nettles.)
 

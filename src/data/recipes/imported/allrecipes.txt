@@ -2753,8 +2753,10 @@ rating: 4.8 | 764
 ## allrecipes-mrs-siggs-fresh-pumpkin-pie | Mrs. Sigg's Fresh Pumpkin Pie | 8 | 880 | dessert | | Rated 4.8 from 764 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12089/mrs-siggs-fresh-pumpkin-pie/
 rating: 4.8 | 764
-- 120 g pumpkin | 1 sugar pumpkin
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
+- 120 g pumpkin | 1 sugar pumpkin
 - 2 each eggs | 2 eggs
 - 1 cup brown-sugar | 1 cup packed light brown sugar
 - 1 tbsp flour | 1 tablespoon all-purpose flour
@@ -14697,11 +14699,13 @@ rating: 4.8 | 45
 ## allrecipes-no-added-sugar-apple-pie | No-Added-Sugar Apple Pie | 8 | 0 | dessert | | Rated 4.8 from 45 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/13859/no-added-sugar-apple-pie/
 rating: 4.8 | 45
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 3 tbsp cornstarch | 3 tablespoons cornstarch
 - 1 tbsp cinnamon | 1 tablespoon ground cinnamon
 - 340.2 g apples | 12 ounces unsweetened apple juice concentrate
 - 6 cup apples | 6 cups thinly sliced apples
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 
 ## allrecipes-bircher-muesli | Bircher Muesli | 4 | 75 | dinner | | Rated 4.8 from 45 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/228025/bircher-muesli-swiss-oatmeal/
@@ -18238,7 +18242,9 @@ rating: 4.7 | 549
 ## allrecipes-turkey-pot-pie | Turkey Pot Pie | 8 | 80 | dessert | | Rated 4.7 from 547 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/9230/turkey-pot-pie/
 rating: 4.7 | 547
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a (10 inch) double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 4 tbsp butter | 4 tablespoons butter
 - 1 each onions | 1 small onion, minced
 - 2 each celery | 2 stalks celery, chopped
@@ -20675,12 +20681,14 @@ rating: 4.7 | 359
 ## allrecipes-ham-and-cheese-quiche | Ham and Cheese Quiche | 8 | 70 | breakfast | | Rated 4.7 from 358 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12221/ham-and-cheese-quiche/
 rating: 4.7 | 358
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 2 tbsp flour | 2 tablespoons all-purpose flour
 - 0.5 tsp salt | ½ teaspoon salt
 - 1 cup half-and-half | 1 cup half-and-half
 - 3 each eggs | 3 eggs
 - 56 g swiss-cheese | 2 slices Swiss cheese
-- 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
 - 0.5 cup spinach | ½ cup chopped fresh spinach
 - 0.5 cup white-mushrooms | ½ cup canned mushrooms
 - 127.6 g ham | 1 (4.5 ounce) can ham, flaked
@@ -25266,6 +25274,9 @@ rating: 4.7 | 171
 ## allrecipes-aunt-carols-apple-pie | Aunt Carol's Apple Pie | 8 | 90 | dessert | | Rated 4.7 from 171 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/13622/aunt-carols-apple-pie/
 rating: 4.7 | 171
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 907.2 g apples | 2 pounds Granny Smith apples
 - 1 cup sugar | 1 cup white sugar
 - 0.5 cup brown-sugar | ½ cup brown sugar
@@ -25273,7 +25284,6 @@ rating: 4.7 | 171
 - 0.5 cup flour | ½ cup all-purpose flour
 - 2 tbsp butter | 2 tablespoons butter
 - 1 tbsp sugar | 1 tablespoon white sugar
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 
 ## allrecipes-stuffed-french-toast | Stuffed French Toast | 4 | 25 | breakfast | | Rated 4.7 from 170 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/33092/stuffed-french-toast-ii/
@@ -26374,7 +26384,9 @@ rating: 4.8 | 26
 ## allrecipes-vegetable-cornish-pasties | Vegetable Cornish Pasties | 4 | 90 | dinner | | Rated 4.8 from 26 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/15731/vegetable-cornish-pasties/
 rating: 4.8 | 26
+@ x1 | Whole wheat pastry | dough
 - 30 g whole-wheat-flour | 1 recipe whole wheat pastry for a double crust
+@ c1 | Everything else | assembly | uses=x1
 - 0.25 cup butter | ¼ cup butter
 - 1 each onions | 1 onion, thinly sliced
 - 1 each carrots | 1 carrot, sliced thin
@@ -26510,7 +26522,9 @@ rating: 4.7 | 144
 ## allrecipes-moms-apple-pie-i | Mom's Apple Pie I | 8 | 0 | dessert | | Rated 4.7 from 144 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/15904/moms-apple-pie-i/
 rating: 4.7 | 144
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 0.75 cup sugar | ¾ cup white sugar
 - 2 tbsp flour | 2 tablespoons all-purpose flour
 - 0.125 tsp salt | ⅛ teaspoon salt
@@ -26917,12 +26931,14 @@ rating: 4.7 | 135
 ## allrecipes-apple-pie-ii | Apple Pie II | 8 | 135 | dessert | | Rated 4.7 from 135 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12526/apple-pie-ii/
 rating: 4.7 | 135
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 0.5 cup apples | ½ cup apple juice
 - 1 cup sugar | 1 cup white sugar, divided
 - 0.5 cup butter | ½ cup butter
 - 6 each apples | 6 Golden Delicious apples - peeled, cored and sliced
 - 2 tbsp cornstarch | 2 tablespoons cornstarch
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 
 ## allrecipes-spinach-ricotta-quiche | Spinach Ricotta Quiche | 8 | 85 | breakfast | | Rated 4.7 from 135 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/275439/spinach-ricotta-quiche/
@@ -34543,7 +34559,9 @@ rating: 4.7 | 39
 ## allrecipes-pie-crust-treats | Pie Crust Treats | 14 | 0 | dessert | | Rated 4.7 from 39 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12662/pie-crust-treats/
 rating: 4.7 | 39
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 0.25 cup butter | ¼ cup butter, softened
 - 1 cup sugar | 1 cup white sugar
 - 4 tsp cinnamon | 4 teaspoons ground cinnamon
@@ -34891,7 +34909,9 @@ rating: 4.7 | 37
 ## allrecipes-buffalochefs-strawberry-rhubarb-pie | Buffalochef's Strawberry Rhubarb Pie | 8 | 145 | dessert | | Rated 4.7 from 37 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/216995/buffalochefs-strawberry-rhubarb-pie/
 rating: 4.7 | 37
+@ x1 | Pie crust dough | dough
 - 1 each pie-crust | 1 recipe pie crust dough for (9 inch) double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 0.75 cup flour | ¾ cup all-purpose flour, divided
 - 0.5 cup sugar | ½ cup white sugar
 - 1.25 tsp cinnamon | 1 ¼ teaspoon ground cinnamon, divided
@@ -36317,13 +36337,15 @@ rating: 4.7 | 27
 ## allrecipes-meatless-mincemeat-pie | Meatless Mincemeat Pie | 8 | 550 | dessert | | Rated 4.7 from 27 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12575/meatless-mincemeat-pie/
 rating: 4.7 | 27
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 510.3 g pie-filling | 1 (18 ounce) jar prepared mincemeat pie filling
 - 2 each apples | 2 apples, peeled, cored, and chopped
 - 1.5 cup walnuts | 1 ½ cups chopped walnuts
 - 0.5 cup brown-sugar | ½ cup packed brown sugar
 - 0.25 cup spirits | ¼ cup rum
 - 1 tbsp lemon | 1 tablespoon lemon juice
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 
 ## allrecipes-clams-and-chourico | Clams and Chourico | 4 | 30 | dinner | | Rated 4.7 from 27 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/78165/clams-and-chourico/
@@ -38121,7 +38143,9 @@ rating: 4.6 | 622
 ## allrecipes-chicken-pot-pie-iii | Chicken Pot Pie III | 8 | 0 | dessert | | Rated 4.6 from 621 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12659/chicken-pot-pie-iii/
 rating: 4.6 | 621
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 2 cup mixed-vegetables | 2 cups frozen mixed vegetables
 - 2 each chicken-breast | 2 boneless skinless chicken breast halves, boiled
 - 1 tsp dried-thyme | 1 teaspoon dried thyme
@@ -40599,7 +40623,9 @@ rating: 4.6 | 359
 ## allrecipes-baked-fresh-cherry-pie | Baked Fresh Cherry Pie | 8 | 200 | dessert | | Rated 4.6 from 359 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12245/baked-fresh-cherry-pie/
 rating: 4.6 | 359
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 4 tbsp cornstarch | 4 tablespoons quick-cooking tapioca
 - 0.125 tsp salt | ⅛ teaspoon salt
 - 1 cup sugar | 1 cup white sugar
@@ -42728,6 +42754,9 @@ rating: 4.6 | 246
 ## allrecipes-fresh-pumpkin-pie | Fresh Pumpkin Pie | 8 | 115 | dessert | | Rated 4.6 from 244 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12433/fresh-pumpkin-pie/
 rating: 4.6 | 244
+@ x1 | Pie pastry | dough
+- 1 each pie-crust | 1 recipe pie pastry (9-inch single crust)
+@ c1 | Everything else | assembly | uses=x1
 - 120 g pumpkin | 1 medium sugar pumpkin
 - 1 tbsp vegetable-oil | 1 tablespoon vegetable oil
 - 1 tsp salt | 1 teaspoon salt
@@ -42737,7 +42766,6 @@ rating: 4.6 | 244
 - 1 cup honey | 1 cup honey, warmed slightly
 - 0.5 cup milk | ½ cup milk
 - 0.5 cup heavy-cream | ½ cup heavy cream
-- 1 each pie-crust | 1 recipe pie pastry (9-inch single crust)
 
 ## allrecipes-no-bake-pumpkin-pie | No-Bake Pumpkin Pie | 8 | 200 | dessert | | Rated 4.6 from 243 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/15564/no-bake-pumpkin-pie-i/
@@ -43084,6 +43112,9 @@ rating: 4.6 | 229
 ## allrecipes-cheesy-chicken-pot-pie | Cheesy Chicken Pot Pie | 8 | 120 | dessert | | Rated 4.6 from 228 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12690/cheesy-chicken-pot-pie/
 rating: 4.6 | 228
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 1.5 cup stock | 1 ½ cups chicken stock
 - 1 cup cooked-chicken | 1 cup cooked, shredded chicken meat
 - 0.75 cup peas | ¾ cup green peas
@@ -43092,7 +43123,6 @@ rating: 4.6 | 228
 - 1.5 cup cheddar | 1 ½ cups shredded Cheddar cheese
 - 2 tbsp cornstarch | 2 tablespoons cornstarch
 - 0.25 cup milk | ¼ cup milk
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 
 ## allrecipes-salsa | Salsa | 4 | 10 | appetizer | | Rated 4.6 from 227 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/16542/salsa/
@@ -43895,6 +43925,9 @@ rating: 4.6 | 194
 ## allrecipes-apple-pie | Apple Pie | 8 | 0 | dessert | | Rated 4.6 from 193 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/16268/apple-pie/
 rating: 4.6 | 193
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 0.75 cup sugar | ¾ cup white sugar
 - 2 tbsp flour | 2 tablespoons all-purpose flour
 - 0.5 tsp cinnamon | ½ teaspoon ground cinnamon
@@ -43903,7 +43936,6 @@ rating: 4.6 | 193
 - 7 cup apples | 7 cups thinly sliced apples
 - 2 tsp lemon | 2 teaspoons lemon juice
 - 1 tbsp butter | 1 tablespoon butter
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 - 4 tbsp milk | 4 tablespoons milk (Optional)
 
 ## allrecipes-english-muffin-bread | English Muffin Bread | 20 | 85 | breakfast | | Rated 4.6 from 192 ratings on Allrecipes.
@@ -50680,7 +50712,9 @@ rating: 4.6 | 65
 ## allrecipes-chocolate-pecan-pie-iv | Chocolate Pecan Pie IV | 8 | 90 | dessert | | Rated 4.6 from 65 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12582/chocolate-pecan-pie-iv/
 rating: 4.6 | 65
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 0.333 cup butter | ⅓ cup butter
 - 56.7 g dark-chocolate | 2 (1 ounce) squares unsweetened chocolate
 - 3 each eggs | 3 eggs
@@ -51401,6 +51435,9 @@ rating: 4.6 | 59
 ## allrecipes-apple-streusel-pie | Apple Streusel Pie | 8 | 0 | dessert | | Rated 4.6 from 59 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/17263/apple-streusel-pie/
 rating: 4.6 | 59
+@ x1 | Unbaked pie shells | dough
+- 2 each pie-crust | 2 recipes unbaked pie shells
+@ c1 | Everything else | assembly | uses=x1
 - 56.7 g butter | 2 ounces butter
 - 0.5 cup brown-sugar | ½ cup packed brown sugar
 - 0.5 cup flour | ½ cup all-purpose flour
@@ -51409,7 +51446,6 @@ rating: 4.6 | 59
 - 0.25 cup sugar | ¼ cup white sugar
 - 1 tbsp flour | 1 tablespoon all-purpose flour
 - 1 tsp cinnamon | 1 teaspoon ground cinnamon
-- 2 each pie-crust | 2 recipes unbaked pie shells
 
 ## allrecipes-red-bbq-slaw | Red BBQ Slaw | 8 | 75 | side | | Rated 4.6 from 59 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/214982/red-bbq-slaw/
@@ -57848,6 +57884,9 @@ rating: 4.5 | 39
 ## allrecipes-pumpkin-pecan-pie | Pumpkin Pecan Pie | 8 | 60 | dessert | | Rated 4.5 from 39 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12231/pumpkin-pecan-pie-i/
 rating: 4.5 | 39
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 1 each eggs | 1 large egg
 - 1 cup pumpkin | 1 cup canned pumpkin
 - 0.333 cup sugar | ⅓ cup white sugar
@@ -57858,7 +57897,6 @@ rating: 4.5 | 39
 - 3 tbsp butter | 3 tablespoons melted butter
 - 0.5 tsp vanilla | ½ teaspoon vanilla extract
 - 1 cup pecans | 1 cup pecan halves
-- 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
 
 ## allrecipes-sarahs-knish | Sarah's Knish | 60 | 90 | dinner | | Rated 4.5 from 39 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/212834/sarahs-knish/
@@ -58051,6 +58089,9 @@ rating: 4.5 | 40
 ## allrecipes-sweet-potato-pie-iv | Sweet Potato Pie IV | 8 | 15 | dessert | | Rated 4.5 from 40 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12493/sweet-potato-pie-iv/
 rating: 4.5 | 40
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 453.6 g sweet-potato | 1 pound sweet potatoes
 - 0.25 cup butter | ¼ cup butter
 - 396.9 g condensed-milk | 1 (14 ounce) can sweetened condensed milk
@@ -58060,7 +58101,6 @@ rating: 4.5 | 40
 - 0.5 tsp nutmeg | ½ teaspoon ground nutmeg
 - 0.25 tsp salt | ¼ teaspoon salt
 - 1 each eggs | 1 egg
-- 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
 - 1 each eggs | 1 egg
 - 2 tbsp corn-syrup | 2 tablespoons dark corn syrup
 - 2 tbsp brown-sugar | 2 tablespoons brown sugar, packed
@@ -60433,6 +60473,9 @@ rating: 4.5 | 76
 ## allrecipes-old-fashioned-chicken-pot-pie | Old Fashioned Chicken Pot Pie | 6 | 35 | dessert | | Rated 4.5 from 76 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/24093/old-fashioned-chicken-pot-pie/
 rating: 4.5 | 76
+@ x1 | Pastry | dough
+- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 907.2 g cooked-chicken | 2 pounds cooked chicken, chopped
 - 425.2 g mixed-vegetables | 1 (15 ounce) can mixed vegetables
 - 304.8 g cream-of-mushroom-soup | 1 (10.75 ounce) can condensed cream of potato soup
@@ -60441,7 +60484,6 @@ rating: 4.5 | 76
 - 0.25 tsp dried-thyme | ¼ teaspoon dried thyme
 - 0.25 tsp dried-parsley | ¼ teaspoon dried parsley
 - 0.25 tsp salt | salt to taste
-- 1 each pie-crust | 1 recipe pastry for a 9 inch double crust pie
 
 ## allrecipes-butternut-vegetable-soup | Butternut Vegetable Soup | 10 | 105 | lunch | | Rated 4.5 from 76 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/115746/butternut-vegetable-soup/
@@ -66137,7 +66179,9 @@ rating: 4.5 | 342
 ## allrecipes-moms-pumpkin-pie | Mom's Pumpkin Pie | 8 | 90 | dessert | | Rated 4.5 from 343 ratings on Allrecipes.
 citation: Allrecipes | https://www.allrecipes.com/recipe/12141/moms-pumpkin-pie/
 rating: 4.5 | 343
+@ x1 | Pastry | dough
 - 1 each pie-crust | 1 recipe pastry for a 9 inch single crust pie
+@ c1 | Everything else | assembly | uses=x1
 - 3 each eggs | 3 eggs
 - 1 each eggs | 1 egg yolk
 - 0.5 cup sugar | ½ cup white sugar
