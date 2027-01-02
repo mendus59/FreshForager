@@ -4,7 +4,7 @@ import { addNutrition, recipeNutrition } from './nutrition.js'
 import { displayAmount } from './units.js'
 
 export function entryNutrition(entry, recipe) {
-  return recipeNutrition(recipe, { servings: entry.servings || recipe.servings, subs: entry.subs || {} })
+  return recipeNutrition(recipe, { servings: entry.servings || recipe.servings, subs: entry.subs || {}, parts: entry.parts })
 }
 
 // Nutrition for one person, assuming they eat one serving of each planned meal.

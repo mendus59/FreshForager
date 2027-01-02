@@ -8,6 +8,7 @@ import Recipes from './pages/Recipes.jsx'
 import Recipe from './pages/Recipe.jsx'
 import RecipeEditor from './pages/RecipeEditor.jsx'
 import MyRecipes from './pages/MyRecipes.jsx'
+import Components from './pages/Components.jsx'
 import Planner from './pages/Planner.jsx'
 import Grocery from './pages/Grocery.jsx'
 import Friends from './pages/Friends.jsx'
@@ -35,6 +36,7 @@ export default function App() {
             <Route path="my-recipes/new" element={<RecipeEditor />} />
             <Route path="my-recipes/scan" element={<Suspense fallback={<p className="muted">Loading…</p>}><ScanRecipe /></Suspense>} />
             <Route path="my-recipes/import" element={<Suspense fallback={<p className="muted">Loading…</p>}><ImportRecipe /></Suspense>} />
+            <Route path="my-recipes/components" element={<Components />} />
             <Route path="my-recipes/:id/edit" element={<RecipeEditor />} />
             <Route path="planner" element={<Planner />} />
             <Route path="grocery" element={<Grocery />} />

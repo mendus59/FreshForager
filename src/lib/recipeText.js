@@ -1,7 +1,8 @@
 // Splits OCR text from a cookbook page into a recipe draft: title, servings, minutes,
 // ingredient lines and method steps. Cookbook layouts vary, so this is a best guess
 // that the person reviews in the editor before saving.
-import { STARTS_QTY, parseIngredientLine } from './ingredientParse.js'
+import { STARTS_QTY } from './ingredientParse.js'
+import { buildParts, isGroupHeading } from './componentParse.js'
 
 const ING_HEAD = /^(?:ingredients?|you(?:'|’)?ll need|you will need|what you need|for the [a-z ]+:?)\s*:?$/i
 const STEP_HEAD = /^(?:method|directions?|instructions?|preparation|to make|steps?|how to make(?: it)?)\s*:?$/i
@@ -98,11 +99,15 @@ export function parseRecipeText(text) {
 
   const ingredientLines = []
   const stepLines = []
-  const start = ingIdx >= 0 ? ingIdx + 1 : headerEnd
+  // headings such as "For the sauce:" split a recipe into parts
+  let group = ''
+  const groups = []
+  const start = ingIdx >= 0 ? (isGroupHeading(rawLines[ingIdx]) ? ingIdx : ingIdx + 1) : headerEnd
   let inSteps = false
   for (let i = start; i < rawLines.length; i++) {
     const l = rawLines[i]
     if (i === stepIdx) { inSteps = true; continue }
+    if (!inSteps && isGroupHeading(l)) { group = l; continue }
     if (ING_HEAD.test(l) && !inSteps) continue
     if (!inSteps && stepIdx < 0 && l && !looksLikeIngredient(l)) {
       const prev = ingredientLines[ingredientLines.length - 1]
@@ -122,16 +127,25 @@ export function parseRecipeText(text) {
       ingredientLines[ingredientLines.length - 1] += ' ' + l
     } else if (!SERVES.test(l) && !TIME_LINE.test(l)) {
       ingredientLines.push(l)
+      groups[ingredientLines.length - 1] = group
     }
   }
 
-  const ingredients = ingredientLines.map(parseIngredientLine).filter((r) => !r.skip)
+  const sections = [{ group: '', lines: [] }]
+  for (const l of stepLines) {
+    if (isGroupHeading(l)) sections.push({ group: l, lines: [] })
+    else sections[sections.length - 1].lines.push(l)
+  }
+  const title = titleCase(titleLine)
   return {
-    title: titleCase(titleLine),
+    title,
     description,
     servings: servings > 0 && servings < 100 ? servings : 4,
     minutes,
-    ingredients,
-    steps: buildSteps(stepLines),
+    ...buildParts({
+      title,
+      lines: ingredientLines.map((text, i) => ({ text, group: groups[i] })),
+      steps: sections.flatMap((s) => buildSteps(s.lines).map((text) => ({ text, group: s.group }))),
+    }),
   }
 }

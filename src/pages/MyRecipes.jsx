@@ -14,6 +14,7 @@ export default function MyRecipes() {
         <div className="actions">
           <Link to="/my-recipes/import" className="button secondary">🔗 Add from a link</Link>
           <Link to="/my-recipes/scan" className="button secondary">📷 Scan from a cookbook</Link>
+          <Link to="/my-recipes/components" className="button secondary">My components</Link>
           <Link to="/my-recipes/new" className="button">+ Add a recipe</Link>
         </div>
       </div>
