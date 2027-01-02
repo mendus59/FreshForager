@@ -23,7 +23,7 @@ Admin page). Standard library only. For each run it:
 Usage: python3 scripts/ingest/ingest.py [--count N] [--max-fetches N] [--site KEY] [--dry-run]
 The catalog is read from `node scripts/ingest/dump_catalog.mjs`, which the script runs itself.
 """
-import argparse, datetime as dt, gzip, html, json, os, random, re, subprocess, sys, time, unicodedata
+import argparse, datetime as dt, gzip, html, json, os, random, re, subprocess, sys, tempfile, time, unicodedata
 import urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from collections import Counter
 
@@ -711,6 +711,21 @@ def candidates(cfg, fetcher, seen, only_site, rng, retry=(), cache=None):
 
 # --------------------------------------------------------------------------- main
 
+def split_new(pages):
+    """Splits newly added recipes into components. A failure leaves them in one piece."""
+    import split
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = {}
+            for n, (url, page) in enumerate(pages.items()):
+                paths[url] = os.path.join(tmp, f'{n}.html')
+                with open(paths[url], 'w', encoding='utf-8') as f:
+                    f.write(page)
+            log(f'Split {len(split.run(paths))} of {len(pages)} new recipes into components')
+    except Exception as e:
+        log(f'  ! could not split new recipes: {e}')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--count', type=int, help='recipes to add this run (default: config perRun)')
@@ -735,6 +750,7 @@ def main():
     ids, titles = existing_recipes()
     outcome, per_site, problems = Counter(), {}, Counter()
     seen_rows, accepted = [], []
+    pages = {}  # url -> HTML of accepted recipes, to split them into components
     # Recipes skipped earlier for an unmatched ingredient are retried once every name maps now.
     unmapped = load_unmapped()
     retry = []
@@ -828,6 +844,7 @@ def main():
                         titles.add((site['key'], title.lower()))
                         if link:
                             steps = []  # link sites: the method stays on the source page
+                        pages[url] = page
                         accepted.append((site, url, rid, title, servings, min(minutes, 2880), meal_of(r, title), value, count, rows, steps))
                         log(f'  + {title} ({value}★ x{count}{", inline" if r.get("inline") else ""}) {url}')
         outcome[status] += 1
@@ -860,6 +877,7 @@ def main():
             added[site['key']] += 1
         if conv.new_rows:
             usda_auto.append_rows(conv.new_rows)
+        split_new(pages)
         record_seen(seen_rows)
         checked = {u for u, _ in seen_rows}
         for site in cfg['sites']:

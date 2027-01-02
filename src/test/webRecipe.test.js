@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { fetchRecipe, parseRecipePage, recipeUrl, samePage } from '../lib/webRecipe.js'
+import { fetchRecipe, parseRecipePage, recipeUrl, samePage, splitStored } from '../lib/webRecipe.js'
 
 const URL_ = 'https://www.example.com/leek-soup/'
 const ld = (data) => `<html><head><meta property="og:site_name" content="Example Kitchen"><script type="application/ld+json">${typeof data === 'string' ? data : JSON.stringify(data)}</script></head><body></body></html>`
@@ -133,4 +133,22 @@ describe('recipes with components', () => {
     expect(r.components).toEqual([])
     expect(r.ingredients[0].comp).toBe(undefined)
   })
+})
+
+describe('splitting stored recipes', () => {
+  const stored = (lines, steps = [], title = 'Cake') => ({ title, citation: { name: 'X', url: URL_ }, steps, ingredients: lines.map((prep, i) => ({ ingredientId: `id${i}`, qty: i, unit: 'g', prep })) })
+  it('uses the page and keeps the stored amounts and matches', () => {
+    const lines = Object.values(LINES).flat().map(strip).filter((l) => !/full/.test(l))
+    const r = splitStored(stored(lines, Object.values(STEPS).flat(), 'Morel pizza with fontina'), card(true, (g) => `<p>${g}</p>`))
+    expect(r.components.map((c) => c.name)).toEqual(['Artisan pizza dough', 'Fried shallots', 'Morel cream sauce', 'Morel pizza'])
+    expect(r.ingredients.map((i) => i.prep).sort()).toEqual([...lines].sort())
+    expect(r.ingredients.find((i) => i.prep.startsWith('3 oz'))).toMatchObject({ ingredientId: 'id3', qty: 3 })
+    expect(r.steps).toEqual(Object.values(STEPS).flat())
+  })
+  it('uses headings that were stored as ingredients, and drops them', () => {
+    const r = splitStored(stored(['2 cups flour', '1 cup sugar', 'FROSTING:', '1 cup butter', '2 cups confectioners sugar']))
+    expect(r.components.map((c) => c.name)).toEqual(['Main recipe', 'Frosting'])
+    expect(r.ingredients.map((i) => i.ingredientId)).toEqual(['id0', 'id1', 'id3', 'id4'])
+  })
+  it('leaves other recipes alone', () => expect(splitStored(stored(['2 cups flour', '1 cup sugar', '1 cup butter']))).toBe(null))
 })

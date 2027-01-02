@@ -1,0 +1,63 @@
+# Splits recipes that are stored in one piece into components, by reading their source pages
+# again (scripts/ingest/split.py). Started by hand; the daily import also does a few minutes of it.
+name: Split recipes
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: Most minutes to spend reading pages
+        default: "60"
+      limit:
+        description: Pages per site at most (0 for no limit)
+        default: "0"
+      branch:
+        description: Push the result to this branch for review instead of main
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ingest-recipes
+  cancel-in-progress: false
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      BRANCH: ${{ inputs.branch }}
+      MINUTES: ${{ inputs.minutes }}
+      LIMIT: ${{ inputs.limit }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - name: Split recipes
+        id: split
+        run: python3 scripts/ingest/split.py --max-minutes "$MINUTES" --limit "$LIMIT"
+      - name: Check the app
+        run: |
+          npm run lint
+          npm test
+          npm run build
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "freshforager-importer[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/recipes scripts/ingest/state/split.tsv
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "Split ${{ steps.split.outputs.split }} recipes into components"
+          if [ -n "$BRANCH" ]; then git push origin "HEAD:refs/heads/$BRANCH"; exit 0; fi
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+          gh workflow run deploy.yml --ref main

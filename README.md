@@ -75,6 +75,10 @@ npm run build    # production build in dist/
 - Recipes skipped for an unmatched ingredient are listed in `state/unmapped.tsv` and tried again once the name matches. Those names, and new produce whose season is unknown, are collected in `reports/ingredients-needed.json`, shown on the Admin page.
 - Recipes are written to `src/data/recipes/imported/<site>.txt` with a source link and rating, and load after the app starts. The workflow runs lint, tests and a build before it commits to `main` and starts a deploy.
 
+### Components of stored recipes
+
+Recipes are split into components (dough, sauce, toppings) as they are imported, using the headings in the source's recipe card. `scripts/ingest/split.py` does the same for recipes stored earlier by reading their pages once more; start it with the `Split recipes` workflow, and the daily import continues it for up to 15 minutes. `state/split.tsv` lists the pages checked. A site that refuses the importer is left alone, so its recipes are split only when their stored lines name the parts. House recipes are split by hand in `src/data/recipes/house-parts.txt`.
+
 ## Deployment
 
 `.github/workflows/deploy.yml` lints, tests, builds and deploys to GitHub Pages on every push to `main`. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.

@@ -5,7 +5,8 @@
 //
 // Ingredient row: [ingredientId, quantity, unit, preparation?]
 
-import { parseRecipes } from './recipes/parse.js'
+import { parseRecipes, withHouseParts } from './recipes/parse.js'
+import houseParts from './recipes/house-parts.txt?raw'
 import breakfast from './recipes/breakfast.txt?raw'
 import seafood from './recipes/seafood.txt?raw'
 import meat from './recipes/meat.txt?raw'
@@ -336,7 +337,7 @@ const CORE_RECIPES = [
 // published source carries a `citation: name | url` line, shown on the recipe page.
 export const RECIPE_FILES = { breakfast, seafood, meat, vegetarian, soupsSalads, sidesSnacks, desserts, chefs }
 
-export const SEED_RECIPES = [...CORE_RECIPES, ...Object.values(RECIPE_FILES).flatMap(parseRecipes)]
+export const SEED_RECIPES = withHouseParts([...CORE_RECIPES, ...Object.values(RECIPE_FILES).flatMap(parseRecipes)], houseParts)
 
 // Recipes added by the daily importer (scripts/ingest) from recipe sites, each with a
 // source link and the site's rating. There are thousands, so they load after the app starts.

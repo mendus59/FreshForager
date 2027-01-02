@@ -5,7 +5,7 @@ import { parseIngredientLine } from './ingredientParse.js'
 
 // "For the Sauce:" -> "Sauce"
 export function groupName(s) {
-  const n = (s || '').replace(/\s+/g, ' ').trim().replace(/[:：]\s*$/, '')
+  const n = (s || '').replace(/[*†]+/g, '').replace(/\s+/g, ' ').trim().replace(/[:：]\s*$/, '')
     .replace(/^(?:to make|make|for|prepare)\s+(?:the\s+)?/i, '').replace(/\s+ingredients$/i, '').replace(/^ingredients\s+for\s+(?:the\s+)?/i, '').trim()
   if (/^(?:ingredients?|instructions?|directions?|method|steps?|preparation|equipment|notes?|you(?:'|’)?ll need|what you need|us customary|metric)$/i.test(n)) return ''
   const plain = n === n.toUpperCase() ? n.toLowerCase() : n
@@ -52,7 +52,7 @@ function otherRecipe(line) {
   const q = (m[1] || '1').toLowerCase()
   const amount = { '¼': 0.25, '½': 0.5, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3 }[q]
     ?? (q.startsWith('half') ? 0.5 : q.includes('/') ? Number(q.split('/')[0]) / Number(q.split('/')[1]) : Number(q) || 1)
-  return { name: groupName(m[2].trim()), amount: amount > 0 && amount <= 20 ? amount : 1 }
+  return { name: groupName(m[2].replace(/\s+for\s.*$/i, '').trim()), amount: amount > 0 && amount <= 20 ? amount : 1 }
 }
 
 // With no headings, "2 tbsp butter, for the sauce" can still hint at the parts.
@@ -98,7 +98,8 @@ function inferSteps(steps, comps, rows) {
 }
 
 // Turns grouped lines into the recipe fields described at the top of this file.
-// lines: [{ text, group?, href? }]; steps: [{ text, group? }]
+// lines: [{ text, group?, href?, row? }]; steps: [{ text, group? }]. `row` is an ingredient row
+// that is already matched to the catalog (a stored recipe); it is kept as it is.
 export function buildParts({ title = '', lines, steps }) {
   let guessed = false
   let list = lines.map((l) => ({ ...l, group: groupName(l.group) }))
@@ -135,9 +136,14 @@ export function buildParts({ title = '', lines, steps }) {
       const c = { id: `x${outside.length + 1}`, name: other.name, type: guessType(other.name), amount: other.amount, ...(l.href ? { link: l.href } : {}) }
       outside.push(c)
       l.comp.uses = [...(l.comp.uses || []), c.id]
+      if (l.row) { // stored recipes already count the closest catalog match, e.g. a pie crust
+        const { link, amount: _a, ...kept } = c
+        Object.assign(outside, { [outside.length - 1]: { ...kept, ...(link ? { citation: { name: c.name, url: link } } : {}) } })
+        rows.push({ ...l.row, name: c.name, comp: c.id })
+      }
       continue
     }
-    const row = parseIngredientLine(l.text)
+    const row = l.row ? { ...l.row, name: parseIngredientLine(l.text).name } : parseIngredientLine(l.text)
     if (!row.skip) rows.push({ ...row, comp: l.comp.id })
   }
   let all = [...outside, ...comps]

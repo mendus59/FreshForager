@@ -70,6 +70,13 @@ def slug(s):
     s = re.sub(r"['’]", '', s)
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:70]
 
+# Components found by scripts/ingest/split.py are kept while a recipe's lines are unchanged.
+split_rows = {}
+if os.path.exists(OUT):
+    for b in re.split(r'(?m)^(?=## )', open(OUT, encoding='utf-8').read())[1:]:
+        if re.search(r'(?m)^@ ', b):
+            split_rows[b[3:].split(' | ')[0]] = [l for l in b.split('\n') if l.startswith(('@ ', '- '))]
+
 out, ids, errors = [], set(), []
 for path in sorted(glob.glob(os.path.join(ROOT, 'scripts/chef-import/*.txt'))):
     blocks = re.split(r'^### ', open(path, encoding='utf-8').read(), flags=re.M)[1:]
@@ -135,7 +142,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'scripts/chef-import/*.txt'))):
         out.append(f'## {rid} | {title.replace("|", "/")} | {servings} | {minutes} | {meal} | | {desc}')
         out.append(f'chef: {chef}')
         out.append(f'citation: {source} | {url}')
-        out.extend(rows)
+        kept = split_rows.get(rid)
+        same = kept and {l.split(' | ', 1)[1] for l in kept if l.startswith('- ')} <= {l.split(' | ', 1)[1] for l in rows}
+        out.extend(kept if same else rows)
         out.append('')
 
 if unknown:
