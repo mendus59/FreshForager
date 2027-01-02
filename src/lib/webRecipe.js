@@ -204,10 +204,22 @@ const firstAt = (html, from, ...rxs) => {
   return found.length ? from + Math.min(...found) : -1
 }
 
+// Many cards write a group's name as a plain line above its list, with no heading or bold.
+// The last short line before a list is that name.
+const BEFORE_LIST = /(^|<\/(?:li|ul|ol|h[1-6])>)((?:(?!<\/?(?:li|ul|ol|h[1-6])\b)[\s\S])*)(?=<(?:ul|ol)\b)/gi
+const NOT_GROUP = /\d|[.!?,;]$|^(?:scale|units?|us\b|metric|copy|print|pin|cook mode|prevent|servings?|yield|check|select|click|tap)/i
+function markGroupLines(src) {
+  return src.replace(BEFORE_LIST, (all, before, gap) => {
+    const line = gap.replace(/<br\s*\/?>|<\/(?:p|div|section|header|td|tr)>/gi, '\n').split('\n').map(clean).filter(Boolean).pop()
+    if (!line || line.length > 50 || line.split(' ').length > 7 || NOT_GROUP.test(line)) return all
+    return `${before}<h4>${line.replace(/</g, '&lt;')}</h4>`
+  })
+}
+
 // Headings and items in one stretch of HTML: [{ text, group, href }]
 function cardItems(html, tags, pageUrl) {
-  const src = html.replace(/<(script|style|noscript|svg|button|label|input)\b[^>]*>(?:[\s\S]*?<\/\1>)?/gi, (m, tag) => (/^(?:label)$/i.test(tag) ? m.replace(/<\/?label\b[^>]*>/gi, ' ') : ' '))
-    .replace(/<(\w+)\b[^>]*class="[^"]*(?:group-name|group-header|list-heading|ingredient-heading|subheading)[^"]*"[^>]*>([\s\S]*?)<\/\1>/gi, '<h4>$2</h4>')
+  const src = markGroupLines(html.replace(/<(script|style|noscript|svg|button|label|input)\b[^>]*>(?:[\s\S]*?<\/\1>)?/gi, (m, tag) => (/^(?:label)$/i.test(tag) ? m.replace(/<\/?label\b[^>]*>/gi, ' ') : ' '))
+    .replace(/<(\w+)\b[^>]*class="[^"]*(?:group-name|group-header|list-heading|ingredient-heading|subheading)[^"]*"[^>]*>([\s\S]*?)<\/\1>/gi, '<h4>$2</h4>'))
   const out = []
   let group = ''
   for (const m of src.matchAll(new RegExp(`<(h[2-6]|p|li|dt|strong|b)\\b[^>]*>([\\s\\S]*?)<\\/\\1>`, 'gi'))) {
@@ -269,12 +281,19 @@ function readCard(html, pageUrl, known) {
   return best
 }
 
+// Some sites also list the group names among the schema.org ingredients or steps.
+const isCardGroup = (text, items) => {
+  const t = text.toLowerCase().replace(/:$/, '')
+  return !!items && items.some((i) => i.group.toLowerCase().replace(/:$/, '') === t) && !items.some((i) => i.text.toLowerCase() === t)
+}
+
 // schema.org ingredient lines with the card's headings. Headings that a site puts in the
 // schema.org list itself ("For the sauce:") work too.
 function groupedLines(texts, card) {
   let group = ''
   const own = []
   for (const t of texts) {
+    if (isCardGroup(t, card?.lines)) continue // the card's own headings place the lines
     if (isGroupHeading(t)) group = t
     else own.push({ text: t, group })
   }
@@ -303,6 +322,7 @@ export function parseRecipePage(html, url) {
   const title = clean(r.name || r.headline) || pageTitle(html, site)
   const lines = known.length ? groupedLines(known, card) : r.recipeIngredient ? groupedLines(r.recipeIngredient, null) : card.lines
   let steps = stepsOf(r.recipeInstructions)
+  if (card) steps = steps.filter((s) => !isCardGroup(s.text, card.steps))
   if (!steps.length && card) steps = card.steps
   else if (card && !steps.some((s) => s.group)) {
     const found = align(steps.map((s) => s.text), card.steps)
