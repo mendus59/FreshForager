@@ -1,4 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
+import { groupName } from '../lib/componentParse.js'
+import { guessType } from '../lib/components.js'
 import { fetchRecipe, parseRecipePage, recipeUrl, samePage, splitStored } from '../lib/webRecipe.js'
 
 const URL_ = 'https://www.example.com/leek-soup/'
@@ -151,4 +153,17 @@ describe('splitting stored recipes', () => {
     expect(r.ingredients.map((i) => i.ingredientId)).toEqual(['id0', 'id1', 'id3', 'id4'])
   })
   it('leaves other recipes alone', () => expect(splitStored(stored(['2 cups flour', '1 cup sugar', '1 cup butter']))).toBe(null))
+})
+
+describe('names and types of parts', () => {
+  it('tidies headings', () => {
+    const names = { 'To prepare the almond pur é e:': 'Almond purée', 'TOASTED BREAD CRUMBS (optional)': 'Toasted bread crumbs', 'For the sauce': 'Sauce', 'Serves 8–10': '', 'Fresh herbs of your choice, we used:': '', 'To serve': 'To serve', Optional: 'Optional', 'Pain à la crème': 'Pain à la crème' }
+    for (const [from, to] of Object.entries(names)) expect(groupName(from), from).toBe(to)
+  })
+  it('guesses types', () => {
+    const types = [['Béchamel', '', 'sauce'], ['Sun-dried tomato ketchup', '', 'sauce'], ['Irish soda bread', '', 'dough'], ['Toasted bread crumbs', '', 'topping'], ['Whipped cream', '', 'topping'],
+      ['Butter Leaf and Spinach Salad', 'Crisp Butter Leaf Salad', 'side'], ['Spinach', 'Baked Eggs and Creamed Spinach', 'other'], ['Baked eggs', 'Baked Eggs and Creamed Spinach', 'assembly'],
+      ['Pasta with butter tomato sauce', 'Pasta with 5 Ingredient Butter Tomato Sauce', 'assembly'], ['Morel pizza', 'Morel pizza with fontina', 'assembly']]
+    for (const [name, title, type] of types) expect(guessType(name, title), name).toBe(type)
+  })
 })

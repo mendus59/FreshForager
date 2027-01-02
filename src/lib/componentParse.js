@@ -6,7 +6,11 @@ import { parseIngredientLine } from './ingredientParse.js'
 // "For the Sauce:" -> "Sauce"
 export function groupName(s) {
   const n = (s || '').replace(/[*†]+/g, '').replace(/\s+/g, ' ').trim().replace(/[:：]\s*$/, '')
-    .replace(/^(?:to make|make|for|prepare)\s+(?:the\s+)?/i, '').replace(/\s+ingredients$/i, '').replace(/^ingredients\s+for\s+(?:the\s+)?/i, '').trim()
+    .replace(/(\p{L}) ([éèêç]) (\p{L})/gu, '$1$2$3') // "pur é e", from a page's odd markup
+    .replace(/\s*\(?\boptional\)\s*$/i, '')
+    .replace(/^(?:(?:to )?make|(?:to )?prepare|for)\s+(?:the\s+)?/i, '').replace(/\s+ingredients$/i, '').replace(/^ingredients\s+for\s+(?:the\s+)?/i, '').trim()
+  // headings about the whole list, not a part
+  if (/^(?:serves|makes|yields?)\b.*\d|\b(?:we used|such as|including)$/i.test(n)) return ''
   if (/^(?:ingredients?|instructions?|directions?|method|steps?|preparation|equipment|notes?|you(?:'|’)?ll need|what you need|us customary|metric)$/i.test(n)) return ''
   const plain = n === n.toUpperCase() ? n.toLowerCase() : n
   return plain.charAt(0).toUpperCase() + plain.slice(1)
