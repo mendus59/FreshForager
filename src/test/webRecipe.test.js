@@ -89,11 +89,12 @@ const STEPS = {
   'Morel pizza': ['Stretch the dough.', 'Spread with sauce, top with fontina and bake.'],
 }
 const strip = (s) => s.replace(/<[^>]+>/g, '')
-const card = (schema) => `<html><body><h2>Ingredients</h2><p>You need morels and a few other things.</p>
-<div class="tasty-recipes-ingredients"><h3>Ingredients</h3><div>${Object.entries(LINES).map(([g, l]) => `<h4>${g}</h4><ul>${l.map((x) => `<li><span class="c"><input type="checkbox"></span>${x}</li>`).join('')}</ul>`).join('')}</div></div>
-<div class="tasty-recipes-instructions"><h3>Instructions</h3>${Object.entries(STEPS).map(([g, l]) => `<h4>${g}</h4><ol>${l.map((x) => `<li>${x}</li>`).join('')}</ol>`).join('')}</div>
+const H4 = (g) => `<h4>${g}</h4>`
+const card = (schema, head = H4, extra = []) => `<html><body><h2>Ingredients</h2><p>You need morels and a few other things.</p>
+<div class="tasty-recipes-ingredients"><h3>Ingredients</h3><div>${Object.entries(LINES).map(([g, l]) => `${head(g)}<ul>${l.map((x) => `<li><span class="c"><input type="checkbox"></span>${x}</li>`).join('')}</ul>`).join('')}</div></div>
+<div class="tasty-recipes-instructions"><h3>Instructions</h3>${Object.entries(STEPS).map(([g, l]) => `${head(g)}<ol>${l.map((x) => `<li>${x}</li>`).join('')}</ol>`).join('')}</div>
 <div class="tasty-recipes-notes"><h3>Notes</h3><ul><li>Any cheese works.</li></ul></div>
-${schema ? `<script type="application/ld+json">${JSON.stringify({ '@type': 'Recipe', name: 'Morel pizza with fontina', recipeIngredient: Object.values(LINES).flat().map(strip), recipeInstructions: Object.values(STEPS).flat().map((text) => ({ '@type': 'HowToStep', text })) })}</script>` : '<title>Morel pizza with fontina</title>'}</body></html>`
+${schema ? `<script type="application/ld+json">${JSON.stringify({ '@type': 'Recipe', name: 'Morel pizza with fontina', recipeIngredient: [...extra, ...Object.values(LINES).flat().map(strip)], recipeInstructions: Object.values(STEPS).flat().map((text) => ({ '@type': 'HowToStep', text })) })}</script>` : '<title>Morel pizza with fontina</title>'}</body></html>`
 
 describe('recipes with components', () => {
   it.each([['with schema.org data', true], ['from the card alone', false]])('splits a recipe card %s', (_n, schema) => {
@@ -106,6 +107,20 @@ describe('recipes with components', () => {
     expect(r.ingredients.filter((i) => i.comp === sauce.id)).toHaveLength(5)
     expect(r.steps).toEqual(Object.values(STEPS).flat())
     expect(r.stepComps).toEqual([shallots, shallots, sauce, sauce, pizza, pizza].map((c) => c.id))
+  })
+  // withspice.com writes the names as plain lines
+  it.each([['paragraphs', (g) => `<p>${g}</p>`], ['styled text', (g) => `<div><span class="x">${g}</span></div>`], ['bare lines', (g) => `${g}<br />`]])('splits a card whose group names are %s', (_n, head) => {
+    for (const schema of [true, false]) {
+      const r = parseRecipePage(card(schema, head), URL_)
+      expect(r.components.map((c) => c.name)).toEqual(['Artisan pizza dough', 'Fried shallots', 'Morel cream sauce', 'Morel pizza'])
+      expect(r.components.map((c) => r.stepComps.filter((s) => s === c.id).length)).toEqual([0, 2, 2, 2])
+      expect(r.ingredients.some((i) => i.ingredientId === 'alfredo-sauce')).toBe(false)
+    }
+    expect(parseRecipePage(card(true, head, ['Fried shallots']), URL_).ingredients).toHaveLength(9)
+  })
+  it('does not take card controls for a group', () => {
+    const r = parseRecipePage('<title>Pizza</title><div class="tasty-recipes-ingredients"><h3>Ingredients</h3><p>Scale</p><ul><li>8 oz mozzarella</li><li>1 tbsp olive oil</li><li>1 tsp salt</li></ul></div><div class="tasty-recipes-instructions"><h3>Instructions</h3><ol><li>Bake it.</li></ol></div>', URL_)
+    expect(r.components).toEqual([])
   })
   it('uses headings inside the schema.org list and HowToSection names', () => {
     const r = parseRecipePage(ld({ '@type': 'Recipe', name: 'Tart', recipeIngredient: ['For the crust:', '1 cup flour', 'For the filling:', '2 eggs', '1 cup milk'],
