@@ -89,3 +89,12 @@ export function mentions(step, component) {
   const w = words(component.name)
   return w.length > 0 && words(step).includes(w[w.length - 1])
 }
+
+// ---- placeholders ----
+
+// Components the recipe needs but that aren't filled in, such as a dough that is only linked:
+// any dough would do. rows: the recipe's ingredient rows.
+export const placeholders = (components = [], rows = []) => components.filter((c) => c.link && !rows.some((r) => r.comp === c.id && r.ingredientId))
+
+// "Any dough"
+export const placeholderLabel = (c) => `Any ${(['other', 'main', 'assembly'].includes(c.type || 'other') && c.name ? c.name : c.type || 'component').toLowerCase()}`

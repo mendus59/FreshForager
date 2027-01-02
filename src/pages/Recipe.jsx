@@ -4,14 +4,14 @@ import { INGREDIENT_BY_ID } from '../data/ingredients.js'
 import { substitutesFor } from '../data/substitutions.js'
 import { nutritionForGrams, recipeNutrition, substituteRow, withChanges } from '../lib/nutrition.js'
 import { dietTags } from '../lib/diets.js'
-import { applyParts, asReplacement, guessType, mentions } from '../lib/components.js'
+import { applyParts, asReplacement, guessType, mentions, placeholders } from '../lib/components.js'
 import { seasonality } from '../lib/recipes.js'
 import { currentMonth } from '../lib/season.js'
 import { UNIT_SYSTEMS, displayAmount, toGrams } from '../lib/units.js'
 import { DAY_NAMES, MEALS, formatWeek, shiftWeek, weekKeyFor } from '../lib/week.js'
 import { newId } from '../lib/id.js'
 import { useData } from '../state/DataContext.jsx'
-import DietTags from '../components/DietTags.jsx'
+import DietTags, { ComponentTags } from '../components/DietTags.jsx'
 import NutritionPanel from '../components/NutritionPanel.jsx'
 
 const COMPARE = [['kcal', 'kcal', 0], ['protein', 'g protein', 1], ['fat', 'g fat', 1], ['carbs', 'g carbs', 1], ['fiber', 'g fiber', 1], ['sodium', 'mg sodium', 0]]
@@ -163,7 +163,7 @@ function RecipeInner() {
         {recipe.minutes > 0 && <span>{recipe.minutes} min</span>}
         <span>{Math.round(season.score * 100)}% of fresh ingredients in season now</span>
       </div>
-      <DietTags tags={tags} />
+      <DietTags tags={tags} open={placeholders(shown.components, result.rows)} />
       {changed && <p className="tiny muted">Diet tags and nutrition reflect your changes.</p>}
 
       <div className="recipe-layout">
@@ -187,6 +187,7 @@ function RecipeInner() {
                 key={c.id}
                 comp={c}
                 change={parts[c.id]}
+                tags={<ComponentTags comp={shown.components.find((x) => x.id === c.id) || c} rows={result.rows} />}
                 uses={(shown.components.find((x) => x.id === c.id)?.uses || []).map((u) => shown.components.find((x) => x.id === u)?.name).filter(Boolean)}
                 library={myComponents}
                 canSkip={parts[c.id]?.skip || shown.components.length > 1}
@@ -240,7 +241,7 @@ function RecipeInner() {
 }
 
 // One component's ingredients, with its skip, replace and save controls.
-function ComponentBlock({ comp, change, uses, library, canSkip, saved, onChange, onSave, children }) {
+function ComponentBlock({ comp, change, tags, uses, library, canSkip, saved, onChange, onSave, children }) {
   const [open, setOpen] = useState(false)
   const rep = change?.replace
   const same = library.filter((x) => x.type === comp.type)
@@ -278,6 +279,7 @@ function ComponentBlock({ comp, change, uses, library, canSkip, saved, onChange,
       )}
       {!change?.skip && (
         <>
+          {tags}
           <ul className="ingredient-list">{children}</ul>
           {uses.length > 0 && <p className="small muted">Uses the {uses.map((u) => u.toLowerCase()).join(', ')}.</p>}
           {!rep && comp.link && <p className="small">This part is a <a href={comp.link} target="_blank" rel="noopener noreferrer">separate recipe</a>, so its ingredients aren't counted yet. Replace it with a saved component or add them in Edit.</p>}

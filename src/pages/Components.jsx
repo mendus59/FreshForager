@@ -2,7 +2,9 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { INGREDIENT_BY_ID } from '../data/ingredients.js'
 import { COMPONENT_TYPES } from '../lib/components.js'
+import { ingredientTags } from '../lib/diets.js'
 import { useData } from '../state/DataContext.jsx'
+import DietTags from '../components/DietTags.jsx'
 
 // Parts saved on their own (a dough, a sauce), to use inside other recipes.
 export default function Components() {
@@ -58,6 +60,7 @@ export default function Components() {
               </div>
               {c.makes && <div className="small muted">{c.makes}</div>}
               <div className="small">{c.ingredients.map((x) => INGREDIENT_BY_ID[x.ingredientId]?.name.toLowerCase()).filter(Boolean).join(', ')}</div>
+              <DietTags tags={ingredientTags(c.ingredients)} />
               {c.citation?.url && /^https?:/.test(c.citation.url) && <div className="tiny muted">From <a href={c.citation.url} target="_blank" rel="noopener noreferrer">{c.citation.name || c.citation.url}</a></div>}
             </li>
           ))}

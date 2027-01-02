@@ -17,28 +17,38 @@ export const DIETS = [
 
 export const DIET_BY_ID = Object.fromEntries(DIETS.map((d) => [d.id, d]))
 
-const has = (flags, ...names) => names.some((n) => flags.has(n))
+// Tags that depend only on what is in the food: the ingredient flags each one rules out.
+// A recipe has one of these exactly when every one of its components does.
+const WITHOUT = {
+  vegetarian: ['meat', 'poultry', 'fish', 'shellfish'],
+  vegan: ['meat', 'poultry', 'fish', 'shellfish', 'dairy', 'egg', 'honey'],
+  pescetarian: ['meat', 'poultry'],
+  paleo: ['grain', 'legume', 'dairy', 'soy', 'sugar'],
+  'gluten-free': ['gluten'],
+  'dairy-free': ['dairy'],
+  'nut-free': ['nut', 'peanut'],
+}
+
+const flagsOf = (rows) => new Set(rows.flatMap((r) => INGREDIENT_BY_ID[r.ingredientId]?.flags || []))
+const none = (flags, names) => !names.some((n) => flags.has(n))
+
+// Tags for one component. Keto, low-carb and high-protein are limits on a whole serving, which
+// the parts add up to, so they are only worked out for the recipe.
+export function ingredientTags(rows) {
+  const flags = flagsOf(rows)
+  return DIETS.map((d) => d.id).filter((id) => WITHOUT[id] && none(flags, WITHOUT[id]))
+}
 
 // rows: resolved ingredient rows; perServing: nutrition per serving; styles: explicit tags.
+// Components that aren't filled in yet have no rows, so they don't rule anything out.
 export function dietTags(rows, perServing, styles = []) {
-  const flags = new Set()
-  for (const r of rows) for (const f of INGREDIENT_BY_ID[r.ingredientId]?.flags || []) flags.add(f)
-  const tags = []
-  const meatOrPoultry = has(flags, 'meat', 'poultry')
-  const seafood = has(flags, 'fish', 'shellfish')
-  if (styles.includes('mediterranean')) tags.push('mediterranean')
-  if (!meatOrPoultry && !seafood) tags.push('vegetarian')
-  if (!meatOrPoultry && !seafood && !has(flags, 'dairy', 'egg', 'honey')) tags.push('vegan')
-  if (!meatOrPoultry) tags.push('pescetarian')
+  const tags = new Set(ingredientTags(rows))
   const nc = netCarbs(perServing)
-  if (nc <= 12 && !has(flags, 'grain', 'legume', 'sweetener')) tags.push('keto')
-  if (nc <= 30) tags.push('low-carb')
-  if (!has(flags, 'grain', 'legume', 'dairy', 'soy', 'sugar')) tags.push('paleo')
-  if (!flags.has('gluten')) tags.push('gluten-free')
-  if (!flags.has('dairy')) tags.push('dairy-free')
-  if (!has(flags, 'nut', 'peanut')) tags.push('nut-free')
-  if ((perServing.protein || 0) >= 25) tags.push('high-protein')
-  return tags
+  if (styles.includes('mediterranean')) tags.add('mediterranean')
+  if (nc <= 12 && none(flagsOf(rows), ['grain', 'legume', 'sweetener'])) tags.add('keto')
+  if (nc <= 30) tags.add('low-carb')
+  if ((perServing.protein || 0) >= 25) tags.add('high-protein')
+  return DIETS.map((d) => d.id).filter((id) => tags.has(id))
 }
 
 export function matchesDiets(tags, required) {

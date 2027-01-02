@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { analyze, pnwIngredients, seasonality, usesForaged } from '../lib/recipes.js'
 import { INGREDIENT_BY_ID } from '../data/ingredients.js'
 import DietTags from './DietTags.jsx'
+import { placeholders } from '../lib/components.js'
 import { useData } from '../state/DataContext.jsx'
 
 export default function RecipeCard({ recipe, month, required = [], matched = [], extras = [] }) {
@@ -42,7 +43,7 @@ export default function RecipeCard({ recipe, month, required = [], matched = [],
           Uses {[...matched, ...extras].map((id) => INGREDIENT_BY_ID[id]?.name.toLowerCase()).join(', ')}
         </p>
       )}
-      <DietTags tags={tags} highlight={required} max={6} />
+      <DietTags tags={tags} highlight={required} max={6} open={placeholders(recipe.components, recipe.ingredients)} />
     </article>
   )
 }

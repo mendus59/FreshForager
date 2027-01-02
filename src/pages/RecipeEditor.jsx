@@ -5,11 +5,11 @@ import { UNIT_OPTIONS } from '../lib/units.js'
 import { recipeNutrition } from '../lib/nutrition.js'
 import { dietTags } from '../lib/diets.js'
 import { useData } from '../state/DataContext.jsx'
-import DietTags from '../components/DietTags.jsx'
+import DietTags, { ComponentTags } from '../components/DietTags.jsx'
 import NutritionPanel from '../components/NutritionPanel.jsx'
 import BookPicker from '../components/BookPicker.jsx'
 import { bookLabel } from '../lib/books.js'
-import { COMPONENT_TYPES, asReplacement } from '../lib/components.js'
+import { COMPONENT_TYPES, asReplacement, placeholders } from '../lib/components.js'
 import { newId } from '../lib/id.js'
 
 const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'side', 'appetizer', 'dessert']
@@ -270,6 +270,7 @@ function RecipeEditorInner() {
                     <input value={c.name} onChange={(e) => setComp(c.id, { name: e.target.value })} aria-label="Component name" placeholder="Component name" />
                     <TypeSelect value={c.type} onChange={(type) => setComp(c.id, { type })} />
                   </div>
+                  <ComponentTags comp={c} rows={r.ingredients} />
                   {(c.uses || []).length > 0 && <p className="tiny muted">Also uses: {c.uses.map((u) => comps.find((x) => x.id === u)?.name).filter(Boolean).join(', ')}</p>}
                   {c.link && (
                     <div className="notice small">
@@ -317,7 +318,7 @@ function RecipeEditorInner() {
         <div>
           <section className="card">
             <h3>Diet tags</h3>
-            <DietTags tags={preview.tags} />
+            <DietTags tags={preview.tags} open={placeholders(comps, r.ingredients)} />
           </section>
           <NutritionPanel nutrition={preview.perServing} title="Nutrition per serving" compact />
         </div>
