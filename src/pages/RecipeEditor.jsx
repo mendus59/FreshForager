@@ -14,10 +14,10 @@ const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'side', 'appetizer', 'desser
 const SORTED = [...INGREDIENTS].sort((a, b) => a.name.localeCompare(b.name))
 const BY_NAME = Object.fromEntries(INGREDIENTS.map((i) => [i.name.toLowerCase(), i.id]))
 
-// A draft from the photo scanner: unmatched ingredients keep the printed name so the
+// A draft from the photo scanner or a web page: unmatched ingredients keep the original name so the
 // person can pick the closest catalog match.
 function fromDraft(d) {
-  const { ocrText: _ocr, ...rest } = d
+  const { ocrText: _ocr, fromWeb: _web, ...rest } = d
   return {
     ...blank(),
     ...rest,
@@ -83,11 +83,17 @@ function RecipeEditorInner() {
 
   return (
     <form className="editor" onSubmit={submit}>
-      <h1>{existing ? 'Edit recipe' : r.scanned ? 'Review scanned recipe' : 'New recipe'}</h1>
+      <h1>{existing ? 'Edit recipe' : r.scanned ? 'Review scanned recipe' : draft?.fromWeb ? 'Review recipe' : 'New recipe'}</h1>
       {r.scanned && !existing && (
         <p className="notice small">
           Check what was read from your photo: fix the title and amounts, pick a catalog match for anything marked in red
           (or remove it), and tidy the steps. Then tell us which cookbook it's from.
+        </p>
+      )}
+      {draft?.fromWeb && (
+        <p className="notice small">
+          Check what was read from the page, and pick a catalog match for any ingredient marked in red (or remove it).
+          Nothing is saved until you press Save recipe.
         </p>
       )}
       {errors.length > 0 && <div className="notice error">{errors.map((x) => <div key={x}>{x}</div>)}</div>}
@@ -139,7 +145,7 @@ function RecipeEditorInner() {
                   <input placeholder="prep (optional)" value={row.prep} onChange={(e) => setRow(i, { prep: e.target.value })} aria-label="Preparation" />
                   <button type="button" className="icon-button" onClick={() => removeRow(i)} aria-label="Remove ingredient">×</button>
                 </div>
-                {row.original && <div className="tiny muted">Printed: {row.original}</div>}
+                {row.original && <div className="tiny muted">{draft?.fromWeb ? 'On the page' : 'Printed'}: {row.original}</div>}
                 </div>
               ))}
             </div>

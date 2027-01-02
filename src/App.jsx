@@ -17,6 +17,9 @@ import Admin from './pages/Admin.jsx'
 // The scanner pulls in the OCR engine and ingredient rules, so it loads on demand.
 const ScanRecipe = lazy(() => import('./pages/ScanRecipe.jsx'))
 
+// Shares the ingredient rules with the scanner.
+const ImportRecipe = lazy(() => import('./pages/ImportRecipe.jsx'))
+
 export default function App() {
   return (
     <DataProvider>
@@ -31,6 +34,7 @@ export default function App() {
             <Route path="my-recipes" element={<MyRecipes />} />
             <Route path="my-recipes/new" element={<RecipeEditor />} />
             <Route path="my-recipes/scan" element={<Suspense fallback={<p className="muted">Loading…</p>}><ScanRecipe /></Suspense>} />
+            <Route path="my-recipes/import" element={<Suspense fallback={<p className="muted">Loading…</p>}><ImportRecipe /></Suspense>} />
             <Route path="my-recipes/:id/edit" element={<RecipeEditor />} />
             <Route path="planner" element={<Planner />} />
             <Route path="grocery" element={<Grocery />} />

@@ -1,0 +1,78 @@
+import { describe, expect, it, vi } from 'vitest'
+import { fetchRecipe, parseRecipePage, recipeUrl, samePage } from '../lib/webRecipe.js'
+
+const URL_ = 'https://www.example.com/leek-soup/'
+const ld = (data) => `<html><head><meta property="og:site_name" content="Example Kitchen"><script type="application/ld+json">${typeof data === 'string' ? data : JSON.stringify(data)}</script></head><body></body></html>`
+const RECIPE = {
+  '@type': 'Recipe',
+  name: 'Leek &amp; Potato Soup',
+  description: '<p>A cosy soup.</p>',
+  recipeYield: ['6', '6 servings'],
+  prepTime: 'PT15M',
+  cookTime: 'PT1H',
+  recipeCategory: 'Soup',
+  recipeIngredient: ['2 tablespoons unsalted butter', '3 leeks, sliced', '&frac12; cup heavy cream', '1 teaspoon zzqx powder'],
+  recipeInstructions: [
+    { '@type': 'HowToSection', name: 'Base', itemListElement: [{ '@type': 'HowToStep', text: 'Melt the butter.' }, { '@type': 'HowToStep', text: 'Cook the leeks &amp; stir.' }] },
+    { '@type': 'HowToStep', text: 'Add the cream.' },
+  ],
+}
+
+describe('parseRecipePage', () => {
+  it('reads schema.org data inside an @graph', () => {
+    const r = parseRecipePage(ld({ '@graph': [{ '@type': 'WebPage' }, { ...RECIPE, '@type': ['Recipe', 'NewsArticle'] }] }), URL_)
+    expect(r).toMatchObject({ title: 'Leek & Potato Soup', description: 'A cosy soup.', servings: 6, minutes: 75, meal: ['lunch'], citation: { name: 'Example Kitchen', url: URL_ } })
+    expect(r.steps).toEqual(['Melt the butter.', 'Cook the leeks & stir.', 'Add the cream.'])
+    expect(r.ingredients.slice(0, 3)).toMatchObject([
+      { qty: 2, unit: 'tbsp', ingredientId: 'butter' },
+      { qty: 3, unit: 'each', ingredientId: 'leeks', prep: 'sliced' },
+      { qty: 0.5, unit: 'cup', ingredientId: 'heavy-cream' },
+    ])
+    expect(r.ingredients[3]).toMatchObject({ ingredientId: '', name: 'zzqx powder' })
+  })
+  it('reads steps given as one string, and JSON with raw line breaks', () => {
+    const r = parseRecipePage(ld('{"@type":"Recipe","name":"Soup","recipeIngredient":["1 onion"],"recipeInstructions":"1. Chop the onion.\n2. Fry it."}'.replace('\n', '\\n').replace('"Soup"', '"So\nup"')), URL_)
+    expect(r.title).toBe('So up')
+    expect(r.steps).toEqual(['Chop the onion.', 'Fry it.'])
+    expect(r.servings).toBe(4)
+  })
+  it('reads a recipe written into a blog post', () => {
+    const r = parseRecipePage(`<title>Nettle Soup - My Blog</title><meta property="og:site_name" content="My Blog"><body><nav>Home</nav><article><h1>Nettle Soup</h1>
+      <p>I went out last week and picked a big bag of nettles by the river.</p><p>2 tbsp olive oil<br>1 onion, diced<br>4 cups chicken stock<br>1 lb nettles</p>
+      <p>Heat the oil in a large pot and soften the onion.</p><p>Add the stock and nettles and simmer for ten minutes.</p></article></body>`, URL_)
+    expect(r.title).toBe('Nettle Soup')
+    expect(r.ingredients).toHaveLength(4)
+    expect(r.steps).toHaveLength(2)
+  })
+  it('returns null for a page without a recipe', () => {
+    expect(parseRecipePage('<html><body><article><p>Just a story about the woods.</p></article></body></html>', URL_)).toBe(null)
+    expect(parseRecipePage(ld({ '@type': 'Recipe', name: 'Empty' }), URL_)).toBe(null)
+  })
+})
+
+describe('addresses', () => {
+  it('accepts web addresses only', () => {
+    expect(recipeUrl(' example.com/soup#top ')).toBe('https://example.com/soup')
+    for (const bad of ['', 'leek soup', 'javascript:alert(1)', 'http://localhost:3000/x', 'http://192.168.0.1/', 'file:///etc/passwd']) expect(recipeUrl(bad)).toBe(null)
+  })
+  it('matches variants of one page', () => {
+    expect(samePage('http://www.example.com/soup/?utm_source=x')).toBe(samePage('https://example.com/soup'))
+    expect(samePage('https://example.com/?p=1')).not.toBe(samePage('https://example.com/?p=2'))
+  })
+})
+
+describe('fetchRecipe', () => {
+  const page = (body, status = 200) => new Response(body, { status })
+  it('falls through to the next reader when one is blocked', async () => {
+    const fetchFn = vi.fn()
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce(page('blocked', 403))
+      .mockResolvedValueOnce(page(ld(RECIPE)))
+    expect((await fetchRecipe(URL_, { fetchFn })).title).toBe('Leek & Potato Soup')
+    expect(fetchFn).toHaveBeenCalledTimes(3)
+  })
+  it('says whether the page was read', async () => {
+    await expect(fetchRecipe(URL_, { fetchFn: async () => page('x'.repeat(3000)) })).rejects.toMatchObject({ code: 'no-recipe' })
+    await expect(fetchRecipe(URL_, { fetchFn: async () => page('', 500) })).rejects.toMatchObject({ code: 'unreachable' })
+  })
+})
