@@ -1,12 +1,14 @@
 import { describe, it, expect } from 'vitest'
 import { INGREDIENTS, INGREDIENT_BY_ID } from '../data/ingredients.js'
 import { SEED_RECIPES } from '../data/recipes.js'
+import housePartsText from '../data/recipes/house-parts.txt?raw'
+import { COMPONENT_TYPES } from '../lib/components.js'
 import { SUBSTITUTIONS } from '../data/substitutions.js'
 import { analyze } from '../lib/recipes.js'
 import { recipeNutrition } from '../lib/nutrition.js'
 import { suggestPairings, suggestRecipes } from '../lib/suggest.js'
 import { unitFits } from '../lib/units.js'
-import { parseRecipes } from '../data/recipes/parse.js'
+import { parseRecipes, partLines } from '../data/recipes/parse.js'
 
 describe('seed data', () => {
   it('has unique ingredient ids and 18 nutrients each', () => {
@@ -163,5 +165,49 @@ rating: 4.7 | 1234
         expect(unitFits(i.ingredientId, i.unit), `${r.id}: ${i.unit} ${i.ingredientId}`).toBe(true)
       }
     }
+  })
+})
+
+describe('stored components', () => {
+  const files = import.meta.glob('../data/recipes/imported/*.txt', { query: '?raw', import: 'default', eager: true })
+  const all = [...SEED_RECIPES, ...Object.values(files).flatMap(parseRecipes)].filter((r) => r.components)
+
+  it('put every ingredient and step in a component, and every component to use', () => {
+    expect(all.length).toBeGreaterThan(40)
+    for (const r of all) {
+      const ids = r.components.map((c) => c.id)
+      expect(ids.length, r.id).toBeGreaterThan(1)
+      expect(new Set(ids).size, r.id).toBe(ids.length)
+      expect(r.stepComps, r.id).toHaveLength(r.steps.length)
+      for (const c of r.components) {
+        expect(c.name && COMPONENT_TYPES.includes(c.type), `${r.id}: ${c.name}`).toBe(true)
+        for (const u of c.uses || []) expect(ids, `${r.id}: uses ${u}`).toContain(u)
+      }
+      for (const x of [...r.ingredients.map((i) => i.comp), ...r.stepComps]) expect(ids, r.id).toContain(x)
+    }
+  })
+
+  it('house recipe parts cover each recipe exactly once, in step order', () => {
+    const lines = housePartsText.split('\n').filter((l) => l && !l.startsWith('#'))
+    const nums = (re) => (l) => [...l.matchAll(re)].flatMap((m) => m[1].trim().split(/\s+/).filter(Boolean).map(Number))
+    for (const l of lines) {
+      const r = SEED_RECIPES.find((x) => x.id === l.split(' = ')[0])
+      expect(r?.components, l).toBeTruthy()
+      const body = l.slice(l.indexOf('=') + 1)
+      const count = (list) => list.map((_, i) => i)
+      const ings = nums(/:([\d\s]*)\//g)(body)
+      const steps = nums(/\/([\d\s]*)/g)(body)
+      expect([...ings].sort((a, b) => a - b), r.id).toEqual(count(ings))
+      expect(steps, r.id).toEqual(count(steps))
+      expect(r.ingredients.every((i) => i.ingredientId) && r.steps.every(Boolean), r.id).toBe(true)
+    }
+  })
+
+  it('reads back what it writes', () => {
+    const r = all.find((x) => x.components.some((c) => c.uses))
+    const [back] = parseRecipes([`## ${r.id} | T | 2 | 0 | dinner | | x`, ...partLines(r)].join('\n'))
+    expect(back.components).toEqual(r.components)
+    expect(back.ingredients).toEqual(r.ingredients)
+    expect(back.stepComps).toEqual(r.stepComps)
   })
 })

@@ -342,6 +342,39 @@ export function parseRecipePage(html, url) {
   }
 }
 
+// Finds the components of a recipe that is already stored: { ingredients: [{ …, prep: the line
+// as published }], steps }. With the source page's HTML its headings are used; without, only
+// headings and wording in the stored lines. Amounts and catalog matches don't change. Returns
+// the component fields, or null when the recipe is one piece.
+export function splitStored(recipe, html = '') {
+  const texts = recipe.ingredients.map((i) => i.prep || '')
+  if (texts.filter(Boolean).length < 3) return null
+  const url = recipe.citation?.url || 'https://unknown.invalid/'
+  const card = html ? readCard(html, url, texts) : null
+  const data = html ? jsonLdRecipe(html) : null
+  const schema = data ? list(data.recipeIngredient || data.ingredients).flatMap((x) => String(x).split(/\n+/)).map(clean).filter(Boolean) : []
+  const left = recipe.ingredients.map((row, i) => ({ row, text: texts[i] }))
+  // headings in the schema.org list may have been dropped when the recipe was stored
+  const headed = schema.some(isGroupHeading) ? { lines: groupedLines(schema, null) } : null
+  const lines = groupedLines(texts, headed || card).map((l) => {
+    const at = left.findIndex((x) => x.text === l.text)
+    return { ...l, row: left.splice(at, 1)[0].row }
+  })
+  let steps = recipe.steps.map((text) => ({ text, group: '' }))
+  if (html && steps.length) {
+    for (const source of [stepsOf(data?.recipeInstructions), card?.steps || []]) {
+      if (!source.some((s) => s.group)) continue
+      const found = align(recipe.steps, source)
+      if (found.filter(Boolean).length < steps.length * 0.8) continue
+      steps = steps.map((s, i) => ({ ...s, group: (found[i] || found.slice(0, i).reverse().find(Boolean))?.group || '' }))
+      break
+    }
+  }
+  const parts = buildParts({ title: recipe.title, lines, steps })
+  const filled = parts.components.filter((c) => parts.ingredients.some((i) => i.comp === c.id))
+  return filled.length > 1 ? parts : null
+}
+
 // ---- fetching ----
 
 // Browsers can't read another site's pages unless it allows that, and recipe sites rarely do.

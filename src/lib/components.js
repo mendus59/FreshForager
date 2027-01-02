@@ -18,7 +18,7 @@ const TYPE_RULES = [
   ['dressing', /\b(?:dressing|vinaigrette)\b/i],
   ['marinade', /\b(?:marinade|brine)\b/i],
   ['dough', /\b(?:dough|crust|pastry|batter|pasta|noodles?|biscuits?|base|cake|sponge|shells?|tortillas?|flatbread)\b/i],
-  ['sauce', /\b(?:sauce|gravy|pesto|salsa|aioli|mayo\w*|chutney|syrup|coulis|cream|ragu|jus|dip|tzatziki|chimichurri|hummus|butter)\b/i],
+  ['sauce', /\b(?:sauce|gravy|pesto|salsa|aioli|mayo\w*|chutney|syrup|coulis|(?<!\bice )cream|ragu|jus|dip|tzatziki|chimichurri|hummus|butter)\b/i],
   ['seasoning', /\b(?:seasoning|spice|rub|spices)\b/i],
   ['filling', /\b(?:filling|stuffing|custard)\b/i],
   ['topping', /\b(?:toppings?|garnish\w*|crumbs?|crumble|streusel|croutons?|crispy|fried|pickled|candied|toasted|slaw|relish)\b/i],

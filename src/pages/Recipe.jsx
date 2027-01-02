@@ -225,7 +225,8 @@ function RecipeInner() {
                   )
                 })
                 : <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
-              : recipe.citation?.url && (
+              : null}
+            {recipe.steps.length === 0 && recipe.citation?.url && (
                 <p>
                   {recipe.chef ? `${recipe.chef}'s` : 'The'} full method is on{' '}
                   <a href={recipe.citation.url} target="_blank" rel="noopener noreferrer">{recipe.citation.name || 'the source site'}</a>.
