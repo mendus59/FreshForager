@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { buildParts } from '../lib/componentParse.js'
-import { applyParts, asReplacement, guessType } from '../lib/components.js'
+import { applyParts, asReplacement, guessType, placeholderLabel, placeholders } from '../lib/components.js'
+import { ingredientTags } from '../lib/diets.js'
 import { recipeNutrition } from '../lib/nutrition.js'
 import { groceryList } from '../lib/plan.js'
+import { analyze } from '../lib/recipes.js'
 import { parseRecipeText } from '../lib/recipeText.js'
 
 const row = (ingredientId, qty, unit, comp) => ({ ingredientId, qty, unit, prep: '', comp })
@@ -32,6 +34,25 @@ describe('changing components', () => {
     expect(items).not.toContain('butter')
   })
   it('changes nothing without changes', () => expect(applyParts(PIZZA, {})).toBe(PIZZA))
+})
+
+describe('diet tags of components', () => {
+  const of = (r, c) => ingredientTags(r.ingredients.filter((x) => x.comp === c))
+  const linked = { ...PIZZA, components: PIZZA.components.map((c) => (c.id === 'd' ? { ...c, link: 'https://x.com/dough' } : c)), ingredients: PIZZA.ingredients.filter((r) => r.comp !== 'd') }
+  it('gives each component its own tags, and the recipe those they all have', () => {
+    expect(of(PIZZA, 'd')).toEqual(expect.arrayContaining(['vegan', 'dairy-free']))
+    expect(of(PIZZA, 'd')).not.toContain('gluten-free')
+    expect(of(PIZZA, 's')).toContain('gluten-free')
+    const all = PIZZA.components.map((c) => of(PIZZA, c.id))
+    const shared = all[0].filter((t) => all.every((x) => x.includes(t)))
+    expect(analyze(PIZZA).tags.filter((t) => !['keto', 'low-carb', 'high-protein'].includes(t))).toEqual(shared)
+  })
+  it('lets a component that is not filled in be anything', () => {
+    expect(analyze(linked).tags).toContain('gluten-free')
+    expect(placeholders(linked.components, linked.ingredients).map(placeholderLabel)).toEqual(['Any dough'])
+    expect(placeholders(linked.components, PIZZA.ingredients)).toEqual([])
+    expect(placeholders(applyParts(linked, { d: { skip: true } }).components, linked.ingredients)).toEqual([])
+  })
 })
 
 describe('finding components', () => {
