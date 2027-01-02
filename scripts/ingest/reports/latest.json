@@ -1,19 +1,19 @@
 {
- "finishedAt": "2027-01-01T19:04:28+00:00",
- "minutes": 13.6,
+ "finishedAt": "2027-01-02T17:38:29+00:00",
+ "minutes": 14.9,
  "dryRun": false,
  "target": 150,
- "added": 33,
+ "added": 43,
  "fetched": 1500,
- "totalImported": 6827,
+ "totalImported": 6870,
  "outcomes": {
-  "below-rating": 1406,
-  "accepted": 33,
-  "duplicate": 17,
+  "below-rating": 1392,
+  "accepted": 43,
+  "duplicate": 20,
+  "unmapped": 5,
   "implausible-calories": 4,
   "http-403": 3,
-  "http-404": 3,
-  "unmapped": 1
+  "no-recipe-data": 1
  },
  "sites": {
   "allrecipes": {
@@ -21,33 +21,56 @@
    "http-403": 3
   },
   "bbcgoodfood": {
-   "tried": 732,
-   "below-rating": 731,
-   "http-404": 1
+   "tried": 731,
+   "below-rating": 731
+  },
+  "budgetbytes": {
+   "tried": 2,
+   "below-rating": 1,
+   "no-recipe-data": 1
   },
   "tasteofhome": {
-   "tried": 732,
-   "below-rating": 675,
-   "accepted": 33,
-   "duplicate": 17,
-   "implausible-calories": 4,
-   "http-404": 2,
-   "unmapped": 1
+   "tried": 731,
+   "below-rating": 660,
+   "accepted": 42,
+   "duplicate": 20,
+   "unmapped": 5,
+   "implausible-calories": 4
+  },
+  "foragerchef": {
+   "tried": 1,
+   "accepted": 1
   }
  },
  "addedBySite": {
-  "tasteofhome": 33
+  "foragerchef": 1,
+  "tasteofhome": 42
  },
  "newIngredients": [],
  "topUnmapped": [
   [
    "additional pepper",
    1
+  ],
+  [
+   "plus 1 2 cup sugar",
+   1
+  ],
+  [
+   "dough for double-crust pie",
+   1
+  ],
+  [
+   "dough for single-crust pie",
+   1
+  ],
+  [
+   "meringue topping",
+   1
   ]
  ],
  "fetchErrors": {
-  "HTTP 403": 11,
-  "HTTP 404": 3
+  "HTTP 403": 11
  },
  "hostsSkipped": [],
  "settings": {
