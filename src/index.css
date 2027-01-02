@@ -275,6 +275,9 @@ input.invalid { border-color: var(--red); }
 .scan-thumbs img { width: 120px; height: 160px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
 .scan-thumbs .icon-button { position: absolute; top: 4px; right: 4px; background: #fff; }
 .scan-progress { display: flex; flex-direction: column; gap: 0.3rem; margin: 0.75rem 0; max-width: 420px; }
+.import-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.35rem 0 0.6rem; }
+.import-row input { flex: 1 1 260px; min-width: 0; }
+.scan-page summary { cursor: pointer; font-weight: 600; }
 .scan-progress progress { width: 100%; }
 .scan-page textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; }
 .button:disabled { opacity: 0.5; cursor: default; }
