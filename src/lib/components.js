@@ -17,11 +17,11 @@ const TYPE_RULES = [
   ['frosting', /\b(?:frosting|icing|glaze|buttercream|ganache)\b/i],
   ['dressing', /\b(?:dressing|vinaigrette)\b/i],
   ['marinade', /\b(?:marinade|brine)\b/i],
-  ['dough', /\b(?:dough|crust|pastry|batter|pasta|noodles?|biscuits?|base|cake|sponge|shells?|tortillas?|flatbread)\b/i],
-  ['sauce', /\b(?:sauce|gravy|pesto|salsa|aioli|mayo\w*|chutney|syrup|coulis|(?<!\bice )cream|ragu|jus|dip|tzatziki|chimichurri|hummus|butter)\b/i],
+  ['dough', /\b(?:dough|crust|pastry|batter|pasta|noodles?|biscuits?|(?:soda |flat)?bread(?! ?crumbs?)|brioche|base|cake|sponge|shells?|tortillas?)\b/i],
+  ['sauce', /\b(?:sauces?|gravy|pesto|salsa|aioli|alioli|mayo\w*|chutney|syrup|coulis|(?<!\b(?:ice|whipped) )cream(?! cheese)|ragu|jus|dips?|tzatziki|chimichurri|hummus|ketchup|b[ée]chamel|hollandaise|anglaise|mojo|compote|yogh?urt|butter(?! (?:leaf|lettuce|beans?)))\b/i],
   ['seasoning', /\b(?:seasoning|spice|rub|spices)\b/i],
   ['filling', /\b(?:filling|stuffing|custard)\b/i],
-  ['topping', /\b(?:toppings?|garnish\w*|crumbs?|crumble|streusel|croutons?|crispy|fried|pickled|candied|toasted|slaw|relish)\b/i],
+  ['topping', /\b(?:toppings?|garnish\w*|crumbs?|crumble|streusel|croutons?|crispy|fried|pickled|candied|toasted|slaw|relish|whipped cream|chantilly)\b/i],
   ['side', /\b(?:rice|salad|potatoes|vegetables|greens)\b/i],
   ['main', /\b(?:chicken|beef|pork|lamb|salmon|fish|shrimp|steak|meatballs?|tofu|turkey|mushrooms?|patties|burgers?)\b/i],
 ]
@@ -33,9 +33,11 @@ export const words = (s) => (s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').
 export function guessType(name, title = '') {
   for (const [type, rx] of TYPE_RULES.slice(0, 1)) if (rx.test(name)) return type
   // "Morel pizza" inside "Morel pizza with fontina": where the parts come together
-  const t = new Set(words(title))
   const w = words(name)
-  if (w.length && w.every((x) => t.has(x)) && !TYPE_RULES.some(([, rx]) => rx.test(name))) return 'assembly'
+  const within = (x) => w.length > 0 && w.every((y) => words(x).includes(y))
+  const dish = title.split(/,|\s(?:with|and|&|in|on|from)\s/i)[0]
+  const ruled = TYPE_RULES.some(([, rx]) => rx.test(name))
+  if (within(title) && (/\swith\s/i.test(name) || (!ruled && (within(dish) || words(title).every((x) => w.includes(x)))))) return 'assembly'
   return TYPE_RULES.find(([, rx]) => rx.test(name))?.[0] || 'other'
 }
 
